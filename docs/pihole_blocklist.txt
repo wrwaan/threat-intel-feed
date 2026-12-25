@@ -1,28 +1,31 @@
 # Pi-hole Malicious Domain Blocklist (Sorted Newest First)
-# Last Updated: 2026-12-25 22:30:23 UTC
-# Total Domains: 2121
-# Excluded shared platforms: 7
+# Last Updated: 2026-12-25 23:00:24 UTC
+# Total Domains: 2122
+# Excluded shared platforms: 6
 # Format: 0.0.0.0 <domain> # REPORTED_TIME | MALICIOUS_REASON
 
+0.0.0.0 rhysida-hacker.onion # 2026-12-25 23:00:01 UTC | Local IOC feed (domains): Flagged malicious indicator
+0.0.0.0 inc-ransomware.onion # 2026-12-25 23:00:01 UTC | Local IOC feed (domains): Flagged malicious indicator
+0.0.0.0 app-c094f712.cf-926ipwkn.workers.dev # 2026-12-25 22:50:24 UTC | ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]
+0.0.0.0 burmaldax.com # 2026-12-25 22:48:45 UTC | ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: chrome-extension, infostealer, meowtool, Roblox-Lure]
+0.0.0.0 u1145.cantdown.su # 2026-12-25 22:40:21 UTC | ThreatFox: Unknown RAT - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: c2, RAT, SheetRAT]
 0.0.0.0 lockbit-c2-darknet.io # 2026-12-25 22:30:01 UTC | Local IOC feed (domains): Flagged malicious indicator
 0.0.0.0 svc-1a0e7670.cf-kpiddzq8.workers.dev # 2026-12-25 22:20:24 UTC | ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]
 0.0.0.0 svc-4f344dd3.cf-eyckyl0q.workers.dev # 2026-12-25 22:00:24 UTC | ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]
-0.0.0.0 r3ysida666666.onion # 2026-12-25 22:00:02 UTC | Local IOC feed (domains): Flagged malicious indicator
+0.0.0.0 trickbot-c2.xyz # 2026-12-25 22:00:02 UTC | Local IOC feed (domains): Flagged malicious indicator
+0.0.0.0 lumma-c2.duckdns.org # 2026-12-25 22:00:02 UTC | Local IOC feed (domains): Flagged malicious indicator
 0.0.0.0 dridex-banking.top # 2026-12-25 22:00:02 UTC | Local IOC feed (domains): Flagged malicious indicator
-0.0.0.0 atomic-stealer.top # 2026-12-25 22:00:02 UTC | Local IOC feed (domains): Flagged malicious indicator
 0.0.0.0 m.casinowon588.com # 2026-12-25 21:50:28 UTC | ThreatFox: AsyncRAT - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: asyncrat]
 0.0.0.0 cdn-4223418a.cf-octjlzm9.workers.dev # 2026-12-25 21:40:24 UTC | ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]
-0.0.0.0 vidar-c2.duckdns.org # 2026-12-25 21:30:01 UTC | Local IOC feed (domains): Flagged malicious indicator
 0.0.0.0 stealc-c2.duckdns.org # 2026-12-25 21:30:01 UTC | Local IOC feed (domains): Flagged malicious indicator
+0.0.0.0 risepro-c2.net # 2026-12-25 21:30:01 UTC | Local IOC feed (domains): Flagged malicious indicator
 0.0.0.0 redline-c2.duckdns.org # 2026-12-25 21:30:01 UTC | Local IOC feed (domains): Flagged malicious indicator
 0.0.0.0 raccoon-stealer.xyz # 2026-12-25 21:30:01 UTC | Local IOC feed (domains): Flagged malicious indicator
-0.0.0.0 qakbot-c2.net # 2026-12-25 21:30:01 UTC | Local IOC feed (domains): Flagged malicious indicator
-0.0.0.0 pandora-ransom.top # 2026-12-25 21:30:01 UTC | Local IOC feed (domains): Flagged malicious indicator
-0.0.0.0 lock3tvvnv3.onion # 2026-12-25 21:30:01 UTC | Local IOC feed (domains): Flagged malicious indicator
 0.0.0.0 icedid-banking.org # 2026-12-25 21:30:01 UTC | Local IOC feed (domains): Flagged malicious indicator
-0.0.0.0 grandoreiro-brazil.top # 2026-12-25 21:30:01 UTC | Local IOC feed (domains): Flagged malicious indicator
 0.0.0.0 gozi-banking.top # 2026-12-25 21:30:01 UTC | Local IOC feed (domains): Flagged malicious indicator
-0.0.0.0 alphvbbbbbbbb.onion # 2026-12-25 21:30:01 UTC | Local IOC feed (domains): Flagged malicious indicator
+0.0.0.0 emotet-payload.xyz # 2026-12-25 21:30:01 UTC | Local IOC feed (domains): Flagged malicious indicator
+0.0.0.0 blackcat-ransom.xyz # 2026-12-25 21:30:01 UTC | Local IOC feed (domains): Flagged malicious indicator
+0.0.0.0 akira-ransomware.onion # 2026-12-25 21:30:01 UTC | Local IOC feed (domains): Flagged malicious indicator
 0.0.0.0 web-87f44b7f.cf-s81dizjo.workers.dev # 2026-12-25 21:20:23 UTC | ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]
 0.0.0.0 web-74283803.malgorzata-bil.workers.dev # 2026-12-25 20:10:20 UTC | ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]
 0.0.0.0 run-47b247d1.cf-yijekdzy.workers.dev # 2026-12-25 19:50:17 UTC | ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]
@@ -2123,5 +2126,3 @@
 0.0.0.0 em.binatang88.org # 2026-12-18 23:05:34 UTC | ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]
 0.0.0.0 oticavipaespecialista.com.br # 2026-12-18 23:02:54 UTC | ThreatFox: StrelaStealer - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: StrelaStealer]
 0.0.0.0 israk-turizm.com # 2026-12-18 23:00:52 UTC | ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: compromised, etherhide]
-0.0.0.0 twbas0kf4dbuys.s3.ap-south-1.amazonaws.com # 2026-12-18 22:50:18 UTC | ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 95% [tags: Android, PrivaraUnmask, TAJAPPS]
-0.0.0.0 provmec.com.br # 2026-12-18 22:49:26 UTC | ThreatFox: StrelaStealer - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: StrelaStealer]
