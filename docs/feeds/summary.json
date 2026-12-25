@@ -14,9 +14,9 @@
     "hashes_sha256": 1543,
     "hashes_md5": 359,
     "domains_total": 2381,
-    "domains_pihole": 2375,
     "domains_excluded_shared": 6,
-    "stix2_objects": 2001
+    "stix2_objects": 2001,
+    "domains_blocked": 2375
   },
   "priority_summary": {
     "cves_critical": 367,
@@ -49,14 +49,6 @@
       "/feeds/domains_plain.txt",
       "/feeds/hashes_sha256.txt",
       "/feeds/hashes_md5.txt"
-    ],
-    "human_readable": [
-      "/critical_cves.txt",
-      "/ips.txt",
-      "/hashes.txt",
-      "/domains.txt",
-      "/pihole_blocklist.txt",
-      "/pihole_blocklist_excluded.txt"
     ]
   }
 }
