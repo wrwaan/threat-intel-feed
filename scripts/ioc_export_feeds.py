@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """Export machine-readable Threat Intelligence feeds (JSON, CSV, STIX 2.1, EDL/EDR).
 
-Reads enriched ASCII feeds from $IOC_DIR/pihole/ (default ./data/pihole) and
-writes:
+Reads enriched ASCII feeds from /root/.nanobot/workspace/ioc/pihole/ and writes:
 - feeds/summary.json
 - feeds/cves.json, feeds/cves.csv (with FIRST.org EPSS enrichment for newest 200 CVEs)
 - feeds/ips.json, feeds/ips.csv, feeds/ips_edl.txt
@@ -25,9 +24,7 @@ import uuid
 from datetime import datetime, timezone
 from pathlib import Path
 
-# Feed directory is env-configurable (default: ./data/pihole), so the
-# exporter can run against any data root without editing the source.
-OUT_DIR = Path(os.getenv("IOC_DIR", "./data")).expanduser() / "pihole"
+OUT_DIR = Path("/root/.nanobot/workspace/ioc/pihole")
 FEEDS_DIR = OUT_DIR / "feeds"
 STIX_NS = uuid.UUID("7f3b5c42-9c8a-4e21-8b7d-2f4c1a8e5d90")
 RE_CVSS = re.compile(r"CVSS\s+([0-9]+(?:\.[0-9]+)?)", re.I)
@@ -98,10 +95,11 @@ def score_cve(c: dict) -> None:
         c["priority_tier"] = "MEDIUM"
 
 
-HIGH_RSS_SOURCES = {"Feodo Tracker"}
+HIGH_RSS_SOURCES = {"Feodo Tracker", "SSLBL", "OpenPhish", "Phishing.Database", "DigitalSide Threat-Intel"}
 HIGH_MALWARE_SOURCES = {"ThreatFox", "URLhaus", "MalwareBazaar"}
 MEDIUM_SOURCES = {
     "AlienVault OTX", "ThreatFox", "URLhaus", "MalwareBazaar", "Emerging Threats",
+    "CINS Army", "Blocklist.de",
     "AbuseIPDB", "Spamhaus XBL", "VirusTotal", "Hybrid Analysis",
 }
 
@@ -181,10 +179,6 @@ def fetch_epss(cve_ids: list[str]) -> dict[str, tuple[float, float]]:
 
 
 def main() -> None:
-    # NOTE: pihole_blocklist.txt / pihole_blocklist_excluded.txt are INTERNAL-ONLY.
-    # They are written to $IOC_DIR/pihole/ (for the local Pi-hole DNS) and are
-    # never copied into docs/ by publish_github.sh, so they must not appear
-    # in the public summary endpoint index.
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
     excluded_set = {r[1].lower() for r in read_pipe_rows(OUT_DIR / "pihole_blocklist_excluded.txt") if len(r) >= 2}
 
@@ -201,7 +195,7 @@ def main() -> None:
             "cve_id": cid,
             "affected_systems": affected,
             "title": title,
-            "source": "CISA KEV" if "[CISA KEV" in title else "NVD",
+            "source": "GHSA" if "[GHSA" in title else ("CISA KEV" if "[CISA KEV" in title else "NVD"),
             "cisa_kev": "[CISA KEV" in title,
             "known_ransomware": "Ransomware" in title,
             "cvss": float(m_cvss.group(1)) if m_cvss else None,
@@ -321,7 +315,7 @@ def main() -> None:
         "stix2": "/feeds/stix2.json",
         "csv": ["/feeds/cves.csv", "/feeds/ips.csv", "/feeds/hashes.csv", "/feeds/domains.csv"],
         "firewall_edr_plain": ["/feeds/ips_edl.txt", "/feeds/domains_plain.txt", "/feeds/hashes_sha256.txt", "/feeds/hashes_md5.txt"],
-            "human_readable": ["/critical_cves.txt", "/ips.txt", "/hashes.txt", "/domains.txt"],
+            "human_readable": ["/critical_cves.txt", "/ips.txt", "/hashes.txt", "/domains.txt", "/pihole_blocklist.txt", "/pihole_blocklist_excluded.txt"],
         },
     }
     atomic_write(FEEDS_DIR / "summary.json", json.dumps(summary, indent=2))

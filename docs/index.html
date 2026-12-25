@@ -90,7 +90,7 @@ footer{margin-top:20px;color:var(--muted);font-size:12px;text-align:center}
 
   <div id="controls" class="bar"></div>
   <div id="view"></div>
-  <footer>Automated CTI Aggregator &mdash; Sources: CISA KEV, NVD, FIRST EPSS, ThreatFox, URLhaus, MalwareBazaar, Feodo Tracker, AlienVault OTX</footer>
+  <footer>Automated CTI Aggregator &mdash; Sources: CISA KEV, NVD, GHSA, FIRST EPSS, ThreatFox, URLhaus, MalwareBazaar, Feodo, SSLBL, OTX, OpenPhish, Phishing.Database, Emerging Threats, CINS Army, Blocklist.de, DigitalSide</footer>
 </div>
 <script>
 const S = {tab:'cves', q:'', filter:'ALL', sort:'newest', page:1, per:50, summary:null, data:{}};
@@ -132,7 +132,7 @@ function renderControls() {
     cves: [['ALL','All'],['CRITICAL','CRITICAL'],['KEV','CISA KEV'],['RANSOM','Ransomware']],
     ips: [['ALL','All'],['HIGH','HIGH'],['MEDIUM','MEDIUM']],
     hashes: [['ALL','All'],['HIGH','HIGH'],['SHA256','SHA-256'],['MD5','MD5'],['SHA1','SHA-1']],
-    domains: [['ALL','All'],['BLOCKED','Blocked'],['EXCLUDED','CDN Safelisted'],['HIGH','HIGH']]
+    domains: [['ALL','All'],['BLOCKED','Pi-hole Blocked'],['EXCLUDED','CDN Safelisted'],['HIGH','HIGH']]
   }[S.tab];
   const sortHtml = S.tab === 'cves'
     ? `<select id="sortSel"><option value="newest" ${S.sort==='newest'?'selected':''}>Sort: Newest</option><option value="priority" ${S.sort==='priority'?'selected':''}>Sort: Highest Priority</option></select>` : '';

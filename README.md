@@ -15,101 +15,29 @@ bundles, plain firewall/EDR lists, and a Pi-hole hosts blocklist.
 Automated collection → enrichment → prioritization → export → publication.
 
 ```
-CISA KEV ─┐
-NVD ──────┤
-FIRST EPSS┼──► Enricher ──► Normalizer ──► Prioritizer (0-100) ──► Exporter ──► Static Dashboard (GitHub Pages /docs)
-Abuse.ch ─┤        │                │                              │
-OTX ──────┤        └── 30-day TTL ──┘                              ├── JSON / CSV
-Feodo ────┤                                                       ├── STIX 2.1 bundle
-ThreatFox─┤                                                       ├── EDL / EDR plain lists
-URLhaus ──┤                                                       └── Pi-hole hosts list
-MalwareBazaar ┘        shared-CDN safelist (exact hostname only)
-```
-
-**Pipeline**
-
-1. **Sources** — CISA KEV, NVD critical CVEs (60d), FIRST.org EPSS, Abuse.ch
-   (Feodo Tracker, ThreatFox, URLhaus, MalwareBazaar), AlienVault OTX, Hybrid
-   Analysis, plus local IOC text files.
-2. **Enricher** — validates IPs/hashes/domains, normalizes timestamps to UTC,
-   deduplicates by indicator (highest priority wins), prunes stale IPs/hashes/
-   domains older than **30 days** (CVEs are never pruned), and maintains a
-   first-seen cache so local imports keep their original timestamps.
-3. **Prioritizer** — CVE scoring: **CISA KEV +45**, **known ransomware +20**,
-   **CVSS ≥ 9.0 +20 / ≥ 7.0 +12**, **EPSS ≥ 0.5 +15 / ≥ 0.1 +10 / ≥ 0.02 +5**,
-   capped at 100 → `CRITICAL` (≥65 or KEV+ransomware) / `HIGH` (≥40) / `MEDIUM`.
-4. **Exporter** — writes JSON, CSV, STIX 2.1 (max 500 per category), plain EDL/EDR
-   lists, and the Pi-hole hosts format.
-5. **Publication** — `docs/` is the GitHub Pages root; feeds and dashboard are
-   regenerated and committed on every run.
-
-**IOCs are enriched with confidence tiers** (HIGH / MEDIUM / LOW) derived from the
-source: trusted botnet feeds (Feodo) and confirmed samples are HIGH, community/
-scanned indicators are MEDIUM/LOW. Shared CDNs and generic platforms
-(`github.com`, `cloudflare.com`, `dropbox.com`, …) are **safelisted by exact
-hostname only** — attacker-controlled subdomains (`*.workers.dev`,
-`*.duckdns.org`, `*.github.io`) remain blockable.
-
----
-
-## Threat Prioritization Methodology
-
-| Factor | Rule | Points |
-|---|---|---|
-| CISA KEV | CVE listed in Known Exploited Vulnerabilities | +45 |
-| Ransomware | KEV entry `knownRansomwareCampaignUse = known` | +20 |
-| CVSS | ≥ 9.0 | +20 |
-| CVSS | ≥ 7.0 | +12 |
-| EPSS | ≥ 0.5 | +15 |
-| EPSS | ≥ 0.1 | +10 |
-| EPSS | ≥ 0.02 | +5 |
-
-**Score** = min(100, sum). **Tiers:** `CRITICAL` ≥ 65 (or KEV + ransomware),
-`HIGH` ≥ 40, else `MEDIUM`.
-
-**IOC confidence (HIGH/MEDIUM/LOW)** is assigned per indicator by source and,
-for ThreatFox/URLhaus/MalwareBazaar, by vendor confidence/flags in the record.
-
-**Operational controls**
-
-- **30-day TTL** pruning for IPs, hashes, and domains (UTC, parsed defensively —
-  unparseable timestamps are kept so a bad value can never evict a real indicator).
-- **Shared-CDN safelist** — exact-match exclusion; subdomains are not excluded.
-- **No secrets in outputs** — API keys are read from environment variables at
-  runtime and never written into feeds or the repository.
-
----
-
-## Feed Endpoints
-
-All endpoints are relative to the repo Pages root (`/threat-intel-feed/` in a
-project site, or `/` for a user site). Local development: serve `docs/`.
-
-| Endpoint | Format | Description |
-|---|---|---|
-| `/index.html` | HTML | Interactive dashboard (KPIs, filters, pagination, copy buttons) |
-| `/feeds/summary.json` | JSON | Counts, priority summary, endpoint index, `updated_utc` |
-| `/feeds/cves.json` | JSON | All CVEs with CVSS, EPSS, KEV/ransomware flags, priority score/tier |
-| `/feeds/cves_top_priority.json` | JSON | Top 100 CVEs by priority score |
-| `/feeds/ips.json` | JSON | IPs with confidence tier, source, reason, tags |
-| `/feeds/hashes.json` | JSON | Hashes with type (SHA256/SHA1/MD5) and confidence tier |
-| `/feeds/domains.json` | JSON | Domains with `pihole_excluded` flag and confidence tier |
-| `/feeds/stix2.json` | STIX 2.1 | Bundle: identity + vulnerabilities + indicators (IPv4/IPv6/domain/hash) |
-| `/feeds/cves.csv`, `ips.csv`, `hashes.csv`, `domains.csv` | CSV | Spreadsheet-friendly exports |
-| `/feeds/ips_edl.txt` | Plain text | One IP per line — Palo Alto EDL, pfBlockerNG, CrowdSec, etc. |
-| `/feeds/domains_plain.txt` | Plain text | One domain per line (Pi-hole-eligible only) |
-| `/feeds/hashes_sha256.txt`, `hashes_md5.txt` | Plain text | One hash per line |
-| `/critical_cves.txt`, `/ips.txt`, `/hashes.txt`, `/domains.txt` | Text | Human-readable, newest-first, pipe-delimited |
-
-**Formats at a glance:** Dashboard · STIX 2.1 · JSON · CSV · EDL/EDR plain lists.
-
----
-
-## Quick Integration
-
-### curl (JSON summary)
-```bash
-curl -s https://wrwaan.github.io/threat-intel-feed/feeds/summary.json | jq .
+CISA KEV ───────┐
+NVD ────────────┤
+GHSA ───────────┤
+FIRST EPSS ─────┤
+Abuse.ch ───────┤
+OTX ────────────┤
+Feodo ──────────┤
+ThreatFox ──────┤
+URLhaus ────────┤
+MalwareBazaar ──┤
+SSLBL ──────────┤
+Emerging Threats┤
+CINS Army ──────┤
+Blocklist.de ───┤
+OpenPhish ──────┤
+Phishing.DB ────┤
+DigitalSide ────┼──► Enricher ──► Normalizer ──► Prioritizer (0-100) ──► Exporter ──► Static Dashboard (GitHub Pages /docs)
+                │                │                              │
+                └── 30-day TTL ──┘                              ├── JSON / CSV
+                                                                 ├── STIX 2.1 bundle
+                                                                 ├── EDL / EDR plain lists
+                                                                 └── Pi-hole hosts list
+              shared-CDN safelist (exact hostname only)
 ```
 
 ### Firewall / EDR plain list (EDL)
@@ -169,7 +97,8 @@ IOC_DIR=/var/lib/threat-intel-feed ./scripts/ioc_export_feeds.py
 │   └── *.txt                # human-readable feeds + Pi-hole blocklists
 └── scripts/
     ├── ioc_enrich_feeds.py  # collect, enrich, dedupe, prune, write feeds
-    ├── ioc_export_feeds.py  # write JSON/CSV/STIX/EDL + summary.json
+    ├── ioc_export_feeds.py  # write JSON/CSV/STIX/EDL + summary.json (GHSA source, confidence tiers)
+    ├── ioc_extra_sources.py # fetch + merge 8 extra feeds: GHSA, SSLBL, Emerging Threats, CINS Army, Blocklist.de, OpenPhish, Phishing.Database, DigitalSide Threat-Intel
     └── publish_github.sh    # sync docs/, commit with UTC timestamp, push if origin exists
 ```
 

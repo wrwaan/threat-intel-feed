@@ -1,0 +1,420 @@
+#!/usr/bin/env python3
+"""Fetch 8 additional zero-auth threat intelligence feeds concurrently and merge
+them into /root/.nanobot/workspace/ioc/pihole/*.txt (pure ASCII, newest first).
+
+Sources:
+- GitHub Security Advisories (GHSA Critical CVEs)
+- Abuse.ch SSLBL Botnet C2 IPs
+- Emerging Threats Compromised IPs
+- CINS Army (ci-badguys, capped at 2,000)
+- Blocklist.de (48h active attackers, capped at 2,000)
+- OpenPhish Community Feed
+- Phishing.Database Active Domains (capped at 2,000)
+- DigitalSide Threat-Intel (IPs, domains, SHA-256 hashes)
+"""
+
+from __future__ import annotations
+
+import concurrent.futures
+import ipaddress
+import json
+import os
+import re
+import tempfile
+import unicodedata
+import urllib.parse
+import urllib.request
+from datetime import datetime, timezone
+from pathlib import Path
+
+IOC_DIR = Path("/root/.nanobot/workspace/ioc")
+OUT_DIR = IOC_DIR / "pihole"
+CACHE_PATH = IOC_DIR / ".first_seen_cache.json"
+TIMEOUT = 15
+UA = "nanobot-ioc-extra/1.0"
+
+RE_CVE = re.compile(r"\bCVE-\d{4}-\d{4,7}\b", re.I)
+RE_SHA256 = re.compile(r"\b[0-9a-fA-F]{64}\b")
+RE_DOMAIN = re.compile(r"^(?=.{3,253}$)(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,63}$")
+RE_TS = re.compile(r"(\d{4}-\d{2}-\d{2}(?:[T ]\d{2}:\d{2}(?::\d{2})?)?)")
+
+PIHOLE_EXCLUDE = {
+    "raw.githubusercontent.com", "github.com", "gist.github.com", "gist.githubusercontent.com",
+    "objects.githubusercontent.com", "codeload.github.com", "cdn.discordapp.com",
+    "media.discordapp.net", "discord.com", "discordapp.com", "drive.google.com",
+    "docs.google.com", "storage.googleapis.com", "firebasestorage.googleapis.com",
+    "google.com", "dropbox.com", "dl.dropboxusercontent.com", "onedrive.live.com",
+    "gitlab.com", "bitbucket.org", "pastebin.com", "archive.org", "mega.nz",
+    "mediafire.com", "t.me", "telegram.org", "s3.amazonaws.com", "bit.ly",
+    "tinyurl.com", "aka.ms", "cloudflare.com", "microsoft.com", "apple.com", "amazon.com",
+}
+
+CHAR_MAP = str.maketrans({
+    "\u2014": "-", "\u2013": "-", "\u2012": "-", "\u2010": "-", "\u2212": "-",
+    "\u2018": "'", "\u2019": "'", "\u201c": '"', "\u201d": '"', "\u2026": "...",
+    "\u00a0": " ", "\u0131": "i", "\u0130": "I",
+})
+
+
+def ascii_clean(text: str, max_len: int = 180) -> str:
+    s = str(text or "").translate(CHAR_MAP)
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode("ascii")
+    s = re.sub(r"[\r\n\t|]+", " ", s).strip()
+    s = re.sub(r"\s{2,}", " ", s)
+    return s[: max_len - 3].rstrip() + "..." if len(s) > max_len else s
+
+
+def norm_ts(raw: str | None, fallback: str) -> str:
+    if raw:
+        m = RE_TS.search(str(raw).strip())
+        if m:
+            v = m.group(1).replace("T", " ")
+            if len(v) == 10:
+                return f"{v} 00:00:00 UTC"
+            if len(v) == 16:
+                return f"{v}:00 UTC"
+            return f"{v[:19]} UTC"
+    return fallback
+
+
+def fetch(url: str, extra_headers: dict[str, str] | None = None) -> str | None:
+    hdrs = {"User-Agent": UA}
+    if extra_headers:
+        hdrs.update(extra_headers)
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, headers=hdrs), timeout=TIMEOUT) as r:
+            return r.read().decode("utf-8", errors="replace")
+    except Exception:
+        return None
+
+
+def valid_ip(val: str) -> str | None:
+    try:
+        ip = ipaddress.ip_address(val.strip())
+        if ip.is_private or ip.is_loopback or ip.is_reserved or ip.is_multicast or ip.is_unspecified:
+            return None
+        return str(ip)
+    except ValueError:
+        return None
+
+
+def valid_domain(val: str) -> str | None:
+    d = val.strip().lower().rstrip(".")
+    if d.startswith("www."):
+        d = d[4:]
+    if not d or valid_ip(d):
+        return None
+    return d if RE_DOMAIN.match(d) else None
+
+
+def extract_host(s: str) -> str | None:
+    s = s.strip()
+    if "://" in s:
+        try:
+            h = urllib.parse.urlparse(s).hostname or ""
+        except Exception:
+            return None
+    else:
+        h = s.split("/")[0].split(":")[0]
+    return h.strip().lower().rstrip(".") or None
+
+
+def atomic_write(path: Path, lines: list[str]) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fd, tmp = tempfile.mkstemp(dir=str(path.parent), prefix=".tmp_", suffix=".txt")
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as f:
+            f.write("\n".join(lines) + "\n")
+        os.chmod(tmp, 0o644)
+        os.replace(tmp, path)
+    finally:
+        if os.path.exists(tmp):
+            os.unlink(tmp)
+
+
+def read_existing_pipe(path: Path) -> list[list[str]]:
+    if not path.exists():
+        return []
+    out = []
+    for ln in path.read_text(encoding="utf-8", errors="replace").splitlines():
+        s = ln.strip()
+        if not s or s.startswith("#"):
+            continue
+        out.append([c.strip() for c in s.split("|")])
+    return out
+
+
+def main() -> None:
+    now_str = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")
+    cache: dict[str, str] = {}
+    if CACHE_PATH.exists():
+        try:
+            cache = json.loads(CACHE_PATH.read_text(encoding="utf-8"))
+        except Exception:
+            cache = {}
+
+    urls = {
+        "ghsa": ("https://api.github.com/advisories?severity=critical&per_page=100", {"Accept": "application/vnd.github+json"}),
+        "sslbl_json": ("https://sslbl.abuse.ch/blacklist/sslipblacklist.json", None),
+        "sslbl_csv": ("https://sslbl.abuse.ch/blacklist/sslipblacklist.csv", None),
+        "et": ("https://rules.emergingthreats.net/blockrules/compromised-ips.txt", None),
+        "cins": ("https://cinsscore.com/list/ci-badguys.txt", None),
+        "blocklist_de": ("https://lists.blocklist.de/lists/all.txt", None),
+        "openphish": ("https://openphish.com/feed.txt", None),
+        "phishing_db": ("https://raw.githubusercontent.com/Phishing-Database/Phishing.Database/master/phishing-domains-ACTIVE.txt", None),
+        "ds_ips": ("https://osint.digitalside.it/Threat-Intel/lists/latestips.txt", None),
+        "ds_doms": ("https://osint.digitalside.it/Threat-Intel/lists/latestdomains.txt", None),
+        "ds_hashes": ("https://osint.digitalside.it/Threat-Intel/lists/latesthashes.txt", None),
+    }
+
+    raw: dict[str, str | None] = {}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
+        futs = {ex.submit(fetch, u, h): k for k, (u, h) in urls.items()}
+        for f in concurrent.futures.as_completed(futs):
+            raw[futs[f]] = f.result()
+
+    cves: dict[str, tuple[str, str, str]] = {}
+    for cols in read_existing_pipe(OUT_DIR / "critical_cves.txt"):
+        if len(cols) >= 4:
+            cves[cols[1].upper()] = (cols[0], cols[2], " | ".join(cols[3:]))
+
+    ips: dict[str, tuple[str, str]] = {}
+    for cols in read_existing_pipe(OUT_DIR / "ips.txt"):
+        if len(cols) >= 3:
+            ips[cols[1]] = (cols[0], " | ".join(cols[2:]))
+
+    hashes: dict[str, tuple[str, str, str]] = {}
+    for cols in read_existing_pipe(OUT_DIR / "hashes.txt"):
+        if len(cols) >= 4:
+            hashes[cols[2].lower()] = (cols[0], cols[1].upper(), " | ".join(cols[3:]))
+
+    domains: dict[str, tuple[str, str]] = {}
+    for cols in read_existing_pipe(OUT_DIR / "domains.txt"):
+        if len(cols) >= 3:
+            domains[cols[1].lower()] = (cols[0], " | ".join(cols[2:]))
+
+    stats = {k: 0 for k in ("ghsa", "sslbl", "et", "cins", "blocklist_de", "openphish", "phishing_db", "digitalside")}
+
+    # 1. GHSA Critical CVEs
+    if raw.get("ghsa"):
+        try:
+            for item in json.loads(raw["ghsa"]):
+                cid = str(item.get("cve_id") or "").strip().upper()
+                if not RE_CVE.fullmatch(cid) or cid in cves:
+                    continue
+                ts = norm_ts(item.get("published_at"), now_str)
+                pkgs = []
+                for v in item.get("vulnerabilities") or []:
+                    p = v.get("package") or {}
+                    lbl = f"{p.get('ecosystem', '')}: {p.get('name', '')}".strip(": ")
+                    if lbl and lbl not in pkgs:
+                        pkgs.append(lbl)
+                aff = ascii_clean(", ".join(pkgs[:3]) or "Open-source package", 110)
+                score = (item.get("cvss") or {}).get("score")
+                pfx = f"[GHSA CVSS {score}]" if score else "[GHSA CRITICAL]"
+                title = ascii_clean(f"{pfx} {item.get('summary') or 'Critical vulnerability'}", 180)
+                cves[cid] = (ts, aff, title)
+                stats["ghsa"] += 1
+        except Exception:
+            pass
+
+    # 2. Abuse.ch SSLBL Botnet C2 IPs
+    sslbl_loaded = False
+    if raw.get("sslbl_json"):
+        try:
+            data = json.loads(raw["sslbl_json"])
+            if isinstance(data, list):
+                for item in data:
+                    ip = valid_ip(str(item.get("ip_address") or ""))
+                    if not ip:
+                        continue
+                    ts = norm_ts(item.get("last_online") or item.get("first_seen"), now_str)
+                    mal = ascii_clean(item.get("malware") or "Botnet", 50)
+                    port = item.get("port") or ""
+                    reason = ascii_clean(f"SSLBL: {mal} SSL/TLS botnet C2" + (f" (port {port})" if port else ""), 180)
+                    ips[ip] = (ts, reason)
+                    cache[f"ip:{ip}"] = ts
+                    stats["sslbl"] += 1
+                sslbl_loaded = True
+        except Exception:
+            pass
+    if not sslbl_loaded and raw.get("sslbl_csv"):
+        for ln in raw["sslbl_csv"].splitlines():
+            if not ln or ln.startswith("#"):
+                continue
+            parts = [p.strip().strip('"') for p in ln.split(",")]
+            if len(parts) >= 3:
+                ip = valid_ip(parts[1])
+                if ip:
+                    ts = norm_ts(parts[0], now_str)
+                    ips[ip] = (ts, ascii_clean(f"SSLBL: SSL/TLS botnet C2 (port {parts[2]})", 180))
+                    cache[f"ip:{ip}"] = ts
+                    stats["sslbl"] += 1
+
+    # 3. Emerging Threats, CINS Army, Blocklist.de
+    for key, reason, cap in (
+        ("et", "Emerging Threats: Compromised / known attacker IP", 2000),
+        ("cins", "CINS Army: High-confidence active attacker IP", 2000),
+        ("blocklist_de", "Blocklist.de: Active SSH/mail/web attack IP (48h)", 2000),
+    ):
+        txt = raw.get(key)
+        if not txt:
+            continue
+        cnt = 0
+        for ln in txt.splitlines():
+            if cnt >= cap:
+                break
+            s = ln.strip()
+            if not s or s.startswith("#"):
+                continue
+            ip = valid_ip(s.split()[0])
+            if not ip:
+                continue
+            if ip not in ips:
+                ts = cache.setdefault(f"ip:{ip}", now_str)
+                ips[ip] = (ts, reason)
+                cnt += 1
+        stats[key] = cnt
+
+    # 4. OpenPhish Community Feed
+    if raw.get("openphish"):
+        for ln in raw["openphish"].splitlines():
+            s = ln.strip()
+            if not s or s.startswith("#"):
+                continue
+            h = extract_host(s)
+            if not h:
+                continue
+            ip = valid_ip(h)
+            if ip:
+                if ip not in ips:
+                    ips[ip] = (cache.setdefault(f"ip:{ip}", now_str), "OpenPhish: Active phishing host")
+                    stats["openphish"] += 1
+            else:
+                d = valid_domain(h)
+                if d and d not in domains:
+                    domains[d] = (cache.setdefault(f"d:{d}", now_str), "OpenPhish: Active phishing domain")
+                    stats["openphish"] += 1
+
+    # 5. Phishing.Database Active Domains (capped at 2,000)
+    if raw.get("phishing_db"):
+        cnt = 0
+        for ln in raw["phishing_db"].splitlines():
+            if cnt >= 2000:
+                break
+            s = ln.strip()
+            if not s or s.startswith("#"):
+                continue
+            d = valid_domain(s)
+            if d and d not in domains:
+                domains[d] = (cache.setdefault(f"d:{d}", now_str), "Phishing.Database: Verified active phishing domain")
+                cnt += 1
+        stats["phishing_db"] = cnt
+
+    # 6. DigitalSide Threat-Intel
+    for k, kind in (("ds_ips", "ip"), ("ds_doms", "dom"), ("ds_hashes", "hash")):
+        txt = raw.get(k)
+        if not txt:
+            continue
+        feed_ts = now_str
+        for ln in txt.splitlines()[:10]:
+            if "Generated" in ln or "Date" in ln or "202" in ln:
+                feed_ts = norm_ts(ln, now_str)
+                break
+        for ln in txt.splitlines():
+            s = ln.strip()
+            if not s or s.startswith("#"):
+                continue
+            if kind == "ip":
+                ip = valid_ip(s)
+                if ip and ip not in ips:
+                    ips[ip] = (cache.setdefault(f"ip:{ip}", feed_ts), "DigitalSide Threat-Intel: OSINT malware C2 / host IP")
+                    stats["digitalside"] += 1
+            elif kind == "dom":
+                d = valid_domain(s)
+                if d and d not in domains:
+                    domains[d] = (cache.setdefault(f"d:{d}", feed_ts), "DigitalSide Threat-Intel: OSINT malware distribution domain")
+                    stats["digitalside"] += 1
+            elif kind == "hash":
+                m = RE_SHA256.fullmatch(s)
+                if m:
+                    hv = m.group(0).lower()
+                    if hv not in hashes:
+                        hashes[hv] = (cache.setdefault(f"h:{hv}", feed_ts), "SHA256", "DigitalSide Threat-Intel: OSINT malware sample hash")
+                        stats["digitalside"] += 1
+
+    try:
+        if len(cache) > 40000:
+            cache = dict(sorted(cache.items(), key=lambda kv: kv[1], reverse=True)[:40000])
+        CACHE_PATH.write_text(json.dumps(cache), encoding="utf-8")
+    except Exception:
+        pass
+
+    cve_rows = sorted(((v[0], k, v[1], v[2]) for k, v in cves.items()), key=lambda r: (r[0], r[1]), reverse=True)
+    ip_rows = sorted(((v[0], k, v[1]) for k, v in ips.items()), key=lambda r: (r[0], r[1]), reverse=True)
+    hash_rows = sorted(((v[0], v[1], k, v[2]) for k, v in hashes.items()), key=lambda r: (r[0], r[2]), reverse=True)
+    dom_rows = sorted(((v[0], k, v[1]) for k, v in domains.items()), key=lambda r: (r[0], r[1]), reverse=True)
+
+    pi_doms = [r for r in dom_rows if r[1] not in PIHOLE_EXCLUDE]
+    ex_doms = [r for r in dom_rows if r[1] in PIHOLE_EXCLUDE]
+
+    atomic_write(OUT_DIR / "critical_cves.txt", [
+        "# Critical & Actively Exploited CVE Feed (Sorted Newest First)",
+        f"# Last Updated: {now_str}",
+        f"# Total Entries: {len(cve_rows)}",
+        "# Sources: CISA KEV, NVD Critical, GitHub Security Advisories (GHSA)",
+        "# Format: REPORTED_TIME | CVE_ID | AFFECTED_SYSTEMS | CVE_TITLE",
+        "",
+    ] + [f"{ts} | {cid} | {aff} | {title}" for ts, cid, aff, title in cve_rows])
+
+    atomic_write(OUT_DIR / "ips.txt", [
+        "# Malicious IP Feed (Sorted Newest First)",
+        f"# Last Updated: {now_str}",
+        f"# Total Entries: {len(ip_rows)}",
+        "# Sources: ThreatFox, URLhaus, Feodo, SSLBL, OTX, Emerging Threats, CINS Army, Blocklist.de, DigitalSide",
+        "# Format: REPORTED_TIME | IP | MALICIOUS_REASON",
+        "",
+    ] + [f"{ts} | {ip} | {reason}" for ts, ip, reason in ip_rows])
+
+    atomic_write(OUT_DIR / "hashes.txt", [
+        "# Malicious File Hash Feed (Sorted Newest First)",
+        f"# Last Updated: {now_str}",
+        f"# Total Entries: {len(hash_rows)}",
+        "# Sources: MalwareBazaar, ThreatFox, OTX, DigitalSide Threat-Intel",
+        "# Format: REPORTED_TIME | TYPE | HASH | MALICIOUS_REASON",
+        "",
+    ] + [f"{ts} | {ht} | {hv} | {reason}" for ts, ht, hv, reason in hash_rows])
+
+    atomic_write(OUT_DIR / "domains.txt", [
+        "# Malicious Domain Feed (Sorted Newest First)",
+        f"# Last Updated: {now_str}",
+        f"# Total Entries: {len(dom_rows)}",
+        "# Sources: ThreatFox, URLhaus, OTX, OpenPhish, Phishing.Database, DigitalSide Threat-Intel",
+        "# Format: REPORTED_TIME | DOMAIN | MALICIOUS_REASON",
+        "",
+    ] + [f"{ts} | {dom} | {reason}" for ts, dom, reason in dom_rows])
+
+    atomic_write(OUT_DIR / "pihole_blocklist.txt", [
+        "# Pi-hole Malicious Domain Blocklist (Internal DNS Only - Sorted Newest First)",
+        f"# Last Updated: {now_str}",
+        f"# Total Domains: {len(pi_doms)}",
+        f"# Excluded shared platforms: {len(ex_doms)}",
+        "# Format: 0.0.0.0 <domain> # REPORTED_TIME | MALICIOUS_REASON",
+        "",
+    ] + [f"0.0.0.0 {dom} # {ts} | {reason}" for ts, dom, reason in pi_doms])
+
+    atomic_write(OUT_DIR / "pihole_blocklist_excluded.txt", [
+        "# Excluded Shared Platform / CDN Domains (Internal Audit Log)",
+        f"# Last Updated: {now_str}",
+        f"# Total Excluded: {len(ex_doms)}",
+        "",
+    ] + [f"{ts} | {dom} | {reason} [shared platform, excluded from pihole]" for ts, dom, reason in ex_doms])
+
+    print(
+        f"EXTRA_OK updated={now_str} cves={len(cve_rows)} ips={len(ip_rows)} "
+        f"hashes={len(hash_rows)} domains={len(dom_rows)} added={stats}"
+    )
+
+
+if __name__ == "__main__":
+    main()
