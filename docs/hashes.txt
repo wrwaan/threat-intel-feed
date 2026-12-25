@@ -1,23 +1,35 @@
 # Malicious File Hash Feed (Sorted Newest First)
-# Last Updated: 2026-12-25 23:17:51 UTC
-# Total Entries: 2257
+# Last Updated: 2026-12-25 23:30:35 UTC
+# Total Entries: 2258
 # Sources: MalwareBazaar, ThreatFox, OTX, DigitalSide Threat-Intel
 # Format: REPORTED_TIME | TYPE | HASH | MALICIOUS_REASON
 
+2026-12-25 23:30:01 UTC | SHA256 | ffa801340bfbb4fba9e09327b2e4f9df2eb0b1f5de13a59006dab4d2bb903d63 | Hybrid Analysis: Malicious sandbox-analyzed sample / IOC
+2026-12-25 23:30:01 UTC | SHA256 | e36fde8db2b1fb7067cd115bf5ceb859a6494c7c40efea84cdeddf5c6d43bd3e | Hybrid Analysis: Malicious sandbox-analyzed sample / IOC
+2026-12-25 23:30:01 UTC | SHA256 | d49e6a2dcaa880408cb8c2d03da4893c26e1b58af8734670ed08b4506847ad5a | Hybrid Analysis: Malicious sandbox-analyzed sample / IOC
+2026-12-25 23:30:01 UTC | SHA256 | d3c8736f89a7de25120ec88d43a8a623765186a3d6cc545784b2bce831791cf0 | Hybrid Analysis: Malicious sandbox-analyzed sample / IOC
+2026-12-25 23:30:01 UTC | SHA256 | bce6c250277811b9c854370d608bee8a201a308a2b75abb17bd59a88dc986bbb | Hybrid Analysis: Malicious sandbox-analyzed sample / IOC
+2026-12-25 23:30:01 UTC | SHA256 | 9a4df885ec7c0b1db71568cf617b31fe2fe8b292493e9709cc2ab5556263b670 | Hybrid Analysis: Malicious sandbox-analyzed sample / IOC
+2026-12-25 23:30:01 UTC | SHA256 | 6bf709e9c9daa81d383d60207133ec22b6c03f9fd074d9e85dcabd2df0b3b497 | Hybrid Analysis: Malicious sandbox-analyzed sample / IOC
+2026-12-25 23:30:01 UTC | SHA256 | 2a76e2df5f1f289bfa580fff80a15012e96750adc51fb8253e96406a2e036ec8 | Hybrid Analysis: Malicious sandbox-analyzed sample / IOC
+2026-12-25 23:27:40 UTC | SHA256 | 69a14d6246dc98db42274d43eb90ce2cff5149844a1a41f423e29858ab32841d | ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 100% [tags: Android, PrivaraUnmask, TAJAPPS]
+2026-12-25 23:26:39 UTC | SHA1 | da2d019f9a7eb547d7549f9ec58d726f7176f7a3 | MalwareBazaar: Mirai malware sample (elf, file: 471285595141d9f519e996f18c0abec29ebf8c00dd9b87f3235c32b741f28746) [tags: cowrie, elf, honeypot, Mirai]
+2026-12-25 23:26:39 UTC | MD5 | 61316303213f6e4913ac300a8ad7ef36 | MalwareBazaar: Mirai malware sample (elf, file: 471285595141d9f519e996f18c0abec29ebf8c00dd9b87f3235c32b741f28746) [tags: cowrie, elf, honeypot, Mirai]
+2026-12-25 23:26:39 UTC | SHA256 | 471285595141d9f519e996f18c0abec29ebf8c00dd9b87f3235c32b741f28746 | MalwareBazaar: Mirai malware sample (elf, file: 471285595141d9f519e996f18c0abec29ebf8c00dd9b87f3235c32b741f28746) [tags: cowrie, elf, honeypot, Mirai]
+2026-12-25 23:16:30 UTC | SHA256 | f171001c62f6002d5f44b7d8b7c14e8b33d6bd80054155a0fa4c146b13294f63 | MalwareBazaar: Unclassified malware sample (sh, file: f171001c62f6002d5f44b7d8b7c14e8b33d6bd80054155a0fa4c146b13294f63) [tags: honeypot, sh]
+2026-12-25 23:16:30 UTC | SHA1 | e1ce395854c018426aa2a1fdbfee50d496df44cf | MalwareBazaar: Unclassified malware sample (sh, file: f171001c62f6002d5f44b7d8b7c14e8b33d6bd80054155a0fa4c146b13294f63) [tags: honeypot, sh]
+2026-12-25 23:16:30 UTC | MD5 | 8b363715e1b0945fc87df40d554e1480 | MalwareBazaar: Unclassified malware sample (sh, file: f171001c62f6002d5f44b7d8b7c14e8b33d6bd80054155a0fa4c146b13294f63) [tags: honeypot, sh]
+2026-12-25 23:16:26 UTC | MD5 | d51f2d11c08acbe878d271133065da50 | MalwareBazaar: Unclassified malware sample (sh, file: 735435b798b358c03a52b44d5c082fe53c37514b9ff95efa1e20311ec6e02f0f) [tags: honeypot, sh]
+2026-12-25 23:16:26 UTC | SHA1 | 890da338c50c0c61f2d7fcbb842786001b90d5ae | MalwareBazaar: Unclassified malware sample (sh, file: 735435b798b358c03a52b44d5c082fe53c37514b9ff95efa1e20311ec6e02f0f) [tags: honeypot, sh]
+2026-12-25 23:16:26 UTC | SHA256 | 735435b798b358c03a52b44d5c082fe53c37514b9ff95efa1e20311ec6e02f0f | MalwareBazaar: Unclassified malware sample (sh, file: 735435b798b358c03a52b44d5c082fe53c37514b9ff95efa1e20311ec6e02f0f) [tags: honeypot, sh]
+2026-12-25 23:15:38 UTC | MD5 | f079139193264417b0f9a349e187ca50 | MalwareBazaar: Unclassified malware sample (zip, file: 6bcdc3d1adde9f851cac2bc5985ac5755fc84961bda8e6dbcd96206a89bd6be7.zip) [tags: ddos, elf, rootkit, telnet]
+2026-12-25 23:15:38 UTC | SHA256 | 6e31a132309476d81a0ecdc3893127fa9803ea5dffae202bc7bef0d77377e5e3 | MalwareBazaar: Unclassified malware sample (zip, file: 6bcdc3d1adde9f851cac2bc5985ac5755fc84961bda8e6dbcd96206a89bd6be7.zip) [tags: ddos, elf, rootkit, telnet]
+2026-12-25 23:15:38 UTC | SHA1 | 4c3910ff654ac17cba08fc25d3aa9277c97e84bf | MalwareBazaar: Unclassified malware sample (zip, file: 6bcdc3d1adde9f851cac2bc5985ac5755fc84961bda8e6dbcd96206a89bd6be7.zip) [tags: ddos, elf, rootkit, telnet]
 2026-12-25 23:05:04 UTC | SHA256 | ab421359e76ccc2080cdc08bdc89c3d8e14e6a3eee4f43710c39bb5321448a06 | MalwareBazaar: Mirai malware sample (elf, file: jklm68k) [tags: elf, Mirai, Torii]
 2026-12-25 23:05:04 UTC | SHA1 | 78692177d1efff9efac43cd5d1b1d97d6ad9c1b3 | MalwareBazaar: Mirai malware sample (elf, file: jklm68k) [tags: elf, Mirai, Torii]
 2026-12-25 23:05:04 UTC | MD5 | 46397de9b34271311f2a68cfd4f08fd0 | MalwareBazaar: Mirai malware sample (elf, file: jklm68k) [tags: elf, Mirai, Torii]
-2026-12-25 23:00:01 UTC | SHA256 | e1e2e04129ce216642212d08a8bd67dadec5358b3faea2c7b259273bc84883d8 | Hybrid Analysis: Malicious sandbox-analyzed sample / IOC
-2026-12-25 23:00:01 UTC | SHA256 | d50c896b6dcfed823f616e1376b008a9f540ee03207ec4612e9e58c7b9d4d352 | Hybrid Analysis: Malicious sandbox-analyzed sample / IOC
-2026-12-25 23:00:01 UTC | SHA256 | c8ced555b842776dbef078090f33bb2e338488be04cc7ed11bac2fe94dbf4999 | Hybrid Analysis: Malicious sandbox-analyzed sample / IOC
-2026-12-25 23:00:01 UTC | SHA256 | b63bcb8ea953004208e7e45791f681e47eb0a5c2e7a0d7f6e53e82bfd42f7f15 | Hybrid Analysis: Malicious sandbox-analyzed sample / IOC
-2026-12-25 23:00:01 UTC | SHA256 | b57e0b4814de899626c84d5f5cd08ad2171e0eff34952ceb40642303f652b586 | Hybrid Analysis: Malicious sandbox-analyzed sample / IOC
-2026-12-25 23:00:01 UTC | SHA256 | 62fa01771f6a8d8907dd6673a9666145625c54992123e98fe3e1d16c71d0b120 | Hybrid Analysis: Malicious sandbox-analyzed sample / IOC
-2026-12-25 23:00:01 UTC | SHA256 | 262e1187a9711bc8175c925eee233ea2d97ca805a42647ee1f84dd2ad9719bc2 | Hybrid Analysis: Malicious sandbox-analyzed sample / IOC
-2026-12-25 23:00:01 UTC | SHA256 | 0179c2862ea450eba87a2ec0594b3f4270f4cc0ea82974ae58ce5f4063b407d1 | Hybrid Analysis: Malicious sandbox-analyzed sample / IOC
 2026-12-25 22:57:38 UTC | SHA1 | e3f41702372e19da77ec10a111007a79cee51fce | MalwareBazaar: Unclassified malware sample (apk, file: 69a14d6246dc98db42274d43eb90ce2cff5149844a1a41f423e29858ab32841d.apk) [tags: apk, TAJAPPS]
 2026-12-25 22:57:38 UTC | MD5 | 762dc19c0a2d44fcc11b07dc2ae7772d | MalwareBazaar: Unclassified malware sample (apk, file: 69a14d6246dc98db42274d43eb90ce2cff5149844a1a41f423e29858ab32841d.apk) [tags: apk, TAJAPPS]
-2026-12-25 22:57:38 UTC | SHA256 | 69a14d6246dc98db42274d43eb90ce2cff5149844a1a41f423e29858ab32841d | MalwareBazaar: Unclassified malware sample (apk, file: 69a14d6246dc98db42274d43eb90ce2cff5149844a1a41f423e29858ab32841d.apk) [tags: apk, TAJAPPS]
 2026-12-25 22:56:15 UTC | SHA1 | a7d77c6bf6067e5f23c83f2bd099228f6518f0f0 | MalwareBazaar: Mirai malware sample (elf, file: nklarm5) [tags: elf, Mirai, Torii]
 2026-12-25 22:56:15 UTC | MD5 | 331a12a1266c71f65d55c351b0cbc785 | MalwareBazaar: Mirai malware sample (elf, file: nklarm5) [tags: elf, Mirai, Torii]
 2026-12-25 22:56:15 UTC | SHA256 | 235d83d33bc065e413a53df30aeba726dc780d36a5dce689a39b75de2d375a68 | MalwareBazaar: Mirai malware sample (elf, file: nklarm5) [tags: elf, Mirai, Torii]
@@ -49,6 +61,7 @@
 2026-12-25 22:16:40 UTC | SHA256 | be0276a11929a40b9356af1cf53ea24a3ae18ef7c6fbc71f2d9441a1a5aacbd7 | ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 100% [tags: Android, PrivaraUnmask, TAJAPPS]
 2026-12-25 22:16:38 UTC | MD5 | b1c5e413ae963893f6df860e98173987 | MalwareBazaar: Unclassified malware sample (apk, file: be0276a11929a40b9356af1cf53ea24a3ae18ef7c6fbc71f2d9441a1a5aacbd7.apk) [tags: apk, TAJAPPS]
 2026-12-25 22:16:38 UTC | SHA1 | 61636d1fc1b2545c5fbe131585f1760cc86ed766 | MalwareBazaar: Unclassified malware sample (apk, file: be0276a11929a40b9356af1cf53ea24a3ae18ef7c6fbc71f2d9441a1a5aacbd7.apk) [tags: apk, TAJAPPS]
+2026-12-25 22:00:02 UTC | SHA1 | a1b2c3d4e5f6789012345678901234567890abcd | Static Pool: Flagged malicious indicator
 2026-12-25 22:00:02 UTC | SHA1 | 1234567890abcdef1234567890abcdef12345678 | Static Pool: Flagged malicious indicator
 2026-12-25 21:51:54 UTC | SHA256 | bf9643845ccc01d0dbf691b2c62db1626502ab4ec47f46700a3c2bf706a44885 | MalwareBazaar: Unclassified malware sample (exe, file: uu-6.26.1.exe) [tags: DeskMateBundle, exe, SteamAlertCore, SteamAlertDemo]
 2026-12-25 21:51:54 UTC | SHA1 | bf015764147bc4df89dfeedeff84ac0158b6f426 | MalwareBazaar: Unclassified malware sample (exe, file: uu-6.26.1.exe) [tags: DeskMateBundle, exe, SteamAlertCore, SteamAlertDemo]
@@ -303,18 +316,6 @@
 2026-12-25 20:10:18 UTC | MD5 | c9ae9bcf3916bdd3af339a6c929a6efe | MalwareBazaar: Unclassified malware sample (elf, file: na) [tags: elf]
 2026-12-25 20:10:18 UTC | SHA256 | 78c7686aa0e4ee1f5a99b74f1921ccb3fc6d0b328c8081ab287bbb0f4db2353a | MalwareBazaar: Unclassified malware sample (elf, file: na) [tags: elf]
 2026-12-25 20:10:18 UTC | SHA1 | 0c6cd6a7491e8dd13c39c2c1bfab921b400c6078 | MalwareBazaar: Unclassified malware sample (elf, file: na) [tags: elf]
-2026-12-25 20:10:15 UTC | SHA1 | bfbaecaf0439b001aa85c326c363d0391ad65400 | MalwareBazaar: Mirai malware sample (elf, file: splx86) [tags: elf, Mirai, Torii]
-2026-12-25 20:10:15 UTC | MD5 | 853b1dbf5b281915d5aae87ac1bd902c | MalwareBazaar: Mirai malware sample (elf, file: splx86) [tags: elf, Mirai, Torii]
-2026-12-25 20:10:15 UTC | SHA256 | 06fcee9fcb991fd5c1ef64a1e7fec3df86f122f6ad0410885d4b8128299a028f | MalwareBazaar: Mirai malware sample (elf, file: splx86) [tags: elf, Mirai, Torii]
-2026-12-25 20:10:13 UTC | SHA256 | bc554621257a0633b4d96e7d131a574f69d7372a5d3685775008351d4e3cea67 | MalwareBazaar: Mirai malware sample (elf, file: nklmips) [tags: elf, Mirai, Torii]
-2026-12-25 20:10:13 UTC | SHA1 | a3c276a68f5f414a3e98b6baff12a197aebb9025 | MalwareBazaar: Mirai malware sample (elf, file: nklmips) [tags: elf, Mirai, Torii]
-2026-12-25 20:10:13 UTC | MD5 | 041b462afd22276e09b9d8400fd2202e | MalwareBazaar: Mirai malware sample (elf, file: nklmips) [tags: elf, Mirai, Torii]
-2026-12-25 20:10:10 UTC | SHA256 | f3083ab435504a95d4dbd927f344b2424ff60d9eaf2a409b8f7d8426e1ea857e | MalwareBazaar: Mirai malware sample (elf, file: nabarm7) [tags: elf, Mirai, Torii]
-2026-12-25 20:10:10 UTC | SHA1 | 3f1e1305d550dffafba03b03fc6d9d99c53e0bfe | MalwareBazaar: Mirai malware sample (elf, file: nabarm7) [tags: elf, Mirai, Torii]
-2026-12-25 20:10:10 UTC | MD5 | 34140b02f1daa018fb6aa2d2925efd0d | MalwareBazaar: Mirai malware sample (elf, file: nabarm7) [tags: elf, Mirai, Torii]
-2026-12-25 20:10:08 UTC | SHA1 | ff138c16ba605f0cdfe10b6fb08df5d13a0acc3b | MalwareBazaar: Mirai malware sample (elf, file: jklarm7) [tags: elf, Mirai, Torii]
-2026-12-25 20:10:08 UTC | MD5 | cc9a77d68d3e4f3e4aeb727313f35be8 | MalwareBazaar: Mirai malware sample (elf, file: jklarm7) [tags: elf, Mirai, Torii]
-2026-12-25 20:10:08 UTC | SHA256 | 3a34d08ab30cb01074c147b0e23f6e2af390e58afa7a8569ab98019e38373c5a | MalwareBazaar: Mirai malware sample (elf, file: jklarm7) [tags: elf, Mirai, Torii]
 2026-12-25 18:50:02 UTC | SHA256 | 43d9cd9c8ed741068a4e817b2ef8dbdcb6893bb404db3248505e0d53f1b4320c | ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 75% [tags: script]
 2026-12-25 17:51:51 UTC | SHA256 | 3d7dda3e942035135538bc8602da0b6f2a4679c97bdc22c085333b66429aa95e | ThreatFox: Mirai - Indicator that identifies a malware sample (payload), conf 93% [tags: BlackfishSecurity, killer_mirai, shrike]
 2026-12-25 17:41:09 UTC | SHA256 | e6c88affa59025323034d9ac48d7c3a6ec870f26d70d16f2b99827a25e243f00 | ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 100% [tags: Android, PrivaraUnmask, TAJAPPS]
