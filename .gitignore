@@ -1,0 +1,22 @@
+# ---- Secrets / local configuration ----
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+
+# ---- Runtime logs & caches ----
+*.log
+__pycache__/
+*.pyc
+.first_seen_cache.json
+.cache/
+
+# ---- Build / OS noise ----
+.DS_Store
+Thumbs.db
+node_modules/
+.venv/
+venv/

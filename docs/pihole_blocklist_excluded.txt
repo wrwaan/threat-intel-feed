@@ -1,0 +1,10 @@
+# Excluded from Pi-hole (shared platform / CDN / generic hosting):
+# Exact hostname match only - *.workers.dev and *.duckdns.org style subdomains still blocked.
+
+2026-12-25 22:26:28 UTC | dropbox.com | [shared platform, excluded from pihole] URLhaus: malware_download (online) [tags: hyperbeamparty.com, kitwatch, phishing]
+2026-12-25 22:24:09 UTC | raw.githubusercontent.com | [shared platform, excluded from pihole] URLhaus: malware_download (online) [tags: DEVPOPPER, github, js, PolinRider]
+2026-12-25 21:24:18 UTC | cdn.discordapp.com | [shared platform, excluded from pihole] URLhaus: malware_download (online) [tags: kitwatch, phishing, rinalive.com]
+2026-12-25 09:40:03 UTC | gitlab.com | [shared platform, excluded from pihole] ThreatFox: Unknown Loader - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: CoinMiner, gosite-exo-hu, linux, reverse-shell]
+2026-12-25 09:39:59 UTC | github.com | [shared platform, excluded from pihole] ThreatFox: Unknown Loader - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: CoinMiner, gosite-exo-hu, linux, reverse-shell]
+2026-12-22 06:22:40 UTC | gist.githubusercontent.com | [shared platform, excluded from pihole] ThreatFox: Phantom Stealer - Indicator that identifies a malware distribution server (payload delivery), conf 50% [tags: etherhiding, PhantomStealer, Polygon]
+2026-12-19 07:20:29 UTC | pastebin.com | [shared platform, excluded from pihole] ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 100%

@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Threat Intelligence &amp; IOC Feed Dashboard</title>
+<style>
+:root{--bg:#0b0f19;--card:#121826;--card2:#182032;--border:#243047;--text:#e5e7eb;--muted:#94a3b8;--accent:#38bdf8;--red:#ef4444;--amber:#f59e0b;--green:#22c55e;--purple:#a855f7;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1360px;margin:0 auto;padding:20px}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;padding-bottom:18px;border-bottom:1px solid var(--border)}
+h1{margin:0;font-size:22px;letter-spacing:-.02em}
+.sub{color:var(--muted);font-size:13px;margin-top:4px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.live{display:inline-flex;align-items:center;gap:6px;background:rgba(34,197,94,.14);color:#4ade80;border:1px solid rgba(34,197,94,.35);padding:2px 9px;border-radius:99px;font-size:11px;font-weight:700}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 8px var(--green)}
+.actions{display:flex;flex-wrap:wrap;gap:8px}
+.btn{background:var(--card2);color:var(--text);border:1px solid var(--border);padding:7px 12px;border-radius:8px;font-size:12px;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.btn:hover{border-color:var(--accent);color:#fff;text-decoration:none}
+.btn.primary{background:rgba(56,189,248,.14);border-color:rgba(56,189,248,.45);color:#7dd3fc}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:18px 0}
+.kpi{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:14px 16px}
+.kpi .lbl{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+.kpi .val{font-size:26px;font-weight:700;margin:4px 0 2px}
+.kpi .meta{color:var(--muted);font-size:12px}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 12px}
+.tab{background:var(--card);color:var(--muted);border:1px solid var(--border);padding:8px 14px;border-radius:8px;cursor:pointer;font-weight:600;font-size:13px}
+.tab.active{background:var(--accent);color:#06121f;border-color:var(--accent)}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:var(--card);border:1px solid var(--border);border-radius:10px;padding:10px 12px;margin-bottom:12px}
+.bar input,.bar select{background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:7px;padding:7px 10px;font-size:13px}
+.bar input{flex:1;min-width:220px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{background:var(--card2);color:var(--muted);border:1px solid var(--border);padding:5px 10px;border-radius:99px;font-size:12px;cursor:pointer}
+.chip.active{background:rgba(56,189,248,.18);color:#7dd3fc;border-color:var(--accent)}
+.table-wrap{background:var(--card);border:1px solid var(--border);border-radius:12px;overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:9px 11px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}
+th{background:var(--card2);color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.04em;white-space:nowrap}
+tr:hover td{background:rgba(255,255,255,.02)}
+.mono{font-family:var(--mono);font-size:12px;word-break:break-all}
+.nowrap{white-space:nowrap}
+.badge{display:inline-block;padding:2px 7px;border-radius:5px;font-size:11px;font-weight:700;margin:1px 3px 1px 0;white-space:nowrap}
+.b-crit{background:rgba(239,68,68,.18);color:#fca5a5;border:1px solid rgba(239,68,68,.4)}
+.b-high{background:rgba(245,158,11,.18);color:#fcd34d;border:1px solid rgba(245,158,11,.4)}
+.b-med{background:rgba(56,189,248,.15);color:#7dd3fc;border:1px solid rgba(56,189,248,.35)}
+.b-low{background:rgba(148,163,184,.14);color:#cbd5e1;border:1px solid rgba(148,163,184,.3)}
+.b-ok{background:rgba(34,197,94,.16);color:#86efac;border:1px solid rgba(34,197,94,.35)}
+.b-purp{background:rgba(168,85,247,.18);color:#d8b4fe;border:1px solid rgba(168,85,247,.4)}
+.copy{background:transparent;border:1px solid var(--border);color:var(--muted);border-radius:5px;padding:1px 6px;font-size:11px;cursor:pointer;margin-left:6px}
+.copy:hover{color:#fff;border-color:var(--accent)}
+.pager{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;color:var(--muted);font-size:12px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:12px}
+.panel{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:14px 16px}
+.panel h3{margin:0 0 10px;font-size:14px;color:#fff}
+.feed-row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 0;border-bottom:1px solid rgba(36,48,71,.6)}
+.feed-row:last-child{border-bottom:0}
+pre{background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:10px;overflow-x:auto;font:12px/1.5 var(--mono);color:#cbd5e1;margin:6px 0 12px}
+footer{margin-top:20px;color:var(--muted);font-size:12px;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Automated Threat Intelligence &amp; IOC Feed</h1>
+      <div class="sub">
+        <span class="live"><span class="dot"></span>LIVE</span>
+        <span id="updated">Loading summary...</span>
+        <span>30-day TTL &middot; Pure ASCII &middot; STIX 2.1 / JSON / CSV / EDL</span>
+      </div>
+    </div>
+    <div class="actions">
+      <a class="btn primary" href="./feeds/stix2.json" target="_blank">STIX 2.1 Bundle</a>
+      <a class="btn" href="./feeds/summary.json" target="_blank">summary.json</a>
+      <a class="btn" href="./feeds/cves_top_priority.json" target="_blank">Top 100 CVEs</a>
+      <a class="btn" href="./pihole_blocklist.txt" target="_blank">Pi-hole Blocklist</a>
+    </div>
+  </header>
+
+  <section class="kpis" id="kpis"></section>
+
+  <nav class="tabs" id="tabs">
+    <button class="tab active" data-tab="cves">Priority CVEs</button>
+    <button class="tab" data-tab="ips">Malicious IPs</button>
+    <button class="tab" data-tab="hashes">File Hashes</button>
+    <button class="tab" data-tab="domains">Domains &amp; Pi-hole</button>
+    <button class="tab" data-tab="feeds">Feeds &amp; Integration</button>
+  </nav>
+
+  <div id="controls" class="bar"></div>
+  <div id="view"></div>
+  <footer>Automated CTI Aggregator &mdash; Sources: CISA KEV, NVD, FIRST EPSS, ThreatFox, URLhaus, MalwareBazaar, Feodo Tracker, AlienVault OTX</footer>
+</div>
+<script>
+const S = {tab:'cves', q:'', filter:'ALL', sort:'newest', page:1, per:50, summary:null, data:{}};
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt = n => Number(n ?? 0).toLocaleString();
+const copyTxt = (t, el) => { navigator.clipboard?.writeText(t); if(el){ const o=el.textContent; el.textContent='Copied'; setTimeout(()=>el.textContent=o,900); } };
+const badgeTier = t => {
+  const m = {CRITICAL:'b-crit', HIGH:'b-high', MEDIUM:'b-med', LOW:'b-low'};
+  return `<span class="badge ${m[t]||'b-low'}">${esc(t||'N/A')}</span>`;
+};
+
+async function loadSummary() {
+  const r = await fetch('./feeds/summary.json', {cache:'no-store'});
+  S.summary = await r.json();
+  const c = S.summary.counts || {}, p = S.summary.priority_summary || {};
+  document.getElementById('updated').textContent = 'Updated: ' + (S.summary.updated_utc || 'n/a');
+  document.getElementById('kpis').innerHTML = [
+    ['Critical CVEs', fmt(c.cves), `${fmt(p.cves_critical)} CRITICAL &middot; ${fmt(p.cves_kev)} KEV &middot; ${fmt(p.cves_ransomware)} Ransomware`],
+    ['Malicious IPs', fmt(c.ips), `${fmt(p.ips_high)} High-Confidence &middot; 30d TTL`],
+    ['File Hashes', fmt(c.hashes), `${fmt(c.hashes_sha256)} SHA-256 &middot; ${fmt(c.hashes_md5)} MD5`],
+    ['Domains (Pi-hole)', fmt(c.domains_pihole), `${fmt(p.domains_high)} High-Conf &middot; ${fmt(c.domains_excluded_shared)} CDN safelisted`],
+    ['STIX 2.1 Objects', fmt(c.stix2_objects), `${fmt(c.cves_epss_enriched)} CVEs EPSS-enriched`]
+  ].map(([l,v,m]) => `<div class="kpi"><div class="lbl">${l}</div><div class="val">${v}</div><div class="meta">${m}</div></div>`).join('');
+}
+
+async function ensureData(tab) {
+  if (tab === 'feeds' || S.data[tab]) return;
+  document.getElementById('view').innerHTML = '<div class="panel">Loading ' + esc(tab) + '...</div>';
+  const r = await fetch(`./feeds/${tab}.json`, {cache:'no-store'});
+  const j = await r.json();
+  S.data[tab] = j.items || [];
+}
+
+function renderControls() {
+  const ctrl = document.getElementById('controls');
+  if (S.tab === 'feeds') { ctrl.style.display = 'none'; return; }
+  ctrl.style.display = 'flex';
+  const filters = {
+    cves: [['ALL','All'],['CRITICAL','CRITICAL'],['KEV','CISA KEV'],['RANSOM','Ransomware']],
+    ips: [['ALL','All'],['HIGH','HIGH'],['MEDIUM','MEDIUM']],
+    hashes: [['ALL','All'],['HIGH','HIGH'],['SHA256','SHA-256'],['MD5','MD5'],['SHA1','SHA-1']],
+    domains: [['ALL','All'],['BLOCKED','Pi-hole Blocked'],['EXCLUDED','CDN Safelisted'],['HIGH','HIGH']]
+  }[S.tab];
+  const sortHtml = S.tab === 'cves'
+    ? `<select id="sortSel"><option value="newest" ${S.sort==='newest'?'selected':''}>Sort: Newest</option><option value="priority" ${S.sort==='priority'?'selected':''}>Sort: Highest Priority</option></select>` : '';
+  ctrl.innerHTML = `<input id="qInput" placeholder="Search ${S.tab}..." value="${esc(S.q)}">${sortHtml}<div class="chips">${
+    filters.map(([k,l]) => `<button class="chip ${S.filter===k?'active':''}" data-f="${k}">${l}</button>`).join('')
+  }</div>`;
+  document.getElementById('qInput').oninput = e => { S.q = e.target.value; S.page = 1; renderView(); };
+  const ss = document.getElementById('sortSel');
+  if (ss) ss.onchange = e => { S.sort = e.target.value; S.page = 1; renderView(); };
+  ctrl.querySelectorAll('.chip').forEach(b => b.onclick = () => { S.filter = b.dataset.f; S.page = 1; renderControls(); renderView(); });
+}
+
+function renderFeedsTab() {
+  const ep = S.summary?.endpoints || {};
+  const base = location.origin + location.pathname.replace(/\/[^/]*$/, '');
+  const mk = (title, list) => `<div class="panel"><h3>${title}</h3>${(Array.isArray(list)?list:[list]).filter(Boolean).map(p => {
+    const rel = '.' + p, full = base + p;
+    return `<div class="feed-row"><a class="mono" href="${rel}" target="_blank">${esc(p)}</a><button class="copy" onclick="copyTxt('${esc(full)}',this)">Copy URL</button></div>`;
+  }).join('')}</div>`;
+  document.getElementById('view').innerHTML = `<div class="grid2">
+    ${mk('JSON &amp; STIX 2.1', [...(ep.json||[]), ep.stix2])}
+    ${mk('CSV &amp; Firewall / EDR Plain Lists', [...(ep.csv||[]), ...(ep.firewall_edr_plain||[])])}
+    ${mk('Human-Readable &amp; Pi-hole', ep.human_readable||[])}
+    <div class="panel"><h3>Quick Integration Examples</h3>
+      <div class="meta">Pi-hole Adlist URL</div><pre>${esc(base)}/pihole_blocklist.txt</pre>
+      <div class="meta">Firewall EDL (Palo Alto / pfBlockerNG / CrowdSec)</div><pre>curl -sL ${esc(base)}/feeds/ips_edl.txt | head</pre>
+      <div class="meta">STIX 2.1 / Top Priority CVEs</div><pre>curl -sL ${esc(base)}/feeds/stix2.json | jq '.objects | length'
+curl -sL ${esc(base)}/feeds/cves_top_priority.json | jq '.items[:3]'</pre>
+    </div>
+  </div>`;
+}
+
+function renderView() {
+  if (S.tab === 'feeds') return renderFeedsTab();
+  let rows = (S.data[S.tab] || []).slice();
+  const q = S.q.trim().toLowerCase();
+  if (S.tab === 'cves') {
+    if (S.filter === 'CRITICAL') rows = rows.filter(r => r.priority_tier === 'CRITICAL');
+    else if (S.filter === 'KEV') rows = rows.filter(r => r.cisa_kev);
+    else if (S.filter === 'RANSOM') rows = rows.filter(r => r.known_ransomware);
+    if (q) rows = rows.filter(r => `${r.cve_id} ${r.affected_systems} ${r.title}`.toLowerCase().includes(q));
+    if (S.sort === 'priority') rows.sort((a,b) => (b.priority_score||0)-(a.priority_score||0) || (b.reported_time_iso||'').localeCompare(a.reported_time_iso||''));
+  } else if (S.tab === 'ips') {
+    if (S.filter !== 'ALL') rows = rows.filter(r => r.confidence_tier === S.filter);
+    if (q) rows = rows.filter(r => `${r.ip} ${r.source} ${r.reason}`.toLowerCase().includes(q));
+  } else if (S.tab === 'hashes') {
+    if (S.filter === 'HIGH') rows = rows.filter(r => r.confidence_tier === 'HIGH');
+    else if (S.filter !== 'ALL') rows = rows.filter(r => r.hash_type === S.filter);
+    if (q) rows = rows.filter(r => `${r.hash} ${r.hash_type} ${r.reason}`.toLowerCase().includes(q));
+  } else if (S.tab === 'domains') {
+    if (S.filter === 'BLOCKED') rows = rows.filter(r => !r.pihole_excluded);
+    else if (S.filter === 'EXCLUDED') rows = rows.filter(r => r.pihole_excluded);
+    else if (S.filter === 'HIGH') rows = rows.filter(r => r.confidence_tier === 'HIGH');
+    if (q) rows = rows.filter(r => `${r.domain} ${r.source} ${r.reason}`.toLowerCase().includes(q));
+  }
+  const total = rows.length, pages = Math.max(1, Math.ceil(total / S.per));
+  S.page = Math.min(S.page, pages);
+  const slice = rows.slice((S.page - 1) * S.per, S.page * S.per);
+  let head = '', body = '';
+  if (S.tab === 'cves') {
+    head = '<tr><th>Reported (UTC)</th><th>CVE ID</th><th>Priority</th><th>Affected Systems</th><th>Title</th></tr>';
+    body = slice.map(r => `<tr>
+      <td class="mono nowrap">${esc((r.reported_time||'').replace(' UTC',''))}</td>
+      <td class="mono nowrap"><a href="https://nvd.nist.gov/vuln/detail/${esc(r.cve_id)}" target="_blank">${esc(r.cve_id)}</a></td>
+      <td>${badgeTier(r.priority_tier)}<span class="badge b-low">Score ${r.priority_score??'-'}</span>${r.cisa_kev?'<span class="badge b-purp">KEV</span>':''}${r.known_ransomware?'<span class="badge b-crit">Ransomware</span>':''}${r.cvss?`<span class="badge b-high">CVSS ${r.cvss}</span>`:''}${r.epss!=null?`<span class="badge b-med">EPSS ${(r.epss*100).toFixed(1)}%</span>`:''}</td>
+      <td>${esc(r.affected_systems)}</td>
+      <td>${esc(r.title)}</td>
+    </tr>`).join('');
+  } else if (S.tab === 'ips') {
+    head = '<tr><th>Reported (UTC)</th><th>IP Address</th><th>Confidence</th><th>Source</th><th>Malicious Reason</th></tr>';
+    body = slice.map(r => `<tr>
+      <td class="mono nowrap">${esc((r.reported_time||'').replace(' UTC',''))}</td>
+      <td class="mono nowrap">${esc(r.ip)}<button class="copy" onclick="copyTxt('${esc(r.ip)}',this)">Copy</button></td>
+      <td>${badgeTier(r.confidence_tier)}</td>
+      <td class="nowrap">${esc(r.source)}</td>
+      <td>${esc(r.reason)}</td>
+    </tr>`).join('');
+  } else if (S.tab === 'hashes') {
+    head = '<tr><th>Reported (UTC)</th><th>Type</th><th>Hash</th><th>Confidence</th><th>Malicious Reason</th></tr>';
+    body = slice.map(r => `<tr>
+      <td class="mono nowrap">${esc((r.reported_time||'').replace(' UTC',''))}</td>
+      <td class="nowrap"><span class="badge b-med">${esc(r.hash_type)}</span></td>
+      <td class="mono">${esc(r.hash)}<button class="copy" onclick="copyTxt('${esc(r.hash)}',this)">Copy</button></td>
+      <td>${badgeTier(r.confidence_tier)}</td>
+      <td>${esc(r.reason)}</td>
+    </tr>`).join('');
+  } else if (S.tab === 'domains') {
+    head = '<tr><th>Reported (UTC)</th><th>Domain</th><th>Pi-hole</th><th>Confidence</th><th>Malicious Reason</th></tr>';
+    body = slice.map(r => `<tr>
+      <td class="mono nowrap">${esc((r.reported_time||'').replace(' UTC',''))}</td>
+      <td class="mono">${esc(r.domain)}<button class="copy" onclick="copyTxt('${esc(r.domain)}',this)">Copy</button></td>
+      <td class="nowrap">${r.pihole_excluded?'<span class="badge b-low">CDN Safelisted</span>':'<span class="badge b-ok">Blocked</span>'}</td>
+      <td>${badgeTier(r.confidence_tier)}</td>
+      <td>${esc(r.reason)}</td>
+    </tr>`).join('');
+  }
+  document.getElementById('view').innerHTML = `<div class="table-wrap"><table><thead>${head}</thead><tbody>${body || '<tr><td colspan="5">No matching entries.</td></tr>'}</tbody></table>
+    <div class="pager"><span>Showing ${total?((S.page-1)*S.per+1):0}-${Math.min(S.page*S.per,total)} of ${fmt(total)}</span>
+    <div><button class="btn" id="prevP" ${S.page<=1?'disabled':''}>&larr; Prev</button> <span style="margin:0 8px">Page ${S.page}/${pages}</span> <button class="btn" id="nextP" ${S.page>=pages?'disabled':''}>Next &rarr;</button></div></div></div>`;
+  document.getElementById('prevP').onclick = () => { if(S.page>1){S.page--;renderView();} };
+  document.getElementById('nextP').onclick = () => { if(S.page<pages){S.page++;renderView();} };
+}
+
+document.querySelectorAll('.tab').forEach(b => b.onclick = async () => {
+  document.querySelectorAll('.tab').forEach(x => x.classList.remove('active'));
+  b.classList.add('active');
+  S.tab = b.dataset.tab; S.filter = 'ALL'; S.q = ''; S.page = 1;
+  renderControls(); await ensureData(S.tab); renderView();
+});
+
+(async () => { await loadSummary(); renderControls(); await ensureData('cves'); renderView(); })();
+</script>
+</body>
+</html>
