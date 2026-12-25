@@ -74,7 +74,7 @@ footer{margin-top:20px;color:var(--muted);font-size:12px;text-align:center}
       <a class="btn primary" href="./feeds/stix2.json" target="_blank">STIX 2.1 Bundle</a>
       <a class="btn" href="./feeds/summary.json" target="_blank">summary.json</a>
       <a class="btn" href="./feeds/cves_top_priority.json" target="_blank">Top 100 CVEs</a>
-      <a class="btn" href="./pihole_blocklist.txt" target="_blank">Pi-hole Blocklist</a>
+      
     </div>
   </header>
 
@@ -84,7 +84,7 @@ footer{margin-top:20px;color:var(--muted);font-size:12px;text-align:center}
     <button class="tab active" data-tab="cves">Priority CVEs</button>
     <button class="tab" data-tab="ips">Malicious IPs</button>
     <button class="tab" data-tab="hashes">File Hashes</button>
-    <button class="tab" data-tab="domains">Domains &amp; Pi-hole</button>
+    <button class="tab" data-tab="domains">Malicious Domains</button>
     <button class="tab" data-tab="feeds">Feeds &amp; Integration</button>
   </nav>
 
@@ -111,7 +111,7 @@ async function loadSummary() {
     ['Critical CVEs', fmt(c.cves), `${fmt(p.cves_critical)} CRITICAL &middot; ${fmt(p.cves_kev)} KEV &middot; ${fmt(p.cves_ransomware)} Ransomware`],
     ['Malicious IPs', fmt(c.ips), `${fmt(p.ips_high)} High-Confidence &middot; 30d TTL`],
     ['File Hashes', fmt(c.hashes), `${fmt(c.hashes_sha256)} SHA-256 &middot; ${fmt(c.hashes_md5)} MD5`],
-    ['Domains (Pi-hole)', fmt(c.domains_pihole), `${fmt(p.domains_high)} High-Conf &middot; ${fmt(c.domains_excluded_shared)} CDN safelisted`],
+    ['Malicious Domains', fmt(c.domains_pihole), `${fmt(p.domains_high)} High-Conf &middot; ${fmt(c.domains_excluded_shared)} CDN safelisted`],
     ['STIX 2.1 Objects', fmt(c.stix2_objects), `${fmt(c.cves_epss_enriched)} CVEs EPSS-enriched`]
   ].map(([l,v,m]) => `<div class="kpi"><div class="lbl">${l}</div><div class="val">${v}</div><div class="meta">${m}</div></div>`).join('');
 }
@@ -132,7 +132,7 @@ function renderControls() {
     cves: [['ALL','All'],['CRITICAL','CRITICAL'],['KEV','CISA KEV'],['RANSOM','Ransomware']],
     ips: [['ALL','All'],['HIGH','HIGH'],['MEDIUM','MEDIUM']],
     hashes: [['ALL','All'],['HIGH','HIGH'],['SHA256','SHA-256'],['MD5','MD5'],['SHA1','SHA-1']],
-    domains: [['ALL','All'],['BLOCKED','Pi-hole Blocked'],['EXCLUDED','CDN Safelisted'],['HIGH','HIGH']]
+    domains: [['ALL','All'],['BLOCKED','Blocked'],['EXCLUDED','CDN Safelisted'],['HIGH','HIGH']]
   }[S.tab];
   const sortHtml = S.tab === 'cves'
     ? `<select id="sortSel"><option value="newest" ${S.sort==='newest'?'selected':''}>Sort: Newest</option><option value="priority" ${S.sort==='priority'?'selected':''}>Sort: Highest Priority</option></select>` : '';
@@ -155,10 +155,9 @@ function renderFeedsTab() {
   document.getElementById('view').innerHTML = `<div class="grid2">
     ${mk('JSON &amp; STIX 2.1', [...(ep.json||[]), ep.stix2])}
     ${mk('CSV &amp; Firewall / EDR Plain Lists', [...(ep.csv||[]), ...(ep.firewall_edr_plain||[])])}
-    ${mk('Human-Readable &amp; Pi-hole', ep.human_readable||[])}
+    ${mk('Human-Readable', ep.human_readable||[])}
     <div class="panel"><h3>Quick Integration Examples</h3>
-      <div class="meta">Pi-hole Adlist URL</div><pre>${esc(base)}/pihole_blocklist.txt</pre>
-      <div class="meta">Firewall EDL (Palo Alto / pfBlockerNG / CrowdSec)</div><pre>curl -sL ${esc(base)}/feeds/ips_edl.txt | head</pre>
+            <div class="meta">Firewall EDL (Palo Alto / pfBlockerNG / CrowdSec)</div><pre>curl -sL ${esc(base)}/feeds/ips_edl.txt | head</pre>
       <div class="meta">STIX 2.1 / Top Priority CVEs</div><pre>curl -sL ${esc(base)}/feeds/stix2.json | jq '.objects | length'
 curl -sL ${esc(base)}/feeds/cves_top_priority.json | jq '.items[:3]'</pre>
     </div>

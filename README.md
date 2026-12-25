@@ -99,12 +99,9 @@ project site, or `/` for a user site). Local development: serve `docs/`.
 | `/feeds/ips_edl.txt` | Plain text | One IP per line — Palo Alto EDL, pfBlockerNG, CrowdSec, etc. |
 | `/feeds/domains_plain.txt` | Plain text | One domain per line (Pi-hole-eligible only) |
 | `/feeds/hashes_sha256.txt`, `hashes_md5.txt` | Plain text | One hash per line |
-| `/pihole_blocklist.txt` | Pi-hole hosts | `0.0.0.0 <domain> # timestamp \| reason` |
-| `/pihole_blocklist_excluded.txt` | Pi-hole hosts | Shared-platform domains excluded from the blocklist (audit trail) |
 | `/critical_cves.txt`, `/ips.txt`, `/hashes.txt`, `/domains.txt` | Text | Human-readable, newest-first, pipe-delimited |
 
-**Formats at a glance:** Dashboard · STIX 2.1 · JSON · CSV · EDL/EDR plain lists ·
-Pi-hole hosts format.
+**Formats at a glance:** Dashboard · STIX 2.1 · JSON · CSV · EDL/EDR plain lists.
 
 ---
 
@@ -126,24 +123,19 @@ grep -Ev '^(10\.|127\.|169\.254\.|192\.168\.|172\.(1[6-9]|2[0-9]|3[01])\.)' ips_
 ```
 
 ### pfBlockerNG (pfSense/OPNsense) — DNSBL
-Use the plain domain list as a DNSBL feed, or import the hosts file directly:
+Use the plain domain list as a DNSBL feed:
 ```bash
-curl -sL https://wrwaan.github.io/threat-intel-feed/pihole_blocklist.txt \
-  | grep -v '^#' | awk '{print $2}' > pfblockerng_domains.txt
+curl -sL https://wrwaan.github.io/threat-intel-feed/feeds/domains_plain.txt \
+  > pfblockerng_domains.txt
 ```
-(Strip the trailing `# reason` comment; pfBlockerNG expects bare domains.)
+(One bare domain per line — no trailing `# reason` comments to strip.)
 
 ### Pi-hole
-```bash
-# Option A: upload/replace the gravity adlist from the GitHub raw URL
-#   https://raw.githubusercontent.com/wrwaan/threat-intel-feed/main/docs/pihole_blocklist.txt
-# Option B: pull and refresh gravity on the Pi-hole host
-curl -sL https://wrwaan.github.io/threat-intel-feed/pihole_blocklist.txt \
-  -o /etc/pihole/custom.list && pihole -g
-```
-> `pihole_blocklist.txt` is in Pi-hole **hosts format** (`0.0.0.0 domain # comment`),
-> which Pi-hole's `custom.list` accepts. If you use an adlist URL instead, prefer
-> the `domains_plain.txt` variant to avoid comment parsing differences.
+Use `/feeds/domains_plain.txt` (or `/feeds/domains.json` for the
+`pihole_excluded` flag / confidence tier) as your gravity/Group adlist source.
+The `pihole_blocklist.txt` and `pihole_blocklist_excluded.txt` files are kept
+**internal only** (in the feed generator's local `ioc/pihole/` directory) and are
+not published to this repo, so they must not be fetched from a public URL.
 
 ### STIX 2.1
 ```bash

@@ -181,6 +181,10 @@ def fetch_epss(cve_ids: list[str]) -> dict[str, tuple[float, float]]:
 
 
 def main() -> None:
+    # NOTE: pihole_blocklist.txt / pihole_blocklist_excluded.txt are INTERNAL-ONLY.
+    # They are written to $IOC_DIR/pihole/ (for the local Pi-hole DNS) and are
+    # never copied into docs/ by publish_github.sh, so they must not appear
+    # in the public summary endpoint index.
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
     excluded_set = {r[1].lower() for r in read_pipe_rows(OUT_DIR / "pihole_blocklist_excluded.txt") if len(r) >= 2}
 
@@ -317,7 +321,7 @@ def main() -> None:
         "stix2": "/feeds/stix2.json",
         "csv": ["/feeds/cves.csv", "/feeds/ips.csv", "/feeds/hashes.csv", "/feeds/domains.csv"],
         "firewall_edr_plain": ["/feeds/ips_edl.txt", "/feeds/domains_plain.txt", "/feeds/hashes_sha256.txt", "/feeds/hashes_md5.txt"],
-            "human_readable": ["/critical_cves.txt", "/ips.txt", "/hashes.txt", "/domains.txt", "/pihole_blocklist.txt", "/pihole_blocklist_excluded.txt"],
+            "human_readable": ["/critical_cves.txt", "/ips.txt", "/hashes.txt", "/domains.txt"],
         },
     }
     atomic_write(FEEDS_DIR / "summary.json", json.dumps(summary, indent=2))
