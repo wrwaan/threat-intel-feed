@@ -3,7 +3,7 @@
 A continuously refreshed, static-published threat-intelligence pipeline that turns
 multiple public (and authenticated) feeds into **prioritized, machine-readable
 indicators** — and serves them as a GitHub Pages dashboard, JSON/CSV/STIX 2.1
-bundles, plain firewall/EDR lists, and a Pi-hole hosts blocklist.
+bundles, plain firewall/EDR lists, and a generic domain blocklist.
 
 **Live dashboard:** https://wrwaan.github.io/threat-intel-feed/
 (enable GitHub Pages with `/docs` as the source once the repo is published.)
@@ -36,7 +36,7 @@ DigitalSide ────┼──► Enricher ──► Normalizer ──► Pri
                 └── 30-day TTL ──┘                              ├── JSON / CSV
                                                                  ├── STIX 2.1 bundle
                                                                  ├── EDL / EDR plain lists
-                                                                 └── Pi-hole hosts list
+                                                                 └── Domain blocklist (domains_plain.txt)
               shared-CDN safelist (exact hostname only)
 ```
 
@@ -58,12 +58,15 @@ curl -sL https://wrwaan.github.io/threat-intel-feed/feeds/domains_plain.txt \
 ```
 (One bare domain per line — no trailing `# reason` comments to strip.)
 
-### Pi-hole
-Use `/feeds/domains_plain.txt` (or `/feeds/domains.json` for the
-`pihole_excluded` flag / confidence tier) as your gravity/Group adlist source.
-The `pihole_blocklist.txt` and `pihole_blocklist_excluded.txt` files are kept
-**internal only** (in the feed generator's local `ioc/pihole/` directory) and are
-not published to this repo, so they must not be fetched from a public URL.
+### Generic DNS / Firewall Domain Blocklist
+Use `/feeds/domains_plain.txt` as a generic DNS/firewall domain blocklist for
+any ad-blocker, DNS filter, or firewall destination-rule tool (pivoted on a
+generic blocklist URL rather than a specific product).
+`/feeds/domains.json` additionally carries a per-domain exclusion flag and a
+confidence tier — the flag marks CDN/shared hostnames that are safelisted from
+blocking; the other public endpoints expose the plain list without that flag. The
+exclusion metadata is machine-readable only and is not linked from this page or
+from any other public endpoint.
 
 ### STIX 2.1
 ```bash
@@ -94,7 +97,7 @@ IOC_DIR=/var/lib/threat-intel-feed ./scripts/ioc_export_feeds.py
 │   ├── index.html           # dashboard
 │   ├── .nojekyll
 │   ├── feeds/               # JSON / CSV / STIX 2.1 / EDL lists
-│   └── *.txt                # human-readable feeds + Pi-hole blocklists
+│   └── *.txt                # human-readable feeds + plain domain blocklist
 └── scripts/
     ├── ioc_enrich_feeds.py  # collect, enrich, dedupe, prune, write feeds
     ├── ioc_export_feeds.py  # write JSON/CSV/STIX/EDL + summary.json (GHSA source, confidence tiers)
@@ -104,7 +107,7 @@ IOC_DIR=/var/lib/threat-intel-feed ./scripts/ioc_export_feeds.py
 
 ## Configuration
 
-Scripts read `IOC_DIR` (default `./data`) and write to `$IOC_DIR/pihole`.
+Scripts read `IOC_DIR` (default `./data`) and write their local feed/output directory to `$IOC_DIR/feed_out`.
 Set `IOC_UPDATE_SH` only if you want a local helper script parsed for API keys;
 otherwise supply keys via environment variables:
 

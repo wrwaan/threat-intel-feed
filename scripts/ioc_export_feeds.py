@@ -305,17 +305,19 @@ def main() -> None:
             "hashes_sha256": sum(1 for r in hashes if r["hash_type"] == "SHA256"),
             "hashes_md5": sum(1 for r in hashes if r["hash_type"] == "MD5"),
             "domains_total": len(domains),
-            "domains_pihole": len(pihole_doms),
+            "domains_pihole": len(pihole_doms),   # plain (non-safelisted) domain count
             "domains_excluded_shared": len(excluded_set),
             "stix2_objects": len(objs),
         },
         "priority_summary": priority_summary(cves, ips, hashes, domains),
         "endpoints": {
             "json": ["/feeds/summary.json", "/feeds/cves.json", "/feeds/ips.json", "/feeds/hashes.json", "/feeds/domains.json", "/feeds/cves_top_priority.json"],
-        "stix2": "/feeds/stix2.json",
-        "csv": ["/feeds/cves.csv", "/feeds/ips.csv", "/feeds/hashes.csv", "/feeds/domains.csv"],
-        "firewall_edr_plain": ["/feeds/ips_edl.txt", "/feeds/domains_plain.txt", "/feeds/hashes_sha256.txt", "/feeds/hashes_md5.txt"],
-            "human_readable": ["/critical_cves.txt", "/ips.txt", "/hashes.txt", "/domains.txt", "/pihole_blocklist.txt", "/pihole_blocklist_excluded.txt"],
+            "stix2": "/feeds/stix2.json",
+            "csv": ["/feeds/cves.csv", "/feeds/ips.csv", "/feeds/hashes.csv", "/feeds/domains.csv"],
+            "firewall_edr_plain": ["/feeds/ips_edl.txt", "/feeds/domains_plain.txt", "/feeds/hashes_sha256.txt", "/feeds/hashes_md5.txt"],
+            # Internal-only blocklists (pihole_blocklist*.txt) are never published;
+            # they stay local in the feed directory and are stripped on publish.
+            "human_readable": ["/critical_cves.txt", "/ips.txt", "/hashes.txt", "/domains.txt"],
         },
     }
     atomic_write(FEEDS_DIR / "summary.json", json.dumps(summary, indent=2))

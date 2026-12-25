@@ -111,7 +111,7 @@ async function loadSummary() {
     ['Critical CVEs', fmt(c.cves), `${fmt(p.cves_critical)} CRITICAL &middot; ${fmt(p.cves_kev)} KEV &middot; ${fmt(p.cves_ransomware)} Ransomware`],
     ['Malicious IPs', fmt(c.ips), `${fmt(p.ips_high)} High-Confidence &middot; 30d TTL`],
     ['File Hashes', fmt(c.hashes), `${fmt(c.hashes_sha256)} SHA-256 &middot; ${fmt(c.hashes_md5)} MD5`],
-    ['Malicious Domains', fmt(c.domains_pihole), `${fmt(p.domains_high)} High-Conf &middot; ${fmt(c.domains_excluded_shared)} CDN safelisted`],
+    ['Malicious Domains', fmt(c.domains_total), `${fmt(p.domains_high)} High-Conf &middot; ${fmt(c.domains_excluded_shared)} CDN safelisted`],
     ['STIX 2.1 Objects', fmt(c.stix2_objects), `${fmt(c.cves_epss_enriched)} CVEs EPSS-enriched`]
   ].map(([l,v,m]) => `<div class="kpi"><div class="lbl">${l}</div><div class="val">${v}</div><div class="meta">${m}</div></div>`).join('');
 }
@@ -132,7 +132,7 @@ function renderControls() {
     cves: [['ALL','All'],['CRITICAL','CRITICAL'],['KEV','CISA KEV'],['RANSOM','Ransomware']],
     ips: [['ALL','All'],['HIGH','HIGH'],['MEDIUM','MEDIUM']],
     hashes: [['ALL','All'],['HIGH','HIGH'],['SHA256','SHA-256'],['MD5','MD5'],['SHA1','SHA-1']],
-    domains: [['ALL','All'],['BLOCKED','Pi-hole Blocked'],['EXCLUDED','CDN Safelisted'],['HIGH','HIGH']]
+    domains: [['ALL','All'],['BLOCKED','Blocked'],['EXCLUDED','CDN Safelisted'],['HIGH','HIGH']]
   }[S.tab];
   const sortHtml = S.tab === 'cves'
     ? `<select id="sortSel"><option value="newest" ${S.sort==='newest'?'selected':''}>Sort: Newest</option><option value="priority" ${S.sort==='priority'?'selected':''}>Sort: Highest Priority</option></select>` : '';
@@ -219,7 +219,7 @@ function renderView() {
       <td>${esc(r.reason)}</td>
     </tr>`).join('');
   } else if (S.tab === 'domains') {
-    head = '<tr><th>Reported (UTC)</th><th>Domain</th><th>Pi-hole</th><th>Confidence</th><th>Malicious Reason</th></tr>';
+    head = '<tr><th>Reported (UTC)</th><th>Domain</th><th>Status</th><th>Confidence</th><th>Malicious Reason</th></tr>';
     body = slice.map(r => `<tr>
       <td class="mono nowrap">${esc((r.reported_time||'').replace(' UTC',''))}</td>
       <td class="mono">${esc(r.domain)}<button class="copy" onclick="copyTxt('${esc(r.domain)}',this)">Copy</button></td>
