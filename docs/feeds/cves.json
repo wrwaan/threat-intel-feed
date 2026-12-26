@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-26T09:00:44.000Z",
+  "updated_utc": "2026-12-26T09:30:40.000Z",
   "count": 2311,
   "items": [
     {
@@ -256,6 +256,22 @@
       "epss_percentile": 0.466,
       "kev": true,
       "priority_score": 65,
+      "priority_tier": "CRITICAL"
+    },
+    {
+      "reported_time": "2026-12-26 00:00:00 UTC",
+      "reported_time_iso": "2026-12-26T00:00:00.000Z",
+      "cve_id": "CVE-2026-80428",
+      "affected_systems": "ilias - ilias",
+      "title": "[VulnCheck KEV] ilias ilias Deserialization of Untrusted Data (2 exploits)",
+      "source": "VulnCheck KEV",
+      "cisa_kev": true,
+      "known_ransomware": false,
+      "cvss": null,
+      "epss": 0.04637,
+      "epss_percentile": 0.9221,
+      "kev": true,
+      "priority_score": 90,
       "priority_tier": "CRITICAL"
     },
     {
@@ -7996,8 +8012,8 @@
       "cisa_kev": true,
       "known_ransomware": false,
       "cvss": null,
-      "epss": 0.00189,
-      "epss_percentile": 0.0844,
+      "epss": null,
+      "epss_percentile": null,
       "kev": true,
       "priority_score": 65,
       "priority_tier": "CRITICAL"
@@ -10569,22 +10585,6 @@
       "affected_systems": "iCagenda - iCagenda",
       "title": "[CISA KEV] iCagenda Unrestricted Upload of File with Dangerous Type Vulnerability",
       "source": "CISA KEV",
-      "cisa_kev": true,
-      "known_ransomware": false,
-      "cvss": null,
-      "epss": null,
-      "epss_percentile": null,
-      "kev": true,
-      "priority_score": 55,
-      "priority_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-07-09 00:00:00 UTC",
-      "reported_time_iso": "2026-07-09T00:00:00.000Z",
-      "cve_id": "CVE-2026-57813",
-      "affected_systems": "mailoptin - mailoptin",
-      "title": "[VulnCheck KEV] mailoptin mailoptin Incorrect Privilege Assignment",
-      "source": "VulnCheck KEV",
       "cisa_kev": true,
       "known_ransomware": false,
       "cvss": null,

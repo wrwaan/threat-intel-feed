@@ -15,6 +15,7 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-12-26T00:31:07.000Z,CVE-2026-110355,40,HIGH,,,,False,False,imperia,"[GHSA CRITICAL] In imperia CMS before 11.8.0, the unauthenticated cgi-bin/site_active.pl endpoint passes request...",GHSA
 2026-12-26T00:31:07.000Z,CVE-2026-108172,40,HIGH,9.6,,,False,False,Docusnap Server 15,[GHSA CVSS 9.6] Docusnap Server 15 before 15.0.528.26302 used an insecure JSON deserialization setting for...,GHSA
 2026-12-26T00:00:00.000Z,CVE-2026-81735,65,CRITICAL,,0.00534,0.466,True,False,Unspecified,[VulnCheck KEV] Missing Authentication for Critical Functionality,VulnCheck KEV
+2026-12-26T00:00:00.000Z,CVE-2026-80428,90,CRITICAL,,0.04637,0.9221,True,False,ilias - ilias,[VulnCheck KEV] ilias ilias Deserialization of Untrusted Data (2 exploits),VulnCheck KEV
 2026-12-25T12:31:08.000Z,CVE-2026-159700,30,MEDIUM,8.7,,,False,False,the,[GHSA CVSS 8.7] TastyIgniter core 4.0.0 before 4.6.5 contains a stored cross-site scripting vulnerability in the...,GHSA
 2026-12-25T09:30:19.000Z,CVE-2026-143802,40,HIGH,,0.00447,0.4043,False,False,Vestel,"[GHSA CRITICAL] Authorization Bypass Through User-Controlled Key vulnerability in the Vestel Smart Life API, part...",GHSA
 2026-12-25T06:31:21.000Z,CVE-2026-113346,40,HIGH,,0.00543,0.4715,False,False,Authentication,"[GHSA CRITICAL] Missing Critical Step in Authentication in NEC Platforms,Ltd UNIVERGE SV9100 UC Suite V7.7.3 and...",GHSA
@@ -498,7 +499,7 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-09-25T00:00:00.000Z,CVE-2026-85103,70,CRITICAL,,0.04287,0.9165,True,False,Check Point - Quantum Security Gateway,[VulnCheck KEV] checkpoint quantum_security_management Heap-based Buffer Overflow,VulnCheck KEV
 2026-09-25T00:00:00.000Z,CVE-2026-67279,70,CRITICAL,,0.35599,0.9855,True,False,MikroTik - RouterOS,[CISA KEV] Mikrotik RouterOS Improper Enforcement of Behavioral Workflow Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-65660,75,CRITICAL,,0.09852,0.9581,True,False,Microsoft - SharePoint,[CISA KEV] Microsoft SharePoint Code Injection Vulnerability,CISA KEV
-2026-09-25T00:00:00.000Z,CVE-2026-62062,65,CRITICAL,,0.00189,0.0844,True,False,Elementor - Website Builder,[VulnCheck KEV] Elementor Website Builder Cross-Site Request Forgery (1 exploits),VulnCheck KEV
+2026-09-25T00:00:00.000Z,CVE-2026-62062,65,CRITICAL,,,,True,False,Elementor - Website Builder,[VulnCheck KEV] Elementor Website Builder Cross-Site Request Forgery (1 exploits),VulnCheck KEV
 2026-09-24T00:00:00.000Z,CVE-2026-97246,65,CRITICAL,,,,True,False,ShortPixel - image_optimizer,[VulnCheck KEV] ShortPixel image_optimizer Deserialization of Untrusted Data,VulnCheck KEV
 2026-09-24T00:00:00.000Z,CVE-2026-71362,55,HIGH,,,,True,False,Adobe - Commerce and Magento,[CISA KEV] Adobe Commerce and Magento Incorrect Authorization Vulnerability,CISA KEV
 2026-09-24T00:00:00.000Z,CVE-2026-5430,55,HIGH,,,,True,False,WSO2 - Multiple Products,[CISA KEV] WSO2 Multiple Products Path Traversal Vulnerability,CISA KEV
@@ -660,7 +661,6 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-07-13T00:00:00.000Z,CVE-2008-4128,55,HIGH,,,,True,False,Cisco - IOS,[CISA KEV] Cisco IOS Cross-Site Request Forgery Vulnerability,CISA KEV
 2026-07-10T00:00:00.000Z,CVE-2026-56291,55,HIGH,,,,True,False,Balbooa - Forms,[CISA KEV] Balbooa Forms Unrestricted Upload of File with Dangerous Type Vulnerability,CISA KEV
 2026-07-10T00:00:00.000Z,CVE-2026-48939,55,HIGH,,,,True,False,iCagenda - iCagenda,[CISA KEV] iCagenda Unrestricted Upload of File with Dangerous Type Vulnerability,CISA KEV
-2026-07-09T00:00:00.000Z,CVE-2026-57813,55,HIGH,,,,True,False,mailoptin - mailoptin,[VulnCheck KEV] mailoptin mailoptin Incorrect Privilege Assignment,VulnCheck KEV
 2026-07-07T00:00:00.000Z,CVE-2026-59800,55,HIGH,,,,True,False,decolua - 9Router,[VulnCheck KEV] Improper Neutralization of Special Elements used in an OS Command,VulnCheck KEV
 2026-07-07T00:00:00.000Z,CVE-2026-56290,55,HIGH,,,,True,False,Joomlack - Page Builder,[CISA KEV] Joomlack Page Builder Improper Access Control Vulnerability,CISA KEV
 2026-07-07T00:00:00.000Z,CVE-2026-55255,55,HIGH,,,,True,False,Langflow - Langflow,[CISA KEV] Langflow Authorization Bypass Through User-Controlled Key Vulnerability,CISA KEV

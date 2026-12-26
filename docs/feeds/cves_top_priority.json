@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-26T09:00:44.000Z",
+  "updated_utc": "2026-12-26T09:30:40.000Z",
   "count": 100,
   "items": [
     {
@@ -48,6 +48,22 @@
       "epss_percentile": 0.9972,
       "kev": true,
       "priority_score": 95,
+      "priority_tier": "CRITICAL"
+    },
+    {
+      "reported_time": "2026-12-26 00:00:00 UTC",
+      "reported_time_iso": "2026-12-26T00:00:00.000Z",
+      "cve_id": "CVE-2026-80428",
+      "affected_systems": "ilias - ilias",
+      "title": "[VulnCheck KEV] ilias ilias Deserialization of Untrusted Data (2 exploits)",
+      "source": "VulnCheck KEV",
+      "cisa_kev": true,
+      "known_ransomware": false,
+      "cvss": null,
+      "epss": 0.04637,
+      "epss_percentile": 0.9221,
+      "kev": true,
+      "priority_score": 90,
       "priority_tier": "CRITICAL"
     },
     {
@@ -1576,22 +1592,6 @@
       "cve_id": "CVE-2024-21887",
       "affected_systems": "Ivanti - Connect Secure and Policy Secure",
       "title": "[CISA KEV / Ransomware] Ivanti Connect Secure and Policy Secure Command Injection Vulnerability",
-      "source": "CISA KEV",
-      "cisa_kev": true,
-      "known_ransomware": true,
-      "cvss": null,
-      "epss": null,
-      "epss_percentile": null,
-      "kev": true,
-      "priority_score": 80,
-      "priority_tier": "CRITICAL"
-    },
-    {
-      "reported_time": "2024-01-10 00:00:00 UTC",
-      "reported_time_iso": "2024-01-10T00:00:00.000Z",
-      "cve_id": "CVE-2023-46805",
-      "affected_systems": "Ivanti - Connect Secure and Policy Secure",
-      "title": "[CISA KEV / Ransomware] Ivanti Connect Secure and Policy Secure Authentication Bypass Vulnerability",
       "source": "CISA KEV",
       "cisa_kev": true,
       "known_ransomware": true,
