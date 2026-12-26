@@ -1,7 +1,23 @@
 {
-  "updated_utc": "2026-12-26T13:00:54.000Z",
-  "count": 2311,
+  "updated_utc": "2026-12-26T13:30:43.000Z",
+  "count": 2312,
   "items": [
+    {
+      "reported_time": "2026-12-26 13:18:02 UTC",
+      "reported_time_iso": "2026-12-26T13:18:02.000Z",
+      "cve_id": "CVE-2026-160205",
+      "affected_systems": "dots.ocr",
+      "title": "[NVD CVSS 9.8] dots.ocr through commit 36d7248 contains a code injection vulnerability in demo/demo_gradio_batch.py that allows unauthenticated attackers to run Python via the a...",
+      "source": "NVD",
+      "cisa_kev": false,
+      "known_ransomware": false,
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "kev": false,
+      "priority_score": 45,
+      "priority_tier": "HIGH"
+    },
     {
       "reported_time": "2026-12-26 12:18:31 UTC",
       "reported_time_iso": "2026-12-26T12:18:31.000Z",
@@ -7996,10 +8012,10 @@
       "cisa_kev": true,
       "known_ransomware": false,
       "cvss": null,
-      "epss": 0.09852,
-      "epss_percentile": 0.9581,
+      "epss": null,
+      "epss_percentile": null,
       "kev": true,
-      "priority_score": 75,
+      "priority_score": 65,
       "priority_tier": "CRITICAL"
     },
     {
