@@ -1,4 +1,10 @@
 reported_time_iso,domain,confidence_tier,source,reason,tags
+2026-12-26T02:59:36.000Z,playsharp-auth-v2.fly.dev,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: PlaySharp, Ransomware, RAT, stealer]",PlaySharp;Ransomware;RAT;stealer
+2026-12-26T02:59:36.000Z,auth-v2.playsharp.io,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: PlaySharp, Ransomware, RAT, stealer]",PlaySharp;Ransomware;RAT;stealer
+2026-12-26T02:50:28.000Z,hub-62944c9f.cf-0qzp5huz.workers.dev,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",drainer;WalletDrainer
+2026-12-26T02:41:16.000Z,hrbgc3u52.silverlakewatch.net,HIGH,ThreatFox,"ThreatFox: Mirai - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: c2, elf, Mirai]",c2;elf;Mirai
+2026-12-26T02:41:15.000Z,010llx.duckdns.org,HIGH,ThreatFox,"ThreatFox: Mirai - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: c2, elf, Mirai]",c2;elf;Mirai
+2026-12-26T02:32:24.000Z,shahedhack.duckdns.org,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 50% [tags: Android, stealer]",Android;stealer
 2026-12-26T02:26:32.000Z,ikdh5.qqingyn0ywy.vip,HIGH,ThreatFox,"ThreatFox: Remo - Indicator that identifies a botnet command&control server (C&C), conf 55% [tags: Android, PrivaraUnmask, Remo, TAJAPPS]",Android;PrivaraUnmask;Remo;TAJAPPS
 2026-12-26T02:26:29.000Z,ping.qingynwss.top,HIGH,ThreatFox,"ThreatFox: Remo - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Android, PrivaraUnmask, Remo, TAJAPPS]",Android;PrivaraUnmask;Remo;TAJAPPS
 2026-12-26T02:24:55.000Z,zeltser.com,HIGH,Hybrid Analysis,Hybrid Analysis: Contacted by MSIL sample,
@@ -4621,7 +4627,6 @@ reported_time_iso,domain,confidence_tier,source,reason,tags
 2026-12-19T03:41:55.000Z,seed1.xyzandthehomebois.com,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: ARM, botnet, elf, golang]",ARM;botnet;elf;golang
 2026-12-19T03:05:34.000Z,u6.binatang88.org,HIGH,ThreatFox,"ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",Vidar
 2026-12-19T03:05:34.000Z,e.orkay.org,HIGH,ThreatFox,"ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",Vidar
-2026-12-19T02:52:50.000Z,baobidaiphuc.com,HIGH,ThreatFox,"ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: compromised, etherhide]",compromised;etherhide
 2022-04-24T00:28:34.000Z,39d55ab4eb80bdd08aa4072dc3327502.co.cc,HIGH,Maltiverse,"Maltiverse: bamital [tags: c&c, c2, dga]",c&c;c2;dga
 2022-04-23T01:04:54.000Z,pa6a5ca2feba311e7c8c8ad4d002dc0f3f.ws,HIGH,Maltiverse,"Maltiverse: dyre [tags: c&c, c2, dga]",c&c;c2;dga
 2021-11-11T05:42:30.000Z,h52cd82829b5e34844521ff72b8dfb3347.ws,HIGH,Maltiverse,"Maltiverse: dyre [tags: c&c, c2, dga]",c&c;c2;dga
