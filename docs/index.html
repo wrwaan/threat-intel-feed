@@ -129,7 +129,7 @@ function renderControls() {
   if (S.tab === 'feeds') { ctrl.style.display = 'none'; return; }
   ctrl.style.display = 'flex';
   const filters = {
-    cves: [['ALL','All'],['CRITICAL','CRITICAL'],['KEV','CISA KEV'],['RANSOM','Ransomware']],
+    cves: [['ALL','All'],['CRITICAL','CRITICAL'],['KEV','KEV'],['RANSOM','Ransomware']],
     ips: [['ALL','All'],['HIGH','HIGH'],['MEDIUM','MEDIUM']],
     hashes: [['ALL','All'],['HIGH','HIGH'],['SHA256','SHA-256'],['MD5','MD5'],['SHA1','SHA-1']],
     domains: [['ALL','All'],['HIGH','HIGH'],['MEDIUM','MEDIUM']]
@@ -165,6 +165,9 @@ curl -sL ${esc(base)}/feeds/cves_top_priority.json | jq '.items[:3]'</pre>
 
 function renderView() {
   if (S.tab === 'feeds') return renderFeedsTab();
+  const legend = (S.tab === 'cves')
+    ? '<div style="font-size:12px;color:var(--muted);margin:0 0 8px 2px">RBVM Risk Score (0-100): KEV +40 &middot; Ransomware +15 &middot; Public Exploits +10 &middot; CVSS/Impact +10-35 &middot; EPSS +5-20 &middot; Recency +5-10 &mdash; CRITICAL &ge; 65 &middot; HIGH 40-64 &middot; MEDIUM &lt; 40</div>'
+    : '';
   let rows = (S.data[S.tab] || []).slice();
   const q = S.q.trim().toLowerCase();
   if (S.tab === 'cves') {
@@ -225,7 +228,7 @@ function renderView() {
       <td>${esc(r.reason)}</td>
     </tr>`).join('');
   }
-  document.getElementById('view').innerHTML = `<div class="table-wrap"><table><thead>${head}</thead><tbody>${body || '<tr><td colspan="5">No matching entries.</td></tr>'}</tbody></table>
+  document.getElementById('view').innerHTML = `${legend}<div class="table-wrap"><table><thead>${head}</thead><tbody>${body || '<tr><td colspan="5">No matching entries.</td></tr>'}</tbody></table>
     <div class="pager"><span>Showing ${total?((S.page-1)*S.per+1):0}-${Math.min(S.page*S.per,total)} of ${fmt(total)}</span>
     <div><button class="btn" id="prevP" ${S.page<=1?'disabled':''}>&larr; Prev</button> <span style="margin:0 8px">Page ${S.page}/${pages}</span> <button class="btn" id="nextP" ${S.page>=pages?'disabled':''}>Next &rarr;</button></div></div></div>`;
   document.getElementById('prevP').onclick = () => { if(S.page>1){S.page--;renderView();} };

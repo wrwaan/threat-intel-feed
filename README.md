@@ -160,7 +160,57 @@ python3 scripts/ioc_export_feeds.py
 | Blocklist.de | no | Attack/inline blocklists |
 | DigitalSide Threat-Intel | no | Threat-intel feeds |
 
-## Security Notes
+## Threat Prioritization & Scoring
+
+CVEs are scored 0–100 and tiered automatically. Every CVE record exposes
+`priority_score`, `priority_tier` and the underlying evidence fields
+(`cisa_kev`, `vulncheck_kev`, `known_ransomware`, `public_exploits`, `cvss`,
+`epss`, `days_since_reported`).
+
+### Active Exploitation (max +65)
+| Condition | Points |
+| --- | --- |
+| CISA KEV or VulnCheck KEV | +40 |
+| Known Ransomware | +15 |
+| Public Exploits / VulnCheck XDB | +10 |
+
+### Technical Severity / Impact (max +100)
+| Condition | Points |
+| --- | --- |
+| CVSS >= 9.8 | +35 |
+| CVSS 9.0–9.7 or `[GHSA/NVD CRITICAL]` | +30 |
+| High-Impact KEV class (RCE / Auth Bypass / Command Injection / PrivEsc / Memory Corruption) | +25 |
+| CVSS 7.0–8.9 | +20 |
+| Baseline KEV | +15 |
+| CVSS 4.0–6.9 | +10 |
+
+### Exploit Probability (FIRST.org EPSS, newest 500 CVEs) (max +20)
+| EPSS | Points |
+| --- | --- |
+| >= 50% | +20 |
+| >= 20% | +15 |
+| >= 5% | +10 |
+| >= 1% | +5 |
+
+### Recency Velocity (max +10)
+| Age since reported | Points |
+| --- | --- |
+| <= 14 days | +10 |
+| <= 45 days | +5 |
+
+### Tiers
+| Tier | Score |
+| --- | --- |
+| `CRITICAL` | >= 65 |
+| `HIGH` | 40–64 |
+| `MEDIUM` | < 40 |
+
+The refined 0–100 breakdown is intentionally asymmetric: active exploitation
+dominates (up to +65), technical severity and impact supplies up to +35 of the
+ceiling, EPSS adds up to +20, and recency contributes up to +10. Note that
+EPSS is only applied to the newest 500 CVEs, so the ceiling is reachable for
+recent KEV/CVSS-critical records rather than being universal.
+
 
 - **Strict secret scan** runs over the repo before release: no live API keys or
   credentials, no password material, no SSH tooling secrets, and no internal
@@ -173,6 +223,25 @@ python3 scripts/ioc_export_feeds.py
 - Feeds are point-in-time snapshots. **Validate before enforcement** — expect
   false positives, and remember that blocking a shared CDN hostname can be harmful
   (the safelist exists for this reason).
+
+### Refined 0–100 RBVM/SSVC scoring model
+
+Active Exploitation: CISA KEV or VulnCheck KEV (+40), Known Ransomware (+15), Public Exploits / VulnCheck XDB (+10).
+Technical Severity / Impact: CVSS >= 9.8 (+35), CVSS 9.0–9.7 or `[GHSA/NVD CRITICAL]` (+30), High-Impact KEV class (RCE / Auth Bypass / Command Injection / PrivEsc / Memory Corruption, +25), CVSS 7.0–8.9 (+20), Baseline KEV (+15), CVSS 4.0–6.9 (+10).
+Exploit Probability (FIRST.org EPSS, newest 500 CVEs): >=50% (+20), >=20% (+15), >=5% (+10), >=1% (+5).
+Recency Velocity: <=14 days (+10), <=45 days (+5).
+Tiers: `CRITICAL` (>= 65), `HIGH` (40–64), `MEDIUM` (< 40).
+
+### Full breakdown and tiers
+
+| Component | Conditions & points |
+| --- | --- |
+| Active Exploitation | CISA KEV or VulnCheck KEV +40 · Known Ransomware +15 · Public Exploits / VulnCheck XDB +10 |
+| Technical Severity / Impact | CVSS >= 9.8 +35 · CVSS 9.0–9.7 or `[GHSA/NVD CRITICAL]` +30 · High-Impact KEV class (RCE / Auth Bypass / Command Injection / PrivEsc / Memory Corruption) +25 · CVSS 7.0–8.9 +20 · Baseline KEV +15 · CVSS 4.0–6.9 +10 |
+| Exploit Probability (FIRST.org EPSS, newest 500 CVEs) | >=50% +20 · >=20% +15 · >=5% +10 · >=1% +5 |
+| Recency Velocity | <=14 days +10 · <=45 days +5 |
+
+Tiers: `CRITICAL` (>= 65), `HIGH` (40–64), `MEDIUM` (< 40).
 
 ## Disclaimer
 
