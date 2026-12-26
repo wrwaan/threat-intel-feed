@@ -1,4 +1,10 @@
 reported_time_iso,domain,confidence_tier,source,reason,tags
+2026-12-26T18:10:13.000Z,gate-65d01dce.cf-ya3q31x4.workers.dev,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",drainer;WalletDrainer
+2026-12-26T18:03:27.000Z,antimalwarediagnostics.st,HIGH,ThreatFox,"ThreatFox: Unknown Loader - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: etherhiding, miner, SilentNet]",etherhiding;miner;SilentNet
+2026-12-26T18:01:59.000Z,journaltemp.info,HIGH,ThreatFox,"ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: ClearFake, ClickFix, ErrTraffic, etherhiding]",ClearFake;ClickFix;ErrTraffic;etherhiding
+2026-12-26T18:00:35.000Z,tryvu-20521-default-rtdb.firebaseio.com,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 50% [tags: Android, PrivaraUnmask, TAJAPPS]",Android;PrivaraUnmask;TAJAPPS
+2026-12-26T18:00:27.000Z,ujan-fb5ca-default-rtdb.firebaseio.com,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 50% [tags: Android, PrivaraUnmask, TAJAPPS]",Android;PrivaraUnmask;TAJAPPS
+2026-12-26T18:00:21.000Z,somvghoplovgf-default-rtdb.firebaseio.com,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 50% [tags: Android, Fakebankcardkit, PrivaraUnmask, TAJAPPS]",Android;Fakebankcardkit;PrivaraUnmask;TAJAPPS
 2026-12-26T17:47:46.000Z,verify-node.cc,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClickFix, hotwall, infostealer]",ClickFix;hotwall;infostealer
 2026-12-26T17:47:46.000Z,verify-js.cc,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClickFix, hotwall, infostealer]",ClickFix;hotwall;infostealer
 2026-12-26T17:47:46.000Z,bot-protect.cc,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClickFix, hotwall, infostealer]",ClickFix;hotwall;infostealer
@@ -4929,9 +4935,6 @@ reported_time_iso,domain,confidence_tier,source,reason,tags
 2026-12-22T16:11:18.000Z,tfz3os9fi7lrt.s3.ap-south-1.amazonaws.com,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 95% [tags: Android, PrivaraUnmask, TAJAPPS]",Android;PrivaraUnmask;TAJAPPS
 2026-12-22T16:05:34.000Z,n2.bonsai7.com,HIGH,ThreatFox,"ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",Vidar
 2026-12-22T15:51:09.000Z,9l4lnoc72ted6.s3.ap-south-1.amazonaws.com,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: Android, PrivaraUnmask, TAJAPPS]",Android;PrivaraUnmask;TAJAPPS
-2026-12-22T15:49:25.000Z,rpc.mevblocker.io,MEDIUM,AlienVault OTX,"AlienVault OTX: LeaderboardCoup - Massive skills.sh campaign uses 8,000+ ""top rated"" malicious skills t...",
-2026-12-22T15:49:25.000Z,fruit9.wiki,MEDIUM,AlienVault OTX,"AlienVault OTX: LeaderboardCoup - Massive skills.sh campaign uses 8,000+ ""top rated"" malicious skills t...",
-2026-12-22T15:49:25.000Z,fl4vour.onl,MEDIUM,AlienVault OTX,"AlienVault OTX: LeaderboardCoup - Massive skills.sh campaign uses 8,000+ ""top rated"" malicious skills t...",
 2026-12-22T15:48:18.000Z,endlesssummerseychelles.com,HIGH,ThreatFox,"ThreatFox: StrelaStealer - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: StrelaStealer]",StrelaStealer
 2026-12-22T15:05:36.000Z,y9.bongsai7.org,HIGH,ThreatFox,"ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",Vidar
 2026-12-22T15:05:36.000Z,x.pvv77.org,HIGH,ThreatFox,"ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",Vidar
@@ -5893,7 +5896,16 @@ reported_time_iso,domain,confidence_tier,source,reason,tags
 2026-12-19T19:05:35.000Z,mkservice.info,HIGH,ThreatFox,"ThreatFox: StrelaStealer - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: StrelaStealer]",StrelaStealer
 2026-12-19T19:05:34.000Z,yr.blctoto.org,HIGH,ThreatFox,"ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",Vidar
 2026-12-19T19:02:51.000Z,maiaflequers.es,HIGH,ThreatFox,"ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: compromised, etherhide]",compromised;etherhide
-2026-12-19T18:02:43.000Z,bonanza1jpbos.site,HIGH,ThreatFox,"ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: compromised, etherhide]",compromised;etherhide
+2026-11-26T18:54:42.000Z,zj410wtg7.apkdown1.lol,MEDIUM,AlienVault OTX,"AlienVault OTX: 182 Banks, 38 Crypto Platforms, One Toolkit: The Godfather Tech Android Fraud Arsenal",
+2026-11-26T18:54:42.000Z,yaxin000.com,MEDIUM,AlienVault OTX,"AlienVault OTX: 182 Banks, 38 Crypto Platforms, One Toolkit: The Godfather Tech Android Fraud Arsenal",
+2026-11-26T18:54:42.000Z,xfxf.liconsinc.top,MEDIUM,AlienVault OTX,"AlienVault OTX: 182 Banks, 38 Crypto Platforms, One Toolkit: The Godfather Tech Android Fraud Arsenal",
+2026-11-26T18:54:42.000Z,ts5025.cc,MEDIUM,AlienVault OTX,"AlienVault OTX: 182 Banks, 38 Crypto Platforms, One Toolkit: The Godfather Tech Android Fraud Arsenal",
+2026-11-26T18:54:42.000Z,mc.333.autos,MEDIUM,AlienVault OTX,"AlienVault OTX: 182 Banks, 38 Crypto Platforms, One Toolkit: The Godfather Tech Android Fraud Arsenal",
+2026-11-26T18:54:42.000Z,esou.bond,MEDIUM,AlienVault OTX,"AlienVault OTX: 182 Banks, 38 Crypto Platforms, One Toolkit: The Godfather Tech Android Fraud Arsenal",
+2026-11-26T18:54:42.000Z,beta666888.cc,MEDIUM,AlienVault OTX,"AlienVault OTX: 182 Banks, 38 Crypto Platforms, One Toolkit: The Godfather Tech Android Fraud Arsenal",
+2026-11-26T18:54:42.000Z,alidown3.com,MEDIUM,AlienVault OTX,"AlienVault OTX: 182 Banks, 38 Crypto Platforms, One Toolkit: The Godfather Tech Android Fraud Arsenal",
+2026-11-26T18:54:42.000Z,admins.xiongmaodaxia.top,MEDIUM,AlienVault OTX,"AlienVault OTX: 182 Banks, 38 Crypto Platforms, One Toolkit: The Godfather Tech Android Fraud Arsenal",
+2026-11-26T18:54:42.000Z,a2.xlopz.cn,MEDIUM,AlienVault OTX,"AlienVault OTX: 182 Banks, 38 Crypto Platforms, One Toolkit: The Godfather Tech Android Fraud Arsenal",
 2026-02-16T12:59:18.000Z,go.undiksha.ac.id,HIGH,Maltiverse,"Maltiverse: Malicious URL [tags: sumup, discovery, phishing]",sumup;discovery;phishing
 2026-02-16T12:54:07.000Z,cortinaspraga.com,HIGH,Maltiverse,Maltiverse: Generic Malware,
 2026-02-16T12:42:52.000Z,sukhumvithomes.com,HIGH,Maltiverse,Maltiverse: Malware Download [tags: exe],exe
