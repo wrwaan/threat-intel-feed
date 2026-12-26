@@ -110,9 +110,6 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-12-22T21:32:58.000Z,CVE-2026-142621,45,HIGH,,0.01306,0.7226,False,False,Grafana's,[GHSA CRITICAL] A race condition in Grafana's SQL expressions feature could corrupt memory in the Grafana server....,GHSA
 2026-12-22T21:32:54.000Z,CVE-2026-77229,35,MEDIUM,8.1,0.01397,0.7406,False,False,Camunda 8.9.0,[GHSA CVSS 8.1] Camunda 8.9.0 before 8.9.18 and 8.10.0-alpha4 through 8.10.0-alpha5 contain an insecure...,GHSA
 2026-12-22T21:32:52.000Z,CVE-2026-158189,45,HIGH,9.9,0.00655,0.5309,False,False,See GHSA advisory,[GHSA CVSS 9.9] Source review identified potential privilege escalation during Multicluster Global Hub...,GHSA
-2026-12-22T21:32:51.000Z,CVE-2026-149110,40,HIGH,,0.00545,0.4725,False,False,Helix Authentication Service (HAS) 2021.2,[GHSA CRITICAL] Perforce Helix Authentication Service (HAS) 2021.2 through 2026.1 uses a sample private key that...,GHSA
-2026-12-22T21:32:34.000Z,CVE-2026-119016,50,HIGH,9.9,0.02047,0.8236,False,False,See GHSA advisory,[GHSA CVSS 9.9] Adobe Experience Manager Forms is affected by a Deserialization of Untrusted Data vulnerability...,GHSA
-2026-12-22T21:32:34.000Z,CVE-2026-119015,50,HIGH,9.9,0.01142,0.6852,False,False,See GHSA advisory,[GHSA CVSS 9.9] Adobe Experience Manager Forms is affected by an Improper Control of Generation of Code ('Code...,GHSA
 2026-12-22T20:19:25.000Z,CVE-2026-157089,45,HIGH,10.0,0.00711,0.5539,False,False,Four-Faith F-NR100,[NVD CVSS 10.0] A vulnerability was identified in Four-Faith F-NR100 2.0,NVD
 2026-12-22T19:18:39.000Z,CVE-2026-156340,40,HIGH,9.1,0.00968,0.6376,False,False,TOTOLINK A950RG,[NVD CVSS 9.1] A vulnerability was determined in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104,NVD
 2026-12-22T19:18:39.000Z,CVE-2026-156337,45,HIGH,9.1,0.01354,0.7327,False,False,TOTOLINK A950RG,[NVD CVSS 9.1] A flaw has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104,NVD
@@ -499,9 +496,9 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-09-25T00:00:00.000Z,CVE-2026-93399,70,CRITICAL,,0.02074,0.826,True,False,ladela - Online Scheduling and Appointment Booking System - Bookly,[VulnCheck KEV] booking-wp-plugin bookly Authorization Bypass Through User-Controlled Key (2 exploits),VulnCheck KEV
 2026-09-25T00:00:00.000Z,CVE-2026-88996,65,CRITICAL,,0.00386,0.3445,True,False,"smub - WPForms - AI Form Builder for WordPress - Contact Forms,...",[VulnCheck KEV] wpforms wpforms Improper Neutralization of Input During Web Page Generation (1 exploits),VulnCheck KEV
 2026-09-25T00:00:00.000Z,CVE-2026-87902,75,CRITICAL,,0.95769,0.9987,True,False,WordPress - Core,[CISA KEV] WordPress Core Remote File Inclusion Vulnerability,CISA KEV
-2026-09-25T00:00:00.000Z,CVE-2026-85103,65,CRITICAL,,,,True,False,Check Point - Quantum Security Gateway,[VulnCheck KEV] checkpoint quantum_security_management Heap-based Buffer Overflow,VulnCheck KEV
-2026-09-25T00:00:00.000Z,CVE-2026-67279,55,HIGH,,,,True,False,MikroTik - RouterOS,[CISA KEV] Mikrotik RouterOS Improper Enforcement of Behavioral Workflow Vulnerability,CISA KEV
-2026-09-25T00:00:00.000Z,CVE-2026-65660,65,CRITICAL,,,,True,False,Microsoft - SharePoint,[CISA KEV] Microsoft SharePoint Code Injection Vulnerability,CISA KEV
+2026-09-25T00:00:00.000Z,CVE-2026-85103,70,CRITICAL,,0.04287,0.9165,True,False,Check Point - Quantum Security Gateway,[VulnCheck KEV] checkpoint quantum_security_management Heap-based Buffer Overflow,VulnCheck KEV
+2026-09-25T00:00:00.000Z,CVE-2026-67279,70,CRITICAL,,0.35599,0.9855,True,False,MikroTik - RouterOS,[CISA KEV] Mikrotik RouterOS Improper Enforcement of Behavioral Workflow Vulnerability,CISA KEV
+2026-09-25T00:00:00.000Z,CVE-2026-65660,75,CRITICAL,,0.09852,0.9581,True,False,Microsoft - SharePoint,[CISA KEV] Microsoft SharePoint Code Injection Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-62062,65,CRITICAL,,,,True,False,Elementor - Website Builder,[VulnCheck KEV] Elementor Website Builder Cross-Site Request Forgery (1 exploits),VulnCheck KEV
 2026-09-24T00:00:00.000Z,CVE-2026-97246,65,CRITICAL,,,,True,False,ShortPixel - image_optimizer,[VulnCheck KEV] ShortPixel image_optimizer Deserialization of Untrusted Data,VulnCheck KEV
 2026-09-24T00:00:00.000Z,CVE-2026-71362,55,HIGH,,,,True,False,Adobe - Commerce and Magento,[CISA KEV] Adobe Commerce and Magento Incorrect Authorization Vulnerability,CISA KEV
