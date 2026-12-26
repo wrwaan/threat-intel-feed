@@ -13,10 +13,21 @@
 #   REMOTE_BRANCH (default: main)
 set -euo pipefail
 
-REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+# Resolve the git repo: the project containing this script's parent project
+# (has .git and docs/), else the CWD repo, else the script's parent dir.
+SCRIPT_PARENT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+REPO_DIR=""
+for d in "$SCRIPT_PARENT" "$SCRIPT_PARENT"/*/; do
+  if [ -d "${d}.git" ] && [ -d "${d}docs" ]; then REPO_DIR="${d%/}"; break; fi
+done
+if [ -z "$REPO_DIR" ]; then
+  REPO_DIR="$(git rev-parse --show-toplevel 2>/dev/null)" || REPO_DIR="$SCRIPT_PARENT"
+fi
 DOCS_DIR="${DOCS_DIR:-$REPO_DIR/docs}"
 # Local feed source. Override with SRC_DIR if your feed lives elsewhere.
-SRC_DIR="${SRC_DIR:-$(cd "$REPO_DIR/.." && pwd)/ioc/pihole}"
+# Feeds live at <repo-parent>/ioc/pihole (e.g. workspace/ioc/pihole).
+WORKSPACE_DIR="$(cd "$REPO_DIR/.." && pwd)"
+SRC_DIR="${SRC_DIR:-$WORKSPACE_DIR/ioc/pihole}"
 GIT_REMOTE="${GIT_REMOTE:-origin}"
 REMOTE_BRANCH="${REMOTE_BRANCH:-main}"
 PUSH=1
@@ -40,8 +51,62 @@ if [ ! -d "$SRC_DIR" ]; then
 fi
 mkdir -p "$DOCS_DIR/feeds"
 cp -f "$SRC_DIR"/index.html "$DOCS_DIR"/ 2>/dev/null || true
+# Internal-only feeds (never published to GitHub Pages / public repo):
+#   pihole_blocklist.txt, pihole_blocklist_excluded.txt  -> stay local in ioc/pihole/
+# They are copied out and then removed below, so stale files in docs/ cannot leak.
 cp -f "$SRC_DIR"/*.txt "$DOCS_DIR"/ 2>/dev/null || true
+# Strip any internal-only blocklists on every sync (also handles stale copies):
+rm -f "$DOCS_DIR"/pihole_blocklist*.txt
+# Strip any internal-only blocklist URL from the public summary.json so future
+# 30-min syncs stay clean. Applied after the feed copy too, since a fresh
+# summary.json written by the exporter re-adds those URLs.
+strip_summary() {
+  [ -f "$DOCS_DIR/feeds/summary.json" ] || return 0
+  python3 - "$DOCS_DIR/feeds/summary.json" <<'PYEOF'
+import json, os, sys
+p = sys.argv[1]
+tmp = p + ".tmp"
+with open(p, encoding="utf-8") as f:
+    d = json.load(f)
+ep = d.get("endpoints")
+if isinstance(ep, dict):
+    ep.pop("human_readable", None)
+    for k in list(ep):
+        v = ep[k]
+        if isinstance(v, list):
+            ep[k] = [u for u in v if "pihole_blocklist" not in str(u)]
+        elif isinstance(v, str) and "pihole_blocklist" in v:
+            ep[k] = None
+    d["endpoints"] = ep
+with open(tmp, "w", encoding="utf-8") as f:
+    json.dump(d, f, indent=2)
+os.replace(tmp, p)
+PYEOF
+}
 cp -f "$SRC_DIR"/feeds/* "$DOCS_DIR/feeds"/ 2>/dev/null || true
+strip_summary
+if [ -f "$DOCS_DIR/feeds/summary.json" ]; then
+  python3 - "$DOCS_DIR/feeds/summary.json" <<'PYEOF'
+import json, os, sys
+p = sys.argv[1]
+tmp = p + ".tmp"
+with open(p, encoding="utf-8") as f:
+    d = json.load(f)
+ep = d.get("endpoints")
+if isinstance(ep, dict):
+    ep.pop("human_readable", None)
+    for k in list(ep):
+        v = ep[k]
+        if isinstance(v, list):
+            ep[k] = [u for u in v if "pihole_blocklist" not in str(u)]
+        elif isinstance(v, str) and "pihole_blocklist" in v:
+            ep[k] = None
+    d["endpoints"] = ep
+with open(tmp, "w", encoding="utf-8") as f:
+    json.dump(d, f, indent=2)
+os.replace(tmp, p)
+PYEOF
+fi
 touch "$DOCS_DIR/.nojekyll"
 
 if [ "$DRY" -eq 1 ]; then

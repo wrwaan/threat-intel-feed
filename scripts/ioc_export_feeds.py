@@ -30,6 +30,21 @@ STIX_NS = uuid.UUID("7f3b5c42-9c8a-4e21-8b7d-2f4c1a8e5d90")
 RE_CVSS = re.compile(r"CVSS\s+([0-9]+(?:\.[0-9]+)?)", re.I)
 RE_TAGS = re.compile(r"\[tags:\s*([^\]]+)\]", re.I)
 
+# Exact-match allowlist of shared / legit hosting platforms that must never be
+# reported as malicious domains. Matched on the EXACT domain only, so attacker
+# subdomains (e.g. evil.github.io, *.workers.dev, *.duckdns.org) are NOT
+# filtered. Applied to every public domain output (domains.json/.csv/.txt,
+# stix2.json) and used to drop the pihole_excluded field.
+SHARED_CDN_SAFELIST = {
+    "raw.githubusercontent.com", "github.com", "gist.github.com", "gist.githubusercontent.com",
+    "objects.githubusercontent.com", "codeload.github.com", "cdn.discordapp.com", "media.discordapp.net",
+    "discord.com", "discordapp.com", "drive.google.com", "docs.google.com", "storage.googleapis.com",
+    "firebasestorage.googleapis.com", "google.com", "dropbox.com", "dl.dropboxusercontent.com",
+    "onedrive.live.com", "gitlab.com", "bitbucket.org", "pastebin.com", "archive.org", "mega.nz",
+    "mediafire.com", "t.me", "telegram.org", "s3.amazonaws.com", "bit.ly", "tinyurl.com", "aka.ms",
+    "cloudflare.com", "microsoft.com", "apple.com", "amazon.com",
+}
+
 
 def ts_to_iso(ts: str) -> str:
     m = re.search(r"(\d{4}-\d{2}-\d{2})(?:[T ](\d{2}:\d{2}:\d{2}))?", ts)
@@ -286,16 +301,21 @@ def main() -> None:
 
     # 4. Domains
     domains = []
+    excluded_shared: set[str] = set()
     for cols in read_pipe_rows(OUT_DIR / "domains.txt"):
         if len(cols) < 3:
             continue
         ts, dom, reason = cols[0], cols[1].lower(), " | ".join(cols[2:])
+        # Exact-match shared platform filter: dropped BEFORE writing any output,
+        # and attacker subdomains are NOT caught by the exact-match rule.
+        if dom in SHARED_CDN_SAFELIST:
+            excluded_shared.add(dom)
+            continue
         src, tags = extract_meta(reason)
         domains.append({
             "reported_time": ts,
             "reported_time_iso": ts_to_iso(ts),
             "domain": dom,
-            "pihole_excluded": dom in excluded_set,
             "source": src,
             "reason": reason,
             "tags": tags,
@@ -316,16 +336,15 @@ def main() -> None:
     write_csv(FEEDS_DIR / "cves.csv", ["reported_time_iso", "cve_id", "priority_score", "priority_tier", "cvss", "epss", "epss_percentile", "cisa_kev", "known_ransomware", "affected_systems", "title", "source"], cves)
     write_csv(FEEDS_DIR / "ips.csv", ["reported_time_iso", "ip", "confidence_tier", "source", "reason", "tags"], [{**r, "tags": ";".join(r["tags"])} for r in ips])
     write_csv(FEEDS_DIR / "hashes.csv", ["reported_time_iso", "hash_type", "hash", "confidence_tier", "source", "reason", "tags"], [{**r, "tags": ";".join(r["tags"])} for r in hashes])
-    write_csv(FEEDS_DIR / "domains.csv", ["reported_time_iso", "domain", "pihole_excluded", "confidence_tier", "source", "reason", "tags"], [{**r, "tags": ";".join(r["tags"])} for r in domains])
+    write_csv(FEEDS_DIR / "domains.csv", ["reported_time_iso", "domain", "confidence_tier", "source", "reason", "tags"], [{**r, "tags": ";".join(r["tags"])} for r in domains])
 
     # Top 100 CVEs by (priority_score, reported_time_iso) desc
     top_cves = sorted(cves, key=lambda c: (c["priority_score"], c["reported_time_iso"]), reverse=True)[:100]
     atomic_write(FEEDS_DIR / "cves_top_priority.json", json.dumps({"updated_utc": now_iso, "count": len(top_cves), "items": top_cves}, indent=2))
 
-    # Write plain Firewall / EDL / EDR lists
-    pihole_doms = [d for d in domains if not d["pihole_excluded"]]
+    # Write plain Firewall / EDL / EDR lists (already shared-platform filtered)
     atomic_write(FEEDS_DIR / "ips_edl.txt", "\n".join(r["ip"] for r in ips))
-    atomic_write(FEEDS_DIR / "domains_plain.txt", "\n".join(r["domain"] for r in pihole_doms))
+    atomic_write(FEEDS_DIR / "domains_plain.txt", "\n".join(r["domain"] for r in domains))
     atomic_write(FEEDS_DIR / "hashes_sha256.txt", "\n".join(r["hash"] for r in hashes if r["hash_type"] == "SHA256"))
     atomic_write(FEEDS_DIR / "hashes_md5.txt", "\n".join(r["hash"] for r in hashes if r["hash_type"] == "MD5"))
 
@@ -337,7 +356,7 @@ def main() -> None:
     for r in ips[:500]:
         st = "ipv6-addr" if ipaddress.ip_address(r["ip"]).version == 6 else "ipv4-addr"
         objs.append({"type": "indicator", "spec_version": "2.1", "id": f"indicator--{uuid.uuid5(STIX_NS, 'ip:' + r['ip'])}", "created_by_ref": ident_id, "created": r["reported_time_iso"], "modified": r["reported_time_iso"], "name": f"Malicious IP {r['ip']}", "description": r["reason"], "indicator_types": ["malicious-activity"], "pattern_type": "stix", "pattern": f"[{st}:value = '{r['ip']}']", "valid_from": r["reported_time_iso"], "labels": r["tags"] or [r["source"]]})
-    for r in pihole_doms[:500]:
+    for r in domains[:500]:
         objs.append({"type": "indicator", "spec_version": "2.1", "id": f"indicator--{uuid.uuid5(STIX_NS, 'dom:' + r['domain'])}", "created_by_ref": ident_id, "created": r["reported_time_iso"], "modified": r["reported_time_iso"], "name": f"Malicious Domain {r['domain']}", "description": r["reason"], "indicator_types": ["malicious-activity"], "pattern_type": "stix", "pattern": f"[domain-name:value = '{r['domain']}']", "valid_from": r["reported_time_iso"], "labels": r["tags"] or [r["source"]]})
     hmap = {"SHA256": "'SHA-256'", "SHA1": "'SHA-1'", "MD5": "MD5"}
     for r in hashes[:500]:
@@ -363,8 +382,8 @@ def main() -> None:
             "hashes_sha256": sum(1 for r in hashes if r["hash_type"] == "SHA256"),
             "hashes_md5": sum(1 for r in hashes if r["hash_type"] == "MD5"),
             "domains_total": len(domains),
-            "domains_pihole": len(pihole_doms),
-            "domains_excluded_shared": len(excluded_set),
+            "domains_pihole": len(domains),
+            "domains_excluded_shared": len(excluded_shared),
             "stix2_objects": len(objs),
         },
         "priority_summary": priority_summary(cves, ips, hashes, domains),
