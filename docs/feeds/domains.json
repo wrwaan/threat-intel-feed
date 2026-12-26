@@ -1,7 +1,42 @@
 {
-  "updated_utc": "2026-12-26T20:30:34.000Z",
-  "count": 6396,
+  "updated_utc": "2026-12-26T21:00:27.000Z",
+  "count": 6398,
   "items": [
+    {
+      "reported_time": "2026-12-26 20:57:04 UTC",
+      "reported_time_iso": "2026-12-26T20:57:04.000Z",
+      "domain": "hipermar.com.br",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown Loader - Indicator that identifies a malware distribution server (payload delivery), conf 50% [tags: ClickFix]",
+      "tags": [
+        "ClickFix"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-26 20:56:02 UTC",
+      "reported_time_iso": "2026-12-26T20:56:02.000Z",
+      "domain": "transaction-99897337.troncheck.sbs",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: ClickFix, compromised]",
+      "tags": [
+        "ClickFix",
+        "compromised"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-26 20:55:58 UTC",
+      "reported_time_iso": "2026-12-26T20:55:58.000Z",
+      "domain": "cloudflare-security-captcha.pages.dev",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: ClickFix, compromised]",
+      "tags": [
+        "ClickFix",
+        "compromised"
+      ],
+      "confidence_tier": "HIGH"
+    },
     {
       "reported_time": "2026-12-26 20:30:18 UTC",
       "reported_time_iso": "2026-12-26T20:30:18.000Z",
@@ -69695,17 +69730,6 @@
       "tags": [
         "compromised",
         "etherhide"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-19 20:57:35 UTC",
-      "reported_time_iso": "2026-12-19T20:57:35.000Z",
-      "domain": "offis16.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: StrelaStealer - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: StrelaStealer]",
-      "tags": [
-        "StrelaStealer"
       ],
       "confidence_tier": "HIGH"
     },
