@@ -1,7 +1,23 @@
 {
-  "updated_utc": "2026-12-26T06:00:39.000Z",
-  "count": 2312,
+  "updated_utc": "2026-12-26T06:31:02.000Z",
+  "count": 2311,
   "items": [
+    {
+      "reported_time": "2026-12-26 06:30:28 UTC",
+      "reported_time_iso": "2026-12-26T06:30:28.000Z",
+      "cve_id": "CVE-2026-105084",
+      "affected_systems": "translate5",
+      "title": "[GHSA CVSS 9.1] translate5 before 7.40.6 enables an obsolete worker API endpoint for background processing.",
+      "source": "GHSA",
+      "cisa_kev": false,
+      "known_ransomware": false,
+      "cvss": 9.1,
+      "epss": null,
+      "epss_percentile": null,
+      "kev": false,
+      "priority_score": 40,
+      "priority_tier": "HIGH"
+    },
     {
       "reported_time": "2026-12-26 04:18:14 UTC",
       "reported_time_iso": "2026-12-26T04:18:14.000Z",
@@ -1760,38 +1776,6 @@
       "epss_percentile": 0.5539,
       "kev": false,
       "priority_score": 45,
-      "priority_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 19:44:18 UTC",
-      "reported_time_iso": "2026-12-22T19:44:18.000Z",
-      "cve_id": "CVE-2026-97386",
-      "affected_systems": "pip: AbstractIntegratedModule",
-      "title": "[GHSA CRITICAL] AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer",
-      "source": "GHSA",
-      "cisa_kev": false,
-      "known_ransomware": false,
-      "cvss": null,
-      "epss": 0.00989,
-      "epss_percentile": 0.644,
-      "kev": false,
-      "priority_score": 40,
-      "priority_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 19:38:36 UTC",
-      "reported_time_iso": "2026-12-22T19:38:36.000Z",
-      "cve_id": "CVE-2026-63468",
-      "affected_systems": "maven: org.openidentityplatform.openam:openam-entitlements",
-      "title": "[GHSA CVSS 9.1] OpenAM has remote code execution via XACML policy import",
-      "source": "GHSA",
-      "cisa_kev": false,
-      "known_ransomware": false,
-      "cvss": 9.1,
-      "epss": null,
-      "epss_percentile": null,
-      "kev": false,
-      "priority_score": 40,
       "priority_tier": "HIGH"
     },
     {
@@ -8012,8 +7996,8 @@
       "cisa_kev": true,
       "known_ransomware": false,
       "cvss": null,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.00189,
+      "epss_percentile": 0.0844,
       "kev": true,
       "priority_score": 65,
       "priority_tier": "CRITICAL"

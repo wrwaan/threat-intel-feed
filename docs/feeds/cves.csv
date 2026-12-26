@@ -1,4 +1,5 @@
 reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,cisa_kev,known_ransomware,affected_systems,title,source
+2026-12-26T06:30:28.000Z,CVE-2026-105084,40,HIGH,9.1,,,False,False,translate5,[GHSA CVSS 9.1] translate5 before 7.40.6 enables an obsolete worker API endpoint for background processing.,GHSA
 2026-12-26T04:18:14.000Z,CVE-2026-160131,45,HIGH,9.8,,,False,False,See NVD advisory,[NVD CVSS 9.8] @smenikdov/libreoffice-convert before 1.0.6 contains an OS command injection vulnerability in convertWordFiles() that allows attackers to execute commands via unq...,NVD
 2026-12-26T03:31:23.000Z,CVE-2026-146900,40,HIGH,,,,False,False,Solace,"[GHSA CRITICAL] In Solace Event Broker before 10.26.11.15216, an integer overflow and resultant heap-based buffer...",GHSA
 2026-12-26T03:31:14.000Z,CVE-2026-160087,30,MEDIUM,8.7,,,False,False,authentik,[GHSA CVSS 8.7] authentik before 2026.5.9 and 2026.8.0 before 2026.8.7 contains an authentication bypass...,GHSA
@@ -109,8 +110,6 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-12-22T21:32:34.000Z,CVE-2026-119016,50,HIGH,9.9,0.02047,0.8236,False,False,See GHSA advisory,[GHSA CVSS 9.9] Adobe Experience Manager Forms is affected by a Deserialization of Untrusted Data vulnerability...,GHSA
 2026-12-22T21:32:34.000Z,CVE-2026-119015,50,HIGH,9.9,0.01142,0.6852,False,False,See GHSA advisory,[GHSA CVSS 9.9] Adobe Experience Manager Forms is affected by an Improper Control of Generation of Code ('Code...,GHSA
 2026-12-22T20:19:25.000Z,CVE-2026-157089,45,HIGH,10.0,0.00711,0.5539,False,False,Four-Faith F-NR100,[NVD CVSS 10.0] A vulnerability was identified in Four-Faith F-NR100 2.0,NVD
-2026-12-22T19:44:18.000Z,CVE-2026-97386,40,HIGH,,0.00989,0.644,False,False,pip: AbstractIntegratedModule,[GHSA CRITICAL] AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer,GHSA
-2026-12-22T19:38:36.000Z,CVE-2026-63468,40,HIGH,9.1,,,False,False,maven: org.openidentityplatform.openam:openam-entitlements,[GHSA CVSS 9.1] OpenAM has remote code execution via XACML policy import,GHSA
 2026-12-22T19:18:39.000Z,CVE-2026-156340,40,HIGH,9.1,0.00968,0.6376,False,False,TOTOLINK A950RG,[NVD CVSS 9.1] A vulnerability was determined in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104,NVD
 2026-12-22T19:18:39.000Z,CVE-2026-156337,45,HIGH,9.1,0.01354,0.7327,False,False,TOTOLINK A950RG,[NVD CVSS 9.1] A flaw has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104,NVD
 2026-12-22T19:18:38.000Z,CVE-2026-156255,50,HIGH,9.9,0.01317,0.7249,False,False,A security vulnerability has been detected in Linksys Velop LN1100,[NVD CVSS 9.9] A security vulnerability has been detected in Linksys Velop LN1100 1.0.9.216616,NVD
@@ -499,7 +498,7 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-09-25T00:00:00.000Z,CVE-2026-85103,70,CRITICAL,,0.04287,0.9165,True,False,Check Point - Quantum Security Gateway,[VulnCheck KEV] checkpoint quantum_security_management Heap-based Buffer Overflow,VulnCheck KEV
 2026-09-25T00:00:00.000Z,CVE-2026-67279,70,CRITICAL,,0.35599,0.9855,True,False,MikroTik - RouterOS,[CISA KEV] Mikrotik RouterOS Improper Enforcement of Behavioral Workflow Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-65660,75,CRITICAL,,0.09852,0.9581,True,False,Microsoft - SharePoint,[CISA KEV] Microsoft SharePoint Code Injection Vulnerability,CISA KEV
-2026-09-25T00:00:00.000Z,CVE-2026-62062,65,CRITICAL,,,,True,False,Elementor - Website Builder,[VulnCheck KEV] Elementor Website Builder Cross-Site Request Forgery (1 exploits),VulnCheck KEV
+2026-09-25T00:00:00.000Z,CVE-2026-62062,65,CRITICAL,,0.00189,0.0844,True,False,Elementor - Website Builder,[VulnCheck KEV] Elementor Website Builder Cross-Site Request Forgery (1 exploits),VulnCheck KEV
 2026-09-24T00:00:00.000Z,CVE-2026-97246,65,CRITICAL,,,,True,False,ShortPixel - image_optimizer,[VulnCheck KEV] ShortPixel image_optimizer Deserialization of Untrusted Data,VulnCheck KEV
 2026-09-24T00:00:00.000Z,CVE-2026-71362,55,HIGH,,,,True,False,Adobe - Commerce and Magento,[CISA KEV] Adobe Commerce and Magento Incorrect Authorization Vulnerability,CISA KEV
 2026-09-24T00:00:00.000Z,CVE-2026-5430,55,HIGH,,,,True,False,WSO2 - Multiple Products,[CISA KEV] WSO2 Multiple Products Path Traversal Vulnerability,CISA KEV
