@@ -1,4 +1,10 @@
 reported_time_iso,domain,confidence_tier,source,reason,tags
+2026-12-26T01:00:01.000Z,vidar-c2.duckdns.org,LOW,Local IOC feed (domains),Local IOC feed (domains): Flagged malicious indicator,
+2026-12-26T01:00:01.000Z,qakbot-c2.net,LOW,Local IOC feed (domains),Local IOC feed (domains): Flagged malicious indicator,
+2026-12-26T01:00:01.000Z,pandora-ransom.top,LOW,Local IOC feed (domains),Local IOC feed (domains): Flagged malicious indicator,
+2026-12-26T01:00:01.000Z,blackcat-ransom.xyz,LOW,Local IOC feed (domains),Local IOC feed (domains): Flagged malicious indicator,
+2026-12-26T01:00:01.000Z,alphvbbbbbbbb.onion,LOW,Local IOC feed (domains),Local IOC feed (domains): Flagged malicious indicator,
+2026-12-26T00:55:11.000Z,cdn.showopenai.com,HIGH,ThreatFox,"ThreatFox: Unknown Loader - Indicator that identifies a malware distribution server (payload delivery), conf 50%",
 2026-12-26T00:49:36.000Z,zxj2k1-3.pages.dev,HIGH,OpenPhish,OpenPhish: Active phishing domain,
 2026-12-26T00:49:36.000Z,zumzavo-lemlani-nordoro.pages.dev,HIGH,OpenPhish,OpenPhish: Active phishing domain,
 2026-12-26T00:49:36.000Z,zorkavi-davmero-kervani.pages.dev,HIGH,OpenPhish,OpenPhish: Active phishing domain,
@@ -2392,14 +2398,10 @@ reported_time_iso,domain,confidence_tier,source,reason,tags
 2026-12-26T00:30:01.000Z,ransom.extortioner.site,LOW,Local IOC feed (domains),Local IOC feed (domains): Flagged malicious indicator,
 2026-12-26T00:30:01.000Z,raccoon-stealer.xyz,LOW,Local IOC feed (domains),Local IOC feed (domains): Flagged malicious indicator,
 2026-12-26T00:30:01.000Z,lumma-c2.duckdns.org,LOW,Local IOC feed (domains),Local IOC feed (domains): Flagged malicious indicator,
-2026-12-26T00:30:01.000Z,lockbit-c2-darknet.io,LOW,Local IOC feed (domains),Local IOC feed (domains): Flagged malicious indicator,
-2026-12-26T00:30:01.000Z,inc-ransomware.onion,LOW,Local IOC feed (domains),Local IOC feed (domains): Flagged malicious indicator,
 2026-12-26T00:30:01.000Z,icedid-banking.org,LOW,Local IOC feed (domains),Local IOC feed (domains): Flagged malicious indicator,
 2026-12-26T00:30:01.000Z,grandoreiro-brazil.top,LOW,Local IOC feed (domains),Local IOC feed (domains): Flagged malicious indicator,
 2026-12-26T00:30:01.000Z,gozi-banking.top,LOW,Local IOC feed (domains),Local IOC feed (domains): Flagged malicious indicator,
-2026-12-26T00:30:01.000Z,dridex-banking.top,LOW,Local IOC feed (domains),Local IOC feed (domains): Flagged malicious indicator,
-2026-12-26T00:30:01.000Z,atomic-stealer.top,LOW,Local IOC feed (domains),Local IOC feed (domains): Flagged malicious indicator,
-2026-12-26T00:30:01.000Z,akira-ransomware.onion,LOW,Local IOC feed (domains),Local IOC feed (domains): Flagged malicious indicator,
+2026-12-26T00:30:01.000Z,bianlian-ransom.onion,LOW,Local IOC feed (domains),Local IOC feed (domains): Flagged malicious indicator,
 2026-12-26T00:20:25.000Z,web-5c03b614.cf-nrspq4qq.workers.dev,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",drainer;WalletDrainer
 2026-12-26T00:20:04.000Z,cloud-box-3d5.cf-900hr1j6.workers.dev,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, InfernoDrainer, WalletDrainer]",drainer;InfernoDrainer;WalletDrainer
 2026-12-26T00:01:10.000Z,conflictly.app,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: Android, PrivaraUnmask, TAJAPPS]",Android;PrivaraUnmask;TAJAPPS
@@ -2449,7 +2451,6 @@ reported_time_iso,domain,confidence_tier,source,reason,tags
 2026-12-25T23:32:07.000Z,ly.crowbarrinds.com,HIGH,Hybrid Analysis,Hybrid Analysis: Contacted by Malware sample,
 2026-12-25T23:32:07.000Z,lh3.googleusercontent.com,HIGH,Hybrid Analysis,Hybrid Analysis: Contacted by Malware sample,
 2026-12-25T23:30:48.000Z,check.screenconnect.com,HIGH,Hybrid Analysis,Hybrid Analysis: Contacted by Malware sample,
-2026-12-25T23:30:01.000Z,bianlian-ransom.onion,LOW,Local IOC feed (domains),Local IOC feed (domains): Flagged malicious indicator,
 2026-12-25T23:29:02.000Z,stats.g.doubleclick.net,HIGH,Hybrid Analysis,Hybrid Analysis: Contacted by Malware sample,
 2026-12-25T23:29:02.000Z,open-withlsdebat.org,HIGH,Hybrid Analysis,Hybrid Analysis: Contacted by Malware sample,
 2026-12-25T23:29:02.000Z,nswmara.org,HIGH,Hybrid Analysis,Hybrid Analysis: Contacted by Malware sample,
@@ -4636,8 +4637,6 @@ reported_time_iso,domain,confidence_tier,source,reason,tags
 2026-12-19T01:31:28.000Z,zareennaqiyah.com,HIGH,ThreatFox,"ThreatFox: StrelaStealer - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: StrelaStealer]",StrelaStealer
 2026-12-19T01:02:15.000Z,baithakkrafts.com,HIGH,ThreatFox,"ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: compromised, etherhide]",compromised;etherhide
 2026-12-19T01:02:15.000Z,bagage.org,HIGH,ThreatFox,"ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: compromised, etherhide]",compromised;etherhide
-2026-12-19T00:50:32.000Z,2m3q3xmx33l3s.s3.ap-south-1.amazonaws.com,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 95% [tags: Android, PrivaraUnmask, TAJAPPS]",Android;PrivaraUnmask;TAJAPPS
-2026-12-19T00:50:30.000Z,bhvlcy7t3ayyfpu.s3.ap-south-1.amazonaws.com,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 95% [tags: Android, PrivaraUnmask, TAJAPPS]",Android;PrivaraUnmask;TAJAPPS
 2026-02-16T12:59:18.000Z,go.undiksha.ac.id,HIGH,Maltiverse,"Maltiverse: Malicious URL [tags: sumup, discovery, phishing]",sumup;discovery;phishing
 2026-02-16T12:54:07.000Z,cortinaspraga.com,HIGH,Maltiverse,Maltiverse: Generic Malware,
 2026-02-16T12:42:52.000Z,sukhumvithomes.com,HIGH,Maltiverse,Maltiverse: Malware Download [tags: exe],exe
