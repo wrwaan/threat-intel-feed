@@ -67,32 +67,83 @@ def cvss_or_zero(cvss) -> float:
 
 
 def score_cve(c: dict) -> None:
-    """Add priority_score (0-100) and priority_tier to a CVE dict."""
+    """Add priority_score (0-100) and priority_tier to a CVE dict.
+
+    RBVM / SSVC-inspired model: weights active exploitation, technical severity/impact,
+    FIRST.org EPSS exploit probability, and recency velocity (capped at 100).
+    """
+    title = c.get("title") or ""
+    ttl = title.lower()
+    kev = bool(c.get("cisa_kev"))
     s = 0
-    if c.get("cisa_kev"):
-        s += 45
+
+    # 1. Active Exploitation
+    if kev:
+        s += 40  # covers both CISA KEV and VulnCheck KEV
     if c.get("known_ransomware"):
-        s += 20
+        s += 15
+    if re.search(r"\(\d+\s+exploits?\)", title, re.I):
+        s += 10
+
+    # 2. Technical Severity / Impact
     cvss = cvss_or_zero(c.get("cvss"))
-    if cvss >= 9.0:
-        s += 20
-    elif cvss >= 7.0:
-        s += 12
+    if cvss:
+        if cvss >= 9.8:
+            s += 35
+        elif cvss >= 9.0:
+            s += 30
+        elif cvss >= 7.0:
+            s += 20
+        elif cvss >= 4.0:
+            s += 10
+    elif "[GHSA CRITICAL]" in title or "[NVD CRITICAL]" in title:
+        s += 30
+    elif kev:
+        high_impact = re.search(
+            r"remote code execution|\brce\b|command injection|code injection|"
+            r"authentication bypass|auth bypass|sql injection|privilege escalation|"
+            r"memory corruption|use-after-free|buffer overflow|deserialization|"
+            r"arbitrary file|sandbox escape|zero-click|unauthenticated",
+            ttl,
+        )
+        s += 25 if high_impact else 15  # baseline KEV impact
+
+    # 3. Exploit Probability (FIRST.org EPSS)
     epss = c.get("epss")
     if isinstance(epss, (int, float)):
-        if epss >= 0.5:
+        if epss >= 0.50:
+            s += 20
+        elif epss >= 0.20:
             s += 15
-        elif epss >= 0.1:
+        elif epss >= 0.05:
             s += 10
-        elif epss >= 0.02:
+        elif epss >= 0.01:
             s += 5
+
+    # 4. Recency Velocity (reported_time_iso vs now UTC)
+    rec = c.get("reported_time_iso")
+    if rec:
+        try:
+            age_days = (datetime.now(timezone.utc) - datetime.fromisoformat(rec.replace("Z", "+00:00"))).total_seconds() / 86400
+            if age_days <= 14:
+                s += 10
+            elif age_days <= 45:
+                s += 5
+        except Exception:
+            pass
+
     c["priority_score"] = min(100, s)
-    if (c["priority_score"] >= 65) or (c.get("cisa_kev") and c.get("known_ransomware")):
+    if c["priority_score"] >= 65:
         c["priority_tier"] = "CRITICAL"
     elif c["priority_score"] >= 40:
         c["priority_tier"] = "HIGH"
     else:
         c["priority_tier"] = "MEDIUM"
+
+
+def kev_flag(c: dict) -> bool:
+    """Clean CISA KEV flag plus 'kev' covering VulnCheck KEV (backward compatible)."""
+    return bool(c.get("cisa_kev")) or c.get("source") == "VulnCheck KEV"
 
 
 HIGH_RSS_SOURCES = {"Feodo Tracker", "SSLBL", "OpenPhish", "Phishing.Database", "DigitalSide Threat-Intel"}
@@ -170,7 +221,7 @@ def read_pipe_rows(path: Path) -> list[list[str]]:
 
 def fetch_epss(cve_ids: list[str]) -> dict[str, tuple[float, float]]:
     res: dict[str, tuple[float, float]] = {}
-    for i in range(0, min(len(cve_ids), 200), 100):
+    for i in range(0, min(len(cve_ids), 500), 100):
         batch = ",".join(cve_ids[i : i + 100])
         req = urllib.request.Request(f"https://api.first.org/data/v1/epss?cve={batch}", headers={"User-Agent": "nanobot-ioc/3.0"})
         try:
@@ -206,11 +257,13 @@ def main() -> None:
             "cvss": float(m_cvss.group(1)) if m_cvss else None,
             "epss": None,
             "epss_percentile": None,
+            "kev": False,
         })
     epss_map = fetch_epss([c["cve_id"] for c in cves])
     for c in cves:
         if c["cve_id"] in epss_map:
             c["epss"], c["epss_percentile"] = epss_map[c["cve_id"]]
+        c["kev"] = kev_flag(c)
         score_cve(c)
 
     # 2. IPs

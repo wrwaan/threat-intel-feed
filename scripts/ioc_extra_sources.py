@@ -144,6 +144,32 @@ def read_existing_pipe(path: Path) -> list[list[str]]:
     return out
 
 
+def infer_product_from_summary(summary: str) -> str | None:
+    """Handles hardware/firmware/infrastructure advisories (e.g. "Vestel ... before ...",
+    "NEC ... through ...") instead of a misleading "Open-source package" label.
+    """
+    s = " ".join(str(summary or "").split())
+    # Product name + role suffix (Router/Modem/... etc.), optionally before/through/allows/up to
+    role = r"(?:Router|Modem|Set-Top|STB|Television|TV|Printer|DVR|NAS|Switch|Access\s*Point|AP|Camera|Cam|Device|Gateway|Firewall|Battery|Charger|Laptop|Desktop|Server|Platform|Firmware|Software|System|App|Application|Module|Driver|Engine|Kernel|Library)"
+    patterns = (
+        # "... in the Vestel Smart Life API" / "in <Product>"
+        r"\bin\s+(?:the\s+)?([A-Z][\w.&+()'-]*(?:\s+[A-Za-z0-9.&+()'-]{0,60}){0,4}?(?:\s+" + role + r")?)",
+        # "<Product> before/through/allows/versions/up to"
+        r"\b([A-Z][\w.&+()'-]*(?:\s+[A-Za-z0-9.&+()'-]{0,60}){0,4}?(?:\s+" + role + r")?)\s+(?:before|through|allows|versions?\s+before|up\s+to)",
+        # "affects <Product>" / "impacted: <Product>"
+        r"\b(?:affects?|impacted\s*:?)\s+([A-Z][\w.&+()'-]*(?:\s+[A-Za-z0-9.&+()'-]{0,60}){0,4}?(?:\s+" + role + r")?)",
+        # Bare "<CapitalizedWord> before/through/..." (fallback)
+        r"\b([A-Z][\w.&+()'-]{2,60})\s+(?:before|through|allows|up\s+to|is vulnerable|has a)",
+    )
+    for pat in patterns:
+        m = re.search(pat, s, re.I)
+        if m:
+            prod = " ".join(m.group(1).split()).strip(" ,.;:-")
+            if 2 <= len(prod) <= 80:
+                return prod
+    return None
+
+
 def main() -> None:
     now_str = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")
     cache: dict[str, str] = {}
@@ -200,7 +226,10 @@ def main() -> None:
         try:
             for item in json.loads(raw["ghsa"]):
                 cid = str(item.get("cve_id") or "").strip().upper()
-                if not RE_CVE.fullmatch(cid) or cid in cves:
+                if not RE_CVE.fullmatch(cid):
+                    continue
+                if cid in cves and not (cves[cid][1] == "Open-source package"):
+                    # Existing GHSA row already has a real affected-systems value: keep it.
                     continue
                 ts = norm_ts(item.get("published_at"), now_str)
                 pkgs = []
@@ -209,7 +238,14 @@ def main() -> None:
                     lbl = f"{p.get('ecosystem', '')}: {p.get('name', '')}".strip(": ")
                     if lbl and lbl not in pkgs:
                         pkgs.append(lbl)
-                aff = ascii_clean(", ".join(pkgs[:3]) or "Open-source package", 110)
+                summary = item.get("summary") or "Critical vulnerability"
+                if pkgs:
+                    aff = ascii_clean(", ".join(pkgs[:3]), 110)
+                else:
+                    # No package metadata (hardware/firmware/infra advisories): infer
+                    # the affected product/system from the advisory summary text.
+                    aff = infer_product_from_summary(summary) or "See GHSA advisory"
+                aff = ascii_clean(aff, 110)
                 score = (item.get("cvss") or {}).get("score")
                 pfx = f"[GHSA CVSS {score}]" if score else "[GHSA CRITICAL]"
                 title = ascii_clean(f"{pfx} {item.get('summary') or 'Critical vulnerability'}", 180)
