@@ -16,6 +16,7 @@ Automated collection → enrichment → prioritization → export → publicatio
 
 ```
 CISA KEV ───────┐
+VulnCheck KEV ─┤
 NVD ────────────┤
 GHSA ───────────┤
 FIRST EPSS ─────┤
@@ -26,6 +27,11 @@ ThreatFox ──────┤
 URLhaus ────────┤
 MalwareBazaar ──┤
 SSLBL ──────────┤
+AbuseIPDB ──────┤
+CrowdSec CTI ───┤
+Maltiverse ─────┤
+Hybrid Analysis ┤
+Pulsedive ──────┤
 Emerging Threats┤
 CINS Army ──────┤
 Blocklist.de ───┤
@@ -100,8 +106,9 @@ IOC_DIR=/var/lib/threat-intel-feed ./scripts/ioc_export_feeds.py
 │   └── *.txt                # human-readable feeds + plain domain blocklist
 └── scripts/
     ├── ioc_enrich_feeds.py  # collect, enrich, dedupe, prune, write feeds
-    ├── ioc_export_feeds.py  # write JSON/CSV/STIX/EDL + summary.json (GHSA source, confidence tiers)
-    ├── ioc_extra_sources.py # fetch + merge 8 extra feeds: GHSA, SSLBL, Emerging Threats, CINS Army, Blocklist.de, OpenPhish, Phishing.Database, DigitalSide Threat-Intel
+    ├── ioc_export_feeds.py  # write JSON/CSV/STIX/EDL + summary.json (GHSA/VulnCheck/NVD sources, confidence tiers)
+    ├── ioc_auth_sources.py # authenticated CTI feeds: VulnCheck KEV, NVD, AbuseIPDB, CrowdSec CTI, Maltiverse, Hybrid Analysis, Pulsedive
+    ├── ioc_extra_sources.py # fetch + merge extra feeds: GHSA, SSLBL, Emerging Threats, CINS Army, Blocklist.de, OpenPhish, Phishing.Database, DigitalSide Threat-Intel
     └── publish_github.sh    # sync docs/, commit with UTC timestamp, push if origin exists
 ```
 
@@ -115,11 +122,43 @@ otherwise supply keys via environment variables:
 export IOC_DIR=/var/lib/threat-intel-feed
 export ABUSECH_AUTH_KEY='...'   # Abuse.ch (ThreatFox/URLhaus/MalwareBazaar)
 export OTX_API_KEY='...'       # AlienVault OTX
+export VULNCHECK_API_KEY='...' # VulnCheck KEV
+export NVD_API_KEY='...'       # NIST NVD (CVE enrichment / 2.0 API)
+export CROWDSEC_API_KEY='...'  # CrowdSec CTI
+export MALTIVERSE_API_KEY='...' # Maltiverse
+export ABUSEIPDB_API_KEY='...' # AbuseIPDB
+export HYBRID_API_KEY='...'    # Hybrid Analysis
+export PULSEDIVE_API_KEY='...' # Pulsedive
 python3 scripts/ioc_enrich_feeds.py
 python3 scripts/ioc_export_feeds.py
 ```
 
 `.env` / `.env.local` are git-ignored; use `.env.example` as the template.
+
+## Sources
+
+| Source | Auth | Notes |
+| --- | --- | --- |
+| CISA KEV | no | Known exploited vulnerabilities |
+| VulnCheck KEV | `VULNCHECK_API_KEY` | Exploit/ransomware context |
+| NVD | `NVD_API_KEY` | CVE records (API key for higher rate limits) |
+| GHSA | no | GitHub Security Advisories |
+| FIRST EPSS | no | Exploit prediction scores |
+| ThreatFox / URLhaus / MalwareBazaar | `ABUSECH_AUTH_KEY` | Abuse.ch feeds |
+| Feodo | no | C2 IP blocklist |
+| SSLBL | no | SpamBot DNSBL |
+| AbuseIPDB | `ABUSEIPDB_API_KEY` | Abuse confidence scores |
+| CrowdSec CTI | `CROWDSEC_API_KEY` | CrowdSec community/behavior signals |
+| Maltiverse | `MALTIVERSE_API_KEY` | Malicious infrastructure intelligence |
+| Hybrid Analysis | `HYBRID_API_KEY` | Malware analysis verdicts |
+| Pulsedive | `PULSEDIVE_API_KEY` | Threat intelligence enrichment |
+| AlienVault OTX | `OTX_API_KEY` | OTX pulses |
+| OpenPhish | no | Phishing URLs |
+| Phishing.Database | no | Phishing indicators |
+| Emerging Threats | no | IDS/IPS ruleset indicators |
+| CINS Army | no | Military/security threat IPs |
+| Blocklist.de | no | Attack/inline blocklists |
+| DigitalSide Threat-Intel | no | Threat-intel feeds |
 
 ## Security Notes
 

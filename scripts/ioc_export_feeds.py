@@ -100,7 +100,10 @@ HIGH_MALWARE_SOURCES = {"ThreatFox", "URLhaus", "MalwareBazaar"}
 MEDIUM_SOURCES = {
     "AlienVault OTX", "ThreatFox", "URLhaus", "MalwareBazaar", "Emerging Threats",
     "CINS Army", "Blocklist.de",
-    "AbuseIPDB", "Spamhaus XBL", "VirusTotal", "Hybrid Analysis",
+    "Spamhaus XBL", "VirusTotal",
+}
+HIGH_CTI_SOURCES = {
+    "AbuseIPDB", "CrowdSec CTI", "Maltiverse", "Hybrid Analysis", "Pulsedive",
 }
 
 
@@ -112,6 +115,8 @@ def extract_conf(reason: str) -> float:
 def confidence_tier_for(source: str, reason: str) -> str:
     s = (source or "").strip()
     if s in HIGH_RSS_SOURCES:
+        return "HIGH"
+    if s in HIGH_CTI_SOURCES:
         return "HIGH"
     if s == "ThreatFox":
         if extract_conf(reason) >= 75 or not re.match(r"Unknown malware", reason, re.I):
@@ -195,8 +200,8 @@ def main() -> None:
             "cve_id": cid,
             "affected_systems": affected,
             "title": title,
-            "source": "GHSA" if "[GHSA" in title else ("CISA KEV" if "[CISA KEV" in title else "NVD"),
-            "cisa_kev": "[CISA KEV" in title,
+            "source": "GHSA" if "[GHSA" in title else ("CISA KEV" if "[CISA KEV" in title else ("VulnCheck KEV" if "[VulnCheck KEV" in title else "NVD")),
+            "cisa_kev": "[CISA KEV" in title or "[VulnCheck KEV" in title,
             "known_ransomware": "Ransomware" in title,
             "cvss": float(m_cvss.group(1)) if m_cvss else None,
             "epss": None,
@@ -305,19 +310,17 @@ def main() -> None:
             "hashes_sha256": sum(1 for r in hashes if r["hash_type"] == "SHA256"),
             "hashes_md5": sum(1 for r in hashes if r["hash_type"] == "MD5"),
             "domains_total": len(domains),
-            "domains_pihole": len(pihole_doms),   # plain (non-safelisted) domain count
+            "domains_pihole": len(pihole_doms),
             "domains_excluded_shared": len(excluded_set),
             "stix2_objects": len(objs),
         },
         "priority_summary": priority_summary(cves, ips, hashes, domains),
         "endpoints": {
             "json": ["/feeds/summary.json", "/feeds/cves.json", "/feeds/ips.json", "/feeds/hashes.json", "/feeds/domains.json", "/feeds/cves_top_priority.json"],
-            "stix2": "/feeds/stix2.json",
-            "csv": ["/feeds/cves.csv", "/feeds/ips.csv", "/feeds/hashes.csv", "/feeds/domains.csv"],
-            "firewall_edr_plain": ["/feeds/ips_edl.txt", "/feeds/domains_plain.txt", "/feeds/hashes_sha256.txt", "/feeds/hashes_md5.txt"],
-            # Internal-only blocklists (pihole_blocklist*.txt) are never published;
-            # they stay local in the feed directory and are stripped on publish.
-            "human_readable": ["/critical_cves.txt", "/ips.txt", "/hashes.txt", "/domains.txt"],
+        "stix2": "/feeds/stix2.json",
+        "csv": ["/feeds/cves.csv", "/feeds/ips.csv", "/feeds/hashes.csv", "/feeds/domains.csv"],
+        "firewall_edr_plain": ["/feeds/ips_edl.txt", "/feeds/domains_plain.txt", "/feeds/hashes_sha256.txt", "/feeds/hashes_md5.txt"],
+            "human_readable": ["/critical_cves.txt", "/ips.txt", "/hashes.txt", "/domains.txt", "/pihole_blocklist.txt", "/pihole_blocklist_excluded.txt"],
         },
     }
     atomic_write(FEEDS_DIR / "summary.json", json.dumps(summary, indent=2))
