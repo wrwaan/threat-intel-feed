@@ -1,4 +1,6 @@
 reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,cisa_kev,known_ransomware,affected_systems,title,source
+2026-12-26T18:30:57.000Z,CVE-2026-156691,40,HIGH,,,,False,False,custom,[GHSA CRITICAL] Joomla Extension - joomsky.com - Unauthenticated SQL injection in custom job field filters on PHP...,GHSA
+2026-12-26T18:30:56.000Z,CVE-2026-156692,40,HIGH,,,,False,False,comment,[GHSA CRITICAL] Joomla Extension - stackideas.com - Unauthenticated SQL injection in comment loading in...,GHSA
 2026-12-26T15:31:33.000Z,CVE-2026-160212,30,MEDIUM,7.4,,,False,False,MySqlConnector 2.4.0,[GHSA CVSS 7.4] MySqlConnector 2.4.0 before 3.1.0 contains an improper certificate validation vulnerability in...,GHSA
 2026-12-26T15:31:31.000Z,CVE-2023-54430,30,MEDIUM,7.4,,,False,False,the,[GHSA CVSS 7.4] eventsource 1.0.0 before 3.0.0 contains an improper certificate validation vulnerability in the...,GHSA
 2026-12-26T14:19:12.000Z,CVE-2026-160235,45,HIGH,9.8,,,False,False,Ycode,[NVD CVSS 9.8] Ycode 1.8.0 before 1.43.0 contains an authentication bypass vulnerability in verifyApiAuth() in proxy.ts that fails open when getSupabaseEnvConfig() returns null,NVD
@@ -102,8 +104,6 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-12-23T00:31:08.000Z,CVE-2026-158298,50,HIGH,9.8,0.0333,0.8931,False,False,ovos-tts-plugin-cotovia,[GHSA CVSS 9.8] ovos-tts-plugin-cotovia before 0.5.1a1 contains an OS command injection vulnerability in...,GHSA
 2026-12-23T00:31:02.000Z,CVE-2026-158271,40,HIGH,9.3,0.00778,0.5762,False,False,rConfig Core 8.0.0,[GHSA CVSS 9.3] rConfig Core 8.0.0 before 8.3.10 and rConfig Pro 8.0.0 before 8.5.1 contain a cross-site...,GHSA
 2026-12-23T00:31:02.000Z,CVE-2026-158270,30,MEDIUM,7.4,0.00391,0.3483,False,False,rConfig Core 8.0.0,[GHSA CVSS 7.4] rConfig Core 8.0.0 before 8.3.9 contains an improper certificate validation vulnerability in...,GHSA
-2026-12-23T00:30:52.000Z,CVE-2026-158243,50,HIGH,9.8,0.01006,0.6484,False,False,KodSSO,[GHSA CVSS 9.8] Kodbox before 1.71.04 contains an authentication bypass vulnerability in KodSSO::checkToken()...,GHSA
-2026-12-23T00:30:44.000Z,CVE-2026-146670,50,HIGH,9.8,0.0112,0.6794,False,False,WebAuthn,[GHSA CVSS 9.8] Missing authentication in the WebAuthn/FIDO2 REST API of Evidian Web Access Manager (WAM) in both...,GHSA
 2026-12-23T00:19:04.000Z,CVE-2026-158339,40,HIGH,9.1,0.00913,0.619,False,False,NASA F Prime,[NVD CVSS 9.1] NASA F Prime 4.3.0 through 4.4.2 contains a path traversal vulnerability in the Svc::Ccsds::CfdpManager receive path that allows attackers to write files outside...,NVD
 2026-12-23T00:00:00.000Z,CVE-2026-95606,75,CRITICAL,,0.00322,0.2645,True,False,Liquid Web / StellarWP - The Events Calendar,[VulnCheck KEV] StellarWP the_events_calendar Deserialization of Untrusted Data,VulnCheck KEV
 2026-12-23T00:00:00.000Z,CVE-2026-156442,70,CRITICAL,,0.01143,0.6848,True,False,Quantum - CatDV,[CISA KEV] Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability,CISA KEV
