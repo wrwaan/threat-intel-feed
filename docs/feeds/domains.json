@@ -1,7 +1,33 @@
 {
-  "updated_utc": "2026-12-26T04:01:00.000Z",
+  "updated_utc": "2026-12-26T04:30:38.000Z",
   "count": 4838,
   "items": [
+    {
+      "reported_time": "2026-12-26 04:15:52 UTC",
+      "reported_time_iso": "2026-12-26T04:15:52.000Z",
+      "domain": "satin-thread.com",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: AMOS - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: Amos, ClickFix, macOS]",
+      "tags": [
+        "Amos",
+        "ClickFix",
+        "macOS"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-26 04:00:46 UTC",
+      "reported_time_iso": "2026-12-26T04:00:46.000Z",
+      "domain": "mparivahaan.live",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 95% [tags: Android, PrivaraUnmask, TAJAPPS]",
+      "tags": [
+        "Android",
+        "PrivaraUnmask",
+        "TAJAPPS"
+      ],
+      "confidence_tier": "HIGH"
+    },
     {
       "reported_time": "2026-12-26 03:53:43 UTC",
       "reported_time_iso": "2026-12-26T03:53:43.000Z",
@@ -108,19 +134,6 @@
       "source": "Hybrid Analysis",
       "reason": "Hybrid Analysis: Contacted by Gen:Heur.Ransom.HiddenTears sample",
       "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-26 03:50:34 UTC",
-      "reported_time_iso": "2026-12-26T03:50:34.000Z",
-      "domain": "mparivahaan.live",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 95% [tags: Android, PrivaraUnmask, TAJAPPS]",
-      "tags": [
-        "Android",
-        "PrivaraUnmask",
-        "TAJAPPS"
-      ],
       "confidence_tier": "HIGH"
     },
     {
@@ -48986,18 +48999,6 @@
         "EPASA-floridahealltthh",
         "rmm",
         "ScreenConnect"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-19 04:07:22 UTC",
-      "reported_time_iso": "2026-12-19T04:07:22.000Z",
-      "domain": "bayantavsan.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: compromised, etherhide]",
-      "tags": [
-        "compromised",
-        "etherhide"
       ],
       "confidence_tier": "HIGH"
     },

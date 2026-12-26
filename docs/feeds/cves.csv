@@ -1,4 +1,5 @@
 reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,cisa_kev,known_ransomware,affected_systems,title,source
+2026-12-26T04:18:14.000Z,CVE-2026-160131,45,HIGH,9.8,,,False,False,See NVD advisory,[NVD CVSS 9.8] @smenikdov/libreoffice-convert before 1.0.6 contains an OS command injection vulnerability in convertWordFiles() that allows attackers to execute commands via unq...,NVD
 2026-12-26T03:31:23.000Z,CVE-2026-146900,40,HIGH,,,,False,False,Solace,"[GHSA CRITICAL] In Solace Event Broker before 10.26.11.15216, an integer overflow and resultant heap-based buffer...",GHSA
 2026-12-26T03:31:14.000Z,CVE-2026-160087,30,MEDIUM,8.7,,,False,False,authentik,[GHSA CVSS 8.7] authentik before 2026.5.9 and 2026.8.0 before 2026.8.7 contains an authentication bypass...,GHSA
 2026-12-26T03:31:13.000Z,CVE-2026-160088,30,MEDIUM,8.1,,,False,False,Teable,[GHSA CVSS 8.1] Teable before 2026-11-26T23-38-15Z.4093 contains an improper authentication vulnerability in...,GHSA
@@ -498,7 +499,7 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-09-25T00:00:00.000Z,CVE-2026-85103,70,CRITICAL,,0.04287,0.9165,True,False,Check Point - Quantum Security Gateway,[VulnCheck KEV] checkpoint quantum_security_management Heap-based Buffer Overflow,VulnCheck KEV
 2026-09-25T00:00:00.000Z,CVE-2026-67279,70,CRITICAL,,0.35599,0.9855,True,False,MikroTik - RouterOS,[CISA KEV] Mikrotik RouterOS Improper Enforcement of Behavioral Workflow Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-65660,75,CRITICAL,,0.09852,0.9581,True,False,Microsoft - SharePoint,[CISA KEV] Microsoft SharePoint Code Injection Vulnerability,CISA KEV
-2026-09-25T00:00:00.000Z,CVE-2026-62062,65,CRITICAL,,0.00189,0.0844,True,False,Elementor - Website Builder,[VulnCheck KEV] Elementor Website Builder Cross-Site Request Forgery (1 exploits),VulnCheck KEV
+2026-09-25T00:00:00.000Z,CVE-2026-62062,65,CRITICAL,,,,True,False,Elementor - Website Builder,[VulnCheck KEV] Elementor Website Builder Cross-Site Request Forgery (1 exploits),VulnCheck KEV
 2026-09-24T00:00:00.000Z,CVE-2026-97246,65,CRITICAL,,,,True,False,ShortPixel - image_optimizer,[VulnCheck KEV] ShortPixel image_optimizer Deserialization of Untrusted Data,VulnCheck KEV
 2026-09-24T00:00:00.000Z,CVE-2026-71362,55,HIGH,,,,True,False,Adobe - Commerce and Magento,[CISA KEV] Adobe Commerce and Magento Incorrect Authorization Vulnerability,CISA KEV
 2026-09-24T00:00:00.000Z,CVE-2026-5430,55,HIGH,,,,True,False,WSO2 - Multiple Products,[CISA KEV] WSO2 Multiple Products Path Traversal Vulnerability,CISA KEV
