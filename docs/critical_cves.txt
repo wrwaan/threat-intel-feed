@@ -1,9 +1,12 @@
 # Critical & Actively Exploited CVE Feed (Sorted Newest First)
-# Last Updated: 2026-12-26 14:00:37 UTC
-# Total Entries: 2312
+# Last Updated: 2026-12-26 14:30:40 UTC
+# Total Entries: 2315
 # Sources: CISA KEV, VulnCheck KEV, NVD Critical, GitHub Security Advisories (GHSA)
 # Format: REPORTED_TIME | CVE_ID | AFFECTED_SYSTEMS | CVE_TITLE
 
+2026-12-26 14:19:12 UTC | CVE-2026-160235 | Ycode | [NVD CVSS 9.8] Ycode 1.8.0 before 1.43.0 contains an authentication bypass vulnerability in verifyApiAuth() in proxy.ts that fails open when getSupabaseEnvConfig() returns null
+2026-12-26 14:19:11 UTC | CVE-2026-160227 | PGYER CodeFever | [NVD CVSS 9.8] PGYER CodeFever before commit 21078db contains an improper restriction of excessive authentication attempts vulnerability in the resetPassword() action of applica...
+2026-12-26 14:19:10 UTC | CVE-2026-160222 | Kotori | [NVD CVSS 9.8] Kotori through 0.29.1 contains an eval injection vulnerability in get_timedelta() that allows unauthenticated attackers to execute Python by supplying non-date fr...
 2026-12-26 13:18:02 UTC | CVE-2026-160205 | dots.ocr | [NVD CVSS 9.8] dots.ocr through commit 36d7248 contains a code injection vulnerability in demo/demo_gradio_batch.py that allows unauthenticated attackers to run Python via the a...
 2026-12-26 12:18:31 UTC | CVE-2026-160191 | See NVD advisory | [NVD CVSS 9.8] Use of hard-coded cryptographic key vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. This issue affects Apinizer API GW: before 2027.01.02
 2026-12-26 12:18:31 UTC | CVE-2026-160190 | See NVD advisory | [NVD CVSS 9.4] Missing authentication for critical function vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. This issue affects Apinizer API GW: before 2...
