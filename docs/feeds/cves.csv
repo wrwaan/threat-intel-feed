@@ -1,4 +1,6 @@
 reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,cisa_kev,known_ransomware,affected_systems,title,source
+2026-12-26T15:31:33.000Z,CVE-2026-160212,30,MEDIUM,7.4,,,False,False,MySqlConnector 2.4.0,[GHSA CVSS 7.4] MySqlConnector 2.4.0 before 3.1.0 contains an improper certificate validation vulnerability in...,GHSA
+2026-12-26T15:31:31.000Z,CVE-2023-54430,30,MEDIUM,7.4,,,False,False,the,[GHSA CVSS 7.4] eventsource 1.0.0 before 3.0.0 contains an improper certificate validation vulnerability in the...,GHSA
 2026-12-26T14:19:12.000Z,CVE-2026-160235,45,HIGH,9.8,,,False,False,Ycode,[NVD CVSS 9.8] Ycode 1.8.0 before 1.43.0 contains an authentication bypass vulnerability in verifyApiAuth() in proxy.ts that fails open when getSupabaseEnvConfig() returns null,NVD
 2026-12-26T14:19:11.000Z,CVE-2026-160227,45,HIGH,9.8,,,False,False,PGYER CodeFever,[NVD CVSS 9.8] PGYER CodeFever before commit 21078db contains an improper restriction of excessive authentication attempts vulnerability in the resetPassword() action of applica...,NVD
 2026-12-26T14:19:10.000Z,CVE-2026-160222,45,HIGH,9.8,,,False,False,Kotori,[NVD CVSS 9.8] Kotori through 0.29.1 contains an eval injection vulnerability in get_timedelta() that allows unauthenticated attackers to execute Python by supplying non-date fr...,NVD
@@ -21,7 +23,8 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-12-26T00:31:07.000Z,CVE-2026-150062,45,HIGH,9.8,0.00849,0.5996,False,False,Aviwest (Haivision) Streamhub,[GHSA CVSS 9.8] Aviwest (Haivision) Streamhub before 4.0.0 allows authentication bypass . A hardcoded value can...,GHSA
 2026-12-26T00:31:07.000Z,CVE-2026-110355,45,HIGH,,0.04833,0.9246,False,False,imperia,"[GHSA CRITICAL] In imperia CMS before 11.8.0, the unauthenticated cgi-bin/site_active.pl endpoint passes request...",GHSA
 2026-12-26T00:31:07.000Z,CVE-2026-108172,40,HIGH,9.6,0.00616,0.5092,False,False,Docusnap Server 15,[GHSA CVSS 9.6] Docusnap Server 15 before 15.0.528.26302 used an insecure JSON deserialization setting for...,GHSA
-2026-12-26T00:00:00.000Z,CVE-2026-81735,65,CRITICAL,,0.00534,0.4634,True,False,Unspecified,[VulnCheck KEV] Missing Authentication for Critical Functionality,VulnCheck KEV
+2026-12-26T00:00:00.000Z,CVE-2026-94182,75,CRITICAL,,0.0076,0.5703,True,False,PaperCut - PaperCut NG/MF,[VulnCheck KEV] Weak Authentication (1 exploits),VulnCheck KEV
+2026-12-26T00:00:00.000Z,CVE-2026-81735,65,CRITICAL,,0.00534,0.4634,True,False,bytedance - UI-TARS-desktop,[VulnCheck KEV] Missing Authentication for Critical Functionality,VulnCheck KEV
 2026-12-26T00:00:00.000Z,CVE-2026-80428,90,CRITICAL,,0.04637,0.922,True,False,ilias - ilias,[VulnCheck KEV] ilias ilias Deserialization of Untrusted Data (2 exploits),VulnCheck KEV
 2026-12-25T12:31:08.000Z,CVE-2026-159700,30,MEDIUM,8.7,0.00331,0.2761,False,False,the,[GHSA CVSS 8.7] TastyIgniter core 4.0.0 before 4.6.5 contains a stored cross-site scripting vulnerability in the...,GHSA
 2026-12-25T09:30:19.000Z,CVE-2026-143802,40,HIGH,,0.00465,0.4156,False,False,Vestel,"[GHSA CRITICAL] Authorization Bypass Through User-Controlled Key vulnerability in the Vestel Smart Life API, part...",GHSA
@@ -101,7 +104,6 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-12-23T00:31:02.000Z,CVE-2026-158270,30,MEDIUM,7.4,0.00391,0.3483,False,False,rConfig Core 8.0.0,[GHSA CVSS 7.4] rConfig Core 8.0.0 before 8.3.9 contains an improper certificate validation vulnerability in...,GHSA
 2026-12-23T00:30:52.000Z,CVE-2026-158243,50,HIGH,9.8,0.01006,0.6484,False,False,KodSSO,[GHSA CVSS 9.8] Kodbox before 1.71.04 contains an authentication bypass vulnerability in KodSSO::checkToken()...,GHSA
 2026-12-23T00:30:44.000Z,CVE-2026-146670,50,HIGH,9.8,0.0112,0.6794,False,False,WebAuthn,[GHSA CVSS 9.8] Missing authentication in the WebAuthn/FIDO2 REST API of Evidian Web Access Manager (WAM) in both...,GHSA
-2026-12-23T00:30:43.000Z,CVE-2026-113805,45,HIGH,,0.01288,0.7185,False,False,LabelArchive,[GHSA CRITICAL] Deserialization of untrusted data in the LabelArchive handler (AXInterface.LabelArchive...,GHSA
 2026-12-23T00:19:04.000Z,CVE-2026-158339,40,HIGH,9.1,0.00913,0.619,False,False,NASA F Prime,[NVD CVSS 9.1] NASA F Prime 4.3.0 through 4.4.2 contains a path traversal vulnerability in the Svc::Ccsds::CfdpManager receive path that allows attackers to write files outside...,NVD
 2026-12-23T00:00:00.000Z,CVE-2026-95606,75,CRITICAL,,0.00322,0.2645,True,False,Liquid Web / StellarWP - The Events Calendar,[VulnCheck KEV] StellarWP the_events_calendar Deserialization of Untrusted Data,VulnCheck KEV
 2026-12-23T00:00:00.000Z,CVE-2026-156442,70,CRITICAL,,0.01143,0.6848,True,False,Quantum - CatDV,[CISA KEV] Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability,CISA KEV
@@ -110,10 +112,6 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-12-23T00:00:00.000Z,CVE-2026-125615,95,CRITICAL,,0.8246,0.9968,True,False,Six Apart - Movable Type,[CISA KEV] Six Apart Movable Type OS Command Injection Vulnerability,CISA KEV
 2026-12-22T23:18:37.000Z,CVE-2026-158278,40,HIGH,9.3,0.00574,0.4869,False,False,Outstatic,[NVD CVSS 9.3] Outstatic 1.5.0-canary.0 before 2.2.6 contains a cross-site scripting vulnerability in the /api/outstatic/media/* route that serves fetched GitHub files without C...,NVD
 2026-12-22T23:18:32.000Z,CVE-2026-158251,45,HIGH,9.1,0.02657,0.8657,False,False,Proxmox VE libpve-network-api-perl,[NVD CVSS 9.1] Proxmox VE libpve-network-api-perl before 1.6.16 contains an OS command injection vulnerability that allows SDN administrators to execute root commands by abusing...,NVD
-2026-12-22T21:32:59.000Z,CVE-2026-158192,45,HIGH,9.9,0.00687,0.543,False,False,identified potential unauthenticated cross-namespace access,[GHSA CVSS 9.9] Source review identified potential unauthenticated cross-namespace access through Agent Sandbox's...,GHSA
-2026-12-22T21:32:58.000Z,CVE-2026-142621,45,HIGH,,0.01357,0.7327,False,False,Grafana's,[GHSA CRITICAL] A race condition in Grafana's SQL expressions feature could corrupt memory in the Grafana server....,GHSA
-2026-12-22T21:32:54.000Z,CVE-2026-77229,35,MEDIUM,8.1,0.01397,0.7402,False,False,Camunda 8.9.0,[GHSA CVSS 8.1] Camunda 8.9.0 before 8.9.18 and 8.10.0-alpha4 through 8.10.0-alpha5 contain an insecure...,GHSA
-2026-12-22T21:32:52.000Z,CVE-2026-158189,45,HIGH,9.9,0.00707,0.5507,False,False,See GHSA advisory,[GHSA CVSS 9.9] Source review identified potential privilege escalation during Multicluster Global Hub...,GHSA
 2026-12-22T20:19:25.000Z,CVE-2026-157089,45,HIGH,10.0,0.00711,0.5519,False,False,Four-Faith F-NR100,[NVD CVSS 10.0] A vulnerability was identified in Four-Faith F-NR100 2.0,NVD
 2026-12-22T19:18:39.000Z,CVE-2026-156340,40,HIGH,9.1,0.00968,0.6367,False,False,TOTOLINK A950RG,[NVD CVSS 9.1] A vulnerability was determined in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104,NVD
 2026-12-22T19:18:39.000Z,CVE-2026-156337,45,HIGH,9.1,0.01354,0.7323,False,False,TOTOLINK A950RG,[NVD CVSS 9.1] A flaw has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104,NVD
@@ -499,8 +497,8 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-09-25T00:00:00.000Z,CVE-2026-93622,55,HIGH,,0.00195,0.0908,True,False,NicolasKulka - WPS Limit Login,[VulnCheck KEV] nicolaskulka wps_limit_login Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
 2026-09-25T00:00:00.000Z,CVE-2026-93399,70,CRITICAL,,0.02443,0.8527,True,False,ladela - Online Scheduling and Appointment Booking System - Bookly,[VulnCheck KEV] booking-wp-plugin bookly Authorization Bypass Through User-Controlled Key (2 exploits),VulnCheck KEV
 2026-09-25T00:00:00.000Z,CVE-2026-88996,65,CRITICAL,,0.00386,0.3419,True,False,"smub - WPForms - AI Form Builder for WordPress - Contact Forms,...",[VulnCheck KEV] wpforms wpforms Improper Neutralization of Input During Web Page Generation (1 exploits),VulnCheck KEV
-2026-09-25T00:00:00.000Z,CVE-2026-87902,55,HIGH,,,,True,False,WordPress - Core,[CISA KEV] WordPress Core Remote File Inclusion Vulnerability,CISA KEV
-2026-09-25T00:00:00.000Z,CVE-2026-85103,65,CRITICAL,,,,True,False,Check Point - Quantum Security Gateway,[VulnCheck KEV] checkpoint quantum_security_management Heap-based Buffer Overflow,VulnCheck KEV
+2026-09-25T00:00:00.000Z,CVE-2026-87902,75,CRITICAL,,0.95769,0.9987,True,False,WordPress - Core,[CISA KEV] WordPress Core Remote File Inclusion Vulnerability,CISA KEV
+2026-09-25T00:00:00.000Z,CVE-2026-85103,70,CRITICAL,,0.04287,0.9164,True,False,Check Point - Quantum Security Gateway,[VulnCheck KEV] checkpoint quantum_security_management Heap-based Buffer Overflow,VulnCheck KEV
 2026-09-25T00:00:00.000Z,CVE-2026-67279,55,HIGH,,,,True,False,MikroTik - RouterOS,[CISA KEV] Mikrotik RouterOS Improper Enforcement of Behavioral Workflow Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-65660,65,CRITICAL,,,,True,False,Microsoft - SharePoint,[CISA KEV] Microsoft SharePoint Code Injection Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-62062,65,CRITICAL,,,,True,False,Elementor - Website Builder,[VulnCheck KEV] Elementor Website Builder Cross-Site Request Forgery (1 exploits),VulnCheck KEV
