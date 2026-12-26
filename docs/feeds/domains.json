@@ -1,7 +1,45 @@
 {
-  "updated_utc": "2026-12-26T21:00:27.000Z",
+  "updated_utc": "2026-12-26T21:30:21.000Z",
   "count": 6398,
   "items": [
+    {
+      "reported_time": "2026-12-26 21:24:08 UTC",
+      "reported_time_iso": "2026-12-26T21:24:08.000Z",
+      "domain": "great-quoll-335.github.io",
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (online) [tags: ClickFix, exe, js]",
+      "tags": [
+        "ClickFix",
+        "exe",
+        "js"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-26 21:24:07 UTC",
+      "reported_time_iso": "2026-12-26T21:24:07.000Z",
+      "domain": "cb22c330.m3smtp.online",
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (online) [tags: ClickFix, exe, js]",
+      "tags": [
+        "ClickFix",
+        "exe",
+        "js"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-26 21:13:07 UTC",
+      "reported_time_iso": "2026-12-26T21:13:07.000Z",
+      "domain": "proxy-08e38afd.steve-satchell.workers.dev",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",
+      "tags": [
+        "drainer",
+        "WalletDrainer"
+      ],
+      "confidence_tier": "HIGH"
+    },
     {
       "reported_time": "2026-12-26 20:57:04 UTC",
       "reported_time_iso": "2026-12-26T20:57:04.000Z",
@@ -69694,42 +69732,6 @@
         "ClickFix",
         "macOS",
         "MacSync"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-19 21:21:43 UTC",
-      "reported_time_iso": "2026-12-19T21:21:43.000Z",
-      "domain": "infectedslursjoin.st",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Mirai - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Mirai]",
-      "tags": [
-        "Mirai"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-19 21:09:36 UTC",
-      "reported_time_iso": "2026-12-19T21:09:36.000Z",
-      "domain": "m-parivahan.download",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: Android, PrivaraUnmask, TAJAPPS]",
-      "tags": [
-        "Android",
-        "PrivaraUnmask",
-        "TAJAPPS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-19 21:03:19 UTC",
-      "reported_time_iso": "2026-12-19T21:03:19.000Z",
-      "domain": "consultbak.wpenginepowered.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: compromised, etherhide]",
-      "tags": [
-        "compromised",
-        "etherhide"
       ],
       "confidence_tier": "HIGH"
     },
