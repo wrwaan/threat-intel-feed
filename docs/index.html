@@ -155,7 +155,6 @@ function renderFeedsTab() {
   document.getElementById('view').innerHTML = `<div class="grid2">
     ${mk('JSON &amp; STIX 2.1', [...(ep.json||[]), ep.stix2])}
     ${mk('CSV &amp; Firewall / EDR Plain Lists', [...(ep.csv||[]), ...(ep.firewall_edr_plain||[])])}
-    ${mk('Human-Readable', ep.human_readable||[])}
     <div class="panel"><h3>Quick Integration Examples</h3>
             <div class="meta">Firewall EDL (Palo Alto / pfBlockerNG / CrowdSec)</div><pre>curl -sL ${esc(base)}/feeds/ips_edl.txt | head</pre>
       <div class="meta">STIX 2.1 / Top Priority CVEs</div><pre>curl -sL ${esc(base)}/feeds/stix2.json | jq '.objects | length'

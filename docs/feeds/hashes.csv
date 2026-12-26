@@ -1,25 +1,113 @@
 reported_time_iso,hash_type,hash,confidence_tier,source,reason,tags
-2026-12-26T00:00:02.000Z,SHA256,f845062b837b8672da897c5ed600d70e62fd1fd1d30b62472b615bac986947b6,MEDIUM,Hybrid Analysis,Hybrid Analysis: Malicious sandbox-analyzed sample / IOC,
-2026-12-26T00:00:02.000Z,SHA256,e652033cee4eff240b51648d2fef42c5cce4571a9cc82824937ef6955d0ea4f9,MEDIUM,Hybrid Analysis,Hybrid Analysis: Malicious sandbox-analyzed sample / IOC,
-2026-12-26T00:00:02.000Z,SHA256,d2bc7f14efddaa66714bf43652b91a68be51e4c9b9ca417a40d167b7f0ccf743,MEDIUM,Hybrid Analysis,Hybrid Analysis: Malicious sandbox-analyzed sample / IOC,
-2026-12-26T00:00:02.000Z,SHA256,9fa41087e235a4d6d0aa205ea45777a9e0b9581bae83710234a9ad47026cfa77,MEDIUM,Hybrid Analysis,Hybrid Analysis: Malicious sandbox-analyzed sample / IOC,
-2026-12-26T00:00:02.000Z,SHA256,97e4faaf04907e9b2c2ef994eecca37293000e529e644e9d2322a8cff92d6c90,MEDIUM,Hybrid Analysis,Hybrid Analysis: Malicious sandbox-analyzed sample / IOC,
-2026-12-26T00:00:02.000Z,SHA256,6ed2327c59f0cf92c993b49cc8765e362feec548e76d80ec33cbafab3a0b0431,MEDIUM,Hybrid Analysis,Hybrid Analysis: Malicious sandbox-analyzed sample / IOC,
-2026-12-26T00:00:02.000Z,SHA256,378206175d93113fd4d159d779857bdc6ec1dfb60a94c41fdaf55c54773bbdb0,MEDIUM,Hybrid Analysis,Hybrid Analysis: Malicious sandbox-analyzed sample / IOC,
-2026-12-26T00:00:02.000Z,SHA256,2dd4db74020cdfcb1042ce7d77ec046ba02d8e93bd43dd87cc7c7307e101914f,MEDIUM,Hybrid Analysis,Hybrid Analysis: Malicious sandbox-analyzed sample / IOC,
+2026-12-26T00:00:02.000Z,SHA256,f845062b837b8672da897c5ed600d70e62fd1fd1d30b62472b615bac986947b6,HIGH,Hybrid Analysis,Hybrid Analysis: Malicious sandbox-analyzed sample / IOC,
+2026-12-26T00:00:02.000Z,SHA256,e652033cee4eff240b51648d2fef42c5cce4571a9cc82824937ef6955d0ea4f9,HIGH,Hybrid Analysis,Hybrid Analysis: Malicious sandbox-analyzed sample / IOC,
+2026-12-26T00:00:02.000Z,SHA256,d2bc7f14efddaa66714bf43652b91a68be51e4c9b9ca417a40d167b7f0ccf743,HIGH,Hybrid Analysis,Hybrid Analysis: Malicious sandbox-analyzed sample / IOC,
+2026-12-26T00:00:02.000Z,SHA256,9fa41087e235a4d6d0aa205ea45777a9e0b9581bae83710234a9ad47026cfa77,HIGH,Hybrid Analysis,Hybrid Analysis: Malicious sandbox-analyzed sample / IOC,
+2026-12-26T00:00:02.000Z,SHA256,97e4faaf04907e9b2c2ef994eecca37293000e529e644e9d2322a8cff92d6c90,HIGH,Hybrid Analysis,Hybrid Analysis: Malicious sandbox-analyzed sample / IOC,
+2026-12-26T00:00:02.000Z,SHA256,6ed2327c59f0cf92c993b49cc8765e362feec548e76d80ec33cbafab3a0b0431,HIGH,Hybrid Analysis,Hybrid Analysis: Malicious sandbox-analyzed sample / IOC,
+2026-12-26T00:00:02.000Z,SHA256,378206175d93113fd4d159d779857bdc6ec1dfb60a94c41fdaf55c54773bbdb0,HIGH,Hybrid Analysis,Hybrid Analysis: Malicious sandbox-analyzed sample / IOC,
+2026-12-26T00:00:02.000Z,SHA256,2dd4db74020cdfcb1042ce7d77ec046ba02d8e93bd43dd87cc7c7307e101914f,HIGH,Hybrid Analysis,Hybrid Analysis: Malicious sandbox-analyzed sample / IOC,
+2026-12-25T23:55:28.000Z,MD5,53031bc79ac8d43813cb40bda16591c9,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)",
+2026-12-25T23:55:28.000Z,SHA1,22f53c6496f8756eb01ce0c50afa3573fafd6d7b,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)",
+2026-12-25T23:55:28.000Z,SHA256,021c7aa1c31902a1327bb6ffe1932b7f3e88d5820c7375cbc1104b5bf909d2e5,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)",
+2026-12-25T23:54:06.000Z,SHA1,c63d0c25f5e414e097d6d93e2b1cac61b69fec2d,HIGH,Hybrid Analysis,"Hybrid Analysis: Gen:Variant.Barys malicious sandbox sample (score 71/100, PE32+ executable for MS Win...)",
+2026-12-25T23:54:06.000Z,MD5,b8b4284df5cc5b2b87e1717d72d5413b,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32+ executable for MS Win...)",
+2026-12-25T23:54:06.000Z,MD5,9131d8a696fd3d297311810992a0d6ea,HIGH,Hybrid Analysis,"Hybrid Analysis: Gen:Variant.Barys malicious sandbox sample (score 71/100, PE32+ executable for MS Win...)",
+2026-12-25T23:54:06.000Z,SHA1,6456a4a657c6e76fd52a7a820d2566b211652d91,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32+ executable for MS Win...)",
+2026-12-25T23:54:06.000Z,SHA256,5b7b0f78f19a6e3d0a9abc32c3d4dab6d8a265eb31bdf7bb34b8f5a2a2648b19,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32+ executable for MS Win...)",
+2026-12-25T23:53:01.000Z,SHA256,bd7e6097a89a4c1d05d86a2703bf5479de6f8fb471a7d2751ade6707c4f9d5d2,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 100/100),
+2026-12-25T23:53:01.000Z,MD5,abdebd2f2716cc4ceecccc1b824a3abd,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 100/100),
+2026-12-25T23:53:01.000Z,SHA1,2dc03c9f7766f78f7876f54e8319d52a5b663a80,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 100/100),
+2026-12-25T23:52:31.000Z,MD5,218a2bd883cf7d2b68235ca848b821d2,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware_100.0 malicious sandbox sample (score 91/100, PE32+ executable for MS Win...)",
+2026-12-25T23:52:31.000Z,SHA1,0b3eb7ce72e48c7a0b99b77b0cb98abb360051e4,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware_100.0 malicious sandbox sample (score 91/100, PE32+ executable for MS Win...)",
 2026-12-25T23:44:04.000Z,MD5,fe6de02a7bdab2151ca03fdae475be50,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: x86_64) [tags: elf, Mirai]",elf;Mirai
 2026-12-25T23:44:04.000Z,SHA256,fbfc32e74d4a468074335cc311e0be87392397b892e4cad137ca0e4766113aa9,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: x86_64) [tags: elf, Mirai]",elf;Mirai
 2026-12-25T23:44:04.000Z,SHA1,e1599a674f5304111ee39f895f78ca9ec7d9b3e8,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: x86_64) [tags: elf, Mirai]",elf;Mirai
+2026-12-25T23:42:35.000Z,SHA256,4a48bad4d0436ba0347b9f7eea00ed9643325c5ce9cc6b3ca0580c16b8209e3b,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 100/100),
+2026-12-25T23:42:35.000Z,SHA1,07a5fe6ff3ff80949874bbd83c8fd50ce8f3cf19,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 100/100),
+2026-12-25T23:42:35.000Z,MD5,007beaf1a645170733131110082c98e8,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 100/100),
+2026-12-25T23:42:03.000Z,MD5,d1cc88f2d30ae06e2786ba33200c28c0,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 80/100),
+2026-12-25T23:42:03.000Z,SHA256,c533bc73a88334ab46d9c313135067f72c78f6f6ec045682d6a20929cfaba4d0,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 80/100),
+2026-12-25T23:42:03.000Z,SHA1,9afd013239eadfe376a74dffca75e85bdbf45619,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 80/100),
+2026-12-25T23:41:05.000Z,SHA256,9dafea10d51f5651ca97f5dded89b3c7d6a63d7319cd336e1e83c5f6b9c30121,HIGH,Hybrid Analysis,"Hybrid Analysis: Tool.Convagent malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+2026-12-25T23:41:05.000Z,SHA1,7fd758e91b76ffab282076248104cc49d09fafe3,HIGH,Hybrid Analysis,"Hybrid Analysis: Tool.Convagent malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+2026-12-25T23:41:05.000Z,MD5,7f9bb9deee8ba595c527110ce940b798,HIGH,Hybrid Analysis,"Hybrid Analysis: Tool.Convagent malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
 2026-12-25T23:38:31.000Z,SHA1,4fc46faf6ee70bf0364fa219e8f9964159ece245,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: 4dfc124cd3eb.elf) [tags: cowrie, elf, honeypot]",cowrie;elf;honeypot
 2026-12-25T23:38:31.000Z,SHA256,4dfc124cd3ebd2921e87b04823723cc206ec7da4aa49dd576404b7b3e1513746,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: 4dfc124cd3eb.elf) [tags: cowrie, elf, honeypot]",cowrie;elf;honeypot
 2026-12-25T23:38:31.000Z,MD5,19bf68cdd0bde673a4e681fd7bf050fd,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: 4dfc124cd3eb.elf) [tags: cowrie, elf, honeypot]",cowrie;elf;honeypot
+2026-12-25T23:37:21.000Z,MD5,e3f101faac0f0125e25d4765def78bf6,HIGH,Hybrid Analysis,"Hybrid Analysis: Trojan.Generic malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+2026-12-25T23:37:21.000Z,SHA256,dc38b75f7feeb0e84b9c3550008ed0bbb95e1970b45b3895118bd836076f525a,HIGH,Hybrid Analysis,"Hybrid Analysis: Trojan.Generic malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+2026-12-25T23:37:21.000Z,SHA1,c16dfc79df73d39028b74585412215a962d9e755,HIGH,Hybrid Analysis,"Hybrid Analysis: Trojan.Generic malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
 2026-12-25T23:36:04.000Z,SHA256,e2a93070f5771959b4a1a4778e0ea9e1bc54fc49dc7d29d7eb9a486c568e2010,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: arm5) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
 2026-12-25T23:36:04.000Z,MD5,bf84ae412600d7354f9a31038a1e46fb,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: arm5) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
 2026-12-25T23:36:04.000Z,SHA1,8ee703a95c191e6ce50cde8c410d8e4afdfc73fe,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: arm5) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-25T23:34:22.000Z,SHA256,49366404cba0b41f6f24821cbc5f2f723afa0dd4fb346e0b9c2187fd327aa055,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+2026-12-25T23:34:22.000Z,SHA1,40952732c6ec83ad5557a33b9d889af44a712544,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+2026-12-25T23:34:22.000Z,MD5,0a1278af95c033004ee006af7bf0541d,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+2026-12-25T23:33:51.000Z,SHA256,c9938936a80b588ba3ac9403854bdae8bf4f39fb2274662749af7a37bd4f43c8,HIGH,Hybrid Analysis,"Hybrid Analysis: Kimsuky.BM trojan malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)",
+2026-12-25T23:33:51.000Z,MD5,c5e042c2435799e9e9e1f227dbaeebef,HIGH,Hybrid Analysis,"Hybrid Analysis: Kimsuky.BM trojan malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)",
+2026-12-25T23:33:51.000Z,SHA1,15b554694802c4b139f6b00b6568c1a3d7448e28,HIGH,Hybrid Analysis,"Hybrid Analysis: Kimsuky.BM trojan malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)",
+2026-12-25T23:33:09.000Z,SHA256,6e32645716b05c854ff92410472defa06b9f3a08ead8b70e94a11f3a295298b8,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware_100.0 malicious sandbox sample (score 82/100, PE32 executable for MS Wind...)",
+2026-12-25T23:33:09.000Z,SHA1,542e044c92c0fe1f835fa8f7b13bc34e73c633b2,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware_100.0 malicious sandbox sample (score 82/100, PE32 executable for MS Wind...)",
+2026-12-25T23:33:09.000Z,MD5,32b2d9ed61229c86f56068c3e06ea13b,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware_100.0 malicious sandbox sample (score 82/100, PE32 executable for MS Wind...)",
+2026-12-25T23:33:08.000Z,SHA1,8e7ab1011351cc968b25cb2b84c80bd268c49906,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 74/100, Android package (APK), with...)",
+2026-12-25T23:33:08.000Z,MD5,33292958d37f45e96d5e98a76a6c9d01,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 74/100, Android package (APK), with...)",
+2026-12-25T23:33:08.000Z,SHA256,2549b4e69feded97e61a8f35d6c85495d9a44005fe4bc370ac6e2900b48301bd,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 74/100, Android package (APK), with...)",
+2026-12-25T23:33:00.000Z,MD5,b8753f793921700afecd269af7ce4677,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware_100.0 malicious sandbox sample (score 82/100, PE32 executable for MS Wind...)",
+2026-12-25T23:33:00.000Z,SHA1,8dcb65213e5031e1f11ae983196697ce8a257e30,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware_100.0 malicious sandbox sample (score 82/100, PE32 executable for MS Wind...)",
+2026-12-25T23:33:00.000Z,SHA256,18098893fc8203cdb4171e65b7ef90547d8fc90ea2294965fb54d1de6743a91c,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware_100.0 malicious sandbox sample (score 82/100, PE32 executable for MS Wind...)",
+2026-12-25T23:32:50.000Z,MD5,a6f3bb3784c4a00a2240c7ce6b72ab12,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware_100.0 malicious sandbox sample (score 82/100, PE32 executable for MS Wind...)",
+2026-12-25T23:32:50.000Z,SHA256,a2a100e4ba08dd76b08616a8134f089342103339e8062878e921430d4de19c1c,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware_100.0 malicious sandbox sample (score 82/100, PE32 executable for MS Wind...)",
+2026-12-25T23:32:50.000Z,SHA1,76ca87414a24651222807e68c01ce80f59fd7392,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware_100.0 malicious sandbox sample (score 82/100, PE32 executable for MS Wind...)",
+2026-12-25T23:32:43.000Z,SHA256,f43018072dcee0925758ab0e16fc41a64a73357b9516e527ec2a18c1df6cb899,HIGH,Hybrid Analysis,"Hybrid Analysis: Gen:Variant.Yogi malicious sandbox sample (score 88/100, PE32+ executable for MS Win...)",
+2026-12-25T23:32:43.000Z,MD5,5c87f01e9da9d7e671aa2449baf9d9ec,HIGH,Hybrid Analysis,"Hybrid Analysis: Gen:Variant.Yogi malicious sandbox sample (score 88/100, PE32+ executable for MS Win...)",
+2026-12-25T23:32:43.000Z,SHA1,0fa1d5de4b52cce40262f514f9fb5541567d4f44,HIGH,Hybrid Analysis,"Hybrid Analysis: Gen:Variant.Yogi malicious sandbox sample (score 88/100, PE32+ executable for MS Win...)",
+2026-12-25T23:32:25.000Z,SHA1,5b0c3a31474f2c07e4b4314f89cd788e318aa5e8,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 70/100, PE32+ executable for MS Win...)",
+2026-12-25T23:32:25.000Z,MD5,4ba6601909edf8e79d30374aacce0b7a,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 70/100, PE32+ executable for MS Win...)",
+2026-12-25T23:32:25.000Z,SHA256,1691011fe48ae14008869988120d0952f104f43a8a34e6b0270a113472c5b5b5,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 70/100, PE32+ executable for MS Win...)",
+2026-12-25T23:32:07.000Z,SHA1,fe148de1c068af88a738d1ab7ca38d5787579184,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 100/100),
+2026-12-25T23:32:07.000Z,SHA256,a662130fa99d82051bbad83d192284b5a8cac58813f59e3ba861fe6755d3f6f8,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 100/100),
+2026-12-25T23:32:07.000Z,MD5,8e32279942a1a81a1e38efb76d6efc75,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 100/100),
+2026-12-25T23:31:26.000Z,SHA256,7be4935a1852c25a5656e65e0e1badcbf7830668cbd559440273405df6a05b54,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32+ executable for MS Win...)",
+2026-12-25T23:31:26.000Z,SHA1,1a4aeb5c427f3b2f6fe1bcff3dcc04dbcb37ff4a,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32+ executable for MS Win...)",
+2026-12-25T23:31:26.000Z,MD5,03e01e5feeaf5ddc8e2778f5eb0f509f,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32+ executable for MS Win...)",
+2026-12-25T23:30:48.000Z,SHA256,f94f17e8e2860bf6d4026ff94f51cd7873343e4dcf117faa8796be54e3598fa8,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 85/100, Composite Document File V2...)",
+2026-12-25T23:30:48.000Z,MD5,eb00175c372ab374335ad547787e997b,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 85/100, Composite Document File V2...)",
+2026-12-25T23:30:48.000Z,SHA1,673300a6b14b1ba44004a57bd6739ce27528c6b4,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 85/100, Composite Document File V2...)",
+2026-12-25T23:29:58.000Z,MD5,ea574930cdc190822272221538acafbf,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32 executable for MS Wind...)",
+2026-12-25T23:29:58.000Z,SHA256,972657aa78b0f50c1eb34ed814036e6d727c1b81d15bce41314255e5e05e1b5a,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32 executable for MS Wind...)",
+2026-12-25T23:29:58.000Z,SHA1,35bd75472f40519e6edd1837ea64e060834520e2,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32 executable for MS Wind...)",
+2026-12-25T23:29:02.000Z,SHA256,8707afefa78c9d5df9bd95d81a7ac845c7c0d9c70f9d9378e335fdd3627dcdbd,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 95/100),
+2026-12-25T23:29:02.000Z,SHA1,42ae242faddba1d218b2ec67fa43fba8e5bc3db7,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 95/100),
+2026-12-25T23:29:02.000Z,MD5,365ae8688a8bc8a6406f6fabf64ef282,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 95/100),
+2026-12-25T23:28:56.000Z,MD5,e7868fbad52891c3c93b7adc6e00d152,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)",
+2026-12-25T23:28:56.000Z,SHA1,5e4d86177897e33ad3412732cc18c3c14601fcab,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)",
+2026-12-25T23:28:56.000Z,SHA256,5769854f98155e51ebff9674b591749cc05f07eb1d7089ee0500136e329c9bb4,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)",
+2026-12-25T23:28:25.000Z,MD5,f809ea23335974dc3dbfc931f5d9b345,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+2026-12-25T23:28:25.000Z,SHA256,e7b9f884091d62a34213b471b687e141fddab81896b62fc794ad26b4b2850703,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+2026-12-25T23:28:25.000Z,SHA1,892e6a3ac02144dd3129b9420ba5682e362f173e,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
 2026-12-25T23:27:40.000Z,SHA256,69a14d6246dc98db42274d43eb90ce2cff5149844a1a41f423e29858ab32841d,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 100% [tags: Android, PrivaraUnmask, TAJAPPS]",Android;PrivaraUnmask;TAJAPPS
 2026-12-25T23:26:39.000Z,SHA1,da2d019f9a7eb547d7549f9ec58d726f7176f7a3,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: 471285595141d9f519e996f18c0abec29ebf8c00dd9b87f3235c32b741f28746) [tags: cowrie, elf, honeypot, Mirai]",cowrie;elf;honeypot;Mirai
 2026-12-25T23:26:39.000Z,MD5,61316303213f6e4913ac300a8ad7ef36,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: 471285595141d9f519e996f18c0abec29ebf8c00dd9b87f3235c32b741f28746) [tags: cowrie, elf, honeypot, Mirai]",cowrie;elf;honeypot;Mirai
 2026-12-25T23:26:39.000Z,SHA256,471285595141d9f519e996f18c0abec29ebf8c00dd9b87f3235c32b741f28746,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: 471285595141d9f519e996f18c0abec29ebf8c00dd9b87f3235c32b741f28746) [tags: cowrie, elf, honeypot, Mirai]",cowrie;elf;honeypot;Mirai
+2026-12-25T23:26:35.000Z,MD5,c2446d6c2e084f2b8cef67fd33cb9b29,HIGH,Hybrid Analysis,"Hybrid Analysis: Trojan.DelphGen malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)",
+2026-12-25T23:26:35.000Z,SHA1,7f11859e65a5220dfa0675f81fd612437aafd84a,HIGH,Hybrid Analysis,"Hybrid Analysis: Trojan.DelphGen malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)",
+2026-12-25T23:26:35.000Z,SHA256,7096e544bb9ee7b0818fdcb1964cafa1a5e210cbf3d8a776aee41c20b66a4b6b,HIGH,Hybrid Analysis,"Hybrid Analysis: Trojan.DelphGen malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)",
+2026-12-25T23:26:10.000Z,SHA1,61cef2f73e52b16a7feb66dc666028ab7b34b1ef,HIGH,Hybrid Analysis,"Hybrid Analysis: Backdoor.Agent.myuavr malicious sandbox sample (score 76/100, PE32 executable for MS Wind...)",
+2026-12-25T23:26:10.000Z,SHA256,4bb05206919d30f08418ced228210f9844d56ce09067aaf713e8c698cb9d2d86,HIGH,Hybrid Analysis,"Hybrid Analysis: Backdoor.Agent.myuavr malicious sandbox sample (score 76/100, PE32 executable for MS Wind...)",
+2026-12-25T23:26:10.000Z,MD5,0b52a1a954f528c742317b725b52cabc,HIGH,Hybrid Analysis,"Hybrid Analysis: Backdoor.Agent.myuavr malicious sandbox sample (score 76/100, PE32 executable for MS Wind...)",
+2026-12-25T23:24:51.000Z,SHA256,f9cd4f6e3d4626728b251fb87cec55c1624873b9a6b53e5e49cb5f31570c6a52,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)",
+2026-12-25T23:24:51.000Z,MD5,7a937d97d360dbe853c8d0d8262c3946,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)",
+2026-12-25T23:24:51.000Z,SHA1,3b9ed1623c69c7773f85a776038e81a64fbca794,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)",
+2026-12-25T23:24:19.000Z,MD5,cf408f959eb9471ca5fbeee55215232d,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 85/100, PE32 executable for MS Wind...)",
+2026-12-25T23:24:19.000Z,SHA1,8d21d411ae87c24ec5d0e77920b0bc84bdadb938,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 85/100, PE32 executable for MS Wind...)",
+2026-12-25T23:24:19.000Z,SHA256,6a97c55004a017934d6cef9b3891396f11863147bf1ef7bfda54b7e1e71c8fb5,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 85/100, PE32 executable for MS Wind...)",
+2026-12-25T23:22:00.000Z,SHA256,e36fde8db2b1fb7067cd115bf5ceb859a6494c7c40efea84cdeddf5c6d43bd3e,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 77/100),
+2026-12-25T23:22:00.000Z,SHA1,dedfd197475815d9e2a66eaf11eba4120bb2fa15,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 77/100),
+2026-12-25T23:22:00.000Z,MD5,9cbdc471e8dafc6feb75d40f73a5e0d8,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 77/100),
+2026-12-25T23:18:44.000Z,SHA1,fb6d052a6b20395e6cf868b1ba99788bd459b7b8,HIGH,Hybrid Analysis,"Hybrid Analysis: Trojan.Generic malicious sandbox sample (score 85/100, PE32 executable for MS Wind...)",
+2026-12-25T23:18:44.000Z,SHA256,370d4c8d412275e1e63e0bb7c5a3cb12fe8c67e2d2fa151ea2a13e4163b16afc,HIGH,Hybrid Analysis,"Hybrid Analysis: Trojan.Generic malicious sandbox sample (score 85/100, PE32 executable for MS Wind...)",
+2026-12-25T23:18:44.000Z,MD5,20ccce0f12d0b0908c7435380b9ec395,HIGH,Hybrid Analysis,"Hybrid Analysis: Trojan.Generic malicious sandbox sample (score 85/100, PE32 executable for MS Wind...)",
 2026-12-25T23:16:30.000Z,SHA256,f171001c62f6002d5f44b7d8b7c14e8b33d6bd80054155a0fa4c146b13294f63,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (sh, file: f171001c62f6002d5f44b7d8b7c14e8b33d6bd80054155a0fa4c146b13294f63) [tags: honeypot, sh]",honeypot;sh
 2026-12-25T23:16:30.000Z,SHA1,e1ce395854c018426aa2a1fdbfee50d496df44cf,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (sh, file: f171001c62f6002d5f44b7d8b7c14e8b33d6bd80054155a0fa4c146b13294f63) [tags: honeypot, sh]",honeypot;sh
 2026-12-25T23:16:30.000Z,MD5,8b363715e1b0945fc87df40d554e1480,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (sh, file: f171001c62f6002d5f44b7d8b7c14e8b33d6bd80054155a0fa4c146b13294f63) [tags: honeypot, sh]",honeypot;sh
@@ -29,17 +117,59 @@ reported_time_iso,hash_type,hash,confidence_tier,source,reason,tags
 2026-12-25T23:15:38.000Z,MD5,f079139193264417b0f9a349e187ca50,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (zip, file: 6bcdc3d1adde9f851cac2bc5985ac5755fc84961bda8e6dbcd96206a89bd6be7.zip) [tags: ddos, elf, rootkit, telnet]",ddos;elf;rootkit;telnet
 2026-12-25T23:15:38.000Z,SHA256,6e31a132309476d81a0ecdc3893127fa9803ea5dffae202bc7bef0d77377e5e3,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (zip, file: 6bcdc3d1adde9f851cac2bc5985ac5755fc84961bda8e6dbcd96206a89bd6be7.zip) [tags: ddos, elf, rootkit, telnet]",ddos;elf;rootkit;telnet
 2026-12-25T23:15:38.000Z,SHA1,4c3910ff654ac17cba08fc25d3aa9277c97e84bf,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (zip, file: 6bcdc3d1adde9f851cac2bc5985ac5755fc84961bda8e6dbcd96206a89bd6be7.zip) [tags: ddos, elf, rootkit, telnet]",ddos;elf;rootkit;telnet
+2026-12-25T23:14:38.000Z,SHA256,cfde11b45f546316c811bb1899c464c8ece7e58b5464873937a2571a3a6edb9c,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 85/100),
+2026-12-25T23:14:38.000Z,SHA1,b91d3d9d5948b2f1de58715dcd4e8472a85e7fec,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 85/100),
+2026-12-25T23:14:38.000Z,MD5,0c5ecf9215d6f12a7441dd43357ee44f,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 85/100),
+2026-12-25T23:10:08.000Z,SHA1,f5d1b35624764e9059ad62eab22eef20ea7c3088,HIGH,Hybrid Analysis,"Hybrid Analysis: Trojan.Generic malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)",
+2026-12-25T23:10:08.000Z,SHA256,cc19c67606953afc2c6d9941099383b3f4ec429e3f4d6216aa5876a5560bb159,HIGH,Hybrid Analysis,"Hybrid Analysis: Trojan.Generic malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)",
+2026-12-25T23:10:08.000Z,MD5,4990cdf4c3a14414aa1ab47fdd6acc6f,HIGH,Hybrid Analysis,"Hybrid Analysis: Trojan.Generic malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)",
+2026-12-25T23:09:43.000Z,SHA1,cd397ed8bc4450c42a8ed043b0a22a639e047c89,HIGH,Hybrid Analysis,"Hybrid Analysis: Generic.Dacic.17669 malicious sandbox sample (score 93/100, PE32+ executable for MS Win...)",
+2026-12-25T23:09:43.000Z,SHA256,6c12238b973328a8e6c836c10c035e67282e66216af33a0c6d70b05161f112d5,HIGH,Hybrid Analysis,"Hybrid Analysis: Generic.Dacic.17669 malicious sandbox sample (score 93/100, PE32+ executable for MS Win...)",
+2026-12-25T23:09:43.000Z,MD5,33dd7fbd8a2a2e8029f33ea9cbfb77af,HIGH,Hybrid Analysis,"Hybrid Analysis: Generic.Dacic.17669 malicious sandbox sample (score 93/100, PE32+ executable for MS Win...)",
+2026-12-25T23:06:46.000Z,SHA1,c604677f052209018b2c57cd2dc8b10bcc40c6b0,HIGH,Hybrid Analysis,"Hybrid Analysis: Trojan.Generic malicious sandbox sample (score 76/100, PE32+ executable for MS Win...)",
+2026-12-25T23:06:46.000Z,MD5,6dd545e9b35bbe2f9e796718af011b59,HIGH,Hybrid Analysis,"Hybrid Analysis: Trojan.Generic malicious sandbox sample (score 76/100, PE32+ executable for MS Win...)",
+2026-12-25T23:06:46.000Z,SHA256,5fef9bc84a69d730cbac735f4b9100ba2a0d0db36c3ef93d44951032cc0bed79,HIGH,Hybrid Analysis,"Hybrid Analysis: Trojan.Generic malicious sandbox sample (score 76/100, PE32+ executable for MS Win...)",
+2026-12-25T23:06:43.000Z,SHA256,e55e35c43f4de28d7768999a34567e10b98871779db623efaeed5440b8d8339d,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 82/100),
+2026-12-25T23:06:43.000Z,SHA1,a5dfb4bd9dc5da2a8989e81e8be46ccc6eacd149,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 82/100),
+2026-12-25T23:06:43.000Z,MD5,3cec28ed72ccf6ae75b3a6861a2df82d,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 82/100),
 2026-12-25T23:05:04.000Z,SHA256,ab421359e76ccc2080cdc08bdc89c3d8e14e6a3eee4f43710c39bb5321448a06,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: jklm68k) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
 2026-12-25T23:05:04.000Z,SHA1,78692177d1efff9efac43cd5d1b1d97d6ad9c1b3,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: jklm68k) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
 2026-12-25T23:05:04.000Z,MD5,46397de9b34271311f2a68cfd4f08fd0,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: jklm68k) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-25T23:05:02.000Z,MD5,c3456df654341e7b0e9917f2098d0e10,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware_60.0 malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+2026-12-25T23:05:02.000Z,SHA1,4d3489551092fb998ffdacb9aa8c0280f5ac24dd,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware_60.0 malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+2026-12-25T23:05:02.000Z,SHA256,4575363a7a1e4e6abdb3c83be5f5f5e8d4aab624cd194ad38e63f5a07aed5e7b,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware_60.0 malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+2026-12-25T23:03:55.000Z,SHA1,f8b9d80c6167b37061492a1ec343671d9aed770b,HIGH,Hybrid Analysis,"Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+2026-12-25T23:03:55.000Z,SHA256,814e774e61ad469eccece95210a1819c44a7b9baa1873dcc6ccdc573580560d6,HIGH,Hybrid Analysis,"Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+2026-12-25T23:03:55.000Z,MD5,7972e4bef9dd25a1bd285d68696b43e8,HIGH,Hybrid Analysis,"Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+2026-12-25T23:03:16.000Z,SHA1,e170a41ed69eda859aaec84e71aa5d71742e62b7,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32+ executable for MS Win...)",
+2026-12-25T23:03:16.000Z,MD5,cd5372812597521c4388eb4305188608,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32+ executable for MS Win...)",
+2026-12-25T23:03:16.000Z,SHA256,8b1c74c6680883532ccd18439d5676be1e7975449b91a530b37d29dee99133da,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32+ executable for MS Win...)",
+2026-12-25T23:02:25.000Z,SHA1,a73dba1879bfdd2147d634eef80d6359556ea7dd,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 82/100),
+2026-12-25T23:02:25.000Z,SHA256,63a57a254c651ec5ea3f82acf0f4b62099ff1219e71d1a3807077293b1559466,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 82/100),
+2026-12-25T23:02:25.000Z,MD5,288009fe56415de7a6741065b7a1f6e8,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 82/100),
+2026-12-25T23:00:41.000Z,MD5,eadeaa715ded730d8bf21bb073edba56,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 85/100, PE32+ executable for MS Win...)",
+2026-12-25T23:00:41.000Z,SHA1,a1dee19ed131835fdb4c08d9598aca561986a371,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 85/100, PE32+ executable for MS Win...)",
+2026-12-25T23:00:41.000Z,SHA256,33fae8c0a8754cfaabf818c93fc8463cea0ce378622b0203596feba237058118,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 85/100, PE32+ executable for MS Win...)",
 2026-12-25T22:57:38.000Z,SHA1,e3f41702372e19da77ec10a111007a79cee51fce,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (apk, file: 69a14d6246dc98db42274d43eb90ce2cff5149844a1a41f423e29858ab32841d.apk) [tags: apk, TAJAPPS]",apk;TAJAPPS
 2026-12-25T22:57:38.000Z,MD5,762dc19c0a2d44fcc11b07dc2ae7772d,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (apk, file: 69a14d6246dc98db42274d43eb90ce2cff5149844a1a41f423e29858ab32841d.apk) [tags: apk, TAJAPPS]",apk;TAJAPPS
 2026-12-25T22:56:15.000Z,SHA1,a7d77c6bf6067e5f23c83f2bd099228f6518f0f0,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: nklarm5) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
 2026-12-25T22:56:15.000Z,MD5,331a12a1266c71f65d55c351b0cbc785,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: nklarm5) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
 2026-12-25T22:56:15.000Z,SHA256,235d83d33bc065e413a53df30aeba726dc780d36a5dce689a39b75de2d375a68,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: nklarm5) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-25T22:53:51.000Z,SHA1,b81665dbdeb9ec7eac0e46de7e98396324f5d2dc,HIGH,Hybrid Analysis,"Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+2026-12-25T22:53:51.000Z,MD5,636e4d29942e125ff04ea351b2a1cc65,HIGH,Hybrid Analysis,"Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+2026-12-25T22:53:51.000Z,SHA256,2c460246c635ae9ca5393a3f73b530aaf222b81a6dc6497e5289c78c471c74d8,HIGH,Hybrid Analysis,"Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
 2026-12-25T22:51:46.000Z,SHA256,c58443e1756ae0f810e48fafca95fcb19b4c4632ae6e50163ec62fd80a63ca00,HIGH,MalwareBazaar,"MalwareBazaar: Prometei malware sample (elf, file: c58443e1756ae0f810e48fafca95fcb19b4c4632ae6e50163ec62fd80a63ca00) [tags: elf, Prometei, x86-64]",elf;Prometei;x86-64
 2026-12-25T22:51:46.000Z,MD5,754c603f223d60668eec529b26a760f0,HIGH,MalwareBazaar,"MalwareBazaar: Prometei malware sample (elf, file: c58443e1756ae0f810e48fafca95fcb19b4c4632ae6e50163ec62fd80a63ca00) [tags: elf, Prometei, x86-64]",elf;Prometei;x86-64
 2026-12-25T22:51:46.000Z,SHA1,751d48ca0da41ab9eff08d5de4237ab667b337c7,HIGH,MalwareBazaar,"MalwareBazaar: Prometei malware sample (elf, file: c58443e1756ae0f810e48fafca95fcb19b4c4632ae6e50163ec62fd80a63ca00) [tags: elf, Prometei, x86-64]",elf;Prometei;x86-64
+2026-12-25T22:51:40.000Z,SHA1,cfd700cfbf0354517e804d6a282df582b469b337,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 70/100),
+2026-12-25T22:51:40.000Z,SHA256,b63bcb8ea953004208e7e45791f681e47eb0a5c2e7a0d7f6e53e82bfd42f7f15,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 70/100),
+2026-12-25T22:51:40.000Z,MD5,4b82f8da409bc59aa6f693ca8aa22035,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 70/100),
+2026-12-25T22:50:34.000Z,SHA1,a2512d1d37d2c49ef81eef3ced3a3e29bfd64797,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 85/100, PE32+ executable for MS Win...)",
+2026-12-25T22:50:34.000Z,SHA256,683abc9e372ca9e7502562f1ac0aa4da5969d75eb833139e107d7130e02e54d3,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 85/100, PE32+ executable for MS Win...)",
+2026-12-25T22:50:34.000Z,MD5,5394c3e06acef05b505588b768a3530c,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 85/100, PE32+ executable for MS Win...)",
+2026-12-25T22:50:20.000Z,MD5,f4ab389115edf6058952a725328c6a09,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 100/100),
+2026-12-25T22:50:20.000Z,SHA1,e92d9b2c00f7116061a1bf0e09f94328f03099e6,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 100/100),
+2026-12-25T22:50:20.000Z,SHA256,7d07ae2db92fdd829ba7dc8df09635ac267ba9a30dac31ed5d09101232a650a2,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 100/100),
 2026-12-25T22:49:51.000Z,MD5,cc832b4a62fc0d13d0edd5da0acd02e9,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (sh, file: 768826a5d28e2e6b856031b10e775acfd01acfd87e469648b81567aae5089ee1) [tags: sh]",sh
 2026-12-25T22:49:51.000Z,SHA256,768826a5d28e2e6b856031b10e775acfd01acfd87e469648b81567aae5089ee1,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (sh, file: 768826a5d28e2e6b856031b10e775acfd01acfd87e469648b81567aae5089ee1) [tags: sh]",sh
 2026-12-25T22:49:51.000Z,SHA1,64e58e004ddaa182e449106a8b6784d9ecae853b,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (sh, file: 768826a5d28e2e6b856031b10e775acfd01acfd87e469648b81567aae5089ee1) [tags: sh]",sh
@@ -49,22 +179,91 @@ reported_time_iso,hash_type,hash,confidence_tier,source,reason,tags
 2026-12-25T22:48:57.000Z,MD5,a66023d7cedd38978ecbd57912c7fc4d,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (zip, file: MultiRoblox.zip) [tags: chrome-extension, infostealer, meowtool, roblox-lure]",chrome-extension;infostealer;meowtool;roblox-lure
 2026-12-25T22:48:57.000Z,SHA1,95aa8d7deef3ceeacb65f8036b8d76bec77cc58e,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (zip, file: MultiRoblox.zip) [tags: chrome-extension, infostealer, meowtool, roblox-lure]",chrome-extension;infostealer;meowtool;roblox-lure
 2026-12-25T22:48:57.000Z,SHA256,4dc22bd1b365aa8f76acd23f39bb2dbc68083fa573851690bb2e6744c53eb080,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (zip, file: MultiRoblox.zip) [tags: chrome-extension, infostealer, meowtool, roblox-lure]",chrome-extension;infostealer;meowtool;roblox-lure
+2026-12-25T22:47:09.000Z,SHA1,d2807d9f0b68253b6ce1fcf8d72200041ecb5a4c,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)",
+2026-12-25T22:47:09.000Z,MD5,cc217d5f2b74da0da003b5e1d4c982e5,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)",
+2026-12-25T22:47:09.000Z,SHA256,7ae904ec7b7dab6e8ef1a09d060df0e7ef75eb7aaf3c4a1ef09f7d37cea2140e,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)",
 2026-12-25T22:47:08.000Z,SHA256,c524d4eb7784da6b3ba16322c1e22917f457ed8adb7e94dfc09a39fb4d7373d3,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: zerarm6) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
 2026-12-25T22:47:08.000Z,SHA1,8bb58ef2581dc8961f9098a5a2aef99544f70355,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: zerarm6) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
 2026-12-25T22:47:08.000Z,MD5,5b5c51174775e98f59f9896d04d89cba,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: zerarm6) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
 2026-12-25T22:45:07.000Z,SHA1,6bd168da02f5b20ee773a1ef6cd049dfd1215b4d,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: zerarm) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
 2026-12-25T22:45:07.000Z,SHA256,4fe7e8d54d249ed8e7f491b4f2c168e6ebb06bfb3d8e6fbe608227f039757318,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: zerarm) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
 2026-12-25T22:45:07.000Z,MD5,40e2b3fe4bb04c91bec2e83fd5274223,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: zerarm) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-25T22:43:45.000Z,SHA256,6f09fc3431dec011bddec41fb654597eeacc7c49c03316ab407c8b7efae1b27d,HIGH,Hybrid Analysis,"Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+2026-12-25T22:43:45.000Z,MD5,6cee2266b0e40d110bda77d64447a149,HIGH,Hybrid Analysis,"Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+2026-12-25T22:43:45.000Z,SHA1,36896b98c0caee95370d447c170141d566a9f0c6,HIGH,Hybrid Analysis,"Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
 2026-12-25T22:42:05.000Z,MD5,dfcacace524d13ca55060c1a6fcd8327,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: nabmpsl) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
 2026-12-25T22:42:05.000Z,SHA256,cd02d06f18104988fb6ca82e42c94a218c3bcde39e99873dc0a28b65083e530f,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: nabmpsl) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
 2026-12-25T22:42:05.000Z,SHA1,5190e66c321d79dea79d438973de0002eda56a18,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: nabmpsl) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-25T22:40:34.000Z,MD5,937ca02b4bbb2b481f5b6053332f0ede,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32+ executable for MS Win...)",
+2026-12-25T22:40:34.000Z,SHA1,3672306a7c28b238aac2938dcc9f0894875147ff,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32+ executable for MS Win...)",
+2026-12-25T22:40:34.000Z,SHA256,1bd04f7930dab3e7558612c55cca1c7a35d6d9ea92681ec566f2b5b56347e6d5,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32+ executable for MS Win...)",
+2026-12-25T22:38:51.000Z,MD5,b6be31c1f7dba36f007d2b8da6016530,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 85/100, PE32+ executable for MS Win...)",
+2026-12-25T22:38:51.000Z,SHA256,5f4afa43aa5fb26d4338db18d7d47074bf7de290264d051f2a902c3184ee5e79,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 85/100, PE32+ executable for MS Win...)",
+2026-12-25T22:38:51.000Z,SHA1,1dad896cfe81f6af9961cc31551a634157073bd5,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 85/100, PE32+ executable for MS Win...)",
+2026-12-25T22:38:42.000Z,MD5,e1e0ff2b63a0851858f7da5ed26484c9,HIGH,Hybrid Analysis,"Hybrid Analysis: Trojan.Win64.Gen_Heur malicious sandbox sample (score 97/100, PE32+ executable for MS Win...)",
+2026-12-25T22:38:42.000Z,SHA1,135481357393b3014b15e7b77b726a614d426d56,HIGH,Hybrid Analysis,"Hybrid Analysis: Trojan.Win64.Gen_Heur malicious sandbox sample (score 97/100, PE32+ executable for MS Win...)",
+2026-12-25T22:38:42.000Z,SHA256,12657a9e6784cd3c79c80f049a06fc776cc1ff05027d60885828193c24d59192,HIGH,Hybrid Analysis,"Hybrid Analysis: Trojan.Win64.Gen_Heur malicious sandbox sample (score 97/100, PE32+ executable for MS Win...)",
+2026-12-25T22:38:04.000Z,MD5,593e706c2dfcf1bdbe87c15381b96107,HIGH,Hybrid Analysis,"Hybrid Analysis: MSIL.Agent malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+2026-12-25T22:38:04.000Z,SHA256,48441bba45e31cd9b89b3a20edb6062ab6fbc13f120e3006845e34de1ecf4e81,HIGH,Hybrid Analysis,"Hybrid Analysis: MSIL.Agent malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+2026-12-25T22:38:04.000Z,SHA1,29d1520eaaf07771259961401184297d13875181,HIGH,Hybrid Analysis,"Hybrid Analysis: MSIL.Agent malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+2026-12-25T22:37:25.000Z,MD5,c15b987973916a346772ef2f091f3551,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32 executable for MS Wind...)",
+2026-12-25T22:37:25.000Z,SHA1,b5e43617a33770b4b6a7852f0dbc6555e934edac,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32 executable for MS Wind...)",
+2026-12-25T22:37:25.000Z,SHA256,98caded2e79b608e9b6c95d3c8221fcdddf898fb710819714c6240ed01fd8829,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32 executable for MS Wind...)",
+2026-12-25T22:33:40.000Z,MD5,be2c82751c7b7ab92ad122b482329f7d,HIGH,Hybrid Analysis,"Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+2026-12-25T22:33:40.000Z,SHA256,af37af407b3353aaddd5297a84d67209209208b80074d8a94d320ac375c86258,HIGH,Hybrid Analysis,"Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+2026-12-25T22:33:40.000Z,SHA1,03737d0b495478d07aecaff8f401c974caf2033e,HIGH,Hybrid Analysis,"Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+2026-12-25T22:32:00.000Z,SHA256,d9fbda1cbd455f5abcc8f4abfc3b46d977ab8f1cf6a3650cc60ca6e0777fa2a2,HIGH,Hybrid Analysis,"Hybrid Analysis: Trojan.Agent malicious sandbox sample (score 80/100, PE32+ executable for MS Win...)",
+2026-12-25T22:32:00.000Z,MD5,6cdbb6a62f25985e96ddbbabca336a19,HIGH,Hybrid Analysis,"Hybrid Analysis: Trojan.Agent malicious sandbox sample (score 80/100, PE32+ executable for MS Win...)",
+2026-12-25T22:32:00.000Z,SHA1,149b4c5060bdb02ebf3eb245eac63a8cce31ed47,HIGH,Hybrid Analysis,"Hybrid Analysis: Trojan.Agent malicious sandbox sample (score 80/100, PE32+ executable for MS Win...)",
+2026-12-25T22:31:29.000Z,MD5,e49bd93c5f29a00b50440a7dabff48e8,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 70/100),
+2026-12-25T22:31:29.000Z,SHA1,cf862e4cc2c3d03dc7cc370c3dc641f34ef7c2c4,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 70/100),
+2026-12-25T22:31:29.000Z,SHA256,6c7ac6e51bfcab0b38db983e934cee030245c0c51b90056b78064ad89c10ff23,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 70/100),
+2026-12-25T22:28:56.000Z,MD5,cbe46ee4c3b2632298040bad5c6fc734,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 80/100, Zip archive data, at least...)",
+2026-12-25T22:28:56.000Z,SHA1,9bd1c2c2bd0df89b61e66eb4c7313dea3462e9d7,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 80/100, Zip archive data, at least...)",
+2026-12-25T22:28:56.000Z,SHA256,6fd48f45aa2fd75b7a9a45526c9aba48457126395bb96770fd02f8483bb20bee,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 80/100, Zip archive data, at least...)",
 2026-12-25T22:26:51.000Z,SHA256,14a99cdabda01faa916f4f6b09145da12a07a3ea8b5f05d60caefe7b96a7359b,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 100% [tags: Android, DossierTap, PrivaraUnmask, TAJAPPS]",Android;DossierTap;PrivaraUnmask;TAJAPPS
+2026-12-25T22:24:46.000Z,SHA1,d4479438a96d6158725f4609c8704c6eb496560a,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 77/100, Android package (APK), with...)",
+2026-12-25T22:24:46.000Z,SHA256,c35eaf6a6c4a5dbf3a6d771c9099c36620405d5bae5f0a6ecb2afc2b99bf1229,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 77/100, Android package (APK), with...)",
+2026-12-25T22:24:46.000Z,MD5,a6efbca8d0ef04c6231d50aad88a861f,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 77/100, Android package (APK), with...)",
+2026-12-25T22:23:57.000Z,SHA256,7bb0c5b7da41c9b772e202516a8deacb8a44877e06bb6c7a512ab80e04345dc6,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)",
+2026-12-25T22:23:57.000Z,MD5,6ca4e2aad95669ac58bbfabb9da487fe,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)",
+2026-12-25T22:23:57.000Z,SHA1,58748305982d891eea201361a4ad206a52db3dfe,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)",
+2026-12-25T22:23:36.000Z,SHA1,78a9a7de654399cdbf073f43bb2438164deb9055,HIGH,Hybrid Analysis,"Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+2026-12-25T22:23:36.000Z,MD5,744fd997dee200951aa508e8b58db692,HIGH,Hybrid Analysis,"Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+2026-12-25T22:23:36.000Z,SHA256,09a6ed589dfffc57996de27bbefe8d3375b33b9f4cf24d1d3b39e4de367ad3c1,HIGH,Hybrid Analysis,"Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+2026-12-25T22:23:24.000Z,MD5,fa699e14db225251b92f953f097e6103,HIGH,Hybrid Analysis,"Hybrid Analysis: Tool.Convagent malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+2026-12-25T22:23:24.000Z,SHA1,e82008821c2cf01ce9db461839b87fe50e822458,HIGH,Hybrid Analysis,"Hybrid Analysis: Tool.Convagent malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+2026-12-25T22:23:24.000Z,SHA256,5ea10fc7e6fd0ecf7686d6edb5fdaa27f14ead9cfb8d6cbf0b063b50e2957fc7,HIGH,Hybrid Analysis,"Hybrid Analysis: Tool.Convagent malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+2026-12-25T22:20:58.000Z,MD5,94bdd901a31f54ca4c6834305f66582e,HIGH,Hybrid Analysis,"Hybrid Analysis: Section_entropy_high malicious sandbox sample (score 81/100, PE32+ executable for MS Win...)",
+2026-12-25T22:20:58.000Z,SHA1,81f38446e29c8e45ed8593dd92dd7b5d61f24783,HIGH,Hybrid Analysis,"Hybrid Analysis: Section_entropy_high malicious sandbox sample (score 81/100, PE32+ executable for MS Win...)",
+2026-12-25T22:20:58.000Z,SHA256,3d19bacaf64ec824d24ac9b8c7a7f8b8aeee9f9cefa8844417a1ac3c322a775e,HIGH,Hybrid Analysis,"Hybrid Analysis: Section_entropy_high malicious sandbox sample (score 81/100, PE32+ executable for MS Win...)",
+2026-12-25T22:19:03.000Z,SHA1,73efa9ae942aa28773d6104ab8a7f0a994126683,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)",
+2026-12-25T22:19:03.000Z,MD5,50912a2df7cf7c19e98c2344ce496412,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)",
+2026-12-25T22:19:03.000Z,SHA256,08b8079f7a13912dc5e72bd54fe08fcb7c401aea1eaaba8a7cb3bd773f57d1e0,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)",
 2026-12-25T22:18:37.000Z,SHA1,d1343416222ee3bd1307305c224f93dfbc82f4e1,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (exe, file: vNAL2.exe) [tags: exe]",exe
 2026-12-25T22:18:37.000Z,SHA256,65a4f57fb3c8e8c758a40c634c04002ff18af6a3528f64fa0a3c7e08a8e3a7d5,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (exe, file: vNAL2.exe) [tags: exe]",exe
 2026-12-25T22:18:37.000Z,MD5,5f15f803ca06ae5c56541005e41c45ee,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (exe, file: vNAL2.exe) [tags: exe]",exe
+2026-12-25T22:18:25.000Z,SHA1,7f1258a8ed5b2333b4f313c561a2413360555488,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)",
+2026-12-25T22:18:25.000Z,SHA256,02c8e471ff1b9622974e06af1b7d30df1b481b3f145ac046b2a8964be4cc6bbc,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)",
+2026-12-25T22:18:25.000Z,MD5,005935d399d7391bd53b8a068826bb2a,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)",
 2026-12-25T22:16:40.000Z,SHA256,be0276a11929a40b9356af1cf53ea24a3ae18ef7c6fbc71f2d9441a1a5aacbd7,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 100% [tags: Android, PrivaraUnmask, TAJAPPS]",Android;PrivaraUnmask;TAJAPPS
 2026-12-25T22:16:38.000Z,MD5,b1c5e413ae963893f6df860e98173987,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (apk, file: be0276a11929a40b9356af1cf53ea24a3ae18ef7c6fbc71f2d9441a1a5aacbd7.apk) [tags: apk, TAJAPPS]",apk;TAJAPPS
 2026-12-25T22:16:38.000Z,SHA1,61636d1fc1b2545c5fbe131585f1760cc86ed766,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (apk, file: be0276a11929a40b9356af1cf53ea24a3ae18ef7c6fbc71f2d9441a1a5aacbd7.apk) [tags: apk, TAJAPPS]",apk;TAJAPPS
+2026-12-25T22:13:32.000Z,SHA1,dd4ba1ae7a5856ee002a514723474b708381f868,HIGH,Hybrid Analysis,"Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+2026-12-25T22:13:32.000Z,SHA256,1fb2d08a220304fb32b67e4119f3375dc701dbc7b3d3623fb668d0c17098c7e9,HIGH,Hybrid Analysis,"Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+2026-12-25T22:13:32.000Z,MD5,002797fdee9a2b1b6728d8136578a9a2,HIGH,Hybrid Analysis,"Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+2026-12-25T22:13:11.000Z,SHA256,a8e9905b2c88bd643b14e5946f8495ec665c66f702b115e5216cf7afbb0877f2,HIGH,Hybrid Analysis,"Hybrid Analysis: Powcod.H.gen malicious sandbox sample (score 100/100, DOS batch file, ASCII text,...)",
+2026-12-25T22:13:11.000Z,MD5,a195cd13698a5a0802d1587d076d863c,HIGH,Hybrid Analysis,"Hybrid Analysis: Powcod.H.gen malicious sandbox sample (score 100/100, DOS batch file, ASCII text,...)",
+2026-12-25T22:13:11.000Z,SHA1,5eecd228d3fd94038fa1d7fac06fc1d739032495,HIGH,Hybrid Analysis,"Hybrid Analysis: Powcod.H.gen malicious sandbox sample (score 100/100, DOS batch file, ASCII text,...)",
+2026-12-25T22:11:22.000Z,SHA256,42971f7a6aaaa71212beabdf0892545021ae51833a83d09294bdd6078fe164b7,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)",
+2026-12-25T22:11:22.000Z,SHA1,267acd38371938c8d6a8cceabf2cc7bcf8e9e676,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)",
+2026-12-25T22:11:22.000Z,MD5,12058c27eb627d8aab137a1bf5ee924c,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)",
+2026-12-25T22:09:33.000Z,MD5,e835eb07e9fef369577e8080da27a152,HIGH,Hybrid Analysis,"Hybrid Analysis: LINUX.Agent malicious sandbox sample (score 100/100, ELF 64-bit LSB executable,...)",
+2026-12-25T22:09:33.000Z,SHA1,b20506b6b6bec1f28774ddd604af19d42cc7df3e,HIGH,Hybrid Analysis,"Hybrid Analysis: LINUX.Agent malicious sandbox sample (score 100/100, ELF 64-bit LSB executable,...)",
+2026-12-25T22:09:33.000Z,SHA256,594785e8805a43fce89066ee0357d915b2b60eea30cc1d1de1858f1afe783ba2,HIGH,Hybrid Analysis,"Hybrid Analysis: LINUX.Agent malicious sandbox sample (score 100/100, ELF 64-bit LSB executable,...)",
+2026-12-25T22:06:36.000Z,SHA256,656dd56bc9472fdd1117f6c6c638e900cfd7d099717fa49a942a3c6dd9ba20e3,HIGH,Hybrid Analysis,"Hybrid Analysis: Gen:Variant.Lazy malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)",
+2026-12-25T22:06:36.000Z,SHA1,469384c800b98079ecdfc663fb58e3e2c181dad3,HIGH,Hybrid Analysis,"Hybrid Analysis: Gen:Variant.Lazy malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)",
+2026-12-25T22:06:36.000Z,MD5,20b1508d7c1f6dd600cf377bc3c2d3e9,HIGH,Hybrid Analysis,"Hybrid Analysis: Gen:Variant.Lazy malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)",
 2026-12-25T22:00:02.000Z,SHA1,a1b2c3d4e5f6789012345678901234567890abcd,LOW,Static Pool,Static Pool: Flagged malicious indicator,
 2026-12-25T22:00:02.000Z,SHA1,1234567890abcdef1234567890abcdef12345678,LOW,Static Pool,Static Pool: Flagged malicious indicator,
 2026-12-25T21:51:54.000Z,SHA256,bf9643845ccc01d0dbf691b2c62db1626502ab4ec47f46700a3c2bf706a44885,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (exe, file: uu-6.26.1.exe) [tags: DeskMateBundle, exe, SteamAlertCore, SteamAlertDemo]",DeskMateBundle;exe;SteamAlertCore;SteamAlertDemo
