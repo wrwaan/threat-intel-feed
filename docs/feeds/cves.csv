@@ -1,4 +1,9 @@
 reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,cisa_kev,known_ransomware,affected_systems,title,source
+2026-12-26T03:31:23.000Z,CVE-2026-146900,40,HIGH,,,,False,False,Solace,"[GHSA CRITICAL] In Solace Event Broker before 10.26.11.15216, an integer overflow and resultant heap-based buffer...",GHSA
+2026-12-26T03:31:14.000Z,CVE-2026-160087,30,MEDIUM,8.7,,,False,False,authentik,[GHSA CVSS 8.7] authentik before 2026.5.9 and 2026.8.0 before 2026.8.7 contains an authentication bypass...,GHSA
+2026-12-26T03:31:13.000Z,CVE-2026-160088,30,MEDIUM,8.1,,,False,False,Teable,[GHSA CVSS 8.1] Teable before 2026-11-26T23-38-15Z.4093 contains an improper authentication vulnerability in...,GHSA
+2026-12-26T03:31:12.000Z,CVE-2026-160082,30,MEDIUM,7.4,,,False,False,jackc pgx 5.0.0,[GHSA CVSS 7.4] jackc pgx 5.0.0 before 5.14.0 contains an improper certificate host validation vulnerability in...,GHSA
+2026-12-26T03:31:10.000Z,CVE-2026-103052,45,HIGH,9.8,,,False,False,RSA,"[GHSA CVSS 9.8] In RSA Authentication Manager before 8.9 P4, there is an unauthenticated remote code execution...",GHSA
 2026-12-26T02:18:55.000Z,CVE-2026-160093,40,HIGH,9.1,,,False,False,OpenSign,[NVD CVSS 9.1] OpenSign before 3.3.1 contains a missing authorization vulnerability in the Parse class defaultdata_Otp that allows unauthenticated attackers to forge email login...,NVD
 2026-12-26T02:18:55.000Z,CVE-2026-160090,40,HIGH,9.1,,,False,False,OCO-Server,[NVD CVSS 9.1] OCO-Server before 1.3.0 contains an incorrect authorization vulnerability in CoreLogic::createDeploymentRule() and editDeploymentRule() that checks only group wri...,NVD
 2026-12-26T02:18:54.000Z,CVE-2026-160086,40,HIGH,9.1,,,False,False,authentik,[NVD CVSS 9.1] authentik before 2026.5.9 and 2026.8.0 before 2026.8.7 contains an authentication bypass vulnerability in the proxy outpost's nginx forward-auth handler that lets...,NVD
@@ -105,17 +110,9 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-12-22T20:19:25.000Z,CVE-2026-157089,45,HIGH,10.0,0.00711,0.5539,False,False,Four-Faith F-NR100,[NVD CVSS 10.0] A vulnerability was identified in Four-Faith F-NR100 2.0,NVD
 2026-12-22T19:44:18.000Z,CVE-2026-97386,40,HIGH,,0.00989,0.644,False,False,pip: AbstractIntegratedModule,[GHSA CRITICAL] AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer,GHSA
 2026-12-22T19:38:36.000Z,CVE-2026-63468,40,HIGH,9.1,,,False,False,maven: org.openidentityplatform.openam:openam-entitlements,[GHSA CVSS 9.1] OpenAM has remote code execution via XACML policy import,GHSA
-2026-12-22T19:35:49.000Z,CVE-2026-62261,50,HIGH,9.9,0.01072,0.6684,False,False,maven: org.openidentityplatform.openam:openam-scripting,[GHSA CVSS 9.9] OpenAM: Groovy script sandbox escape leads to authenticated RCE,GHSA
 2026-12-22T19:18:39.000Z,CVE-2026-156340,40,HIGH,9.1,0.00968,0.6376,False,False,TOTOLINK A950RG,[NVD CVSS 9.1] A vulnerability was determined in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104,NVD
 2026-12-22T19:18:39.000Z,CVE-2026-156337,45,HIGH,9.1,0.01354,0.7327,False,False,TOTOLINK A950RG,[NVD CVSS 9.1] A flaw has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104,NVD
 2026-12-22T19:18:38.000Z,CVE-2026-156255,50,HIGH,9.9,0.01317,0.7249,False,False,A security vulnerability has been detected in Linksys Velop LN1100,[NVD CVSS 9.9] A security vulnerability has been detected in Linksys Velop LN1100 1.0.9.216616,NVD
-2026-12-22T18:44:10.000Z,CVE-2026-145650,50,HIGH,10.0,0.01372,0.7362,False,False,npm: pnpm,[GHSA CVSS 10.0] pnpm v12 global-virtual-store escape: dependency manifest version path traversal writes files outside the store,GHSA
-2026-12-22T18:36:08.000Z,CVE-2026-93606,45,HIGH,10.0,0.00518,0.4557,False,False,npm: vm2,[GHSA CVSS 10.0] vm2 host Promise species handling allows sandbox escape,GHSA
-2026-12-22T18:36:06.000Z,CVE-2026-93603,45,HIGH,10.0,0.00528,0.4623,False,False,npm: vm2,[GHSA CVSS 10.0] vm2: Sandbox escape to host RCE via nullish this-receiver on non-strict host function,GHSA
-2026-12-22T18:33:11.000Z,CVE-2026-156447,40,HIGH,9.6,0.00419,0.3795,False,False,See GHSA advisory,[GHSA CVSS 9.6] The file transfer service of Yealink Devices does not enforce path scope restrictions. An actor...,GHSA
-2026-12-22T18:33:09.000Z,CVE-2026-155101,55,HIGH,9.8,0.08832,0.9546,False,False,password,[GHSA CVSS 9.8] A Unicode case-handling mismatch in the password reset feature of MongoDB Ops Manager lets an...,GHSA
-2026-12-22T18:33:09.000Z,CVE-2026-154895,40,HIGH,9.1,0.00653,0.53,False,False,Apache,[GHSA CVSS 9.1] Authorization bypass through User-Controlled key vulnerability in Apache Syncope. A delegated...,GHSA
-2026-12-22T18:33:08.000Z,CVE-2026-152139,40,HIGH,9.1,0.00408,0.3686,False,False,Apache,[GHSA CVSS 9.1] Improper verification of cryptographic signature vulnerability in Apache Syncope. Apache...,GHSA
 2026-12-22T16:24:22.000Z,CVE-2026-157933,40,HIGH,9.1,0.0097,0.6383,False,False,Hanko,[NVD CVSS 9.1] Hanko before 3.1.0 contains an improper authentication vulnerability in LinkAccount() that skips the email verification check for Flow API OAuth/OIDC logins,NVD
 2026-12-22T16:24:08.000Z,CVE-2026-157897,50,HIGH,9.9,0.01067,0.6672,False,False,SeaDoc sdoc-server,[NVD CVSS 9.9] SeaDoc sdoc-server through 3.0.11 contains a prototype pollution vulnerability in applyOperations() that allows authenticated users or edit-enabled share link hol...,NVD
 2026-12-22T16:23:36.000Z,CVE-2026-156911,45,HIGH,10.0,0.00439,0.3972,False,False,Edimax BR-6428nS,[NVD CVSS 10.0] A vulnerability was found in Edimax BR-6428nS 1.16,NVD
@@ -499,9 +496,9 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-09-25T00:00:00.000Z,CVE-2026-88996,65,CRITICAL,,0.00386,0.3445,True,False,"smub - WPForms - AI Form Builder for WordPress - Contact Forms,...",[VulnCheck KEV] wpforms wpforms Improper Neutralization of Input During Web Page Generation (1 exploits),VulnCheck KEV
 2026-09-25T00:00:00.000Z,CVE-2026-87902,75,CRITICAL,,0.95769,0.9987,True,False,WordPress - Core,[CISA KEV] WordPress Core Remote File Inclusion Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-85103,70,CRITICAL,,0.04287,0.9165,True,False,Check Point - Quantum Security Gateway,[VulnCheck KEV] checkpoint quantum_security_management Heap-based Buffer Overflow,VulnCheck KEV
-2026-09-25T00:00:00.000Z,CVE-2026-67279,55,HIGH,,,,True,False,MikroTik - RouterOS,[CISA KEV] Mikrotik RouterOS Improper Enforcement of Behavioral Workflow Vulnerability,CISA KEV
-2026-09-25T00:00:00.000Z,CVE-2026-65660,65,CRITICAL,,,,True,False,Microsoft - SharePoint,[CISA KEV] Microsoft SharePoint Code Injection Vulnerability,CISA KEV
-2026-09-25T00:00:00.000Z,CVE-2026-62062,65,CRITICAL,,,,True,False,Elementor - Website Builder,[VulnCheck KEV] Elementor Website Builder Cross-Site Request Forgery (1 exploits),VulnCheck KEV
+2026-09-25T00:00:00.000Z,CVE-2026-67279,70,CRITICAL,,0.35599,0.9855,True,False,MikroTik - RouterOS,[CISA KEV] Mikrotik RouterOS Improper Enforcement of Behavioral Workflow Vulnerability,CISA KEV
+2026-09-25T00:00:00.000Z,CVE-2026-65660,75,CRITICAL,,0.09852,0.9581,True,False,Microsoft - SharePoint,[CISA KEV] Microsoft SharePoint Code Injection Vulnerability,CISA KEV
+2026-09-25T00:00:00.000Z,CVE-2026-62062,65,CRITICAL,,0.00189,0.0844,True,False,Elementor - Website Builder,[VulnCheck KEV] Elementor Website Builder Cross-Site Request Forgery (1 exploits),VulnCheck KEV
 2026-09-24T00:00:00.000Z,CVE-2026-97246,65,CRITICAL,,,,True,False,ShortPixel - image_optimizer,[VulnCheck KEV] ShortPixel image_optimizer Deserialization of Untrusted Data,VulnCheck KEV
 2026-09-24T00:00:00.000Z,CVE-2026-71362,55,HIGH,,,,True,False,Adobe - Commerce and Magento,[CISA KEV] Adobe Commerce and Magento Incorrect Authorization Vulnerability,CISA KEV
 2026-09-24T00:00:00.000Z,CVE-2026-5430,55,HIGH,,,,True,False,WSO2 - Multiple Products,[CISA KEV] WSO2 Multiple Products Path Traversal Vulnerability,CISA KEV
