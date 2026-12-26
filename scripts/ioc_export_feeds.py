@@ -287,6 +287,10 @@ def main() -> None:
         if len(cols) < 3:
             continue
         ts, ip, reason = cols[0], cols[1], " | ".join(cols[2:])
+        # Belt-and-suspenders: drop any row sourced from legacy local IOC files
+        # or Static Pool placeholders.
+        if "local ioc" in reason.lower() or "static pool" in reason.lower():
+            continue
         src, tags = extract_meta(reason)
         ips.append({"reported_time": ts, "reported_time_iso": ts_to_iso(ts), "ip": ip, "source": src, "reason": reason, "tags": tags})
 
@@ -296,6 +300,10 @@ def main() -> None:
         if len(cols) < 4:
             continue
         ts, htype, hv, reason = cols[0], cols[1].upper(), cols[2].lower(), " | ".join(cols[3:])
+        # Belt-and-suspenders: drop any row sourced from legacy local IOC files
+        # or Static Pool placeholders.
+        if "local ioc" in reason.lower() or "static pool" in reason.lower():
+            continue
         src, tags = extract_meta(reason)
         hashes.append({"reported_time": ts, "reported_time_iso": ts_to_iso(ts), "hash_type": htype, "hash": hv, "source": src, "reason": reason, "tags": tags})
 
@@ -306,6 +314,10 @@ def main() -> None:
         if len(cols) < 3:
             continue
         ts, dom, reason = cols[0], cols[1].lower(), " | ".join(cols[2:])
+        # Belt-and-suspenders: drop any row sourced from legacy local IOC files
+        # or Static Pool placeholders.
+        if "local ioc" in reason.lower() or "static pool" in reason.lower():
+            continue
         # Exact-match shared platform filter: dropped BEFORE writing any output,
         # and attacker subdomains are NOT caught by the exact-match rule.
         if dom in SHARED_CDN_SAFELIST:

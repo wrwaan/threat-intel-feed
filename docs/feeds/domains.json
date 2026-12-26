@@ -1,51 +1,41 @@
 {
-  "updated_utc": "2026-12-26T01:00:58.000Z",
-  "count": 4728,
+  "updated_utc": "2026-12-26T01:12:47.000Z",
+  "count": 4678,
   "items": [
     {
-      "reported_time": "2026-12-26 01:00:01 UTC",
-      "reported_time_iso": "2026-12-26T01:00:01.000Z",
-      "domain": "vidar-c2.duckdns.org",
-      "source": "Local IOC feed (domains)",
-      "reason": "Local IOC feed (domains): Flagged malicious indicator",
-      "tags": [],
-      "confidence_tier": "LOW"
+      "reported_time": "2026-12-26 01:03:01 UTC",
+      "reported_time_iso": "2026-12-26T01:03:01.000Z",
+      "domain": "dqrkis.net",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown Stealer - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: etherhiding, infostealer, jar, minecraft]",
+      "tags": [
+        "etherhiding",
+        "infostealer",
+        "jar",
+        "minecraft"
+      ],
+      "confidence_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-26 01:00:01 UTC",
-      "reported_time_iso": "2026-12-26T01:00:01.000Z",
-      "domain": "qakbot-c2.net",
-      "source": "Local IOC feed (domains)",
-      "reason": "Local IOC feed (domains): Flagged malicious indicator",
+      "reported_time": "2026-12-26 01:00:45 UTC",
+      "reported_time_iso": "2026-12-26T01:00:45.000Z",
+      "domain": "dcngl3utljfgdgj5iisgcgjgbdnb5149w.oast.site",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Contacted by Malware sample",
       "tags": [],
-      "confidence_tier": "LOW"
+      "confidence_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-26 01:00:01 UTC",
-      "reported_time_iso": "2026-12-26T01:00:01.000Z",
-      "domain": "pandora-ransom.top",
-      "source": "Local IOC feed (domains)",
-      "reason": "Local IOC feed (domains): Flagged malicious indicator",
-      "tags": [],
-      "confidence_tier": "LOW"
-    },
-    {
-      "reported_time": "2026-12-26 01:00:01 UTC",
-      "reported_time_iso": "2026-12-26T01:00:01.000Z",
-      "domain": "blackcat-ransom.xyz",
-      "source": "Local IOC feed (domains)",
-      "reason": "Local IOC feed (domains): Flagged malicious indicator",
-      "tags": [],
-      "confidence_tier": "LOW"
-    },
-    {
-      "reported_time": "2026-12-26 01:00:01 UTC",
-      "reported_time_iso": "2026-12-26T01:00:01.000Z",
-      "domain": "alphvbbbbbbbb.onion",
-      "source": "Local IOC feed (domains)",
-      "reason": "Local IOC feed (domains): Flagged malicious indicator",
-      "tags": [],
-      "confidence_tier": "LOW"
+      "reported_time": "2026-12-26 01:00:27 UTC",
+      "reported_time_iso": "2026-12-26T01:00:27.000Z",
+      "domain": "hub-7631e60d.cf-ivlqurat.workers.dev",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",
+      "tags": [
+        "drainer",
+        "WalletDrainer"
+      ],
+      "confidence_tier": "HIGH"
     },
     {
       "reported_time": "2026-12-26 00:55:11 UTC",
@@ -1146,6 +1136,15 @@
       "confidence_tier": "HIGH"
     },
     {
+      "reported_time": "2026-12-26 00:46:47 UTC",
+      "reported_time_iso": "2026-12-26T00:46:47.000Z",
+      "domain": "byok-studio-downloads.s3.amazonaws.com",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Contacted by Malware sample",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
       "reported_time": "2026-12-26 00:46:21 UTC",
       "reported_time_iso": "2026-12-26T00:46:21.000Z",
       "domain": "moss-triao-3ag7r.pro",
@@ -1156,6 +1155,114 @@
         "compromised-website",
         "macOS"
       ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-26 00:44:54 UTC",
+      "reported_time_iso": "2026-12-26T00:44:54.000Z",
+      "domain": "o4511333990793216.ingest.us.sentry.io",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Contacted by Trojan.Agent sample",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-26 00:44:49 UTC",
+      "reported_time_iso": "2026-12-26T00:44:49.000Z",
+      "domain": "static.cloudflareinsights.com",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Contacted by Malware sample",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-26 00:44:49 UTC",
+      "reported_time_iso": "2026-12-26T00:44:49.000Z",
+      "domain": "play.google.com",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Contacted by Malware sample",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-26 00:44:49 UTC",
+      "reported_time_iso": "2026-12-26T00:44:49.000Z",
+      "domain": "ogads-pa.clients6.google.com",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Contacted by Malware sample",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-26 00:44:49 UTC",
+      "reported_time_iso": "2026-12-26T00:44:49.000Z",
+      "domain": "mtalk.google.com",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Contacted by Malware sample",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-26 00:44:49 UTC",
+      "reported_time_iso": "2026-12-26T00:44:49.000Z",
+      "domain": "gstatic.com",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Contacted by Malware sample",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-26 00:44:49 UTC",
+      "reported_time_iso": "2026-12-26T00:44:49.000Z",
+      "domain": "eamika.com",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Contacted by Malware sample",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-26 00:44:49 UTC",
+      "reported_time_iso": "2026-12-26T00:44:49.000Z",
+      "domain": "cloudflareinsights.com",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Contacted by Malware sample",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-26 00:44:49 UTC",
+      "reported_time_iso": "2026-12-26T00:44:49.000Z",
+      "domain": "clients2.google.com",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Contacted by Malware sample",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-26 00:44:49 UTC",
+      "reported_time_iso": "2026-12-26T00:44:49.000Z",
+      "domain": "android.clients.google.com",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Contacted by Malware sample",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-26 00:44:49 UTC",
+      "reported_time_iso": "2026-12-26T00:44:49.000Z",
+      "domain": "accounts.google.com",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Contacted by Malware sample",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-26 00:44:49 UTC",
+      "reported_time_iso": "2026-12-26T00:44:49.000Z",
+      "domain": "a.nel.cloudflare.com",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Contacted by Malware sample",
+      "tags": [],
       "confidence_tier": "HIGH"
     },
     {
@@ -21544,94 +21651,58 @@
       "confidence_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-26 00:30:01 UTC",
-      "reported_time_iso": "2026-12-26T00:30:01.000Z",
-      "domain": "trickbot-c2.xyz",
-      "source": "Local IOC feed (domains)",
-      "reason": "Local IOC feed (domains): Flagged malicious indicator",
+      "reported_time": "2026-12-26 00:37:52 UTC",
+      "reported_time_iso": "2026-12-26T00:37:52.000Z",
+      "domain": "sa1atik.cn",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Contacted by W64.MalwareX sample",
       "tags": [],
-      "confidence_tier": "LOW"
+      "confidence_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-26 00:30:01 UTC",
-      "reported_time_iso": "2026-12-26T00:30:01.000Z",
-      "domain": "risepro-c2.net",
-      "source": "Local IOC feed (domains)",
-      "reason": "Local IOC feed (domains): Flagged malicious indicator",
+      "reported_time": "2026-12-26 00:30:10 UTC",
+      "reported_time_iso": "2026-12-26T00:30:10.000Z",
+      "domain": "ctom42.tattoo",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Contacted by Malware sample",
       "tags": [],
-      "confidence_tier": "LOW"
+      "confidence_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-26 00:30:01 UTC",
-      "reported_time_iso": "2026-12-26T00:30:01.000Z",
-      "domain": "redline-c2.duckdns.org",
-      "source": "Local IOC feed (domains)",
-      "reason": "Local IOC feed (domains): Flagged malicious indicator",
+      "reported_time": "2026-12-26 00:28:07 UTC",
+      "reported_time_iso": "2026-12-26T00:28:07.000Z",
+      "domain": "ocsp.sectigo.com",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Contacted by Malware sample",
       "tags": [],
-      "confidence_tier": "LOW"
+      "confidence_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-26 00:30:01 UTC",
-      "reported_time_iso": "2026-12-26T00:30:01.000Z",
-      "domain": "ransom.extortioner.site",
-      "source": "Local IOC feed (domains)",
-      "reason": "Local IOC feed (domains): Flagged malicious indicator",
+      "reported_time": "2026-12-26 00:28:07 UTC",
+      "reported_time_iso": "2026-12-26T00:28:07.000Z",
+      "domain": "crt.sectigo.com",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Contacted by Malware sample",
       "tags": [],
-      "confidence_tier": "LOW"
+      "confidence_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-26 00:30:01 UTC",
-      "reported_time_iso": "2026-12-26T00:30:01.000Z",
-      "domain": "raccoon-stealer.xyz",
-      "source": "Local IOC feed (domains)",
-      "reason": "Local IOC feed (domains): Flagged malicious indicator",
+      "reported_time": "2026-12-26 00:28:07 UTC",
+      "reported_time_iso": "2026-12-26T00:28:07.000Z",
+      "domain": "crl.sectigo.com",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Contacted by Malware sample",
       "tags": [],
-      "confidence_tier": "LOW"
+      "confidence_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-26 00:30:01 UTC",
-      "reported_time_iso": "2026-12-26T00:30:01.000Z",
-      "domain": "lumma-c2.duckdns.org",
-      "source": "Local IOC feed (domains)",
-      "reason": "Local IOC feed (domains): Flagged malicious indicator",
+      "reported_time": "2026-12-26 00:24:13 UTC",
+      "reported_time_iso": "2026-12-26T00:24:13.000Z",
+      "domain": "share.google",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Contacted by Malware sample",
       "tags": [],
-      "confidence_tier": "LOW"
-    },
-    {
-      "reported_time": "2026-12-26 00:30:01 UTC",
-      "reported_time_iso": "2026-12-26T00:30:01.000Z",
-      "domain": "icedid-banking.org",
-      "source": "Local IOC feed (domains)",
-      "reason": "Local IOC feed (domains): Flagged malicious indicator",
-      "tags": [],
-      "confidence_tier": "LOW"
-    },
-    {
-      "reported_time": "2026-12-26 00:30:01 UTC",
-      "reported_time_iso": "2026-12-26T00:30:01.000Z",
-      "domain": "grandoreiro-brazil.top",
-      "source": "Local IOC feed (domains)",
-      "reason": "Local IOC feed (domains): Flagged malicious indicator",
-      "tags": [],
-      "confidence_tier": "LOW"
-    },
-    {
-      "reported_time": "2026-12-26 00:30:01 UTC",
-      "reported_time_iso": "2026-12-26T00:30:01.000Z",
-      "domain": "gozi-banking.top",
-      "source": "Local IOC feed (domains)",
-      "reason": "Local IOC feed (domains): Flagged malicious indicator",
-      "tags": [],
-      "confidence_tier": "LOW"
-    },
-    {
-      "reported_time": "2026-12-26 00:30:01 UTC",
-      "reported_time_iso": "2026-12-26T00:30:01.000Z",
-      "domain": "bianlian-ransom.onion",
-      "source": "Local IOC feed (domains)",
-      "reason": "Local IOC feed (domains): Flagged malicious indicator",
-      "tags": [],
-      "confidence_tier": "LOW"
+      "confidence_tier": "HIGH"
     },
     {
       "reported_time": "2026-12-26 00:20:25 UTC",
@@ -21659,6 +21730,42 @@
       "confidence_tier": "HIGH"
     },
     {
+      "reported_time": "2026-12-26 00:16:05 UTC",
+      "reported_time_iso": "2026-12-26T00:16:05.000Z",
+      "domain": "sivolu.com",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Contacted by Malware sample",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-26 00:03:53 UTC",
+      "reported_time_iso": "2026-12-26T00:03:53.000Z",
+      "domain": "papiez-clicer-default-rtdb.europe-west1.firebasedatabase.app",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Contacted by Malware_100.0 sample",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-26 00:03:51 UTC",
+      "reported_time_iso": "2026-12-26T00:03:51.000Z",
+      "domain": "palenza.co",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Contacted by Malware sample",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-26 00:03:51 UTC",
+      "reported_time_iso": "2026-12-26T00:03:51.000Z",
+      "domain": "images.palenza.co",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Contacted by Malware sample",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
       "reported_time": "2026-12-26 00:01:10 UTC",
       "reported_time_iso": "2026-12-26T00:01:10.000Z",
       "domain": "conflictly.app",
@@ -21681,45 +21788,117 @@
       "confidence_tier": "HIGH"
     },
     {
+      "reported_time": "2026-12-25 23:54:28 UTC",
+      "reported_time_iso": "2026-12-25T23:54:28.000Z",
+      "domain": "rarlab.com",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Contacted by Malware sample",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-25 23:54:28 UTC",
+      "reported_time_iso": "2026-12-25T23:54:28.000Z",
+      "domain": "ocsp.rootg2.amazontrust.com",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Contacted by Malware sample",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-25 23:54:28 UTC",
+      "reported_time_iso": "2026-12-25T23:54:28.000Z",
+      "domain": "ocsp.rootca1.amazontrust.com",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Contacted by Malware sample",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-25 23:54:28 UTC",
+      "reported_time_iso": "2026-12-25T23:54:28.000Z",
+      "domain": "ocsp.r2m01.amazontrust.com",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Contacted by Malware sample",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-25 23:54:28 UTC",
+      "reported_time_iso": "2026-12-25T23:54:28.000Z",
+      "domain": "ninite.com",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Contacted by Malware sample",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-25 23:54:28 UTC",
+      "reported_time_iso": "2026-12-25T23:54:28.000Z",
+      "domain": "ninite-tools.s3.amazonaws.com",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Contacted by Malware sample",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-25 23:54:28 UTC",
+      "reported_time_iso": "2026-12-25T23:54:28.000Z",
+      "domain": "launcher-public-service-prod06.ol.epicgames.com",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Contacted by Malware sample",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-25 23:54:28 UTC",
+      "reported_time_iso": "2026-12-25T23:54:28.000Z",
+      "domain": "download.scdn.co",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Contacted by Malware sample",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-25 23:54:28 UTC",
+      "reported_time_iso": "2026-12-25T23:54:28.000Z",
+      "domain": "dl.google.com",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Contacted by Malware sample",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-25 23:54:28 UTC",
+      "reported_time_iso": "2026-12-25T23:54:28.000Z",
+      "domain": "dl.discordapp.net",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Contacted by Malware sample",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-25 23:54:28 UTC",
+      "reported_time_iso": "2026-12-25T23:54:28.000Z",
+      "domain": "crl.r2s24.amazontrust.com",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Contacted by Malware sample",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-25 23:54:28 UTC",
+      "reported_time_iso": "2026-12-25T23:54:28.000Z",
+      "domain": "c.pki.goog",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Contacted by Malware sample",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
       "reported_time": "2026-12-25 23:53:01 UTC",
       "reported_time_iso": "2026-12-25T23:53:01.000Z",
       "domain": "wego6denuk.storage.googleapis.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 23:53:01 UTC",
-      "reported_time_iso": "2026-12-25T23:53:01.000Z",
-      "domain": "play.google.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 23:53:01 UTC",
-      "reported_time_iso": "2026-12-25T23:53:01.000Z",
-      "domain": "ogads-pa.clients6.google.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 23:53:01 UTC",
-      "reported_time_iso": "2026-12-25T23:53:01.000Z",
-      "domain": "mtalk.google.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 23:53:01 UTC",
-      "reported_time_iso": "2026-12-25T23:53:01.000Z",
-      "domain": "gstatic.com",
       "source": "Hybrid Analysis",
       "reason": "Hybrid Analysis: Contacted by Malware sample",
       "tags": [],
@@ -21737,34 +21916,7 @@
     {
       "reported_time": "2026-12-25 23:53:01 UTC",
       "reported_time_iso": "2026-12-25T23:53:01.000Z",
-      "domain": "clients2.google.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 23:53:01 UTC",
-      "reported_time_iso": "2026-12-25T23:53:01.000Z",
       "domain": "blog.blazingcdn.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 23:53:01 UTC",
-      "reported_time_iso": "2026-12-25T23:53:01.000Z",
-      "domain": "android.clients.google.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 23:53:01 UTC",
-      "reported_time_iso": "2026-12-25T23:53:01.000Z",
-      "domain": "accounts.google.com",
       "source": "Hybrid Analysis",
       "reason": "Hybrid Analysis: Contacted by Malware sample",
       "tags": [],
@@ -21841,15 +21993,6 @@
       "reported_time": "2026-12-25 23:42:35 UTC",
       "reported_time_iso": "2026-12-25T23:42:35.000Z",
       "domain": "static.nresystems.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 23:42:35 UTC",
-      "reported_time_iso": "2026-12-25T23:42:35.000Z",
-      "domain": "static.cloudflareinsights.com",
       "source": "Hybrid Analysis",
       "reason": "Hybrid Analysis: Contacted by Malware sample",
       "tags": [],
@@ -22035,15 +22178,6 @@
       "domain": "load.auraria.org",
       "source": "Hybrid Analysis",
       "reason": "Hybrid Analysis: Contacted by Kimsuky.BM trojan sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 23:33:09 UTC",
-      "reported_time_iso": "2026-12-25T23:33:09.000Z",
-      "domain": "papiez-clicer-default-rtdb.europe-west1.firebasedatabase.app",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware_100.0 sample",
       "tags": [],
       "confidence_tier": "HIGH"
     },
@@ -22285,33 +22419,6 @@
       "confidence_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-25 23:18:44 UTC",
-      "reported_time_iso": "2026-12-25T23:18:44.000Z",
-      "domain": "releases.astral.sh",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Trojan.Generic sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 23:14:38 UTC",
-      "reported_time_iso": "2026-12-25T23:14:38.000Z",
-      "domain": "cbfghnmi.sbs",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 23:14:38 UTC",
-      "reported_time_iso": "2026-12-25T23:14:38.000Z",
-      "domain": "a.nel.cloudflare.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
       "reported_time": "2026-12-25 23:10:34 UTC",
       "reported_time_iso": "2026-12-25T23:10:34.000Z",
       "domain": "mu.rk15.net",
@@ -22320,24 +22427,6 @@
       "tags": [
         "Vidar"
       ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 23:06:43 UTC",
-      "reported_time_iso": "2026-12-25T23:06:43.000Z",
-      "domain": "moneta365.sbs",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 23:06:43 UTC",
-      "reported_time_iso": "2026-12-25T23:06:43.000Z",
-      "domain": "challenges.cloudflare.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
       "confidence_tier": "HIGH"
     },
     {
@@ -22378,60 +22467,6 @@
       "confidence_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-25 23:03:55 UTC",
-      "reported_time_iso": "2026-12-25T23:03:55.000Z",
-      "domain": "m.realbahis461.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Generic.AsyncRAT.Marte.B sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 23:03:16 UTC",
-      "reported_time_iso": "2026-12-25T23:03:16.000Z",
-      "domain": "sivolu.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 23:02:25 UTC",
-      "reported_time_iso": "2026-12-25T23:02:25.000Z",
-      "domain": "btcchange24.sbs",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 23:00:41 UTC",
-      "reported_time_iso": "2026-12-25T23:00:41.000Z",
-      "domain": "music.youtube.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:53:51 UTC",
-      "reported_time_iso": "2026-12-25T22:53:51.000Z",
-      "domain": "m.polobet853.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Generic.AsyncRAT.Marte.B sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:51:40 UTC",
-      "reported_time_iso": "2026-12-25T22:51:40.000Z",
-      "domain": "dl2.filesyard.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
       "reported_time": "2026-12-25 22:50:24 UTC",
       "reported_time_iso": "2026-12-25T22:50:24.000Z",
       "domain": "app-c094f712.cf-926ipwkn.workers.dev",
@@ -22441,114 +22476,6 @@
         "drainer",
         "WalletDrainer"
       ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:50:20 UTC",
-      "reported_time_iso": "2026-12-25T22:50:20.000Z",
-      "domain": "x.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:50:20 UTC",
-      "reported_time_iso": "2026-12-25T22:50:20.000Z",
-      "domain": "ton.twimg.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:50:20 UTC",
-      "reported_time_iso": "2026-12-25T22:50:20.000Z",
-      "domain": "t.co",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:50:20 UTC",
-      "reported_time_iso": "2026-12-25T22:50:20.000Z",
-      "domain": "stun.l.google.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:50:20 UTC",
-      "reported_time_iso": "2026-12-25T22:50:20.000Z",
-      "domain": "pbs.twimg.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:50:20 UTC",
-      "reported_time_iso": "2026-12-25T22:50:20.000Z",
-      "domain": "o30969.ingest.us.sentry.io",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:50:20 UTC",
-      "reported_time_iso": "2026-12-25T22:50:20.000Z",
-      "domain": "jf.x.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:50:20 UTC",
-      "reported_time_iso": "2026-12-25T22:50:20.000Z",
-      "domain": "hf25u.link",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:50:20 UTC",
-      "reported_time_iso": "2026-12-25T22:50:20.000Z",
-      "domain": "creepylink.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:50:20 UTC",
-      "reported_time_iso": "2026-12-25T22:50:20.000Z",
-      "domain": "cdn.syndication.twimg.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:50:20 UTC",
-      "reported_time_iso": "2026-12-25T22:50:20.000Z",
-      "domain": "api.x.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:50:20 UTC",
-      "reported_time_iso": "2026-12-25T22:50:20.000Z",
-      "domain": "abs.twimg.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
       "confidence_tier": "HIGH"
     },
     {
@@ -22566,15 +22493,6 @@
       "confidence_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-25 22:43:45 UTC",
-      "reported_time_iso": "2026-12-25T22:43:45.000Z",
-      "domain": "m.maritbet188.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Generic.AsyncRAT.Marte.B sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
       "reported_time": "2026-12-25 22:40:21 UTC",
       "reported_time_iso": "2026-12-25T22:40:21.000Z",
       "domain": "u1145.cantdown.su",
@@ -22588,330 +22506,6 @@
       "confidence_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-25 22:38:51 UTC",
-      "reported_time_iso": "2026-12-25T22:38:51.000Z",
-      "domain": "setup.ui.local",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:38:04 UTC",
-      "reported_time_iso": "2026-12-25T22:38:04.000Z",
-      "domain": "edge-consumer-static.azureedge.net",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by MSIL.Agent sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:38:04 UTC",
-      "reported_time_iso": "2026-12-25T22:38:04.000Z",
-      "domain": "clients2.googleusercontent.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by MSIL.Agent sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:33:40 UTC",
-      "reported_time_iso": "2026-12-25T22:33:40.000Z",
-      "domain": "ok9.dev",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Generic.AsyncRAT.Marte.B sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:31:29 UTC",
-      "reported_time_iso": "2026-12-25T22:31:29.000Z",
-      "domain": "cdn.btloader.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:31:29 UTC",
-      "reported_time_iso": "2026-12-25T22:31:29.000Z",
-      "domain": "cdn.bidbrain.app",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:31:29 UTC",
-      "reported_time_iso": "2026-12-25T22:31:29.000Z",
-      "domain": "cdn.api.btloader.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:31:29 UTC",
-      "reported_time_iso": "2026-12-25T22:31:29.000Z",
-      "domain": "cd836371f1d.cdn.intergient.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:31:29 UTC",
-      "reported_time_iso": "2026-12-25T22:31:29.000Z",
-      "domain": "carbon-cdn.ccgateway.net",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:31:29 UTC",
-      "reported_time_iso": "2026-12-25T22:31:29.000Z",
-      "domain": "c2shb.pubgw.yahoo.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:31:29 UTC",
-      "reported_time_iso": "2026-12-25T22:31:29.000Z",
-      "domain": "c1.adform.net",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:31:29 UTC",
-      "reported_time_iso": "2026-12-25T22:31:29.000Z",
-      "domain": "c.amazon-adsystem.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:31:29 UTC",
-      "reported_time_iso": "2026-12-25T22:31:29.000Z",
-      "domain": "btloader.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:31:29 UTC",
-      "reported_time_iso": "2026-12-25T22:31:29.000Z",
-      "domain": "bh.contextweb.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:31:29 UTC",
-      "reported_time_iso": "2026-12-25T22:31:29.000Z",
-      "domain": "beacon.lynx.cognitivlabs.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:31:29 UTC",
-      "reported_time_iso": "2026-12-25T22:31:29.000Z",
-      "domain": "bcp.crwdcntrl.net",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:31:29 UTC",
-      "reported_time_iso": "2026-12-25T22:31:29.000Z",
-      "domain": "api.rlcdn.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:31:29 UTC",
-      "reported_time_iso": "2026-12-25T22:31:29.000Z",
-      "domain": "api.intentiq.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:31:29 UTC",
-      "reported_time_iso": "2026-12-25T22:31:29.000Z",
-      "domain": "api.btloader.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:31:29 UTC",
-      "reported_time_iso": "2026-12-25T22:31:29.000Z",
-      "domain": "ap.lijit.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:31:29 UTC",
-      "reported_time_iso": "2026-12-25T22:31:29.000Z",
-      "domain": "analytics.id5-tech.io",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:31:29 UTC",
-      "reported_time_iso": "2026-12-25T22:31:29.000Z",
-      "domain": "agent.intentiq.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:31:29 UTC",
-      "reported_time_iso": "2026-12-25T22:31:29.000Z",
-      "domain": "ads.yieldmo.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:31:29 UTC",
-      "reported_time_iso": "2026-12-25T22:31:29.000Z",
-      "domain": "ads.scorecardresearch.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:31:29 UTC",
-      "reported_time_iso": "2026-12-25T22:31:29.000Z",
-      "domain": "ad.turn.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:31:29 UTC",
-      "reported_time_iso": "2026-12-25T22:31:29.000Z",
-      "domain": "ad.doubleclick.net",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:31:29 UTC",
-      "reported_time_iso": "2026-12-25T22:31:29.000Z",
-      "domain": "ad.360yield.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:31:29 UTC",
-      "reported_time_iso": "2026-12-25T22:31:29.000Z",
-      "domain": "ad-delivery.net",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:31:29 UTC",
-      "reported_time_iso": "2026-12-25T22:31:29.000Z",
-      "domain": "acdn.adnxs.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:31:29 UTC",
-      "reported_time_iso": "2026-12-25T22:31:29.000Z",
-      "domain": "abeabe2b6ff179dba6f7383119bd2bd0.safeframe.googlesyndication.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:31:29 UTC",
-      "reported_time_iso": "2026-12-25T22:31:29.000Z",
-      "domain": "ab.dns-finder.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:31:29 UTC",
-      "reported_time_iso": "2026-12-25T22:31:29.000Z",
-      "domain": "aa.agkn.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:31:29 UTC",
-      "reported_time_iso": "2026-12-25T22:31:29.000Z",
-      "domain": "a.tribalfusion.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:31:29 UTC",
-      "reported_time_iso": "2026-12-25T22:31:29.000Z",
-      "domain": "a.ad.gt",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Malware sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:23:36 UTC",
-      "reported_time_iso": "2026-12-25T22:23:36.000Z",
-      "domain": "m.sutbet385.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Generic.AsyncRAT.Marte.B sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:20:58 UTC",
-      "reported_time_iso": "2026-12-25T22:20:58.000Z",
-      "domain": "synthetic.zone",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Section_entropy_high sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
       "reported_time": "2026-12-25 22:20:24 UTC",
       "reported_time_iso": "2026-12-25T22:20:24.000Z",
       "domain": "svc-1a0e7670.cf-kpiddzq8.workers.dev",
@@ -22921,24 +22515,6 @@
         "drainer",
         "WalletDrainer"
       ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:13:32 UTC",
-      "reported_time_iso": "2026-12-25T22:13:32.000Z",
-      "domain": "tr.pusulabet12.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Generic.AsyncRAT.Marte.B sample",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 22:13:11 UTC",
-      "reported_time_iso": "2026-12-25T22:13:11.000Z",
-      "domain": "pool.supportxmr.com",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Contacted by Powcod.H.gen sample",
-      "tags": [],
       "confidence_tier": "HIGH"
     },
     {
@@ -47977,30 +47553,6 @@
       "reason": "ThreatFox: StrelaStealer - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: StrelaStealer]",
       "tags": [
         "StrelaStealer"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-19 01:02:15 UTC",
-      "reported_time_iso": "2026-12-19T01:02:15.000Z",
-      "domain": "baithakkrafts.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: compromised, etherhide]",
-      "tags": [
-        "compromised",
-        "etherhide"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-19 01:02:15 UTC",
-      "reported_time_iso": "2026-12-19T01:02:15.000Z",
-      "domain": "bagage.org",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: compromised, etherhide]",
-      "tags": [
-        "compromised",
-        "etherhide"
       ],
       "confidence_tier": "HIGH"
     },

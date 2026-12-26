@@ -596,71 +596,11 @@ def build_indicators(
                         put_hash(val, "MD5", its, 3, reason)
                     stats["otx"] += 1
 
-    # 4. Merge ALL local /root/.nanobot/workspace/ioc/*.txt files (e.g. ioc_ransomware.txt, ioc_ips.txt, etc.)
-    for path in sorted(IOC_DIR.glob("*.txt")):
-        if path.name == "ioc_cves.txt":
-            continue
-        cat = path.stem.replace("ioc_", "")
-        mtime = file_mtime_ts(path)
-        header_ts = mtime
-        try:
-            raw_lines = path.read_text(encoding="utf-8", errors="replace").splitlines()
-        except Exception:
-            continue
-        for line in raw_lines[:12]:
-            if "Last Updated:" in line:
-                header_ts = norm_ts(line.split("Last Updated:", 1)[1], fallback=mtime)
-                break
-        for line in raw_lines:
-            s = line.strip()
-            if not s or s.startswith("#") or s.startswith("=") or s.startswith("---"):
-                continue
-            if any(s.startswith(p) for p in ("Last Updated:", "Rotation ID:", "NOTE:", "MALICIOUS ", "RANSOMWARE ", "IOC ", "MALWARE ", "STEALER ", "TROJAN ", "OILGAS ", "OT ")):
-                continue
-            parts = [p.strip() for p in s.split("|")]
-            val = parts[0]
-            src = parts[1] if len(parts) >= 2 else ""
-            src_key = src.lower()
-            base_reason = ""
-            for k, desc in SOURCE_REASONS.items():
-                if k in src_key:
-                    base_reason = desc
-                    break
-            if not base_reason:
-                base_reason = f"{src}: Flagged malicious indicator" if src else f"Local IOC feed ({cat}): Flagged malicious indicator"
-            if cat not in ("ips", "hashes", "domains", "research", "ransomware"):
-                base_reason += f" [{cat}]"
-
-            # Determine indicator type and preserve first-seen timestamp
-            ip = is_valid_ip(val.split(":")[0])
-            if ip:
-                ts = cache.setdefault(f"ip:{ip}", header_ts)
-                put_ip(ip, ts, 1, base_reason)
-                stats["local"] += 1
-                continue
-            if RE_SHA256.fullmatch(val):
-                h = val.lower()
-                ts = cache.setdefault(f"h:{h}", header_ts)
-                put_hash(h, "SHA256", ts, 1, base_reason)
-                stats["local"] += 1
-                continue
-            if RE_SHA1.fullmatch(val):
-                h = val.lower()
-                ts = cache.setdefault(f"h:{h}", header_ts)
-                put_hash(h, "SHA1", ts, 1, base_reason)
-                stats["local"] += 1
-                continue
-            if RE_MD5.fullmatch(val):
-                h = val.lower()
-                ts = cache.setdefault(f"h:{h}", header_ts)
-                put_hash(h, "MD5", ts, 1, base_reason)
-                stats["local"] += 1
-                continue
-            host = extract_host(val)
-            if host and is_valid_domain(host):
-                ts = cache.setdefault(f"d:{host}", header_ts)
-                put_dom(host, ts, 1, base_reason)
-                stats["local"] += 1
+    # 4. (REMOVED) The old Step 4 "Merge ALL local /root/.nanobot/workspace/ioc/*.txt"
+    #    legacy ingest and the `ioc_update.sh` / "Static Pool" local placeholders
+    #    were deliberately deleted. build_indicators() now ONLY pulls live upstream
+    #    CTI APIs (Feodo, ThreatFox, MalwareBazaar, URLhaus, OTX) and never ingests
+    #    legacy local files or static-pool placeholders.
 
     # Update cache with authoritative upstream timestamps
     for k, v in ips.items():
