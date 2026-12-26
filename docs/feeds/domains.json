@@ -1,7 +1,49 @@
 {
-  "updated_utc": "2026-12-25T23:30:52.000Z",
+  "updated_utc": "2026-12-26T00:01:08.000Z",
   "count": 2382,
   "items": [
+    {
+      "reported_time": "2026-12-25 23:55:33 UTC",
+      "reported_time_iso": "2026-12-25T23:55:33.000Z",
+      "domain": "raw.githubusercontent.com",
+      "pihole_excluded": true,
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (online) [tags: DEVPOPPER, github, js, PolinRider]",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-25 23:50:14 UTC",
+      "reported_time_iso": "2026-12-25T23:50:14.000Z",
+      "domain": "blue-box-440.cf-jy7vstnt.workers.dev",
+      "pihole_excluded": false,
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, InfernoDrainer, WalletDrainer]",
+      "tags": [
+        "drainer",
+        "InfernoDrainer",
+        "WalletDrainer"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-25 23:40:24 UTC",
+      "reported_time_iso": "2026-12-25T23:40:24.000Z",
+      "domain": "gate-7e8c05c7.cf-rx4pojvj.workers.dev",
+      "pihole_excluded": false,
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",
+      "tags": [
+        "drainer",
+        "WalletDrainer"
+      ],
+      "confidence_tier": "HIGH"
+    },
     {
       "reported_time": "2026-12-25 23:30:01 UTC",
       "reported_time_iso": "2026-12-25T23:30:01.000Z",
@@ -22,21 +64,6 @@
       "tags": [
         "ClickFix",
         "FakeCaptcha"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 23:23:42 UTC",
-      "reported_time_iso": "2026-12-25T23:23:42.000Z",
-      "domain": "raw.githubusercontent.com",
-      "pihole_excluded": true,
-      "source": "URLhaus",
-      "reason": "URLhaus: malware_download (online) [tags: DEVPOPPER, github, js, PolinRider]",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider"
       ],
       "confidence_tier": "HIGH"
     },
@@ -2625,7 +2652,7 @@
     {
       "reported_time": "2026-12-25 23:00:01 UTC",
       "reported_time_iso": "2026-12-25T23:00:01.000Z",
-      "domain": "inc-ransomware.onion",
+      "domain": "rhysida-hacker.onion",
       "pihole_excluded": false,
       "source": "Local IOC feed (domains)",
       "reason": "Local IOC feed (domains): Flagged malicious indicator",
@@ -2675,18 +2702,14 @@
       "confidence_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-25 22:26:28 UTC",
-      "reported_time_iso": "2026-12-25T22:26:28.000Z",
-      "domain": "dropbox.com",
-      "pihole_excluded": true,
-      "source": "URLhaus",
-      "reason": "URLhaus: malware_download (online) [tags: hyperbeamparty.com, kitwatch, phishing]",
-      "tags": [
-        "hyperbeamparty.com",
-        "kitwatch",
-        "phishing"
-      ],
-      "confidence_tier": "HIGH"
+      "reported_time": "2026-12-25 22:30:01 UTC",
+      "reported_time_iso": "2026-12-25T22:30:01.000Z",
+      "domain": "lockbit-c2-darknet.io",
+      "pihole_excluded": false,
+      "source": "Local IOC feed (domains)",
+      "reason": "Local IOC feed (domains): Flagged malicious indicator",
+      "tags": [],
+      "confidence_tier": "LOW"
     },
     {
       "reported_time": "2026-12-25 22:20:24 UTC",
@@ -2727,7 +2750,17 @@
     {
       "reported_time": "2026-12-25 22:00:02 UTC",
       "reported_time_iso": "2026-12-25T22:00:02.000Z",
-      "domain": "ransomhub555.onion",
+      "domain": "ransom.extortioner.site",
+      "pihole_excluded": false,
+      "source": "Local IOC feed (domains)",
+      "reason": "Local IOC feed (domains): Flagged malicious indicator",
+      "tags": [],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-25 22:00:02 UTC",
+      "reported_time_iso": "2026-12-25T22:00:02.000Z",
+      "domain": "r3ysida666666.onion",
       "pihole_excluded": false,
       "source": "Local IOC feed (domains)",
       "reason": "Local IOC feed (domains): Flagged malicious indicator",
@@ -2738,16 +2771,6 @@
       "reported_time": "2026-12-25 22:00:02 UTC",
       "reported_time_iso": "2026-12-25T22:00:02.000Z",
       "domain": "lumma-c2.duckdns.org",
-      "pihole_excluded": false,
-      "source": "Local IOC feed (domains)",
-      "reason": "Local IOC feed (domains): Flagged malicious indicator",
-      "tags": [],
-      "confidence_tier": "LOW"
-    },
-    {
-      "reported_time": "2026-12-25 22:00:02 UTC",
-      "reported_time_iso": "2026-12-25T22:00:02.000Z",
-      "domain": "dridex-banking.top",
       "pihole_excluded": false,
       "source": "Local IOC feed (domains)",
       "reason": "Local IOC feed (domains): Flagged malicious indicator",
@@ -2792,6 +2815,16 @@
     {
       "reported_time": "2026-12-25 21:30:01 UTC",
       "reported_time_iso": "2026-12-25T21:30:01.000Z",
+      "domain": "vidar-c2.duckdns.org",
+      "pihole_excluded": false,
+      "source": "Local IOC feed (domains)",
+      "reason": "Local IOC feed (domains): Flagged malicious indicator",
+      "tags": [],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-25 21:30:01 UTC",
+      "reported_time_iso": "2026-12-25T21:30:01.000Z",
       "domain": "stealc-c2.duckdns.org",
       "pihole_excluded": false,
       "source": "Local IOC feed (domains)",
@@ -2812,17 +2845,7 @@
     {
       "reported_time": "2026-12-25 21:30:01 UTC",
       "reported_time_iso": "2026-12-25T21:30:01.000Z",
-      "domain": "redline-c2.duckdns.org",
-      "pihole_excluded": false,
-      "source": "Local IOC feed (domains)",
-      "reason": "Local IOC feed (domains): Flagged malicious indicator",
-      "tags": [],
-      "confidence_tier": "LOW"
-    },
-    {
-      "reported_time": "2026-12-25 21:30:01 UTC",
-      "reported_time_iso": "2026-12-25T21:30:01.000Z",
-      "domain": "pandora-ransom.top",
+      "domain": "qakbot-c2.net",
       "pihole_excluded": false,
       "source": "Local IOC feed (domains)",
       "reason": "Local IOC feed (domains): Flagged malicious indicator",
@@ -2853,16 +2876,6 @@
       "reported_time": "2026-12-25 21:30:01 UTC",
       "reported_time_iso": "2026-12-25T21:30:01.000Z",
       "domain": "emotet-payload.xyz",
-      "pihole_excluded": false,
-      "source": "Local IOC feed (domains)",
-      "reason": "Local IOC feed (domains): Flagged malicious indicator",
-      "tags": [],
-      "confidence_tier": "LOW"
-    },
-    {
-      "reported_time": "2026-12-25 21:30:01 UTC",
-      "reported_time_iso": "2026-12-25T21:30:01.000Z",
-      "domain": "blackcat-ransom.xyz",
       "pihole_excluded": false,
       "source": "Local IOC feed (domains)",
       "reason": "Local IOC feed (domains): Flagged malicious indicator",
@@ -30075,18 +30088,6 @@
       "reported_time": "2026-12-19 00:10:08 UTC",
       "reported_time_iso": "2026-12-19T00:10:08.000Z",
       "domain": "sioglabolserver.com",
-      "pihole_excluded": false,
-      "source": "ThreatFox",
-      "reason": "ThreatFox: StrelaStealer - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: StrelaStealer]",
-      "tags": [
-        "StrelaStealer"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-18 23:55:38 UTC",
-      "reported_time_iso": "2026-12-18T23:55:38.000Z",
-      "domain": "stories.guyanalive.com",
       "pihole_excluded": false,
       "source": "ThreatFox",
       "reason": "ThreatFox: StrelaStealer - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: StrelaStealer]",
