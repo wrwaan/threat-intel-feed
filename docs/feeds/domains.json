@@ -1,7 +1,19 @@
 {
-  "updated_utc": "2026-12-26T19:30:43.000Z",
-  "count": 6393,
+  "updated_utc": "2026-12-26T20:00:30.000Z",
+  "count": 6392,
   "items": [
+    {
+      "reported_time": "2026-12-26 19:40:35 UTC",
+      "reported_time_iso": "2026-12-26T19:40:35.000Z",
+      "domain": "net-9d1b4826.odylicast.workers.dev",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",
+      "tags": [
+        "drainer",
+        "WalletDrainer"
+      ],
+      "confidence_tier": "HIGH"
+    },
     {
       "reported_time": "2026-12-26 19:05:34 UTC",
       "reported_time_iso": "2026-12-26T19:05:34.000Z",
@@ -69644,31 +69656,6 @@
       "reason": "ThreatFox: StrelaStealer - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: StrelaStealer]",
       "tags": [
         "StrelaStealer"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-19 19:58:01 UTC",
-      "reported_time_iso": "2026-12-19T19:58:01.000Z",
-      "domain": "pranidhi.in",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: compromised, etherhide]",
-      "tags": [
-        "compromised",
-        "etherhide"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-19 19:32:59 UTC",
-      "reported_time_iso": "2026-12-19T19:32:59.000Z",
-      "domain": "k74mhmy3.marshalassociates.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake, mac-0xa07e, macOS]",
-      "tags": [
-        "ClearFake",
-        "mac-0xa07e",
-        "macOS"
       ],
       "confidence_tier": "HIGH"
     },
