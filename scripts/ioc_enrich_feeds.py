@@ -1,9 +1,5 @@
 #!/usr/bin/env python3
-"""Enrich and sort IOC feeds from configured sources.
-
-Reads authenticated feeds (Abuse.ch, AlienVault OTX) and public feeds
-(CISA KEV, NVD, FIRST EPSS, Feodo Tracker, local IOC/*.txt) and writes
-feeds to $IOC_DIR/pihole (default ./data/pihole).
+"""Enrich and sort IOC feeds on 10.8.0.5 (served on port 8085).
 
 Outputs (all sorted NEWEST FIRST by reported UTC timestamp):
 - critical_cves.txt    : REPORTED_TIME | CVE_ID | AFFECTED_SYSTEMS | CVE_TITLE
@@ -12,8 +8,6 @@ Outputs (all sorted NEWEST FIRST by reported UTC timestamp):
 - domains.txt          : REPORTED_TIME | DOMAIN | MALICIOUS_REASON
 - pihole_blocklist.txt : 0.0.0.0 <domain> # REPORTED_TIME | MALICIOUS_REASON
 """
-
-from __future__ import annotations
 
 import ipaddress
 import json
@@ -26,17 +20,9 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-# ---------------------------------------------------------------------------
-# Paths are env-configurable so this repo runs anywhere (default: ./data).
-#   IOC_DIR    - directory holding raw IOC/*.txt inputs and the first-seen cache
-#   OUT_DIR    - directory receiving generated feeds (default: $IOC_DIR/pihole)
-#   UPDATE_SH  - optional legacy script used only to pick up API keys;
-#                set IOC_UPDATE_SH to your local path, or leave it unset and
-#                supply keys via env vars instead (ABUSECH_AUTH_KEY / OTX_API_KEY)
-# ---------------------------------------------------------------------------
-IOC_DIR = Path(os.getenv("IOC_DIR", "./data")).expanduser()
+IOC_DIR = Path("/root/.nanobot/workspace/ioc")
 OUT_DIR = IOC_DIR / "pihole"
-UPDATE_SH = Path(os.getenv("IOC_UPDATE_SH")) if os.getenv("IOC_UPDATE_SH") else None
+UPDATE_SH = Path("/root/.nanobot/workspace/scripts/ioc_update.sh")
 CACHE_PATH = IOC_DIR / ".first_seen_cache.json"
 TIMEOUT = 20
 UA = "nanobot-ioc-feed/2.2"
@@ -83,6 +69,20 @@ PIHOLE_EXCLUDE_DOMAINS = {
 }
 EXCLUDE_TAG = "[shared platform, excluded from pihole]"
 
+# Public feeds must be 100% shared-platform-clean (exact-match only).
+try:
+    from ioc_export_feeds import SHARED_CDN_SAFELIST  # noqa: E402
+except Exception:  # pragma: no cover - fallback if run standalone
+    SHARED_CDN_SAFELIST = {
+        "raw.githubusercontent.com", "github.com", "gist.github.com", "gist.githubusercontent.com",
+        "objects.githubusercontent.com", "codeload.github.com", "cdn.discordapp.com", "media.discordapp.net",
+        "discord.com", "discordapp.com", "drive.google.com", "docs.google.com", "storage.googleapis.com",
+        "firebasestorage.googleapis.com", "google.com", "dropbox.com", "dl.dropboxusercontent.com",
+        "onedrive.live.com", "gitlab.com", "bitbucket.org", "pastebin.com", "archive.org", "mega.nz",
+        "mediafire.com", "t.me", "telegram.org", "s3.amazonaws.com", "bit.ly", "tinyurl.com", "aka.ms",
+        "cloudflare.com", "microsoft.com", "apple.com", "amazon.com",
+    }
+
 RE_CVE = re.compile(r"\bCVE-\d{4}-\d{4,7}\b", re.I)
 RE_SHA256 = re.compile(r"\b[0-9a-fA-F]{64}\b")
 RE_SHA1 = re.compile(r"\b[0-9a-fA-F]{40}\b")
@@ -109,23 +109,11 @@ SOURCE_REASONS = {
 
 
 def load_keys() -> dict[str, str]:
-    """Load API keys from the environment (preferred) or a local update script.
-
-    Keys are never read from the repository. Environment variables take
-    precedence: ABUSECH_AUTH_KEY / ABUSE_CH_KEY / ABUSEKEY and OTX_API_KEY.
-    """
     keys: dict[str, str] = {}
-    if os.getenv("ABUSECH_AUTH_KEY"):
-        keys["abusech"] = os.environ["ABUSECH_AUTH_KEY"]
-    elif os.getenv("ABUSE_CH_KEY"):
-        keys["abusech"] = os.environ["ABUSE_CH_KEY"]
-    elif os.getenv("ABUSEKEY"):
-        keys["abusech"] = os.environ["ABUSEKEY"]
-    if os.getenv("OTX_API_KEY"):
-        keys["otx"] = os.environ["OTX_API_KEY"]
-    if UPDATE_SH is not None and UPDATE_SH.exists():
-        try:
-            text = UPDATE_SH.read_text(encoding="utf-8", errors="replace")
+    if not UPDATE_SH.exists():
+        return keys
+    try:
+        text = UPDATE_SH.read_text(encoding="utf-8", errors="replace")
     except Exception:
         return keys
 
@@ -326,6 +314,39 @@ def atomic_write(path: Path, lines: list[str]) -> None:
             os.unlink(tmp_name)
 
 
+def prune_rows(
+    rows: list[tuple],
+    keep_prefix: str | None = None,
+) -> tuple[list[tuple], int]:
+    """Drop rows older than the cutoff, keeping new/unparseable timestamps.
+
+    Keeps rows whose reason starts with `keep_prefix` (e.g. live Feodo C2).
+    Timestamp format is "<ts> | prio | ..." for 3-tuples, "<ts> | prio | type | ..."
+    for hashes, so the timestamp is always index 0.
+
+    Returns (kept_rows, pruned_count).
+    """
+    cutoff_rows = [r for r in rows if is_fresh_row(r, keep_prefix)]
+    pruned = len(rows) - len(cutoff_rows)
+    return cutoff_rows, pruned
+
+PRUNE_CUTOFF = datetime.now(timezone.utc) - timedelta(days=30)
+
+def is_fresh_row(row: tuple, keep_prefix: str | None = None) -> bool:
+    """True if the indicator should be kept (fresh, unparseable ts, or exempt)."""
+    if keep_prefix and len(row) >= 3 and str(row[2]).startswith(keep_prefix):
+        return True
+    ts = str(row[0]).strip()
+    try:
+        s = ts.replace("T", " ")
+        if s.upper().endswith("UTC"):
+            s = s[:-3]
+        dt = datetime.strptime(s[:19], "%Y-%m-%d %H:%M:%S").replace(tzinfo=timezone.utc)
+        return dt >= PRUNE_CUTOFF
+    except Exception:
+        # Unparseable timestamp: keep (a bad value must never evict a real indicator).
+        return True
+
 def prune_stale(
     ips: list[tuple[str, str, str]],
     hashes: list[tuple[str, str, str, str]],
@@ -336,26 +357,14 @@ def prune_stale(
 
     CVEs are NOT pruned - CISA KEV entries stay valuable even when old.
     Unparseable timestamps are KEPT so a bad value can never evict a real indicator.
+    Feodo Tracker C2 IPs are exempt from the 30-day cutoff so active botnet
+    command-and-control infrastructure is never dropped.
     Returns (ips, hashes, domains, pruned_count).
     """
-    def ts_of(ts: str) -> datetime | None:
-        try:
-            s = str(ts).strip().replace("T", " ")
-            if s.upper().endswith("UTC"):
-                s = s[:-3]
-            return datetime.strptime(s[:19], "%Y-%m-%d %H:%M:%S").replace(tzinfo=timezone.utc)
-        except Exception:
-            return None
+    global PRUNE_CUTOFF
+    PRUNE_CUTOFF = cutoff
 
-    def fresh(ts: str) -> bool:
-        dt = ts_of(ts)
-        return dt is None or dt >= cutoff
-
-    def prune_rows(rows: list) -> tuple[list, int]:
-        kept = [r for r in rows if fresh(r[0])]
-        return kept, len(rows) - len(kept)
-
-    ips, n_ips = prune_rows(ips)
+    ips, n_ips = prune_rows(ips, keep_prefix="Feodo Tracker:")
     hashes, n_hashes = prune_rows(hashes)
     domains, n_dom = prune_rows(domains)
     pruned = n_ips + n_hashes + n_dom
@@ -587,7 +596,7 @@ def build_indicators(
                         put_hash(val, "MD5", its, 3, reason)
                     stats["otx"] += 1
 
-    # 4. Merge ALL local IOC/*.txt files in IOC_DIR (e.g. ioc_ransomware.txt, ioc_ips.txt, etc.)
+    # 4. Merge ALL local /root/.nanobot/workspace/ioc/*.txt files (e.g. ioc_ransomware.txt, ioc_ips.txt, etc.)
     for path in sorted(IOC_DIR.glob("*.txt")):
         if path.name == "ioc_cves.txt":
             continue
@@ -718,11 +727,15 @@ def main() -> None:
     ] + [f"{ts} | {htype} | {hv} | {reason}" for ts, htype, hv, reason in hashes]
     atomic_write(OUT_DIR / "hashes.txt", hash_lines)
 
-    # 4. domains.txt
+    # 4. domains.txt (public feed: shared CDN platforms dropped here so every
+    # public domain feed is 100% safelist-clean; exact-match only, so
+    # attacker subdomains such as *.workers.dev / *.duckdns.org are kept).
+    shared_domains = [d for d in domains if d[1] in SHARED_CDN_SAFELIST]
+    domains = [d for d in domains if d[1] not in SHARED_CDN_SAFELIST]
     dom_lines = [
         "# Malicious Domain Feed (Sorted Newest First)",
         f"# Last Updated: {now_str}",
-        f"# Total Entries: {len(domains)}",
+        f"# Total Entries: {len(domains)} (excludes {len(shared_domains)} shared CDN/platforms)",
         "# Format: REPORTED_TIME | DOMAIN | MALICIOUS_REASON",
         "",
     ] + [f"{ts} | {dom} | {reason}" for ts, dom, reason in domains]

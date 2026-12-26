@@ -22,6 +22,8 @@ import ipaddress
 import json
 import os
 import re
+import socket
+import subprocess
 import tempfile
 import unicodedata
 import urllib.parse
@@ -39,6 +41,53 @@ UA = "nanobot-ioc-extra/1.0"
 
 RE_CVE = re.compile(r"\bCVE-\d{4}-\d{4,7}\b", re.I)
 RE_SHA256 = re.compile(r"\b[0-9a-fA-F]{64}\b")
+RE_SHA1 = re.compile(r"\b[0-9a-fA-F]{40}\b")
+RE_MD5 = re.compile(r"\b[0-9a-fA-F]{32}\b")
+# DigitalSide latesthashes.txt mixes MD5 (32) / SHA1 (40) / SHA256 (64); pick the
+# longest matching hex run and label it by length.
+HASH_RX = ((64, "SHA256", RE_SHA256), (40, "SHA1", RE_SHA1), (32, "MD5", RE_MD5))
+
+# api.github.com is often pinned to 0.0.0.0 by local resolvers, so a plain
+# urllib fetch fails with connection refused (000). Prefer IPv4 and, when the
+# hostname does not resolve publicly, retry against the real GitHub API IPs so
+# GHSA data is not silently dropped.
+GITHUB_API_IPV4 = ["140.82.112.6", "140.82.113.6", "140.82.114.6", "140.82.121.6"]
+
+def _resolve_public(host: str) -> list[str]:
+    try:
+        infos = socket.getaddrinfo(host, 443, socket.AF_INET, socket.SOCK_STREAM)
+        return [i[4][0] for i in infos if i[4][0] not in ("0.0.0.0", "::")]
+    except Exception:
+        return []
+
+def fetch_ghsa(url: str, extra_headers: dict[str, str] | None = None) -> str | None:
+    """Fetch the GitHub advisories API, bypassing a 0.0.0.0 DNS sink via IPv4/IP."""
+    hdrs = {"User-Agent": UA, "Accept": "application/vnd.github+json"}
+    if extra_headers:
+        hdrs.update(extra_headers)
+    # 1) direct HTTPS via urllib (lets the OS pick a working IPv4)
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, headers=hdrs), timeout=TIMEOUT) as r:
+            return r.read().decode("utf-8", errors="replace")
+    except Exception:
+        pass
+    # 2) retry against real GitHub API IPs (bypasses 0.0.0.0 override) via openssl/curl --resolve
+    host = urllib.parse.urlparse(url).hostname or "api.github.com"
+    path = urllib.parse.urlparse(url).path or "/"
+    if "?" in url:
+        path += "?" + urllib.parse.urlparse(url).query
+    for ip in _resolve_public(host) or GITHUB_API_IPV4:
+        try:
+            out = subprocess.run(
+                ["curl", "-4", "-sS", "-m", str(TIMEOUT), "-A", UA, "-H", f"Accept: application/vnd.github+json",
+                 "--resolve", f"{host}:443:{ip}", url],
+                capture_output=True, text=True, timeout=TIMEOUT + 5,
+            )
+            if out.returncode == 0 and out.stdout.strip().startswith("["):
+                return out.stdout
+        except Exception:
+            continue
+    return None
 RE_DOMAIN = re.compile(r"^(?=.{3,253}$)(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,63}$")
 RE_TS = re.compile(r"(\d{4}-\d{2}-\d{2}(?:[T ]\d{2}:\d{2}(?::\d{2})?)?)")
 
@@ -197,7 +246,11 @@ def main() -> None:
 
     raw: dict[str, str | None] = {}
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
-        futs = {ex.submit(fetch, u, h): k for k, (u, h) in urls.items()}
+        # GHSA needs the DNS-bypass fetch (api.github.com often resolves to 0.0.0.0);
+        # everything else can use the plain helper.
+        def _fetch_for(k: str, u: str, h: dict | None) -> str | None:
+            return fetch_ghsa(u, h) if k == "ghsa" else fetch(u, h)
+        futs = {ex.submit(_fetch_for, k, u, h): k for k, (u, h) in urls.items()}
         for f in concurrent.futures.as_completed(futs):
             raw[futs[f]] = f.result()
 
@@ -404,13 +457,18 @@ def main() -> None:
                     added += 1
                     stats["digitalside"] += 1
             elif kind == "hash":
-                m = RE_SHA256.fullmatch(s)
-                if m:
-                    hv = m.group(0).lower()
-                    if hv not in hashes:
-                        hashes[hv] = (cache.setdefault(f"h:{hv}", feed_ts), "SHA256", "DigitalSide Threat-Intel: OSINT malware sample hash")
-                        added += 1
-                        stats["digitalside"] += 1
+                # latesthashes.txt mixes MD5 (32 hex) / SHA1 (40 hex) / SHA256 (64 hex).
+                # Accept all three, cap new hashes at 1500, and label the type by length.
+                hv = s.lower()
+                htype = None
+                for length, label, rx in HASH_RX:
+                    if rx.fullmatch(hv):
+                        htype = label
+                        break
+                if htype and hv not in hashes:
+                    hashes[hv] = (cache.setdefault(f"h:{hv}", feed_ts), htype, "DigitalSide Threat-Intel: OSINT malware sample hash")
+                    added += 1
+                    stats["digitalside"] += 1
 
     try:
         if len(cache) > 40000:
