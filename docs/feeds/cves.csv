@@ -1,9 +1,13 @@
 reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,cisa_kev,known_ransomware,affected_systems,title,source
+2026-12-26T02:18:55.000Z,CVE-2026-160093,40,HIGH,9.1,,,False,False,OpenSign,[NVD CVSS 9.1] OpenSign before 3.3.1 contains a missing authorization vulnerability in the Parse class defaultdata_Otp that allows unauthenticated attackers to forge email login...,NVD
+2026-12-26T02:18:55.000Z,CVE-2026-160090,40,HIGH,9.1,,,False,False,OCO-Server,[NVD CVSS 9.1] OCO-Server before 1.3.0 contains an incorrect authorization vulnerability in CoreLogic::createDeploymentRule() and editDeploymentRule() that checks only group wri...,NVD
+2026-12-26T02:18:54.000Z,CVE-2026-160086,40,HIGH,9.1,,,False,False,authentik,[NVD CVSS 9.1] authentik before 2026.5.9 and 2026.8.0 before 2026.8.7 contains an authentication bypass vulnerability in the proxy outpost's nginx forward-auth handler that lets...,NVD
 2026-12-26T00:31:08.000Z,CVE-2026-150061,40,HIGH,9.1,,,False,False,Haivision (Aviwest) Streamhub,[GHSA CVSS 9.1] Haivision (Aviwest) Streamhub before 4.4.9 allows remote command execution. Poor neutralization...,GHSA
 2026-12-26T00:31:08.000Z,CVE-2026-112890,40,HIGH,,,,False,False,License Management Service (LMS) 9,[GHSA CRITICAL] InfoScale License Management Service (LMS) 9 before 9.2.0 allows OS command injection.,GHSA
 2026-12-26T00:31:07.000Z,CVE-2026-150062,45,HIGH,9.8,,,False,False,Aviwest (Haivision) Streamhub,[GHSA CVSS 9.8] Aviwest (Haivision) Streamhub before 4.0.0 allows authentication bypass . A hardcoded value can...,GHSA
 2026-12-26T00:31:07.000Z,CVE-2026-110355,40,HIGH,,,,False,False,imperia,"[GHSA CRITICAL] In imperia CMS before 11.8.0, the unauthenticated cgi-bin/site_active.pl endpoint passes request...",GHSA
 2026-12-26T00:31:07.000Z,CVE-2026-108172,40,HIGH,9.6,,,False,False,Docusnap Server 15,[GHSA CVSS 9.6] Docusnap Server 15 before 15.0.528.26302 used an insecure JSON deserialization setting for...,GHSA
+2026-12-26T00:00:00.000Z,CVE-2026-81735,65,CRITICAL,,0.00534,0.466,True,False,Unspecified,[VulnCheck KEV] Missing Authentication for Critical Functionality,VulnCheck KEV
 2026-12-25T12:31:08.000Z,CVE-2026-159700,30,MEDIUM,8.7,,,False,False,the,[GHSA CVSS 8.7] TastyIgniter core 4.0.0 before 4.6.5 contains a stored cross-site scripting vulnerability in the...,GHSA
 2026-12-25T09:30:19.000Z,CVE-2026-143802,40,HIGH,,0.00447,0.4043,False,False,Vestel,"[GHSA CRITICAL] Authorization Bypass Through User-Controlled Key vulnerability in the Vestel Smart Life API, part...",GHSA
 2026-12-25T06:31:21.000Z,CVE-2026-113346,40,HIGH,,0.00543,0.4715,False,False,Authentication,"[GHSA CRITICAL] Missing Critical Step in Authentication in NEC Platforms,Ltd UNIVERGE SV9100 UC Suite V7.7.3 and...",GHSA
@@ -463,7 +467,6 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-10-13T00:00:00.000Z,CVE-2026-66439,55,HIGH,,0.00245,0.1626,True,False,BeRocket - advanced_ajax_product_filters,[VulnCheck KEV] BeRocket advanced_ajax_product_filters Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
 2026-10-13T00:00:00.000Z,CVE-2026-6279,75,CRITICAL,,0.09885,0.9583,True,False,theme-fusion - avada_builder,[VulnCheck KEV] theme-fusion avada_builder Improper Neutralization of Special Elements in Output Used by a Downstream Component (5 exploits),VulnCheck KEV
 2026-10-13T00:00:00.000Z,CVE-2026-6228,55,HIGH,,0.0046,0.4144,True,False,dynamiapps - frontend_admin,[VulnCheck KEV] dynamiapps frontend_admin Improper Privilege Management,VulnCheck KEV
-2026-10-13T00:00:00.000Z,CVE-2026-57812,55,HIGH,,0.00191,0.0869,True,False,NSquared - Simply Schedule Appointments,[VulnCheck KEV] NSquared simply_schedule_appointments Missing Authorization,VulnCheck KEV
 2026-10-13T00:00:00.000Z,CVE-2026-104935,85,CRITICAL,,0.93096,0.9984,True,False,Ivanti - Connect Secure,[CISA KEV] Ivanti Connect Secure Authentication Bypass by Spoofing Vulnerability,CISA KEV
 2026-10-09T00:00:00.000Z,CVE-2026-97670,55,HIGH,,0.00455,0.4105,True,False,theme-fusion - avada_builder,[VulnCheck KEV] theme-fusion avada_builder Improper Control of Generation of Code,VulnCheck KEV
 2026-10-09T00:00:00.000Z,CVE-2026-91136,70,CRITICAL,,0.02859,0.8757,True,False,Divi Essential - Divi Plus,[VulnCheck KEV] diviessential divi_plus Improper Limitation of a Pathname to a Restricted Directory (1 exploits),VulnCheck KEV
@@ -496,9 +499,9 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-09-25T00:00:00.000Z,CVE-2026-88996,65,CRITICAL,,0.00386,0.3445,True,False,"smub - WPForms - AI Form Builder for WordPress - Contact Forms,...",[VulnCheck KEV] wpforms wpforms Improper Neutralization of Input During Web Page Generation (1 exploits),VulnCheck KEV
 2026-09-25T00:00:00.000Z,CVE-2026-87902,75,CRITICAL,,0.95769,0.9987,True,False,WordPress - Core,[CISA KEV] WordPress Core Remote File Inclusion Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-85103,70,CRITICAL,,0.04287,0.9165,True,False,Check Point - Quantum Security Gateway,[VulnCheck KEV] checkpoint quantum_security_management Heap-based Buffer Overflow,VulnCheck KEV
-2026-09-25T00:00:00.000Z,CVE-2026-67279,70,CRITICAL,,0.35599,0.9855,True,False,MikroTik - RouterOS,[CISA KEV] Mikrotik RouterOS Improper Enforcement of Behavioral Workflow Vulnerability,CISA KEV
-2026-09-25T00:00:00.000Z,CVE-2026-65660,75,CRITICAL,,0.09852,0.9581,True,False,Microsoft - SharePoint,[CISA KEV] Microsoft SharePoint Code Injection Vulnerability,CISA KEV
-2026-09-25T00:00:00.000Z,CVE-2026-62062,65,CRITICAL,,0.00189,0.0844,True,False,Elementor - Website Builder,[VulnCheck KEV] Elementor Website Builder Cross-Site Request Forgery (1 exploits),VulnCheck KEV
+2026-09-25T00:00:00.000Z,CVE-2026-67279,55,HIGH,,,,True,False,MikroTik - RouterOS,[CISA KEV] Mikrotik RouterOS Improper Enforcement of Behavioral Workflow Vulnerability,CISA KEV
+2026-09-25T00:00:00.000Z,CVE-2026-65660,65,CRITICAL,,,,True,False,Microsoft - SharePoint,[CISA KEV] Microsoft SharePoint Code Injection Vulnerability,CISA KEV
+2026-09-25T00:00:00.000Z,CVE-2026-62062,65,CRITICAL,,,,True,False,Elementor - Website Builder,[VulnCheck KEV] Elementor Website Builder Cross-Site Request Forgery (1 exploits),VulnCheck KEV
 2026-09-24T00:00:00.000Z,CVE-2026-97246,65,CRITICAL,,,,True,False,ShortPixel - image_optimizer,[VulnCheck KEV] ShortPixel image_optimizer Deserialization of Untrusted Data,VulnCheck KEV
 2026-09-24T00:00:00.000Z,CVE-2026-71362,55,HIGH,,,,True,False,Adobe - Commerce and Magento,[CISA KEV] Adobe Commerce and Magento Incorrect Authorization Vulnerability,CISA KEV
 2026-09-24T00:00:00.000Z,CVE-2026-5430,55,HIGH,,,,True,False,WSO2 - Multiple Products,[CISA KEV] WSO2 Multiple Products Path Traversal Vulnerability,CISA KEV
