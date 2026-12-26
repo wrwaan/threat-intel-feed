@@ -24,14 +24,32 @@ RE_DOMAIN = re.compile(r"^(?=.{3,253}$)(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.
 RE_TS = re.compile(r"(\d{4}-\d{2}-\d{2}(?:[T ]\d{2}:\d{2}(?::\d{2})?)?)")
 
 PIHOLE_EXCLUDE = {
-    "raw.githubusercontent.com", "github.com", "gist.github.com", "gist.githubusercontent.com",
-    "objects.githubusercontent.com", "codeload.github.com", "cdn.discordapp.com",
-    "media.discordapp.net", "discord.com", "discordapp.com", "drive.google.com",
-    "docs.google.com", "storage.googleapis.com", "firebasestorage.googleapis.com",
-    "google.com", "dropbox.com", "dl.dropboxusercontent.com", "onedrive.live.com",
-    "gitlab.com", "bitbucket.org", "pastebin.com", "archive.org", "mega.nz",
-    "mediafire.com", "t.me", "telegram.org", "s3.amazonaws.com", "bit.ly",
-    "tinyurl.com", "aka.ms", "cloudflare.com", "microsoft.com", "apple.com", "amazon.com",
+    "accounts.google.com", "addons.mozilla.org", "ajax.googleapis.com", "aka.ms",
+    "amazon.com", "android.clients.google.com", "api.github.com", "api.ipify.org",
+    "api.steampowered.com", "api.telegram.org", "apple.com", "archive.org",
+    "archive.ubuntu.com", "bit.ly", "bitbucket.org", "catbox.moe",
+    "cdn.discordapp.com", "cdn.jsdelivr.net", "cdnjs.cloudflare.com", "challenges.cloudflare.com",
+    "chromewebstore.googleapis.com", "clients2.google.com", "clients2.googleusercontent.com", "clientservices.googleapis.com",
+    "cloudflare.com", "codeload.github.com", "componentupdater.brave.com", "crl.r2m01.amazontrust.com",
+    "deb.debian.org", "discord.com", "discordapp.com", "dl.brave.com",
+    "dl.dropboxusercontent.com", "dl.flathub.org", "docs.google.com", "download.pytorch.org",
+    "drive.google.com", "dropbox.com", "en.wikipedia.org", "facebook.com",
+    "files.catbox.moe", "files.pythonhosted.org", "firebasestorage.googleapis.com", "firestore.googleapis.com",
+    "flathub.org", "fonts.googleapis.com", "fonts.gstatic.com", "ghcr.io",
+    "gist.github.com", "gist.githubusercontent.com", "github.com", "gitlab.com",
+    "go-updater.brave.com", "google.com", "googleapis.com", "gstatic.com",
+    "hub.docker.com", "huggingface.co", "i.ytimg.com", "icanhazip.com",
+    "ipinfo.io", "lh3.googleusercontent.com", "media.discordapp.net", "mediafire.com",
+    "mega.nz", "microsoft.com", "mozilla.org", "mtalk.google.com",
+    "npmjs.org", "objects.githubusercontent.com", "ollama.com", "onedrive.live.com",
+    "packages.linuxmint.com", "pastebin.com", "play.google.com", "pypi.org",
+    "raw.githubusercontent.com", "reddit.com", "registry-1.docker.io", "registry.npmjs.org",
+    "release-assets.githubusercontent.com", "s3.amazonaws.com", "safebrowsingohttpgateway.googleapis.com", "security.ubuntu.com",
+    "sites.google.com", "steamcommunity.com", "storage.googleapis.com", "store.steampowered.com",
+    "stun.cloudflare.com", "stun.l.google.com", "stun1.l.google.com", "t.me",
+    "telegram.org", "tinyurl.com", "twitter.com", "unpkg.com",
+    "updates.bravesoftware.com", "wikipedia.org", "www.facebook.com", "www.reddit.com",
+    "www.youtube.com", "x.com", "youtube.com", "yt3.googleusercontent.com",
 }
 
 CHAR_MAP = str.maketrans({
@@ -264,10 +282,9 @@ def fetch_hybrid(key: str, now_str: str) -> tuple[int, dict]:
             hv = str(item.get(field) or "").strip().lower()
             if rx.fullmatch(hv):
                 out["hashes"].append([ts, ht, hv, reason])
-        for d in item.get("domains") or []:
-            dom = valid_domain(str(d))
-            if dom:
-                out["domains"].append([ts, dom, ascii_clean(f"Hybrid Analysis: Contacted by {fam} sample", 180)])
+        # Note: Hybrid Analysis item["domains"] includes all background VM/browser/CDN DNS
+        # queries (Google, YouTube, PyPI, GitHub, Steam, CRLs) and causes heavy DNS false positives.
+        # Keep Hybrid Analysis hashes only for high-confidence IOCs.
         for ip_s in item.get("hosts") or []:
             ip = valid_ip(str(ip_s))
             if ip:
