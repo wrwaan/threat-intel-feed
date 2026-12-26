@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-26T15:00:40.000Z",
+  "updated_utc": "2026-12-26T15:30:40.000Z",
   "count": 2315,
   "items": [
     {
@@ -163,6 +163,22 @@
       "priority_tier": "HIGH"
     },
     {
+      "reported_time": "2026-12-26 03:31:15 UTC",
+      "reported_time_iso": "2026-12-26T03:31:15.000Z",
+      "cve_id": "CVE-2026-160093",
+      "affected_systems": "Parse",
+      "title": "[GHSA CVSS 9.1] OpenSign before 3.3.1 contains a missing authorization vulnerability in the Parse class...",
+      "source": "GHSA",
+      "cisa_kev": false,
+      "known_ransomware": false,
+      "cvss": 9.1,
+      "epss": 0.00503,
+      "epss_percentile": 0.4429,
+      "kev": false,
+      "priority_score": 40,
+      "priority_tier": "HIGH"
+    },
+    {
       "reported_time": "2026-12-26 03:31:14 UTC",
       "reported_time_iso": "2026-12-26T03:31:14.000Z",
       "cve_id": "CVE-2026-160087",
@@ -224,22 +240,6 @@
       "epss_percentile": 0.5938,
       "kev": false,
       "priority_score": 45,
-      "priority_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-26 02:18:55 UTC",
-      "reported_time_iso": "2026-12-26T02:18:55.000Z",
-      "cve_id": "CVE-2026-160093",
-      "affected_systems": "OpenSign",
-      "title": "[NVD CVSS 9.1] OpenSign before 3.3.1 contains a missing authorization vulnerability in the Parse class defaultdata_Otp that allows unauthenticated attackers to forge email login...",
-      "source": "NVD",
-      "cisa_kev": false,
-      "known_ransomware": false,
-      "cvss": 9.1,
-      "epss": 0.00503,
-      "epss_percentile": 0.4429,
-      "kev": false,
-      "priority_score": 40,
       "priority_tier": "HIGH"
     },
     {
@@ -435,12 +435,12 @@
       "priority_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-25 03:18:14 UTC",
-      "reported_time_iso": "2026-12-25T03:18:14.000Z",
+      "reported_time": "2026-12-25 03:30:36 UTC",
+      "reported_time_iso": "2026-12-25T03:30:36.000Z",
       "cve_id": "CVE-2026-159640",
-      "affected_systems": "Dokploy",
-      "title": "[NVD CVSS 9.9] Dokploy 0.28.0 before 0.31.0 contains an OS command injection and path traversal vulnerability in generateApplyPatchesCommand() that allows authenticated users to...",
-      "source": "NVD",
+      "affected_systems": "Dokploy 0.28.0",
+      "title": "[GHSA CVSS 9.9] Dokploy 0.28.0 before 0.31.0 contains an OS command injection and path traversal vulnerability in...",
+      "source": "GHSA",
       "cisa_kev": false,
       "known_ransomware": false,
       "cvss": 9.9,
