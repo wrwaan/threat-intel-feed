@@ -1,7 +1,42 @@
 {
-  "updated_utc": "2026-12-26T10:00:45.000Z",
-  "count": 4689,
+  "updated_utc": "2026-12-26T10:30:38.000Z",
+  "count": 4692,
   "items": [
+    {
+      "reported_time": "2026-12-26 10:28:22 UTC",
+      "reported_time_iso": "2026-12-26T10:28:22.000Z",
+      "domain": "museaiapk.net",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: Android, PrivaraUnmask, TAJAPPS]",
+      "tags": [
+        "Android",
+        "PrivaraUnmask",
+        "TAJAPPS"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-26 10:11:15 UTC",
+      "reported_time_iso": "2026-12-26T10:11:15.000Z",
+      "domain": "ls.boyabet888.org",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100%",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-26 10:11:06 UTC",
+      "reported_time_iso": "2026-12-26T10:11:06.000Z",
+      "domain": "blocksoffs.org",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: ClearFake, ClickFix, etherhiding]",
+      "tags": [
+        "ClearFake",
+        "ClickFix",
+        "etherhiding"
+      ],
+      "confidence_tier": "HIGH"
+    },
     {
       "reported_time": "2026-12-26 09:56:55 UTC",
       "reported_time_iso": "2026-12-26T09:56:55.000Z",
@@ -1179,20 +1214,6 @@
         "infostealer",
         "meowtool",
         "roblox-lure"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-26 08:48:23 UTC",
-      "reported_time_iso": "2026-12-26T08:48:23.000Z",
-      "domain": "opsecmod.st",
-      "source": "URLhaus",
-      "reason": "URLhaus: malware_download (online) [tags: EtherHiding, infostealer, jar, minecraft]",
-      "tags": [
-        "EtherHiding",
-        "infostealer",
-        "jar",
-        "minecraft"
       ],
       "confidence_tier": "HIGH"
     },
@@ -42860,6 +42881,18 @@
         "infostealer",
         "minecraft",
         "minecraft-pvp"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-20 16:22:32 UTC",
+      "reported_time_iso": "2026-12-20T16:22:32.000Z",
+      "domain": "opsecmod.st",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown Stealer - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: infostealer, minecraft]",
+      "tags": [
+        "infostealer",
+        "minecraft"
       ],
       "confidence_tier": "HIGH"
     },
