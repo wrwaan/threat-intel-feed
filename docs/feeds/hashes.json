@@ -1,7 +1,109 @@
 {
-  "updated_utc": "2026-12-26T11:00:47.000Z",
-  "count": 2462,
+  "updated_utc": "2026-12-26T11:30:42.000Z",
+  "count": 2463,
   "items": [
+    {
+      "reported_time": "2026-12-26 11:23:33 UTC",
+      "reported_time_iso": "2026-12-26T11:23:33.000Z",
+      "hash_type": "SHA256",
+      "hash": "483a45026e0e637b3e28c4cf235653127232053e87d054410a8396499acba3da",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: XMRIG - Indicator that identifies a malware sample (payload), conf 92% [tags: armv7, BlackfishSecurity, cryptominer, elf]",
+      "tags": [
+        "armv7",
+        "BlackfishSecurity",
+        "cryptominer",
+        "elf"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-26 11:21:36 UTC",
+      "reported_time_iso": "2026-12-26T11:21:36.000Z",
+      "hash_type": "SHA1",
+      "hash": "fa380839b7089ee4dcfc7e7d791ac4d78404367f",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: ConnectWise malware sample (msi, file: cefde9b88fa5bbfd02bb4d73fd56256b7ffe7f58f32ec2ea113cdd57195ff608.msi) [tags: ConnectWise, msi, signed]",
+      "tags": [
+        "ConnectWise",
+        "msi",
+        "signed"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-26 11:21:36 UTC",
+      "reported_time_iso": "2026-12-26T11:21:36.000Z",
+      "hash_type": "SHA256",
+      "hash": "cefde9b88fa5bbfd02bb4d73fd56256b7ffe7f58f32ec2ea113cdd57195ff608",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: ConnectWise malware sample (msi, file: cefde9b88fa5bbfd02bb4d73fd56256b7ffe7f58f32ec2ea113cdd57195ff608.msi) [tags: ConnectWise, msi, signed]",
+      "tags": [
+        "ConnectWise",
+        "msi",
+        "signed"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-26 11:21:36 UTC",
+      "reported_time_iso": "2026-12-26T11:21:36.000Z",
+      "hash_type": "MD5",
+      "hash": "4756bbec3f422942b786917c60b58fdf",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: ConnectWise malware sample (msi, file: cefde9b88fa5bbfd02bb4d73fd56256b7ffe7f58f32ec2ea113cdd57195ff608.msi) [tags: ConnectWise, msi, signed]",
+      "tags": [
+        "ConnectWise",
+        "msi",
+        "signed"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-26 11:18:21 UTC",
+      "reported_time_iso": "2026-12-26T11:18:21.000Z",
+      "hash_type": "MD5",
+      "hash": "e13c5a2cf223c57b61d71409218589cc",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: WannaCry malware sample (dll, file: 6362f5a2775dbf6bb22e308d459cb51e170d61408fef7ff3f3573bc8bf148578) [tags: dll, honeypot, trojan.wannawannacry, WannaCry]",
+      "tags": [
+        "dll",
+        "honeypot",
+        "trojan.wannawannacry",
+        "WannaCry"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-26 11:18:21 UTC",
+      "reported_time_iso": "2026-12-26T11:18:21.000Z",
+      "hash_type": "SHA256",
+      "hash": "6362f5a2775dbf6bb22e308d459cb51e170d61408fef7ff3f3573bc8bf148578",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: WannaCry malware sample (dll, file: 6362f5a2775dbf6bb22e308d459cb51e170d61408fef7ff3f3573bc8bf148578) [tags: dll, honeypot, trojan.wannawannacry, WannaCry]",
+      "tags": [
+        "dll",
+        "honeypot",
+        "trojan.wannawannacry",
+        "WannaCry"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-26 11:18:21 UTC",
+      "reported_time_iso": "2026-12-26T11:18:21.000Z",
+      "hash_type": "SHA1",
+      "hash": "3d6ed4b7e123e768bb44046297d71d619f2f0c0b",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: WannaCry malware sample (dll, file: 6362f5a2775dbf6bb22e308d459cb51e170d61408fef7ff3f3573bc8bf148578) [tags: dll, honeypot, trojan.wannawannacry, WannaCry]",
+      "tags": [
+        "dll",
+        "honeypot",
+        "trojan.wannawannacry",
+        "WannaCry"
+      ],
+      "confidence_tier": "HIGH"
+    },
     {
       "reported_time": "2026-12-26 10:54:50 UTC",
       "reported_time_iso": "2026-12-26T10:54:50.000Z",
@@ -5909,78 +6011,6 @@
       "reason": "MalwareBazaar: Unclassified malware sample (elf, file: loader_v2) [tags: elf]",
       "tags": [
         "elf"
-      ],
-      "confidence_tier": "LOW"
-    },
-    {
-      "reported_time": "2026-12-26 08:37:33 UTC",
-      "reported_time_iso": "2026-12-26T08:37:33.000Z",
-      "hash_type": "MD5",
-      "hash": "de1c14dbd97f96b71d3b0e8c60afaed5",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Unclassified malware sample (sh, file: miner.sh) [tags: sh]",
-      "tags": [
-        "sh"
-      ],
-      "confidence_tier": "LOW"
-    },
-    {
-      "reported_time": "2026-12-26 08:37:33 UTC",
-      "reported_time_iso": "2026-12-26T08:37:33.000Z",
-      "hash_type": "SHA1",
-      "hash": "d1f404fbac1ea2b5a52a192cbbc2d76fb3193e46",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Unclassified malware sample (sh, file: miner.sh) [tags: sh]",
-      "tags": [
-        "sh"
-      ],
-      "confidence_tier": "LOW"
-    },
-    {
-      "reported_time": "2026-12-26 08:37:33 UTC",
-      "reported_time_iso": "2026-12-26T08:37:33.000Z",
-      "hash_type": "SHA256",
-      "hash": "866adf262d1d4317454a9935667f72699f5ff87fe3ff37ec33ec34aadbc8b7f4",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Unclassified malware sample (sh, file: miner.sh) [tags: sh]",
-      "tags": [
-        "sh"
-      ],
-      "confidence_tier": "LOW"
-    },
-    {
-      "reported_time": "2026-12-26 08:37:30 UTC",
-      "reported_time_iso": "2026-12-26T08:37:30.000Z",
-      "hash_type": "MD5",
-      "hash": "ffb82a5e18359351a5f38047683eee80",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Unclassified malware sample (sh, file: p.sh) [tags: sh]",
-      "tags": [
-        "sh"
-      ],
-      "confidence_tier": "LOW"
-    },
-    {
-      "reported_time": "2026-12-26 08:37:30 UTC",
-      "reported_time_iso": "2026-12-26T08:37:30.000Z",
-      "hash_type": "SHA1",
-      "hash": "d3fcab4b495844f4bfef81447c6d802443a72191",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Unclassified malware sample (sh, file: p.sh) [tags: sh]",
-      "tags": [
-        "sh"
-      ],
-      "confidence_tier": "LOW"
-    },
-    {
-      "reported_time": "2026-12-26 08:37:30 UTC",
-      "reported_time_iso": "2026-12-26T08:37:30.000Z",
-      "hash_type": "SHA256",
-      "hash": "ad65c3876eb0cddbe0bcc79797cc7153d0622a6415bd4c7adc2a30b627ea77c8",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Unclassified malware sample (sh, file: p.sh) [tags: sh]",
-      "tags": [
-        "sh"
       ],
       "confidence_tier": "LOW"
     },
