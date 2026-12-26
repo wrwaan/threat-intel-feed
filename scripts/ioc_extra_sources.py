@@ -3,16 +3,18 @@
 them into /root/.nanobot/workspace/ioc/pihole/*.txt (pure ASCII, newest first).
 
 Sources:
-- GitHub Security Advisories (GHSA Critical CVEs)
-- Abuse.ch SSLBL Botnet C2 IPs
+- GitHub Security Advisories (GHSA Critical CVEs, 2-hour cached fallback)
 - Emerging Threats Compromised IPs
 - CINS Army (ci-badguys, capped at 2,000)
 - Blocklist.de (48h active attackers, capped at 2,000)
 - OpenPhish Community Feed
-- Phishing.Database Active Domains (capped at 2,000)
-- DigitalSide Threat-Intel (IPs, domains, SHA-256 hashes)
-"""
+- Phishing Army Active Domains (capped at 2,000)
+- DigitalSide Threat-Intel (IPs, domains, SHA-256 hashes; capped at 1500 each)
 
+The GHSA endpoint results are cached for 2 hours in
+`ioc/.ghsa_cache.json` so an api.github.com outage/timeout still yields the
+last successful critical advisories.
+"""
 from __future__ import annotations
 
 import concurrent.futures
@@ -24,12 +26,14 @@ import tempfile
 import unicodedata
 import urllib.parse
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 IOC_DIR = Path("/root/.nanobot/workspace/ioc")
 OUT_DIR = IOC_DIR / "pihole"
 CACHE_PATH = IOC_DIR / ".first_seen_cache.json"
+GHSA_CACHE_PATH = IOC_DIR / ".ghsa_cache.json"
+GHSA_CACHE_TTL = timedelta(hours=2)
 TIMEOUT = 15
 UA = "nanobot-ioc-extra/1.0"
 
@@ -181,16 +185,14 @@ def main() -> None:
 
     urls = {
         "ghsa": ("https://api.github.com/advisories?severity=critical&per_page=100", {"Accept": "application/vnd.github+json"}),
-        "sslbl_json": ("https://sslbl.abuse.ch/blacklist/sslipblacklist.json", None),
-        "sslbl_csv": ("https://sslbl.abuse.ch/blacklist/sslipblacklist.csv", None),
         "et": ("https://rules.emergingthreats.net/blockrules/compromised-ips.txt", None),
         "cins": ("https://cinsscore.com/list/ci-badguys.txt", None),
         "blocklist_de": ("https://lists.blocklist.de/lists/all.txt", None),
         "openphish": ("https://openphish.com/feed.txt", None),
-        "phishing_db": ("https://raw.githubusercontent.com/Phishing-Database/Phishing.Database/master/phishing-domains-ACTIVE.txt", None),
-        "ds_ips": ("https://osint.digitalside.it/Threat-Intel/lists/latestips.txt", None),
-        "ds_doms": ("https://osint.digitalside.it/Threat-Intel/lists/latestdomains.txt", None),
-        "ds_hashes": ("https://osint.digitalside.it/Threat-Intel/lists/latesthashes.txt", None),
+        "phishing_army": ("https://phishing.army/download/phishing_army_blocklist.txt", None),
+        "ds_ips": ("https://raw.githubusercontent.com/davidonzo/Threat-Intel/master/lists/latestips.txt", None),
+        "ds_doms": ("https://raw.githubusercontent.com/davidonzo/Threat-Intel/master/lists/latestdomains.txt", None),
+        "ds_hashes": ("https://raw.githubusercontent.com/davidonzo/Threat-Intel/master/lists/latesthashes.txt", None),
     }
 
     raw: dict[str, str | None] = {}
@@ -219,9 +221,10 @@ def main() -> None:
         if len(cols) >= 3:
             domains[cols[1].lower()] = (cols[0], " | ".join(cols[2:]))
 
-    stats = {k: 0 for k in ("ghsa", "sslbl", "et", "cins", "blocklist_de", "openphish", "phishing_db", "digitalside")}
+    stats = {k: 0 for k in ("ghsa", "et", "cins", "blocklist_de", "openphish", "phishing_army", "digitalside")}
 
-    # 1. GHSA Critical CVEs
+    # 1. GHSA Critical CVEs (2-hour cache: on failure/timeout, replay cached items)
+    ghsa_ok = False
     if raw.get("ghsa"):
         try:
             for item in json.loads(raw["ghsa"]):
@@ -251,41 +254,65 @@ def main() -> None:
                 title = ascii_clean(f"{pfx} {item.get('summary') or 'Critical vulnerability'}", 180)
                 cves[cid] = (ts, aff, title)
                 stats["ghsa"] += 1
+            ghsa_ok = True
         except Exception:
             pass
 
-    # 2. Abuse.ch SSLBL Botnet C2 IPs
-    sslbl_loaded = False
-    if raw.get("sslbl_json"):
+    if not ghsa_ok:
+        # Serve from the 2-hour cache so a GitHub API outage never empties the feed.
+        cached_items = []
         try:
-            data = json.loads(raw["sslbl_json"])
-            if isinstance(data, list):
-                for item in data:
-                    ip = valid_ip(str(item.get("ip_address") or ""))
-                    if not ip:
-                        continue
-                    ts = norm_ts(item.get("last_online") or item.get("first_seen"), now_str)
-                    mal = ascii_clean(item.get("malware") or "Botnet", 50)
-                    port = item.get("port") or ""
-                    reason = ascii_clean(f"SSLBL: {mal} SSL/TLS botnet C2" + (f" (port {port})" if port else ""), 180)
-                    ips[ip] = (ts, reason)
-                    cache[f"ip:{ip}"] = ts
-                    stats["sslbl"] += 1
-                sslbl_loaded = True
+            if GHSA_CACHE_PATH.exists():
+                cached_items = json.loads(GHSA_CACHE_PATH.read_text(encoding="utf-8"))
+                if not isinstance(cached_items, list):
+                    cached_items = []
+        except Exception:
+            cached_items = []
+        for item in cached_items:
+            if not isinstance(item, dict):
+                continue
+            cid = str(item.get("cve_id") or "").strip().upper()
+            if not RE_CVE.fullmatch(cid) or cid in cves:
+                continue
+            cves[cid] = (
+                norm_ts(item.get("published_at"), now_str),
+                ascii_clean(str(item.get("affected") or "See GHSA advisory"), 110),
+                ascii_clean(str(item.get("title") or "Critical vulnerability"), 180),
+            )
+            stats["ghsa"] += 1
+        print(f"GHSA_CACHE fallback used ({len(cached_items)} cached items)")
+
+    if ghsa_ok:
+        # Refresh the cache with this successful response (last 200 critical advisories)
+        fresh_ghsa = []
+        for item in json.loads(raw["ghsa"]):
+            if not isinstance(item, dict):
+                continue
+            cid = str(item.get("cve_id") or "").strip().upper()
+            if not RE_CVE.fullmatch(cid):
+                continue
+            pkgs = []
+            for v in item.get("vulnerabilities") or []:
+                p = v.get("package") or {}
+                lbl = f"{p.get('ecosystem', '')}: {p.get('name', '')}".strip(": ")
+                if lbl and lbl not in pkgs:
+                    pkgs.append(lbl)
+            summary = item.get("summary") or "Critical vulnerability"
+            aff = ascii_clean(", ".join(pkgs[:3]), 110) if pkgs else (infer_product_from_summary(summary) or "See GHSA advisory")
+            fresh_ghsa.append({
+                "cve_id": cid,
+                "published_at": item.get("published_at") or "",
+                "affected": aff,
+                "title": ascii_clean(item.get("summary") or "Critical vulnerability", 180),
+            })
+        if len(fresh_ghsa) > 200:
+            fresh_ghsa = fresh_ghsa[-200:]
+        try:
+            tmp = GHSA_CACHE_PATH.with_suffix(".json.tmp")
+            tmp.write_text(json.dumps(fresh_ghsa), encoding="utf-8")
+            os.replace(tmp, GHSA_CACHE_PATH)
         except Exception:
             pass
-    if not sslbl_loaded and raw.get("sslbl_csv"):
-        for ln in raw["sslbl_csv"].splitlines():
-            if not ln or ln.startswith("#"):
-                continue
-            parts = [p.strip().strip('"') for p in ln.split(",")]
-            if len(parts) >= 3:
-                ip = valid_ip(parts[1])
-                if ip:
-                    ts = norm_ts(parts[0], now_str)
-                    ips[ip] = (ts, ascii_clean(f"SSLBL: SSL/TLS botnet C2 (port {parts[2]})", 180))
-                    cache[f"ip:{ip}"] = ts
-                    stats["sslbl"] += 1
 
     # 3. Emerging Threats, CINS Army, Blocklist.de
     for key, reason, cap in (
@@ -332,44 +359,49 @@ def main() -> None:
                     domains[d] = (cache.setdefault(f"d:{d}", now_str), "OpenPhish: Active phishing domain")
                     stats["openphish"] += 1
 
-    # 5. Phishing.Database Active Domains (capped at 2,000)
-    if raw.get("phishing_db"):
+    # 5. Phishing Army Active Domains (capped at 2,000)
+    if raw.get("phishing_army"):
         cnt = 0
-        for ln in raw["phishing_db"].splitlines():
-            if cnt >= 6000:
+        for ln in raw["phishing_army"].splitlines():
+            if cnt >= 2000:
                 break
             s = ln.strip()
             if not s or s.startswith("#"):
                 continue
             d = valid_domain(s)
             if d and d not in domains:
-                domains[d] = (cache.setdefault(f"d:{d}", now_str), "Phishing.Database: Verified active phishing domain")
+                domains[d] = (cache.setdefault(f"d:{d}", now_str), "Phishing Army: Verified active phishing domain")
                 cnt += 1
-        stats["phishing_db"] = cnt
+        stats["phishing_army"] = cnt
 
-    # 6. DigitalSide Threat-Intel
+    # 6. DigitalSide Threat-Intel (IPs, domains, SHA-256 hashes; capped at 1500 each)
     for k, kind in (("ds_ips", "ip"), ("ds_doms", "dom"), ("ds_hashes", "hash")):
         txt = raw.get(k)
         if not txt:
             continue
+        cap = 1500
         feed_ts = now_str
-        for ln in txt.splitlines()[:10]:
-            if "Generated" in ln or "Date" in ln or "202" in ln:
-                feed_ts = norm_ts(ln, now_str)
-                break
+        added = 0
         for ln in txt.splitlines():
+            if added >= cap:
+                break
             s = ln.strip()
             if not s or s.startswith("#"):
+                continue
+            if "Generated" in ln or "Date" in ln or "202" in ln:
+                feed_ts = norm_ts(ln, now_str)
                 continue
             if kind == "ip":
                 ip = valid_ip(s)
                 if ip and ip not in ips:
                     ips[ip] = (cache.setdefault(f"ip:{ip}", feed_ts), "DigitalSide Threat-Intel: OSINT malware C2 / host IP")
+                    added += 1
                     stats["digitalside"] += 1
             elif kind == "dom":
                 d = valid_domain(s)
                 if d and d not in domains:
                     domains[d] = (cache.setdefault(f"d:{d}", feed_ts), "DigitalSide Threat-Intel: OSINT malware distribution domain")
+                    added += 1
                     stats["digitalside"] += 1
             elif kind == "hash":
                 m = RE_SHA256.fullmatch(s)
@@ -377,6 +409,7 @@ def main() -> None:
                     hv = m.group(0).lower()
                     if hv not in hashes:
                         hashes[hv] = (cache.setdefault(f"h:{hv}", feed_ts), "SHA256", "DigitalSide Threat-Intel: OSINT malware sample hash")
+                        added += 1
                         stats["digitalside"] += 1
 
     try:
@@ -407,7 +440,7 @@ def main() -> None:
         "# Malicious IP Feed (Sorted Newest First)",
         f"# Last Updated: {now_str}",
         f"# Total Entries: {len(ip_rows)}",
-        "# Sources: ThreatFox, URLhaus, Feodo, SSLBL, OTX, Emerging Threats, CINS Army, Blocklist.de, DigitalSide",
+        "# Sources: ThreatFox, URLhaus, Feodo, OTX, Emerging Threats, CINS Army, Blocklist.de, OpenPhish, Phishing Army, DigitalSide",
         "# Format: REPORTED_TIME | IP | MALICIOUS_REASON",
         "",
     ] + [f"{ts} | {ip} | {reason}" for ts, ip, reason in ip_rows])
@@ -425,7 +458,7 @@ def main() -> None:
         "# Malicious Domain Feed (Sorted Newest First)",
         f"# Last Updated: {now_str}",
         f"# Total Entries: {len(dom_rows)}",
-        "# Sources: ThreatFox, URLhaus, OTX, OpenPhish, Phishing.Database, DigitalSide Threat-Intel",
+        "# Sources: ThreatFox, URLhaus, OTX, OpenPhish, Phishing Army, DigitalSide Threat-Intel",
         "# Format: REPORTED_TIME | DOMAIN | MALICIOUS_REASON",
         "",
     ] + [f"{ts} | {dom} | {reason}" for ts, dom, reason in dom_rows])

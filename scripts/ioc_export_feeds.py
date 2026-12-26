@@ -161,7 +161,7 @@ def kev_flag(c: dict) -> bool:
     return bool(c.get("cisa_kev")) or c.get("source") == "VulnCheck KEV"
 
 
-HIGH_RSS_SOURCES = {"Feodo Tracker", "SSLBL", "OpenPhish", "Phishing.Database", "DigitalSide Threat-Intel"}
+HIGH_RSS_SOURCES = {"Feodo Tracker", "OpenPhish", "Phishing Army", "DigitalSide Threat-Intel"}
 HIGH_MALWARE_SOURCES = {"ThreatFox", "URLhaus", "MalwareBazaar"}
 MEDIUM_SOURCES = {
     "AlienVault OTX", "ThreatFox", "URLhaus", "MalwareBazaar", "Emerging Threats",

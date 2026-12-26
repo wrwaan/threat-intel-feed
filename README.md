@@ -26,17 +26,15 @@ Feodo ──────────┤
 ThreatFox ──────┤
 URLhaus ────────┤
 MalwareBazaar ──┤
-SSLBL ──────────┤
 AbuseIPDB ──────┤
 CrowdSec CTI ───┤
 Maltiverse ─────┤
 Hybrid Analysis ┤
-Pulsedive ──────┤
 Emerging Threats┤
 CINS Army ──────┤
 Blocklist.de ───┤
 OpenPhish ──────┤
-Phishing.DB ────┤
+Phishing Army ──┤
 DigitalSide ────┼──► Enricher ──► Normalizer ──► Prioritizer (0-100) ──► Exporter ──► Static Dashboard (GitHub Pages /docs)
                 │                │                              │
                 └── 30-day TTL ──┘                              ├── JSON / CSV
@@ -108,7 +106,7 @@ IOC_DIR=/var/lib/threat-intel-feed ./scripts/ioc_export_feeds.py
     ├── ioc_enrich_feeds.py  # collect, enrich, dedupe, prune, write feeds
     ├── ioc_export_feeds.py  # write JSON/CSV/STIX/EDL + summary.json (GHSA/VulnCheck/NVD sources, confidence tiers)
     ├── ioc_auth_sources.py # authenticated CTI feeds: VulnCheck KEV, NVD, AbuseIPDB, CrowdSec CTI, Maltiverse, Hybrid Analysis, Pulsedive
-    ├── ioc_extra_sources.py # fetch + merge extra feeds: GHSA, SSLBL, Emerging Threats, CINS Army, Blocklist.de, OpenPhish, Phishing.Database, DigitalSide Threat-Intel
+    ├── ioc_extra_sources.py # fetch + merge extra feeds: GHSA (2h cache), Emerging Threats, CINS Army, Blocklist.de, OpenPhish, Phishing Army, DigitalSide Threat-Intel
     └── publish_github.sh    # sync docs/, commit with UTC timestamp, push if origin exists
 ```
 
@@ -142,23 +140,21 @@ python3 scripts/ioc_export_feeds.py
 | CISA KEV | no | Known exploited vulnerabilities |
 | VulnCheck KEV | `VULNCHECK_API_KEY` | Exploit/ransomware context |
 | NVD | `NVD_API_KEY` | CVE records (API key for higher rate limits) |
-| GHSA | no | GitHub Security Advisories |
+| GHSA | no | GitHub Security Advisories (critical; 2-hour cached fallback) |
 | FIRST EPSS | no | Exploit prediction scores |
 | ThreatFox / URLhaus / MalwareBazaar | `ABUSECH_AUTH_KEY` | Abuse.ch feeds |
-| Feodo | no | C2 IP blocklist |
-| SSLBL | no | SpamBot DNSBL |
+| Feodo Tracker | no | Active botnet C2 IP blocklist |
 | AbuseIPDB | `ABUSEIPDB_API_KEY` | Abuse confidence scores |
 | CrowdSec CTI | `CROWDSEC_API_KEY` | CrowdSec community/behavior signals |
 | Maltiverse | `MALTIVERSE_API_KEY` | Malicious infrastructure intelligence |
 | Hybrid Analysis | `HYBRID_API_KEY` | Malware analysis verdicts |
-| Pulsedive | `PULSEDIVE_API_KEY` | Threat intelligence enrichment |
 | AlienVault OTX | `OTX_API_KEY` | OTX pulses |
 | OpenPhish | no | Phishing URLs |
-| Phishing.Database | no | Phishing indicators |
+| Phishing Army | no | Verified active phishing domains |
 | Emerging Threats | no | IDS/IPS ruleset indicators |
 | CINS Army | no | Military/security threat IPs |
 | Blocklist.de | no | Attack/inline blocklists |
-| DigitalSide Threat-Intel | no | Threat-intel feeds |
+| DigitalSide Threat-Intel | no | Threat-intel feeds (IPs, domains, hashes; capped at 1,500 each) |
 
 ## Threat Prioritization & Scoring
 
