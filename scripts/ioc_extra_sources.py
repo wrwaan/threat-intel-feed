@@ -290,8 +290,8 @@ def main() -> None:
     # 3. Emerging Threats, CINS Army, Blocklist.de
     for key, reason, cap in (
         ("et", "Emerging Threats: Compromised / known attacker IP", 2000),
-        ("cins", "CINS Army: High-confidence active attacker IP", 2000),
-        ("blocklist_de", "Blocklist.de: Active SSH/mail/web attack IP (48h)", 2000),
+        ("cins", "CINS Army: High-confidence active attacker IP", 6000),
+        ("blocklist_de", "Blocklist.de: Active SSH/mail/web attack IP (48h)", 6000),
     ):
         txt = raw.get(key)
         if not txt:
@@ -336,7 +336,7 @@ def main() -> None:
     if raw.get("phishing_db"):
         cnt = 0
         for ln in raw["phishing_db"].splitlines():
-            if cnt >= 2000:
+            if cnt >= 6000:
                 break
             s = ln.strip()
             if not s or s.startswith("#"):
