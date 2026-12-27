@@ -1,4 +1,6 @@
 reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,cisa_kev,known_ransomware,affected_systems,title,source
+2026-12-27T20:19:40.000Z,CVE-2026-160308,45,HIGH,9.9,,,False,False,Easypanel,[NVD CVSS 9.9] A vulnerability has been found in Easypanel up to 2.32.0,NVD
+2026-12-27T20:19:40.000Z,CVE-2026-160307,45,HIGH,9.9,,,False,False,Easypanel,[NVD CVSS 9.9] A flaw has been found in Easypanel up to 2.30.0,NVD
 2026-12-27T18:19:23.000Z,CVE-2026-160242,40,HIGH,9.6,,,False,False,See NVD advisory,[NVD CVSS 9.6] A security vulnerability has been detected in GoYourLife GOLiFE CARE X 2.02.05,NVD
 2026-12-27T17:18:00.000Z,CVE-2026-160196,40,HIGH,9.6,,,False,False,OrchestratorInc agent-orchestrator,[NVD CVSS 9.6] A vulnerability was found in OrchestratorInc agent-orchestrator up to 0.14.5,NVD
 2026-12-27T15:30:40.000Z,CVE-2026-160579,30,MEDIUM,7.4,,,False,False,Crypto_increment(),[GHSA CVSS 7.4] NASA CryptoLib through 1.5.2 contains a key/nonce reuse vulnerability in Crypto_increment() that...,GHSA
@@ -497,8 +499,8 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-09-29T00:00:00.000Z,CVE-2026-86950,70,CRITICAL,,0.27372,0.9816,True,False,Apple - Multiple Products,[CISA KEV] Apple Multiple Products Out-of-Bounds Write Vulnerability,CISA KEV
 2026-09-29T00:00:00.000Z,CVE-2026-85520,65,CRITICAL,,0.00991,0.6438,True,False,MyPresta - Google Merchant Center Feed,[VulnCheck KEV] External Control of File Name or Path (1 exploits),VulnCheck KEV
 2026-09-27T00:00:00.000Z,CVE-2026-88772,75,CRITICAL,,0.80799,0.9964,True,False,Citrix - NetScaler,[CISA KEV] Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability,CISA KEV
-2026-09-27T00:00:00.000Z,CVE-2026-88771,75,CRITICAL,,0.83116,0.9969,True,False,Citrix - NetScaler,[CISA KEV] Citrix NetScaler Improper Input Validation Vulnerability,CISA KEV
-2026-09-25T00:00:00.000Z,CVE-2026-93622,55,HIGH,,0.00195,0.0907,True,False,NicolasKulka - WPS Limit Login,[VulnCheck KEV] nicolaskulka wps_limit_login Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
+2026-09-27T00:00:00.000Z,CVE-2026-88771,55,HIGH,,,,True,False,Citrix - NetScaler,[CISA KEV] Citrix NetScaler Improper Input Validation Vulnerability,CISA KEV
+2026-09-25T00:00:00.000Z,CVE-2026-93622,55,HIGH,,,,True,False,NicolasKulka - WPS Limit Login,[VulnCheck KEV] nicolaskulka wps_limit_login Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
 2026-09-25T00:00:00.000Z,CVE-2026-93399,65,CRITICAL,,,,True,False,ladela - Online Scheduling and Appointment Booking System - Bookly,[VulnCheck KEV] booking-wp-plugin bookly Authorization Bypass Through User-Controlled Key (2 exploits),VulnCheck KEV
 2026-09-25T00:00:00.000Z,CVE-2026-88996,65,CRITICAL,,,,True,False,"smub - WPForms - AI Form Builder for WordPress - Contact Forms,...",[VulnCheck KEV] wpforms wpforms Improper Neutralization of Input During Web Page Generation (1 exploits),VulnCheck KEV
 2026-09-25T00:00:00.000Z,CVE-2026-87902,55,HIGH,,,,True,False,WordPress - Core,[CISA KEV] WordPress Core Remote File Inclusion Vulnerability,CISA KEV
