@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-27T03:00:31.000Z",
-  "count": 2311,
+  "updated_utc": "2026-12-27T03:30:32.000Z",
+  "count": 2312,
   "items": [
     {
       "reported_time": "2026-12-27 00:31:12 UTC",
@@ -3617,6 +3617,22 @@
       "kev": true,
       "priority_score": 70,
       "priority_tier": "CRITICAL"
+    },
+    {
+      "reported_time": "2026-12-08 18:23:19 UTC",
+      "reported_time_iso": "2026-12-08T18:23:19.000Z",
+      "cve_id": "CVE-2026-142658",
+      "affected_systems": "microsoft powershell",
+      "title": "[NVD CVSS 8.8] Improper input validation in Microsoft PowerShell allows an unauthorized attacker to execute code over a network",
+      "source": "NVD",
+      "cisa_kev": false,
+      "known_ransomware": false,
+      "cvss": 8.8,
+      "epss": 0.0175,
+      "epss_percentile": 0.7918,
+      "kev": false,
+      "priority_score": 30,
+      "priority_tier": "MEDIUM"
     },
     {
       "reported_time": "2026-12-08 18:22:12 UTC",
@@ -7996,10 +8012,10 @@
       "cisa_kev": true,
       "known_ransomware": false,
       "cvss": null,
-      "epss": 0.09852,
-      "epss_percentile": 0.9581,
+      "epss": null,
+      "epss_percentile": null,
       "kev": true,
-      "priority_score": 75,
+      "priority_score": 65,
       "priority_tier": "CRITICAL"
     },
     {
