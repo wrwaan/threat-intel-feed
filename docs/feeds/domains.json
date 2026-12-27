@@ -1,7 +1,41 @@
 {
-  "updated_utc": "2026-12-27T07:00:31.000Z",
-  "count": 6523,
+  "updated_utc": "2026-12-27T07:30:28.000Z",
+  "count": 6522,
   "items": [
+    {
+      "reported_time": "2026-12-27 07:19:38 UTC",
+      "reported_time_iso": "2026-12-27T07:19:38.000Z",
+      "domain": "svc-dad1d4a8.cf-rn71box8.workers.dev",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",
+      "tags": [
+        "drainer",
+        "WalletDrainer"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-27 07:05:34 UTC",
+      "reported_time_iso": "2026-12-27T07:05:34.000Z",
+      "domain": "li.brobet177.org",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
+      "tags": [
+        "Vidar"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-27 07:05:34 UTC",
+      "reported_time_iso": "2026-12-27T07:05:34.000Z",
+      "domain": "g.rk15.net",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
+      "tags": [
+        "Vidar"
+      ],
+      "confidence_tier": "HIGH"
+    },
     {
       "reported_time": "2026-12-27 07:00:26 UTC",
       "reported_time_iso": "2026-12-27T07:00:26.000Z",
@@ -1188,6 +1222,30 @@
       "source": "DigitalSide Threat-Intel",
       "reason": "DigitalSide Threat-Intel: OSINT malware distribution domain",
       "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-27 06:59:30 UTC",
+      "reported_time_iso": "2026-12-27T06:59:30.000Z",
+      "domain": "jenniferawesome.com",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: ClickFix, compromised]",
+      "tags": [
+        "ClickFix",
+        "compromised"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-27 06:59:30 UTC",
+      "reported_time_iso": "2026-12-27T06:59:30.000Z",
+      "domain": "grupoensueno.com",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: compromised, etherhide]",
+      "tags": [
+        "compromised",
+        "etherhide"
+      ],
       "confidence_tier": "HIGH"
     },
     {
@@ -5436,18 +5494,6 @@
       "reported_time": "2026-12-26 21:30:21 UTC",
       "reported_time_iso": "2026-12-26T21:30:21.000Z",
       "domain": "owa.accarda.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: ClickFix, validin]",
-      "tags": [
-        "ClickFix",
-        "validin"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-26 21:30:21 UTC",
-      "reported_time_iso": "2026-12-26T21:30:21.000Z",
-      "domain": "jenniferawesome.com",
       "source": "ThreatFox",
       "reason": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: ClickFix, validin]",
       "tags": [
@@ -71195,64 +71241,6 @@
         "Android",
         "PrivaraUnmask",
         "TAJAPPS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-20 07:09:53 UTC",
-      "reported_time_iso": "2026-12-20T07:09:53.000Z",
-      "domain": "ift9j683.hookuplens.org",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake, mac-0xdcf2, macOS]",
-      "tags": [
-        "ClearFake",
-        "mac-0xdcf2",
-        "macOS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-20 07:05:35 UTC",
-      "reported_time_iso": "2026-12-20T07:05:35.000Z",
-      "domain": "bogelitos.org",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
-      "tags": [
-        "Vidar"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-20 07:05:34 UTC",
-      "reported_time_iso": "2026-12-20T07:05:34.000Z",
-      "domain": "y.osw88.org",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
-      "tags": [
-        "Vidar"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-20 07:05:34 UTC",
-      "reported_time_iso": "2026-12-20T07:05:34.000Z",
-      "domain": "lt.bogelitos.org",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
-      "tags": [
-        "Vidar"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-20 07:02:20 UTC",
-      "reported_time_iso": "2026-12-20T07:02:20.000Z",
-      "domain": "cardiologosimonegulletta.it",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: compromised, etherhide]",
-      "tags": [
-        "compromised",
-        "etherhide"
       ],
       "confidence_tier": "HIGH"
     },
