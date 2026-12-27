@@ -1,4 +1,5 @@
 reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,cisa_kev,known_ransomware,affected_systems,title,source
+2026-12-27T00:31:12.000Z,CVE-2026-160417,30,MEDIUM,7.4,,,False,False,xmlseclibs,[GHSA CVSS 7.4] xmlseclibs before 3.2.1 and 4.0.0 before 5.0.3 contains an improper signature verification...,GHSA
 2026-12-26T22:18:40.000Z,CVE-2026-160415,45,HIGH,9.8,,,False,False,Volumio,[NVD CVSS 9.8] Volumio before 4.264 contains an OS command injection vulnerability that allows unauthenticated attackers to invoke plugin methods through the Socket.IO callMetho...,NVD
 2026-12-26T22:18:40.000Z,CVE-2026-160414,40,HIGH,9.1,,,False,False,OpenSign,[NVD CVSS 9.1] OpenSign through 3.3.3 contains an authentication bypass vulnerability that allows unauthenticated attackers to log in as contacts by using the contact's email ad...,NVD
 2026-12-26T18:30:57.000Z,CVE-2026-156691,40,HIGH,,,,False,False,custom,[GHSA CRITICAL] Joomla Extension - joomsky.com - Unauthenticated SQL injection in custom job field filters on PHP...,GHSA
@@ -104,8 +105,6 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-12-23T03:31:30.000Z,CVE-2026-140326,40,HIGH,9.1,0.00728,0.5588,False,False,Driver,[GHSA CVSS 9.1] CHI::Driver versions before 0.63 for Perl allow different keys to share a cache entry via...,GHSA
 2026-12-23T00:31:13.000Z,CVE-2026-158336,30,MEDIUM,7.4,0.00645,0.524,False,False,workspace,[GHSA CVSS 7.4] Twenty before 2.74.0 contains an improper authentication vulnerability in workspace invitation...,GHSA
 2026-12-23T00:31:08.000Z,CVE-2026-158298,50,HIGH,9.8,0.0333,0.8931,False,False,ovos-tts-plugin-cotovia,[GHSA CVSS 9.8] ovos-tts-plugin-cotovia before 0.5.1a1 contains an OS command injection vulnerability in...,GHSA
-2026-12-23T00:31:02.000Z,CVE-2026-158271,40,HIGH,9.3,0.00778,0.5762,False,False,rConfig Core 8.0.0,[GHSA CVSS 9.3] rConfig Core 8.0.0 before 8.3.10 and rConfig Pro 8.0.0 before 8.5.1 contain a cross-site...,GHSA
-2026-12-23T00:31:02.000Z,CVE-2026-158270,30,MEDIUM,7.4,0.00391,0.3483,False,False,rConfig Core 8.0.0,[GHSA CVSS 7.4] rConfig Core 8.0.0 before 8.3.9 contains an improper certificate validation vulnerability in...,GHSA
 2026-12-23T00:19:04.000Z,CVE-2026-158339,40,HIGH,9.1,0.00913,0.619,False,False,NASA F Prime,[NVD CVSS 9.1] NASA F Prime 4.3.0 through 4.4.2 contains a path traversal vulnerability in the Svc::Ccsds::CfdpManager receive path that allows attackers to write files outside...,NVD
 2026-12-23T00:00:00.000Z,CVE-2026-95606,75,CRITICAL,,0.00322,0.2645,True,False,Liquid Web / StellarWP - The Events Calendar,[VulnCheck KEV] StellarWP the_events_calendar Deserialization of Untrusted Data,VulnCheck KEV
 2026-12-23T00:00:00.000Z,CVE-2026-156442,70,CRITICAL,,0.01143,0.6848,True,False,Quantum - CatDV,[CISA KEV] Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability,CISA KEV
@@ -499,7 +498,7 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-09-25T00:00:00.000Z,CVE-2026-87902,75,CRITICAL,,0.95769,0.9987,True,False,WordPress - Core,[CISA KEV] WordPress Core Remote File Inclusion Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-85103,70,CRITICAL,,0.04287,0.9164,True,False,Check Point - Quantum Security Gateway,[VulnCheck KEV] checkpoint quantum_security_management Heap-based Buffer Overflow,VulnCheck KEV
 2026-09-25T00:00:00.000Z,CVE-2026-67279,70,CRITICAL,,0.36657,0.9858,True,False,MikroTik - RouterOS,[CISA KEV] Mikrotik RouterOS Improper Enforcement of Behavioral Workflow Vulnerability,CISA KEV
-2026-09-25T00:00:00.000Z,CVE-2026-65660,65,CRITICAL,,,,True,False,Microsoft - SharePoint,[CISA KEV] Microsoft SharePoint Code Injection Vulnerability,CISA KEV
+2026-09-25T00:00:00.000Z,CVE-2026-65660,75,CRITICAL,,0.09852,0.9581,True,False,Microsoft - SharePoint,[CISA KEV] Microsoft SharePoint Code Injection Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-62062,65,CRITICAL,,,,True,False,Elementor - Website Builder,[VulnCheck KEV] Elementor Website Builder Cross-Site Request Forgery (1 exploits),VulnCheck KEV
 2026-09-24T00:00:00.000Z,CVE-2026-97246,65,CRITICAL,,,,True,False,ShortPixel - image_optimizer,[VulnCheck KEV] ShortPixel image_optimizer Deserialization of Untrusted Data,VulnCheck KEV
 2026-09-24T00:00:00.000Z,CVE-2026-71362,55,HIGH,,,,True,False,Adobe - Commerce and Magento,[CISA KEV] Adobe Commerce and Magento Incorrect Authorization Vulnerability,CISA KEV

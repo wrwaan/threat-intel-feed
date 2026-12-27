@@ -1,7 +1,23 @@
 {
-  "updated_utc": "2026-12-27T00:30:44.000Z",
-  "count": 2312,
+  "updated_utc": "2026-12-27T01:00:33.000Z",
+  "count": 2311,
   "items": [
+    {
+      "reported_time": "2026-12-27 00:31:12 UTC",
+      "reported_time_iso": "2026-12-27T00:31:12.000Z",
+      "cve_id": "CVE-2026-160417",
+      "affected_systems": "xmlseclibs",
+      "title": "[GHSA CVSS 7.4] xmlseclibs before 3.2.1 and 4.0.0 before 5.0.3 contains an improper signature verification...",
+      "source": "GHSA",
+      "cisa_kev": false,
+      "known_ransomware": false,
+      "cvss": 7.4,
+      "epss": null,
+      "epss_percentile": null,
+      "kev": false,
+      "priority_score": 30,
+      "priority_tier": "MEDIUM"
+    },
     {
       "reported_time": "2026-12-26 22:18:40 UTC",
       "reported_time_iso": "2026-12-26T22:18:40.000Z",
@@ -1681,38 +1697,6 @@
       "kev": false,
       "priority_score": 50,
       "priority_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 00:31:02 UTC",
-      "reported_time_iso": "2026-12-23T00:31:02.000Z",
-      "cve_id": "CVE-2026-158271",
-      "affected_systems": "rConfig Core 8.0.0",
-      "title": "[GHSA CVSS 9.3] rConfig Core 8.0.0 before 8.3.10 and rConfig Pro 8.0.0 before 8.5.1 contain a cross-site...",
-      "source": "GHSA",
-      "cisa_kev": false,
-      "known_ransomware": false,
-      "cvss": 9.3,
-      "epss": 0.00778,
-      "epss_percentile": 0.5762,
-      "kev": false,
-      "priority_score": 40,
-      "priority_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 00:31:02 UTC",
-      "reported_time_iso": "2026-12-23T00:31:02.000Z",
-      "cve_id": "CVE-2026-158270",
-      "affected_systems": "rConfig Core 8.0.0",
-      "title": "[GHSA CVSS 7.4] rConfig Core 8.0.0 before 8.3.9 contains an improper certificate validation vulnerability in...",
-      "source": "GHSA",
-      "cisa_kev": false,
-      "known_ransomware": false,
-      "cvss": 7.4,
-      "epss": 0.00391,
-      "epss_percentile": 0.3483,
-      "kev": false,
-      "priority_score": 30,
-      "priority_tier": "MEDIUM"
     },
     {
       "reported_time": "2026-12-23 00:19:04 UTC",
@@ -8012,10 +7996,10 @@
       "cisa_kev": true,
       "known_ransomware": false,
       "cvss": null,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.09852,
+      "epss_percentile": 0.9581,
       "kev": true,
-      "priority_score": 65,
+      "priority_score": 75,
       "priority_tier": "CRITICAL"
     },
     {
