@@ -1,4 +1,19 @@
 reported_time_iso,hash_type,hash,confidence_tier,source,reason,tags
+2026-12-27T16:56:12.000Z,MD5,dc30dd669f87e62ec53a16159af8375b,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (sh, file: sample)",
+2026-12-27T16:56:12.000Z,SHA1,c0e192c4a53af3508f9683a6ce0a1de26d8f03ab,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (sh, file: sample)",
+2026-12-27T16:56:12.000Z,SHA256,516543573f781b011098a02deda7b2cb3fed3fee0715a2b4ac2e8c5944ab761e,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (sh, file: sample)",
+2026-12-27T16:53:53.000Z,SHA1,8e630b9d517d1a9e12361f260b6aea5d9e4aa462,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (exe, file: k3.exe) [tags: EarthLamia, exe]",EarthLamia;exe
+2026-12-27T16:53:53.000Z,MD5,69f40aa49b4ac18700c3499f167bd845,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (exe, file: k3.exe) [tags: EarthLamia, exe]",EarthLamia;exe
+2026-12-27T16:53:53.000Z,SHA256,18f38d3d0ddc72bf6eab9a35a87e9eeb47947ac55bf87ef31a971dd513d97ca7,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (exe, file: k3.exe) [tags: EarthLamia, exe]",EarthLamia;exe
+2026-12-27T16:35:42.000Z,SHA1,c9b22d28198c0d587a9cff507aa72d3ee914c730,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (sh, file: sample)",
+2026-12-27T16:35:42.000Z,SHA256,bdc4bf641b4738eee68dcb7bc8992f5b1bcd05318a32e65a8aad283c8e3f1168,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (sh, file: sample)",
+2026-12-27T16:35:42.000Z,MD5,1ca20e076198f27f923e1e081280dcd0,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (sh, file: sample)",
+2026-12-27T16:34:14.000Z,MD5,d7addbe56fb67a246d6028e32faaad29,HIGH,MalwareBazaar,"MalwareBazaar: RustyStealer malware sample (exe, file: win-service.exe) [tags: exe, RustyStealer, signed]",exe;RustyStealer;signed
+2026-12-27T16:34:14.000Z,SHA256,d64d80c437e834a588dafe114ebbeed3cd9f96e0b912e0e015aa007f69183dc8,HIGH,MalwareBazaar,"MalwareBazaar: RustyStealer malware sample (exe, file: win-service.exe) [tags: exe, RustyStealer, signed]",exe;RustyStealer;signed
+2026-12-27T16:34:14.000Z,SHA1,5c6e6ec5d16c0c084d09f09530cc313926d9666a,HIGH,MalwareBazaar,"MalwareBazaar: RustyStealer malware sample (exe, file: win-service.exe) [tags: exe, RustyStealer, signed]",exe;RustyStealer;signed
+2026-12-27T16:30:17.000Z,MD5,c364c24d459c2cb55d94b41cfbdc3484,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: b5c217b548db0e77b916ef09e16388878d31325e3a4cf2af97bf60efa158f816) [tags: elf, enthec]",elf;enthec
+2026-12-27T16:30:17.000Z,SHA256,b5c217b548db0e77b916ef09e16388878d31325e3a4cf2af97bf60efa158f816,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: b5c217b548db0e77b916ef09e16388878d31325e3a4cf2af97bf60efa158f816) [tags: elf, enthec]",elf;enthec
+2026-12-27T16:30:17.000Z,SHA1,4f3d777a9f0b11a679d8bed0fc62e190e2b0251f,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: b5c217b548db0e77b916ef09e16388878d31325e3a4cf2af97bf60efa158f816) [tags: elf, enthec]",elf;enthec
 2026-12-27T16:26:51.000Z,SHA1,7b38c0f8ab2c0426c2628d2174d45a191a3b3b2d,HIGH,Hybrid Analysis,"Hybrid Analysis: Risk.GameHack.dd malicious sandbox sample (score 76/100, PE32 executable for MS Wind...)",
 2026-12-27T16:26:51.000Z,SHA256,73354eea2114621acc1cb558debf0590851dd9b41ae01f044dea5ba1426c32f1,HIGH,Hybrid Analysis,"Hybrid Analysis: Risk.GameHack.dd malicious sandbox sample (score 76/100, PE32 executable for MS Wind...)",
 2026-12-27T16:26:51.000Z,MD5,3656948099fbddcda260fe3f7ef602be,HIGH,Hybrid Analysis,"Hybrid Analysis: Risk.GameHack.dd malicious sandbox sample (score 76/100, PE32 executable for MS Wind...)",
@@ -606,21 +621,6 @@ reported_time_iso,hash_type,hash,confidence_tier,source,reason,tags
 2026-12-27T14:50:49.000Z,SHA1,c015f8d7e8b4b82b50e8be214367e12bfe33b8f5,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (sh, file: sample)",
 2026-12-27T14:50:49.000Z,MD5,911395e497e4f4c09cc16085b927af4c,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (sh, file: sample)",
 2026-12-27T14:50:49.000Z,SHA256,2c0dd929e5d777b54a3a017fbd1302be3476ae345b0bff058c85bfada50ef897,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (sh, file: sample)",
-2026-12-27T14:50:48.000Z,MD5,b422c2256f775f70261cffb3f43a152e,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: arm7) [tags: elf, mirai]",elf;mirai
-2026-12-27T14:50:48.000Z,SHA1,8794ae7f14a328befba37cf0206cc02af4ab6009,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: arm7) [tags: elf, mirai]",elf;mirai
-2026-12-27T14:50:48.000Z,SHA256,8651ccecf527e70179abf50bf560efdc31a58b5472b2941cc19023c35f01e8eb,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: arm7) [tags: elf, mirai]",elf;mirai
-2026-12-27T14:50:42.000Z,SHA1,e55fe306460d2e5fd76999ba249eca1605f62fbf,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: arm) [tags: elf, mirai]",elf;mirai
-2026-12-27T14:50:42.000Z,MD5,66e457f3b8fc51fe7670631c054e7d48,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: arm) [tags: elf, mirai]",elf;mirai
-2026-12-27T14:50:42.000Z,SHA256,1ed54bf6e5b258792df8173ce9d0c5f1826d9663ed476914791e1d030d4b7e8f,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: arm) [tags: elf, mirai]",elf;mirai
-2026-12-27T14:50:41.000Z,MD5,f44ffaa8497a324d641089f6e0f21745,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (sh, file: sample)",
-2026-12-27T14:50:41.000Z,SHA1,d1fb99a60ace94acfa6aa987ff34272fa34b0b3b,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (sh, file: sample)",
-2026-12-27T14:50:41.000Z,SHA256,1d4932b3d0d5a535e0979197605249fd223d0217f772b419ce9b9123202c2dad,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (sh, file: sample)",
-2026-12-27T14:50:39.000Z,MD5,f19c0a58442373f382a11b2a830ddcf3,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: aarch64) [tags: elf, mirai]",elf;mirai
-2026-12-27T14:50:39.000Z,SHA1,c654ae5a61be967a10948a52d6e0e26be340addb,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: aarch64) [tags: elf, mirai]",elf;mirai
-2026-12-27T14:50:39.000Z,SHA256,4cbab1c33b220f9e13adb5c2b293744f6bed62c502f0026a5d881592d7295168,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: aarch64) [tags: elf, mirai]",elf;mirai
-2026-12-27T14:45:09.000Z,SHA256,db481b9a8a2fc4bcd2c66ef1783d88d51cf2d705ab44a74516c067d006758607,HIGH,MalwareBazaar,"MalwareBazaar: njrat malware sample (exe, file: 0772e9f7be64c0846c02b8f9cffa1c2e.exe) [tags: exe, njrat, RAT]",exe;njrat;RAT
-2026-12-27T14:45:09.000Z,SHA1,b749a5eafe738bb78d9bdb1f6f61dcd4ddcdb578,HIGH,MalwareBazaar,"MalwareBazaar: njrat malware sample (exe, file: 0772e9f7be64c0846c02b8f9cffa1c2e.exe) [tags: exe, njrat, RAT]",exe;njrat;RAT
-2026-12-27T14:45:09.000Z,MD5,0772e9f7be64c0846c02b8f9cffa1c2e,HIGH,MalwareBazaar,"MalwareBazaar: njrat malware sample (exe, file: 0772e9f7be64c0846c02b8f9cffa1c2e.exe) [tags: exe, njrat, RAT]",exe;njrat;RAT
 2026-12-27T14:41:42.000Z,SHA256,8947d09ddafaa1a2dd12220c525519f6566019ad7093460fecaef2fdda4c1375,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 100% [tags: Android, PrivaraUnmask, TAJAPPS]",Android;PrivaraUnmask;TAJAPPS
 2026-12-27T14:41:39.000Z,SHA256,67fd2de1bd8ed5da7c7c6f8129fb37292f2bf09ea18bd093e01a0deed18f3290,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 100% [tags: Android, PrivaraUnmask, TAJAPPS]",Android;PrivaraUnmask;TAJAPPS
 2026-12-27T14:25:20.000Z,SHA256,fe6ff97826a7ec2803725a82ea121724f46c038e59be8a1627f74684efaf2aef,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 100% [tags: VoidRAT]",VoidRAT
