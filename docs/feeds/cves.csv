@@ -1,4 +1,5 @@
 reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,cisa_kev,known_ransomware,affected_systems,title,source
+2026-12-27T13:18:01.000Z,CVE-2026-160176,45,HIGH,10.0,,,False,False,D-Link DCS-6501LH,[NVD CVSS 10.0] A vulnerability was found in D-Link DCS-6501LH 3.03.02,NVD
 2026-12-27T00:31:12.000Z,CVE-2026-160417,30,MEDIUM,7.4,,,False,False,xmlseclibs,[GHSA CVSS 7.4] xmlseclibs before 3.2.1 and 4.0.0 before 5.0.3 contains an improper signature verification...,GHSA
 2026-12-26T22:18:40.000Z,CVE-2026-160415,45,HIGH,9.8,,,False,False,Volumio,[NVD CVSS 9.8] Volumio before 4.264 contains an OS command injection vulnerability that allows unauthenticated attackers to invoke plugin methods through the Socket.IO callMetho...,NVD
 2026-12-26T22:18:40.000Z,CVE-2026-160414,40,HIGH,9.1,,,False,False,OpenSign,[NVD CVSS 9.1] OpenSign through 3.3.3 contains an authentication bypass vulnerability that allows unauthenticated attackers to log in as contacts by using the contact's email ad...,NVD
@@ -498,7 +499,7 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-09-25T00:00:00.000Z,CVE-2026-88996,65,CRITICAL,,0.00386,0.3419,True,False,"smub - WPForms - AI Form Builder for WordPress - Contact Forms,...",[VulnCheck KEV] wpforms wpforms Improper Neutralization of Input During Web Page Generation (1 exploits),VulnCheck KEV
 2026-09-25T00:00:00.000Z,CVE-2026-87902,75,CRITICAL,,0.95769,0.9987,True,False,WordPress - Core,[CISA KEV] WordPress Core Remote File Inclusion Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-85103,70,CRITICAL,,0.04287,0.9164,True,False,Check Point - Quantum Security Gateway,[VulnCheck KEV] checkpoint quantum_security_management Heap-based Buffer Overflow,VulnCheck KEV
-2026-09-25T00:00:00.000Z,CVE-2026-67279,70,CRITICAL,,0.36657,0.9858,True,False,MikroTik - RouterOS,[CISA KEV] Mikrotik RouterOS Improper Enforcement of Behavioral Workflow Vulnerability,CISA KEV
+2026-09-25T00:00:00.000Z,CVE-2026-67279,55,HIGH,,,,True,False,MikroTik - RouterOS,[CISA KEV] Mikrotik RouterOS Improper Enforcement of Behavioral Workflow Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-65660,65,CRITICAL,,,,True,False,Microsoft - SharePoint,[CISA KEV] Microsoft SharePoint Code Injection Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-62062,65,CRITICAL,,,,True,False,Elementor - Website Builder,[VulnCheck KEV] Elementor Website Builder Cross-Site Request Forgery (1 exploits),VulnCheck KEV
 2026-09-24T00:00:00.000Z,CVE-2026-97246,65,CRITICAL,,,,True,False,ShortPixel - image_optimizer,[VulnCheck KEV] ShortPixel image_optimizer Deserialization of Untrusted Data,VulnCheck KEV
