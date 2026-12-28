@@ -1,4 +1,9 @@
 reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,cisa_kev,known_ransomware,affected_systems,title,source
+2026-12-28T15:32:02.000Z,CVE-2026-145722,40,HIGH,,,,False,False,mediation server,[GHSA CRITICAL] Local file inclusion in the mediation server of Systancia CyberElements Gate (formerly IPdiva)...,GHSA
+2026-12-28T15:32:02.000Z,CVE-2026-140889,40,HIGH,9.3,,,False,False,HCL,"[GHSA CVSS 9.3] In HCL Digital Experience and HCL Digital Experience Compose, Web Content Manager presentation...",GHSA
+2026-12-28T15:32:02.000Z,CVE-2026-140888,40,HIGH,9.0,,,False,False,HCL,[GHSA CVSS 9.0] Insufficient encryption controls in HCL Digital Experience Compose could enable user...,GHSA
+2026-12-28T15:32:01.000Z,CVE-2026-157948,40,HIGH,,,,False,False,Date,[GHSA CRITICAL] Joomla Extension - templaza.com - Unauthenticated SQL injection in the Date view in TZ Portfolio...,GHSA
+2026-12-28T15:31:58.000Z,CVE-2026-157923,40,HIGH,,,,False,False,Date,[GHSA CRITICAL] Joomla Extension - templaza.com - Unauthenticated SQL injection in the Date view in TZ Portfolio+...,GHSA
 2026-12-28T12:30:48.000Z,CVE-2026-149663,40,HIGH,,,,False,False,Server,[GHSA CRITICAL] Wing FTP Server is vulnerable to Privilege Escalation. The web panel stores its session files in...,GHSA
 2026-12-28T09:31:26.000Z,CVE-2026-160603,50,HIGH,10.0,0.02822,0.8739,False,False,Mercury,[GHSA CVSS 10.0] A vulnerability was detected in Mercury MAX1500G 1.0_1.0.3_Build_20240624_Rel.41062. This...,GHSA
 2026-12-28T06:30:32.000Z,CVE-2026-160697,45,HIGH,,0.01107,0.6768,False,False,LeedRSS Leed,[GHSA CRITICAL] LeedRSS Leed before 1.16.1 allows unauthenticated remote code execution because the installPlugin...,GHSA
@@ -16,6 +21,7 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-12-28T00:30:19.000Z,CVE-2026-160317,50,HIGH,10.0,0.02724,0.8692,False,False,Tektronix,[GHSA CVSS 10.0] A vulnerability was detected in Tektronix Series DPO up to 2.24.4/2.26.13/2.28.19. Affected is an...,GHSA
 2026-12-28T00:19:12.000Z,CVE-2026-160639,40,HIGH,9.0,0.00881,0.6101,False,False,Radar,[NVD CVSS 9.0] Radar 1.4.4 before 1.21.5 contains a remote code execution vulnerability that allows users who can edit Secrets to run commands via untrusted kubeconfig exec plug...,NVD
 2026-12-28T00:19:08.000Z,CVE-2026-160464,50,HIGH,9.9,0.02324,0.8449,False,False,See NVD advisory,"[NVD CVSS 9.9] A security flaw has been discovered in GL.iNet AR150, SF1200, S1300 and USB150 3.216/3.218",NVD
+2026-12-28T00:00:00.000Z,CVE-2026-6072,65,CRITICAL,,0.00493,0.4365,True,False,oliverpos - Oliver POS - A WooCommerce Point of Sale (POS),[VulnCheck KEV] oliverpos oliver_pos Authorization Bypass Through User-Controlled Key,VulnCheck KEV
 2026-12-27T23:18:03.000Z,CVE-2026-160325,50,HIGH,9.9,0.0184,0.8028,False,False,Easypanel,[NVD CVSS 9.9] A vulnerability was identified in Easypanel up to 2.32.0,NVD
 2026-12-27T21:18:01.000Z,CVE-2026-160310,45,HIGH,9.9,0.00911,0.6189,False,False,Easypanel,[NVD CVSS 9.9] A vulnerability was determined in Easypanel up to 2.32.0,NVD
 2026-12-27T20:19:40.000Z,CVE-2026-160308,45,HIGH,9.9,0.00454,0.4076,False,False,Easypanel,[NVD CVSS 9.9] A vulnerability has been found in Easypanel up to 2.32.0,NVD
@@ -102,13 +108,8 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-12-23T18:31:24.000Z,CVE-2026-17205,45,HIGH,9.8,0.0079,0.5808,False,False,IBM Security Verify Access 10.0,[GHSA CVSS 9.8] IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access...,GHSA
 2026-12-23T18:31:24.000Z,CVE-2026-16995,45,HIGH,9.0,0.01107,0.6768,False,False,IBM Security Verify Access 10.0,[GHSA CVSS 9.0] IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access...,GHSA
 2026-12-23T18:31:23.000Z,CVE-2026-16820,45,HIGH,9.1,0.01023,0.6536,False,False,IBM Security Verify Access 10.0,[GHSA CVSS 9.1] IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access...,GHSA
-2026-12-23T18:31:23.000Z,CVE-2026-158924,55,HIGH,9.8,0.0568,0.9341,False,False,Audio,"[GHSA CVSS 9.8] A command injection vulnerability, MTLVULN-1694, has been identified in the Audio, Web, and Video...",GHSA
-2026-12-23T18:31:23.000Z,CVE-2026-158923,50,HIGH,10.0,0.03342,0.8936,False,False,MiCollab,"[GHSA CVSS 10.0] A command injection vulnerability, MTLVULN-1667, has been identified in the MiCollab Client...",GHSA
-2026-12-23T18:31:23.000Z,CVE-2026-158921,55,HIGH,10.0,0.0568,0.9341,False,False,Feedback Module,"[GHSA CVSS 10.0] A command injection vulnerability, MTLVULN-1666, has been identified in the Feedback Module of...",GHSA
 2026-12-23T18:31:23.000Z,CVE-2026-158912,55,HIGH,10.0,0.05572,0.933,False,False,NuPoint,"[GHSA CVSS 10.0] A command injection vulnerability, MTLVULN-1631, has been identified in the NuPoint Unified...",GHSA
 2026-12-23T18:31:23.000Z,CVE-2026-158537,50,HIGH,10.0,0.01932,0.8126,False,False,Tenda,[GHSA CVSS 10.0] A vulnerability was detected in Tenda FH1201 1.2.0.19(946). The impacted element is the function...,GHSA
-2026-12-23T18:31:21.000Z,CVE-2026-154989,40,HIGH,,0.00763,0.5717,False,False,heatmap,[GHSA CRITICAL] Joomla Extension - storejextensions.org - Unauthenticated SQL injection in heatmap view in...,GHSA
-2026-12-23T18:31:20.000Z,CVE-2026-154967,45,HIGH,,0.0208,0.8265,False,False,See GHSA advisory,[GHSA CRITICAL] Joomla Extension - yootheme.com - Unauthenticated remote code execution via GraphQL directives in...,GHSA
 2026-12-23T18:19:26.000Z,CVE-2026-158987,50,HIGH,9.8,0.02198,0.8358,False,False,goshs,[NVD CVSS 9.8] goshs 2.0.0 before 2.1.9 contains a missing authentication vulnerability in the Check() startup guard that allows unauthenticated attackers to reach command execu...,NVD
 2026-12-23T18:19:24.000Z,CVE-2026-158545,45,HIGH,9.6,0.01856,0.8046,False,False,TOTOLINK A950RG,[NVD CVSS 9.6] A vulnerability was identified in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104,NVD
 2026-12-23T17:18:16.000Z,CVE-2026-158540,50,HIGH,10.0,0.01124,0.6807,False,False,Tenda AC8,[NVD CVSS 10.0] A vulnerability was found in Tenda AC8 02.03.01.90_multi,NVD
@@ -498,7 +499,7 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-10-02T00:00:00.000Z,CVE-2026-94541,65,CRITICAL,,0.00513,0.4503,True,False,amauric - WPMobile.App - Android and iOS App Builder,[VulnCheck KEV] amauri wpmobile.app Missing Authorization (1 exploits),VulnCheck KEV
 2026-10-02T00:00:00.000Z,CVE-2026-73382,55,HIGH,,0.00257,0.178,True,False,geminilabs - site_reviews,[VulnCheck KEV] geminilabs site_reviews Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
 2026-10-02T00:00:00.000Z,CVE-2026-65761,70,CRITICAL,,0.01004,0.6482,True,False,joomshaper.com - Easy Store extension for Joomla,[VulnCheck KEV] Improper Neutralization of Special Elements used in an SQL Command (2 exploits),VulnCheck KEV
-2026-10-02T00:00:00.000Z,CVE-2026-102490,65,CRITICAL,,0.12304,0.9642,True,False,Zammad GmbH - Zammad,[CISA KEV] Zammad GmbH Zammad Improper Privilege Management Vulnerability,CISA KEV
+2026-10-02T00:00:00.000Z,CVE-2026-102490,55,HIGH,,,,True,False,Zammad GmbH - Zammad,[CISA KEV] Zammad GmbH Zammad Improper Privilege Management Vulnerability,CISA KEV
 2026-10-02T00:00:00.000Z,CVE-2026-102489,55,HIGH,,,,True,False,Zammad GmbH - Zammad,[CISA KEV] Zammad GmbH Zammad Session Fixation Vulnerability,CISA KEV
 2026-10-01T00:00:00.000Z,CVE-2026-104286,55,HIGH,,,,True,False,Fortinet - FortiMail,[CISA KEV] Fortinet FortiMail Path Traversal Vulnerability,CISA KEV
 2026-09-30T00:00:00.000Z,CVE-2026-76504,55,HIGH,,,,True,False,Cisco - Catalyst SD-WAN Manager,[CISA KEV] Cisco Catalyst SD-WAN Manager Hex Encoding Vulnerability,CISA KEV
