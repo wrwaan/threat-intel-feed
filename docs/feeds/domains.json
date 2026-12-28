@@ -1,7 +1,42 @@
 {
-  "updated_utc": "2026-12-28T14:30:29.000Z",
-  "count": 5817,
+  "updated_utc": "2026-12-28T15:00:44.000Z",
+  "count": 5820,
   "items": [
+    {
+      "reported_time": "2026-12-28 14:45:40 UTC",
+      "reported_time_iso": "2026-12-28T14:45:40.000Z",
+      "domain": "js2.qrqq.qpon",
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (online) [tags: ClickFix]",
+      "tags": [
+        "ClickFix"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-28 14:32:24 UTC",
+      "reported_time_iso": "2026-12-28T14:32:24.000Z",
+      "domain": "eey2wyoa7i.workers.dev",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 50% [tags: CloudflareWorkers, TDGate]",
+      "tags": [
+        "CloudflareWorkers",
+        "TDGate"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-28 14:32:06 UTC",
+      "reported_time_iso": "2026-12-28T14:32:06.000Z",
+      "domain": "app-e4372f37.cf-sye4n0jr.workers.dev",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",
+      "tags": [
+        "drainer",
+        "WalletDrainer"
+      ],
+      "confidence_tier": "HIGH"
+    },
     {
       "reported_time": "2026-12-28 14:30:22 UTC",
       "reported_time_iso": "2026-12-28T14:30:22.000Z",
