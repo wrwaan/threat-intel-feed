@@ -1,7 +1,19 @@
 {
-  "updated_utc": "2026-12-28T09:30:55.000Z",
-  "count": 5883,
+  "updated_utc": "2026-12-28T10:00:39.000Z",
+  "count": 5875,
   "items": [
+    {
+      "reported_time": "2026-12-28 09:38:26 UTC",
+      "reported_time_iso": "2026-12-28T09:38:26.000Z",
+      "domain": "hub-616497cf.bossbobo.workers.dev",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",
+      "tags": [
+        "drainer",
+        "WalletDrainer"
+      ],
+      "confidence_tier": "HIGH"
+    },
     {
       "reported_time": "2026-12-28 09:25:19 UTC",
       "reported_time_iso": "2026-12-28T09:25:19.000Z",
@@ -428,18 +440,6 @@
         "TAJAPPS"
       ],
       "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-28 08:25:19 UTC",
-      "reported_time_iso": "2026-12-28T08:25:19.000Z",
-      "domain": "ba4l3cgmle52.chunhuawuduhtd.com",
-      "source": "URLhaus",
-      "reason": "URLhaus: malware_download (offline) [tags: apk , TAJAPPS]",
-      "tags": [
-        "apk",
-        "TAJAPPS"
-      ],
-      "confidence_tier": "MEDIUM"
     },
     {
       "reported_time": "2026-12-28 08:24:26 UTC",
@@ -23362,6 +23362,19 @@
       "reason": "ThreatFox: StrelaStealer - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: StrelaStealer]",
       "tags": [
         "StrelaStealer"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-27 20:00:22 UTC",
+      "reported_time_iso": "2026-12-27T20:00:22.000Z",
+      "domain": "ba4l3cgmle52.chunhuawuduhtd.com",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 95% [tags: Android, PrivaraUnmask, TAJAPPS]",
+      "tags": [
+        "Android",
+        "PrivaraUnmask",
+        "TAJAPPS"
       ],
       "confidence_tier": "HIGH"
     },
@@ -63976,110 +63989,6 @@
       "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
       "tags": [
         "Vidar"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-21 10:00:07 UTC",
-      "reported_time_iso": "2026-12-21T10:00:07.000Z",
-      "domain": "runebet.net",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: ClickFix]",
-      "tags": [
-        "ClickFix"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-21 09:47:40 UTC",
-      "reported_time_iso": "2026-12-21T09:47:40.000Z",
-      "domain": "clickhit.click",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: CyberStrikeAI - Indicator that identifies a malware distribution server (payload delivery), conf 100%",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-21 09:47:30 UTC",
-      "reported_time_iso": "2026-12-21T09:47:30.000Z",
-      "domain": "quartz-opal.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: AMOS - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: Amos, ClickFix, Foxveil, macOS]",
-      "tags": [
-        "Amos",
-        "ClickFix",
-        "Foxveil",
-        "macOS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-21 09:36:19 UTC",
-      "reported_time_iso": "2026-12-21T09:36:19.000Z",
-      "domain": "nfscrb.xyz",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: CyberStrikeAI - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: ARTEX, CyberStrikeAI, malware, payload]",
-      "tags": [
-        "ARTEX",
-        "CyberStrikeAI",
-        "malware",
-        "payload"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-21 09:36:18 UTC",
-      "reported_time_iso": "2026-12-21T09:36:18.000Z",
-      "domain": "mydcj.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Aberebot - Indicator that identifies a malware distribution server (payload delivery), conf 50%",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-21 09:36:13 UTC",
-      "reported_time_iso": "2026-12-21T09:36:13.000Z",
-      "domain": "oa.ophionborish.cfd",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: CyberStrikeAI - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ARTEX, CyberStrikeAI]",
-      "tags": [
-        "ARTEX",
-        "CyberStrikeAI"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-21 09:36:11 UTC",
-      "reported_time_iso": "2026-12-21T09:36:11.000Z",
-      "domain": "dingerepilobe.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: CyberStrikeAI - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: ARTEX]",
-      "tags": [
-        "ARTEX"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-21 09:36:11 UTC",
-      "reported_time_iso": "2026-12-21T09:36:11.000Z",
-      "domain": "bh.dingerepilobe.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: CyberStrikeAI - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: ARTEX]",
-      "tags": [
-        "ARTEX"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-21 09:32:23 UTC",
-      "reported_time_iso": "2026-12-21T09:32:23.000Z",
-      "domain": "r78lo0hv.michaelwebermd.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake, mac-0x68dc, macOS]",
-      "tags": [
-        "ClearFake",
-        "mac-0x68dc",
-        "macOS"
       ],
       "confidence_tier": "HIGH"
     },

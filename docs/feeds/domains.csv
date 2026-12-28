@@ -1,4 +1,5 @@
 reported_time_iso,domain,confidence_tier,source,reason,tags
+2026-12-28T09:38:26.000Z,hub-616497cf.bossbobo.workers.dev,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",drainer;WalletDrainer
 2026-12-28T09:25:19.000Z,chatts.click,HIGH,ThreatFox,"ThreatFox: CyberStrikeAI - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: ARTEX, botnet, CyberStrikeAI]",ARTEX;botnet;CyberStrikeAI
 2026-12-28T09:05:34.000Z,h.bujangtotojp.org,HIGH,ThreatFox,"ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",Vidar
 2026-12-28T08:57:11.000Z,refuge-chisel.com,HIGH,URLhaus,"URLhaus: malware_download (online) [tags: Amos, ClickFix, Foxveil, Loader]",Amos;ClickFix;Foxveil;Loader
@@ -36,7 +37,6 @@ reported_time_iso,domain,confidence_tier,source,reason,tags
 2026-12-28T08:25:34.000Z,d.qq742.org,HIGH,ThreatFox,"ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",Vidar
 2026-12-28T08:25:26.000Z,public-app-download.s3.ap-southeast-1.amazonaws.com,HIGH,URLhaus,"URLhaus: malware_download (online) [tags: apk , TAJAPPS]",apk;TAJAPPS
 2026-12-28T08:25:25.000Z,mparivahannextgen-m.org,HIGH,URLhaus,"URLhaus: malware_download (online) [tags: apk , TAJAPPS]",apk;TAJAPPS
-2026-12-28T08:25:19.000Z,ba4l3cgmle52.chunhuawuduhtd.com,MEDIUM,URLhaus,"URLhaus: malware_download (offline) [tags: apk , TAJAPPS]",apk;TAJAPPS
 2026-12-28T08:24:26.000Z,proxy-e2232591.cf-7d05lzza.workers.dev,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",drainer;WalletDrainer
 2026-12-28T08:24:24.000Z,svc-7d147ba7.cf-aiawrw48.workers.dev,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",drainer;WalletDrainer
 2026-12-28T08:24:24.000Z,gate-37bb3941.cf-s4zo6rkb.workers.dev,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",drainer;WalletDrainer
@@ -2531,6 +2531,7 @@ reported_time_iso,domain,confidence_tier,source,reason,tags
 2026-12-27T20:01:01.000Z,desjoyaux-sud.ma,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: ClickFix]",ClickFix
 2026-12-27T20:00:59.000Z,kolonialnyswinoujscie.pl,HIGH,ThreatFox,"ThreatFox: StrelaStealer - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: StrelaStealer]",StrelaStealer
 2026-12-27T20:00:40.000Z,grazianocalore.it,HIGH,ThreatFox,"ThreatFox: StrelaStealer - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: StrelaStealer]",StrelaStealer
+2026-12-27T20:00:22.000Z,ba4l3cgmle52.chunhuawuduhtd.com,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 95% [tags: Android, PrivaraUnmask, TAJAPPS]",Android;PrivaraUnmask;TAJAPPS
 2026-12-27T19:51:54.000Z,cornflowersacristy.net,HIGH,ThreatFox,"ThreatFox: SmartApeSG - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: SmartApeSG]",SmartApeSG
 2026-12-27T19:35:12.000Z,66.44.110.136.bc.googleusercontent.com,HIGH,ThreatFox,"ThreatFox: php.shin_webshell - Indicator that identifies a malware distribution server (payload delivery), conf 50% [tags: gif, PHP, webshell, WordPress]",gif;PHP;webshell;WordPress
 2026-12-27T19:31:01.000Z,r3infosolutions.com,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: ClickFix]",ClickFix
@@ -5783,15 +5784,6 @@ reported_time_iso,domain,confidence_tier,source,reason,tags
 2026-12-21T11:05:34.000Z,vr.bonansa99.com,HIGH,ThreatFox,"ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",Vidar
 2026-12-21T11:05:34.000Z,j1v.bogorbet.org,HIGH,ThreatFox,"ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",Vidar
 2026-12-21T10:05:43.000Z,i.bonansa99.com,HIGH,ThreatFox,"ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",Vidar
-2026-12-21T10:00:07.000Z,runebet.net,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: ClickFix]",ClickFix
-2026-12-21T09:47:40.000Z,clickhit.click,HIGH,ThreatFox,"ThreatFox: CyberStrikeAI - Indicator that identifies a malware distribution server (payload delivery), conf 100%",
-2026-12-21T09:47:30.000Z,quartz-opal.com,HIGH,ThreatFox,"ThreatFox: AMOS - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: Amos, ClickFix, Foxveil, macOS]",Amos;ClickFix;Foxveil;macOS
-2026-12-21T09:36:19.000Z,nfscrb.xyz,HIGH,ThreatFox,"ThreatFox: CyberStrikeAI - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: ARTEX, CyberStrikeAI, malware, payload]",ARTEX;CyberStrikeAI;malware;payload
-2026-12-21T09:36:18.000Z,mydcj.com,HIGH,ThreatFox,"ThreatFox: Aberebot - Indicator that identifies a malware distribution server (payload delivery), conf 50%",
-2026-12-21T09:36:13.000Z,oa.ophionborish.cfd,HIGH,ThreatFox,"ThreatFox: CyberStrikeAI - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ARTEX, CyberStrikeAI]",ARTEX;CyberStrikeAI
-2026-12-21T09:36:11.000Z,dingerepilobe.com,HIGH,ThreatFox,"ThreatFox: CyberStrikeAI - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: ARTEX]",ARTEX
-2026-12-21T09:36:11.000Z,bh.dingerepilobe.com,HIGH,ThreatFox,"ThreatFox: CyberStrikeAI - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: ARTEX]",ARTEX
-2026-12-21T09:32:23.000Z,r78lo0hv.michaelwebermd.com,HIGH,ThreatFox,"ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake, mac-0x68dc, macOS]",ClearFake;mac-0x68dc;macOS
 2026-02-16T12:59:18.000Z,go.undiksha.ac.id,HIGH,Maltiverse,"Maltiverse: Malicious URL [tags: sumup, discovery, phishing]",sumup;discovery;phishing
 2026-02-16T12:54:07.000Z,cortinaspraga.com,HIGH,Maltiverse,Maltiverse: Generic Malware,
 2026-02-16T12:42:52.000Z,sukhumvithomes.com,HIGH,Maltiverse,Maltiverse: Malware Download [tags: exe],exe
