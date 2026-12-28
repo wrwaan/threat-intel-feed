@@ -1,4 +1,6 @@
 reported_time_iso,domain,confidence_tier,source,reason,tags
+2026-12-28T01:29:40.000Z,relay-8f200df3.cf-2a63t0y9.workers.dev,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",drainer;WalletDrainer
+2026-12-28T01:11:44.000Z,43-229-72-34.sslip.io,HIGH,ThreatFox,"ThreatFox: Mirai - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: c2, Mirai]",c2;Mirai
 2026-12-28T00:59:32.000Z,app-638acec7.cf-d7gdd41k.workers.dev,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",drainer;WalletDrainer
 2026-12-28T00:57:49.000Z,roblotools.lat,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: phishing, roblotools, roblox, sdcrypto]",phishing;roblotools;roblox;sdcrypto
 2026-12-28T00:41:23.000Z,app-e7ce8510.cf-ydnmkcdw.workers.dev,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",drainer;WalletDrainer
@@ -5724,70 +5726,6 @@ reported_time_iso,domain,confidence_tier,source,reason,tags
 2026-12-21T02:29:18.000Z,vtuz9en6rlqa.s3.ap-south-1.amazonaws.com,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 95% [tags: Android, PrivaraUnmask, TAJAPPS]",Android;PrivaraUnmask;TAJAPPS
 2026-12-21T02:29:15.000Z,tgvcsw65243.eu.cc,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 95% [tags: Android, PrivaraUnmask, RatHat, TAJAPPS]",Android;PrivaraUnmask;RatHat;TAJAPPS
 2026-12-21T01:37:13.000Z,0mcstwwu.tampapalletservices.com,HIGH,ThreatFox,"ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake, mac-0x236d, macOS]",ClearFake;mac-0x236d;macOS
-2026-12-21T01:28:45.000Z,0youju.lol,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: Android, PrivaraUnmask, TAJAPPS]",Android;PrivaraUnmask;TAJAPPS
-2026-12-21T01:28:42.000Z,a.lvhuiming.com,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: Android, PrivaraUnmask, TAJAPPS]",Android;PrivaraUnmask;TAJAPPS
-2026-12-21T01:28:38.000Z,cdxs.wxzujj4k.cyou,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: Android, PrivaraUnmask, TAJAPPS]",Android;PrivaraUnmask;TAJAPPS
-2026-12-21T01:27:13.000Z,tampapalletservices.com,HIGH,ThreatFox,"ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: 21December2026, ClearFake, Commandline, macOS]",21December2026;ClearFake;Commandline;macOS
-2026-12-21T01:10:16.000Z,webhostmarketing.com,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:10:15.000Z,utah-city.club,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:10:15.000Z,imgbuzz.com,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:10:14.000Z,utytjhgrht33.forum,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:10:14.000Z,kolsie.cc,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:10:14.000Z,ig-gaming.mom,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:10:13.000Z,wrdndec1.best,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:10:13.000Z,mega-pro-tool.com,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:10:13.000Z,bidortiregi.website,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:10:13.000Z,androidhyina.website,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:10:12.000Z,vilibovn.mom,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:10:12.000Z,rocket-city.club,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:10:11.000Z,proklayod1512.com,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:10:11.000Z,alabama-city.club,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:10:11.000Z,1512priklayod.com,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:10:10.000Z,minevortex.com,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:10:08.000Z,its-verity.cc,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:10:08.000Z,fck-yur-mamasita.info,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:10:08.000Z,droidbongoloh.website,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:10:08.000Z,cadisport.website,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:10:07.000Z,kurwajaperdola.work,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:10:07.000Z,kokodzhambo.work,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:10:07.000Z,dinaxyina.mom,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:10:06.000Z,wakanda-proxy.company,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:10:06.000Z,proklayod1012.com,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:10:06.000Z,proklayod0912.rest,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:10:05.000Z,pluginapi.rest,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:10:05.000Z,dinaxyu-1.mom,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:10:04.000Z,proklayod0512.com,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:10:04.000Z,proklauod0912.com,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:10:03.000Z,sasayte-lashpediki.info,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:10:03.000Z,htregesdaloertsl.art,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:10:02.000Z,mycodownload.com,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:10:02.000Z,boletuscloud.com,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:10:01.000Z,tokirbokar.com,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:10:01.000Z,baxenolira.website,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:10:00.000Z,belvaronexis.website,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:10:00.000Z,aveltora.website,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:09:59.000Z,rezyryzy.vip,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:09:59.000Z,chochyyr.vip,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:09:59.000Z,california-city.club,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:09:58.000Z,drovenazulix.website,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:09:58.000Z,bruzanelmori.website,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:09:56.000Z,software1ools.com,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:09:56.000Z,kertlarypetrer.com,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:09:56.000Z,impala2-city.club,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:09:56.000Z,ddfshdseryefdg.com,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:09:55.000Z,reserve-proxy1.club,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:09:55.000Z,grwithin.homes,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:09:54.000Z,reroutedigital.com,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:09:54.000Z,phpsync.com,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:09:54.000Z,dataroomer.com,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:09:54.000Z,22kezantoria.website,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:09:54.000Z,22holmentrix.website,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:09:53.000Z,quickfilebox.website,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:09:53.000Z,cazentoro.website,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:09:52.000Z,vvgbgfd.com,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:09:52.000Z,22oximerato.website,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:09:51.000Z,mikklon.info,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
-2026-12-21T01:09:50.000Z,blueupload.website,HIGH,ThreatFox,"ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 75%",
 2026-02-16T12:59:18.000Z,go.undiksha.ac.id,HIGH,Maltiverse,"Maltiverse: Malicious URL [tags: sumup, discovery, phishing]",sumup;discovery;phishing
 2026-02-16T12:54:07.000Z,cortinaspraga.com,HIGH,Maltiverse,Maltiverse: Generic Malware,
 2026-02-16T12:42:52.000Z,sukhumvithomes.com,HIGH,Maltiverse,Maltiverse: Malware Download [tags: exe],exe
