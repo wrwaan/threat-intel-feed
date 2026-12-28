@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-28T17:30:33.000Z",
-  "count": 2324,
+  "updated_utc": "2026-12-28T18:00:43.000Z",
+  "count": 2319,
   "items": [
     {
       "reported_time": "2026-12-28 17:25:13 UTC",
@@ -1235,22 +1235,6 @@
       "priority_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-25 03:18:12 UTC",
-      "reported_time_iso": "2026-12-25T03:18:12.000Z",
-      "cve_id": "CVE-2026-159629",
-      "affected_systems": "The ccsds CFDP module",
-      "title": "[NVD CVSS 9.1] The ccsds CFDP module 0.4.0 through 1.0.8 contains a path traversal vulnerability in FilesystemBasedFilestore.constructTarget() that allows unauthenticated remote...",
-      "source": "NVD",
-      "cisa_kev": false,
-      "known_ransomware": false,
-      "cvss": 9.1,
-      "epss": 0.00425,
-      "epss_percentile": 0.3828,
-      "kev": false,
-      "priority_score": 40,
-      "priority_tier": "HIGH"
-    },
-    {
       "reported_time": "2026-12-24 21:31:01 UTC",
       "reported_time_iso": "2026-12-24T21:31:01.000Z",
       "cve_id": "CVE-2026-159580",
@@ -1923,54 +1907,6 @@
       "priority_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-23 15:18:49 UTC",
-      "reported_time_iso": "2026-12-23T15:18:49.000Z",
-      "cve_id": "CVE-2026-158813",
-      "affected_systems": "Milvus",
-      "title": "[NVD CVSS 9.8] Milvus 2.6.16 before 2.6.25 and 3.0.0 before 3.0.3 contains a missing authentication vulnerability in HandleAlterConfig() that allows unauthenticated attackers to...",
-      "source": "NVD",
-      "cisa_kev": false,
-      "known_ransomware": false,
-      "cvss": 9.8,
-      "epss": 0.01399,
-      "epss_percentile": 0.741,
-      "kev": false,
-      "priority_score": 50,
-      "priority_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 14:19:43 UTC",
-      "reported_time_iso": "2026-12-23T14:19:43.000Z",
-      "cve_id": "CVE-2026-158535",
-      "affected_systems": "A weakness has been identified in TOTOLINK N350RT",
-      "title": "[NVD CVSS 10.0] A weakness has been identified in TOTOLINK N350RT 9.3.5u.6466_B20250825/9.3.5u.6468_84ad6c0_B20250827",
-      "source": "NVD",
-      "cisa_kev": false,
-      "known_ransomware": false,
-      "cvss": 10.0,
-      "epss": 0.01518,
-      "epss_percentile": 0.7608,
-      "kev": false,
-      "priority_score": 50,
-      "priority_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 13:18:26 UTC",
-      "reported_time_iso": "2026-12-23T13:18:26.000Z",
-      "cve_id": "CVE-2026-158779",
-      "affected_systems": "Smart Gateways Smart Meter Gateway firmware",
-      "title": "[NVD CVSS 9.8] Smart Gateways Smart Meter Gateway firmware through 2026120201 contains a default credentials vulnerability that allows unauthenticated remote attackers to gain a...",
-      "source": "NVD",
-      "cisa_kev": false,
-      "known_ransomware": false,
-      "cvss": 9.8,
-      "epss": 0.01104,
-      "epss_percentile": 0.6759,
-      "kev": false,
-      "priority_score": 50,
-      "priority_tier": "HIGH"
-    },
-    {
       "reported_time": "2026-12-23 13:18:23 UTC",
       "reported_time_iso": "2026-12-23T13:18:23.000Z",
       "cve_id": "CVE-2026-158533",
@@ -1984,22 +1920,6 @@
       "epss_percentile": 0.6033,
       "kev": false,
       "priority_score": 45,
-      "priority_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 07:18:06 UTC",
-      "reported_time_iso": "2026-12-23T07:18:06.000Z",
-      "cve_id": "CVE-2026-144413",
-      "affected_systems": "The WooCommerce Multiple Email Recipients plugin for WordPress",
-      "title": "[NVD CVSS 9.1] The WooCommerce Multiple Email Recipients plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover in all versions up to, and including, 1....",
-      "source": "NVD",
-      "cisa_kev": false,
-      "known_ransomware": false,
-      "cvss": 9.1,
-      "epss": 0.00633,
-      "epss_percentile": 0.5179,
-      "kev": false,
-      "priority_score": 40,
       "priority_tier": "HIGH"
     },
     {
@@ -8012,11 +7932,11 @@
       "cisa_kev": true,
       "known_ransomware": false,
       "cvss": null,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.48443,
+      "epss_percentile": 0.9893,
       "kev": true,
-      "priority_score": 55,
-      "priority_tier": "HIGH"
+      "priority_score": 70,
+      "priority_tier": "CRITICAL"
     },
     {
       "reported_time": "2026-09-30 00:00:00 UTC",
@@ -8028,11 +7948,11 @@
       "cisa_kev": true,
       "known_ransomware": false,
       "cvss": null,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.63987,
+      "epss_percentile": 0.9926,
       "kev": true,
-      "priority_score": 55,
-      "priority_tier": "HIGH"
+      "priority_score": 75,
+      "priority_tier": "CRITICAL"
     },
     {
       "reported_time": "2026-09-29 00:00:00 UTC",
@@ -8044,11 +7964,11 @@
       "cisa_kev": true,
       "known_ransomware": false,
       "cvss": null,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.27372,
+      "epss_percentile": 0.9817,
       "kev": true,
-      "priority_score": 55,
-      "priority_tier": "HIGH"
+      "priority_score": 70,
+      "priority_tier": "CRITICAL"
     },
     {
       "reported_time": "2026-09-29 00:00:00 UTC",
@@ -8060,8 +7980,8 @@
       "cisa_kev": true,
       "known_ransomware": false,
       "cvss": null,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.00991,
+      "epss_percentile": 0.644,
       "kev": true,
       "priority_score": 65,
       "priority_tier": "CRITICAL"
@@ -8076,11 +7996,11 @@
       "cisa_kev": true,
       "known_ransomware": false,
       "cvss": null,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.80799,
+      "epss_percentile": 0.9964,
       "kev": true,
-      "priority_score": 55,
-      "priority_tier": "HIGH"
+      "priority_score": 75,
+      "priority_tier": "CRITICAL"
     },
     {
       "reported_time": "2026-09-27 00:00:00 UTC",
