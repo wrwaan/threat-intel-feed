@@ -1,4 +1,5 @@
 reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,cisa_kev,known_ransomware,affected_systems,title,source
+2026-12-28T21:32:04.000Z,CVE-2026-160357,40,HIGH,,,,False,False,See GHSA advisory,[GHSA CRITICAL] The issue involves the HCP metadata query (MQE Search) interface. The vulnerability results from...,GHSA
 2026-12-28T20:30:37.000Z,CVE-2026-161211,45,HIGH,9.8,,,False,False,"maven: nu.validator:validator, npm: vnu-jar",[GHSA CVSS 9.8] Validator has remote code execution in the checker service through request-supplied schemas,GHSA
 2026-12-28T18:33:18.000Z,CVE-2026-160967,40,HIGH,,,,False,False,See GHSA advisory,[GHSA CRITICAL] TestLink version 1.9.20 and prior contains an unauthenticated code injection vulnerability in...,GHSA
 2026-12-28T18:33:12.000Z,CVE-2026-160913,45,HIGH,9.9,,,False,False,RdiffRepo.fstat(),[GHSA CVSS 9.9] Improper link resolution before file access ('link following') in RdiffRepo.fstat() in rdiffweb...,GHSA
@@ -39,8 +40,6 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-12-28T00:00:00.000Z,CVE-2026-155261,65,CRITICAL,,0.00584,0.4925,True,False,Rocket Software - Rocket Terminal Emulator,[CISA KEV] Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability,CISA KEV
 2026-12-28T00:00:00.000Z,CVE-2026-152654,80,CRITICAL,,0.01991,0.8186,True,False,SonicWall - SMA1000 Appliances,[CISA KEV] SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability,CISA KEV
 2026-12-28T00:00:00.000Z,CVE-2026-139968,80,CRITICAL,,0.02231,0.8383,True,False,Six Apart - Movable Type,[CISA KEV] Six Apart Movable Type Code Injection Vulnerability,CISA KEV
-2026-12-27T21:18:01.000Z,CVE-2026-160310,45,HIGH,9.9,0.00911,0.6189,False,False,Easypanel,[NVD CVSS 9.9] A vulnerability was determined in Easypanel up to 2.32.0,NVD
-2026-12-27T20:19:40.000Z,CVE-2026-160307,45,HIGH,9.9,0.00579,0.4897,False,False,Easypanel,[NVD CVSS 9.9] A flaw has been found in Easypanel up to 2.30.0,NVD
 2026-12-27T15:30:40.000Z,CVE-2026-160579,30,MEDIUM,7.4,0.00618,0.5105,False,False,Crypto_increment(),[GHSA CVSS 7.4] NASA CryptoLib through 1.5.2 contains a key/nonce reuse vulnerability in Crypto_increment() that...,GHSA
 2026-12-27T15:30:37.000Z,CVE-2026-160567,45,HIGH,9.1,0.0111,0.6774,False,False,host,[GHSA CVSS 9.1] OpenCOOP opencode-plugin before 1.15.0 contains a missing authentication vulnerability in host...,GHSA
 2026-12-27T15:30:34.000Z,CVE-2026-160555,50,HIGH,9.8,0.03525,0.899,False,False,AddPort,[GHSA CVSS 9.8] brook-web through 1.1 contains an OS command injection vulnerability in the AddPort resource that...,GHSA
@@ -48,6 +47,7 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-12-27T15:30:30.000Z,CVE-2026-160176,50,HIGH,10.0,0.02517,0.8576,False,False,D-Link,[GHSA CVSS 10.0] A vulnerability was found in D-Link DCS-6501LH 3.03.02. This affects the function...,GHSA
 2026-12-27T14:19:41.000Z,CVE-2026-160556,40,HIGH,9.1,0.00797,0.5832,False,False,omxremote,[NVD CVSS 9.1] omxremote through 0.2.0 contains a path traversal vulnerability in httpRemoveFile() that allows unauthenticated attackers to delete files outside the media direct...,NVD
 2026-12-27T14:19:39.000Z,CVE-2026-160180,50,HIGH,10.0,0.01196,0.6984,False,False,A security vulnerability has been detected in Linksys E5600,[NVD CVSS 10.0] A security vulnerability has been detected in Linksys E5600 1.1.0.26,NVD
+2026-12-27T06:30:32.000Z,CVE-2026-124824,45,HIGH,9.8,0.00407,0.3649,False,False,The IndyPress WordPress plugin,[GHSA CVSS 9.8] The IndyPress WordPress plugin through 1.1.0 does not properly validate the type and extension of...,GHSA
 2026-12-27T06:30:32.000Z,CVE-2026-124821,45,HIGH,9.8,0.00258,0.1795,False,False,for Elementor Forms WordPress plugin,[GHSA CVSS 9.8] The Ultimate Addons for Elementor Forms WordPress plugin through 1.0.9 does not ensure an...,GHSA
 2026-12-27T00:31:12.000Z,CVE-2026-160417,30,MEDIUM,7.4,0.00494,0.4374,False,False,xmlseclibs,[GHSA CVSS 7.4] xmlseclibs before 3.2.1 and 4.0.0 before 5.0.3 contains an improper signature verification...,GHSA
 2026-12-27T00:31:11.000Z,CVE-2026-160415,55,HIGH,9.8,0.05458,0.9318,False,False,Volumio,[GHSA CVSS 9.8] Volumio before 4.264 contains an OS command injection vulnerability that allows unauthenticated...,GHSA
@@ -108,8 +108,6 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-12-24T00:30:51.000Z,CVE-2026-159159,40,HIGH,9.1,0.00768,0.5733,False,False,libopenapi-validator,[GHSA CVSS 9.1] libopenapi-validator before 0.16.3 contains an authentication bypass vulnerability in...,GHSA
 2026-12-24T00:30:50.000Z,CVE-2026-159153,45,HIGH,9.8,0.00864,0.6048,False,False,unauthenticated,[GHSA CVSS 9.8] Platypush before 1.4.2 contains a path traversal vulnerability in the unauthenticated GET ...,GHSA
 2026-12-24T00:30:50.000Z,CVE-2026-159152,50,HIGH,10.0,0.01035,0.6569,False,False,client,[GHSA CVSS 10.0] facileManager before 6.0.11 contains a missing authentication vulnerability in the client...,GHSA
-2026-12-24T00:30:46.000Z,CVE-2026-159138,40,HIGH,9.1,0.00529,0.4605,False,False,Kirschbaum-development eloquent-power-joins,[GHSA CVSS 9.1] Kirschbaum-development eloquent-power-joins before 4.4.0 contains an sql injection vulnerability...,GHSA
-2026-12-24T00:30:38.000Z,CVE-2026-159120,40,HIGH,9.4,0.00689,0.5439,False,False,password,[GHSA CVSS 9.4] A flaw in password reset handling in the Ops Manager login service can expose a valid password...,GHSA
 2026-12-23T18:19:24.000Z,CVE-2026-158545,45,HIGH,9.6,0.01856,0.8046,False,False,TOTOLINK A950RG,[NVD CVSS 9.6] A vulnerability was identified in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104,NVD
 2026-12-23T17:18:16.000Z,CVE-2026-158540,50,HIGH,10.0,0.01124,0.6807,False,False,Tenda AC8,[NVD CVSS 10.0] A vulnerability was found in Tenda AC8 02.03.01.90_multi,NVD
 2026-12-23T17:18:15.000Z,CVE-2026-158539,50,HIGH,10.0,0.02438,0.8526,False,False,D-Link DIR-823X 250416,[NVD CVSS 10.0] A vulnerability has been found in D-Link DIR-823X 250416,NVD
@@ -499,8 +497,8 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-09-27T00:00:00.000Z,CVE-2026-88771,75,CRITICAL,,0.83116,0.9969,True,False,Citrix - NetScaler,[CISA KEV] Citrix NetScaler Improper Input Validation Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-93622,55,HIGH,,0.00195,0.0907,True,False,NicolasKulka - WPS Limit Login,[VulnCheck KEV] nicolaskulka wps_limit_login Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
 2026-09-25T00:00:00.000Z,CVE-2026-93399,70,CRITICAL,,0.02443,0.8529,True,False,ladela - Online Scheduling and Appointment Booking System - Bookly,[VulnCheck KEV] booking-wp-plugin bookly Authorization Bypass Through User-Controlled Key (2 exploits),VulnCheck KEV
-2026-09-25T00:00:00.000Z,CVE-2026-88996,65,CRITICAL,,,,True,False,"smub - WPForms - AI Form Builder for WordPress - Contact Forms,...",[VulnCheck KEV] wpforms wpforms Improper Neutralization of Input During Web Page Generation (1 exploits),VulnCheck KEV
-2026-09-25T00:00:00.000Z,CVE-2026-87902,55,HIGH,,,,True,False,WordPress - Core,[CISA KEV] WordPress Core Remote File Inclusion Vulnerability,CISA KEV
+2026-09-25T00:00:00.000Z,CVE-2026-88996,65,CRITICAL,,0.00386,0.342,True,False,"smub - WPForms - AI Form Builder for WordPress - Contact Forms,...",[VulnCheck KEV] wpforms wpforms Improper Neutralization of Input During Web Page Generation (1 exploits),VulnCheck KEV
+2026-09-25T00:00:00.000Z,CVE-2026-87902,75,CRITICAL,,0.95769,0.9987,True,False,WordPress - Core,[CISA KEV] WordPress Core Remote File Inclusion Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-85103,65,CRITICAL,,,,True,False,Check Point - Quantum Security Gateway,[VulnCheck KEV] checkpoint quantum_security_management Heap-based Buffer Overflow,VulnCheck KEV
 2026-09-25T00:00:00.000Z,CVE-2026-67279,55,HIGH,,,,True,False,MikroTik - RouterOS,[CISA KEV] Mikrotik RouterOS Improper Enforcement of Behavioral Workflow Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-65660,65,CRITICAL,,,,True,False,Microsoft - SharePoint,[CISA KEV] Microsoft SharePoint Code Injection Vulnerability,CISA KEV
