@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-28T20:00:38.000Z",
-  "count": 2320,
+  "updated_utc": "2026-12-28T20:30:55.000Z",
+  "count": 2315,
   "items": [
     {
       "reported_time": "2026-12-28 18:33:18 UTC",
@@ -65,6 +65,22 @@
       "kev": false,
       "priority_score": 30,
       "priority_tier": "MEDIUM"
+    },
+    {
+      "reported_time": "2026-12-28 18:33:07 UTC",
+      "reported_time_iso": "2026-12-28T18:33:07.000Z",
+      "cve_id": "CVE-2026-160887",
+      "affected_systems": "Pangolin 1.0.0-beta.9",
+      "title": "[GHSA CVSS 9.6] Pangolin 1.0.0-beta.9 before 1.26.0 contains an authentication bypass vulnerability in...",
+      "source": "GHSA",
+      "cisa_kev": false,
+      "known_ransomware": false,
+      "cvss": 9.6,
+      "epss": null,
+      "epss_percentile": null,
+      "kev": false,
+      "priority_score": 40,
+      "priority_tier": "HIGH"
     },
     {
       "reported_time": "2026-12-28 18:32:59 UTC",
@@ -160,22 +176,6 @@
       "epss_percentile": null,
       "kev": false,
       "priority_score": 45,
-      "priority_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-28 16:20:03 UTC",
-      "reported_time_iso": "2026-12-28T16:20:03.000Z",
-      "cve_id": "CVE-2026-160887",
-      "affected_systems": "Pangolin",
-      "title": "[NVD CVSS 9.6] Pangolin 1.0.0-beta.9 before 1.26.0 contains an authentication bypass vulnerability in verifyResourceSession() that caches validated sessions by token alone, skip...",
-      "source": "NVD",
-      "cisa_kev": false,
-      "known_ransomware": false,
-      "cvss": 9.6,
-      "epss": null,
-      "epss_percentile": null,
-      "kev": false,
-      "priority_score": 40,
       "priority_tier": "HIGH"
     },
     {
@@ -515,6 +515,22 @@
       "priority_tier": "HIGH"
     },
     {
+      "reported_time": "2026-12-28 00:30:28 UTC",
+      "reported_time_iso": "2026-12-28T00:30:28.000Z",
+      "cve_id": "CVE-2026-160639",
+      "affected_systems": "Radar 1.4.4",
+      "title": "[GHSA CVSS 9.0] Radar 1.4.4 before 1.21.5 contains a remote code execution vulnerability that allows users who...",
+      "source": "GHSA",
+      "cisa_kev": false,
+      "known_ransomware": false,
+      "cvss": 9.0,
+      "epss": 0.00881,
+      "epss_percentile": 0.6101,
+      "kev": false,
+      "priority_score": 40,
+      "priority_tier": "HIGH"
+    },
+    {
       "reported_time": "2026-12-28 00:30:19 UTC",
       "reported_time_iso": "2026-12-28T00:30:19.000Z",
       "cve_id": "CVE-2026-160320",
@@ -542,38 +558,6 @@
       "cvss": 10.0,
       "epss": 0.02724,
       "epss_percentile": 0.8692,
-      "kev": false,
-      "priority_score": 50,
-      "priority_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-28 00:19:12 UTC",
-      "reported_time_iso": "2026-12-28T00:19:12.000Z",
-      "cve_id": "CVE-2026-160639",
-      "affected_systems": "Radar",
-      "title": "[NVD CVSS 9.0] Radar 1.4.4 before 1.21.5 contains a remote code execution vulnerability that allows users who can edit Secrets to run commands via untrusted kubeconfig exec plug...",
-      "source": "NVD",
-      "cisa_kev": false,
-      "known_ransomware": false,
-      "cvss": 9.0,
-      "epss": 0.00881,
-      "epss_percentile": 0.6101,
-      "kev": false,
-      "priority_score": 40,
-      "priority_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-28 00:19:08 UTC",
-      "reported_time_iso": "2026-12-28T00:19:08.000Z",
-      "cve_id": "CVE-2026-160464",
-      "affected_systems": "See NVD advisory",
-      "title": "[NVD CVSS 9.9] A security flaw has been discovered in GL.iNet AR150, SF1200, S1300 and USB150 3.216/3.218",
-      "source": "NVD",
-      "cisa_kev": false,
-      "known_ransomware": false,
-      "cvss": 9.9,
-      "epss": 0.02324,
-      "epss_percentile": 0.8449,
       "kev": false,
       "priority_score": 50,
       "priority_tier": "HIGH"
@@ -643,22 +627,6 @@
       "priority_tier": "CRITICAL"
     },
     {
-      "reported_time": "2026-12-27 23:18:03 UTC",
-      "reported_time_iso": "2026-12-27T23:18:03.000Z",
-      "cve_id": "CVE-2026-160325",
-      "affected_systems": "Easypanel",
-      "title": "[NVD CVSS 9.9] A vulnerability was identified in Easypanel up to 2.32.0",
-      "source": "NVD",
-      "cisa_kev": false,
-      "known_ransomware": false,
-      "cvss": 9.9,
-      "epss": 0.0184,
-      "epss_percentile": 0.8028,
-      "kev": false,
-      "priority_score": 50,
-      "priority_tier": "HIGH"
-    },
-    {
       "reported_time": "2026-12-27 21:18:01 UTC",
       "reported_time_iso": "2026-12-27T21:18:01.000Z",
       "cve_id": "CVE-2026-160310",
@@ -677,22 +645,6 @@
     {
       "reported_time": "2026-12-27 20:19:40 UTC",
       "reported_time_iso": "2026-12-27T20:19:40.000Z",
-      "cve_id": "CVE-2026-160308",
-      "affected_systems": "Easypanel",
-      "title": "[NVD CVSS 9.9] A vulnerability has been found in Easypanel up to 2.32.0",
-      "source": "NVD",
-      "cisa_kev": false,
-      "known_ransomware": false,
-      "cvss": 9.9,
-      "epss": 0.00454,
-      "epss_percentile": 0.4076,
-      "kev": false,
-      "priority_score": 45,
-      "priority_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-27 20:19:40 UTC",
-      "reported_time_iso": "2026-12-27T20:19:40.000Z",
       "cve_id": "CVE-2026-160307",
       "affected_systems": "Easypanel",
       "title": "[NVD CVSS 9.9] A flaw has been found in Easypanel up to 2.30.0",
@@ -704,38 +656,6 @@
       "epss_percentile": 0.4897,
       "kev": false,
       "priority_score": 45,
-      "priority_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-27 18:19:23 UTC",
-      "reported_time_iso": "2026-12-27T18:19:23.000Z",
-      "cve_id": "CVE-2026-160242",
-      "affected_systems": "See NVD advisory",
-      "title": "[NVD CVSS 9.6] A security vulnerability has been detected in GoYourLife GOLiFE CARE X 2.02.05",
-      "source": "NVD",
-      "cisa_kev": false,
-      "known_ransomware": false,
-      "cvss": 9.6,
-      "epss": 0.00434,
-      "epss_percentile": 0.3907,
-      "kev": false,
-      "priority_score": 40,
-      "priority_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-27 17:18:00 UTC",
-      "reported_time_iso": "2026-12-27T17:18:00.000Z",
-      "cve_id": "CVE-2026-160196",
-      "affected_systems": "OrchestratorInc agent-orchestrator",
-      "title": "[NVD CVSS 9.6] A vulnerability was found in OrchestratorInc agent-orchestrator up to 0.14.5",
-      "source": "NVD",
-      "cisa_kev": false,
-      "known_ransomware": false,
-      "cvss": 9.6,
-      "epss": 0.00803,
-      "epss_percentile": 0.5854,
-      "kev": false,
-      "priority_score": 40,
       "priority_tier": "HIGH"
     },
     {
@@ -787,6 +707,22 @@
       "priority_tier": "HIGH"
     },
     {
+      "reported_time": "2026-12-27 15:30:32 UTC",
+      "reported_time_iso": "2026-12-27T15:30:32.000Z",
+      "cve_id": "CVE-2026-160551",
+      "affected_systems": "islogin()",
+      "title": "[GHSA CVSS 9.8] SadFile through 2.0 contains an execution after redirect vulnerability in islogin() in function...",
+      "source": "GHSA",
+      "cisa_kev": false,
+      "known_ransomware": false,
+      "cvss": 9.8,
+      "epss": 0.00943,
+      "epss_percentile": 0.6292,
+      "kev": false,
+      "priority_score": 45,
+      "priority_tier": "HIGH"
+    },
+    {
       "reported_time": "2026-12-27 15:30:30 UTC",
       "reported_time_iso": "2026-12-27T15:30:30.000Z",
       "cve_id": "CVE-2026-160176",
@@ -816,22 +752,6 @@
       "epss_percentile": 0.5832,
       "kev": false,
       "priority_score": 40,
-      "priority_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-27 14:19:40 UTC",
-      "reported_time_iso": "2026-12-27T14:19:40.000Z",
-      "cve_id": "CVE-2026-160551",
-      "affected_systems": "SadFile",
-      "title": "[NVD CVSS 9.8] SadFile through 2.0 contains an execution after redirect vulnerability in islogin() in function/function.php that allows unauthenticated attackers to bypass authe...",
-      "source": "NVD",
-      "cisa_kev": false,
-      "known_ransomware": false,
-      "cvss": 9.8,
-      "epss": 0.00943,
-      "epss_percentile": 0.6292,
-      "kev": false,
-      "priority_score": 45,
       "priority_tier": "HIGH"
     },
     {
@@ -1157,6 +1077,22 @@
     {
       "reported_time": "2026-12-26 03:31:14 UTC",
       "reported_time_iso": "2026-12-26T03:31:14.000Z",
+      "cve_id": "CVE-2026-160090",
+      "affected_systems": "CoreLogic",
+      "title": "[GHSA CVSS 9.1] OCO-Server before 1.3.0 contains an incorrect authorization vulnerability in CoreLogic:...",
+      "source": "GHSA",
+      "cisa_kev": false,
+      "known_ransomware": false,
+      "cvss": 9.1,
+      "epss": 0.00701,
+      "epss_percentile": 0.5488,
+      "kev": false,
+      "priority_score": 40,
+      "priority_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-26 03:31:14 UTC",
+      "reported_time_iso": "2026-12-26T03:31:14.000Z",
       "cve_id": "CVE-2026-160087",
       "affected_systems": "authentik",
       "title": "[GHSA CVSS 8.7] authentik before 2026.5.9 and 2026.8.0 before 2026.8.7 contains an authentication bypass...",
@@ -1232,22 +1168,6 @@
       "epss_percentile": 0.5942,
       "kev": false,
       "priority_score": 45,
-      "priority_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-26 02:18:55 UTC",
-      "reported_time_iso": "2026-12-26T02:18:55.000Z",
-      "cve_id": "CVE-2026-160090",
-      "affected_systems": "OCO-Server",
-      "title": "[NVD CVSS 9.1] OCO-Server before 1.3.0 contains an incorrect authorization vulnerability in CoreLogic::createDeploymentRule() and editDeploymentRule() that checks only group wri...",
-      "source": "NVD",
-      "cisa_kev": false,
-      "known_ransomware": false,
-      "cvss": 9.1,
-      "epss": 0.00701,
-      "epss_percentile": 0.5488,
-      "kev": false,
-      "priority_score": 40,
       "priority_tier": "HIGH"
     },
     {
@@ -8012,11 +7932,11 @@
       "cisa_kev": true,
       "known_ransomware": false,
       "cvss": null,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.80799,
+      "epss_percentile": 0.9964,
       "kev": true,
-      "priority_score": 55,
-      "priority_tier": "HIGH"
+      "priority_score": 75,
+      "priority_tier": "CRITICAL"
     },
     {
       "reported_time": "2026-09-27 00:00:00 UTC",
@@ -8028,11 +7948,11 @@
       "cisa_kev": true,
       "known_ransomware": false,
       "cvss": null,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.83116,
+      "epss_percentile": 0.9969,
       "kev": true,
-      "priority_score": 55,
-      "priority_tier": "HIGH"
+      "priority_score": 75,
+      "priority_tier": "CRITICAL"
     },
     {
       "reported_time": "2026-09-25 00:00:00 UTC",
@@ -8044,8 +7964,8 @@
       "cisa_kev": true,
       "known_ransomware": false,
       "cvss": null,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.00195,
+      "epss_percentile": 0.0907,
       "kev": true,
       "priority_score": 55,
       "priority_tier": "HIGH"
@@ -8060,10 +7980,10 @@
       "cisa_kev": true,
       "known_ransomware": false,
       "cvss": null,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.02443,
+      "epss_percentile": 0.8529,
       "kev": true,
-      "priority_score": 65,
+      "priority_score": 70,
       "priority_tier": "CRITICAL"
     },
     {
@@ -8076,8 +7996,8 @@
       "cisa_kev": true,
       "known_ransomware": false,
       "cvss": null,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.00386,
+      "epss_percentile": 0.342,
       "kev": true,
       "priority_score": 65,
       "priority_tier": "CRITICAL"
