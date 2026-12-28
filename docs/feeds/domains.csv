@@ -1,4 +1,8 @@
 reported_time_iso,domain,confidence_tier,source,reason,tags
+2026-12-28T12:49:38.000Z,autoimmunedisease-healingyourbody.com,HIGH,URLhaus,"URLhaus: malware_download (online) [tags: botnetdomain, censys, mirai, opendir]",botnetdomain;censys;mirai;opendir
+2026-12-28T12:43:23.000Z,net-dabc090a.cf-ulc1urkc.workers.dev,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",drainer;WalletDrainer
+2026-12-28T12:32:37.000Z,torproject.org,HIGH,ThreatFox,"ThreatFox: Unknown Loader - Indicator that identifies a malware distribution server (payload delivery), conf 50%",
+2026-12-28T12:31:27.000Z,pitbox.rs,HIGH,ThreatFox,"ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: compromised, etherhide]",compromised;etherhide
 2026-12-28T12:30:20.000Z,www-redirection-utilisateur.com,HIGH,OpenPhish,OpenPhish: Active phishing domain,
 2026-12-28T12:30:20.000Z,whataswrturwgfhepp.vip,HIGH,OpenPhish,OpenPhish: Active phishing domain,
 2026-12-28T12:30:20.000Z,wangyebandevvvv.vip,HIGH,OpenPhish,OpenPhish: Active phishing domain,
@@ -5766,11 +5770,6 @@ reported_time_iso,domain,confidence_tier,source,reason,tags
 2026-12-21T13:01:55.000Z,euempzae.com,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: ClickFix]",ClickFix
 2026-12-21T13:01:48.000Z,blodantears.com,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: hotwall, infostealer, invora, roshade]",hotwall;infostealer;invora;roshade
 2026-12-21T13:01:46.000Z,64.89.162.52.nip.io,HIGH,ThreatFox,"ThreatFox: Mirai - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Mirai]",Mirai
-2026-12-21T12:58:07.000Z,option.com,HIGH,ThreatFox,"ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: compromised, etherhide]",compromised;etherhide
-2026-12-21T12:58:05.000Z,rehdainstitute.com,HIGH,ThreatFox,"ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: compromised, etherhide]",compromised;etherhide
-2026-12-21T12:50:34.000Z,va7ifqyr.mypicsartmodapk.com,HIGH,ThreatFox,"ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake, mac-0x68dc, macOS]",ClearFake;mac-0x68dc;macOS
-2026-12-21T12:46:07.000Z,mypicsartmodapk.com,HIGH,ThreatFox,"ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake]",ClearFake
-2026-12-21T12:40:34.000Z,bb.binatang88.org,HIGH,ThreatFox,"ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",Vidar
 2026-02-16T12:59:18.000Z,go.undiksha.ac.id,HIGH,Maltiverse,"Maltiverse: Malicious URL [tags: sumup, discovery, phishing]",sumup;discovery;phishing
 2026-02-16T12:54:07.000Z,cortinaspraga.com,HIGH,Maltiverse,Maltiverse: Generic Malware,
 2026-02-16T12:42:52.000Z,sukhumvithomes.com,HIGH,Maltiverse,Maltiverse: Malware Download [tags: exe],exe

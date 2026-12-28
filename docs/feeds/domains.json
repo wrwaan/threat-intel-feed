@@ -1,7 +1,54 @@
 {
-  "updated_utc": "2026-12-28T12:30:32.000Z",
-  "count": 5862,
+  "updated_utc": "2026-12-28T13:00:42.000Z",
+  "count": 5861,
   "items": [
+    {
+      "reported_time": "2026-12-28 12:49:38 UTC",
+      "reported_time_iso": "2026-12-28T12:49:38.000Z",
+      "domain": "autoimmunedisease-healingyourbody.com",
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (online) [tags: botnetdomain, censys, mirai, opendir]",
+      "tags": [
+        "botnetdomain",
+        "censys",
+        "mirai",
+        "opendir"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-28 12:43:23 UTC",
+      "reported_time_iso": "2026-12-28T12:43:23.000Z",
+      "domain": "net-dabc090a.cf-ulc1urkc.workers.dev",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",
+      "tags": [
+        "drainer",
+        "WalletDrainer"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-28 12:32:37 UTC",
+      "reported_time_iso": "2026-12-28T12:32:37.000Z",
+      "domain": "torproject.org",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown Loader - Indicator that identifies a malware distribution server (payload delivery), conf 50%",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-28 12:31:27 UTC",
+      "reported_time_iso": "2026-12-28T12:31:27.000Z",
+      "domain": "pitbox.rs",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: compromised, etherhide]",
+      "tags": [
+        "compromised",
+        "etherhide"
+      ],
+      "confidence_tier": "HIGH"
+    },
     {
       "reported_time": "2026-12-28 12:30:20 UTC",
       "reported_time_iso": "2026-12-28T12:30:20.000Z",
@@ -63833,65 +63880,6 @@
       "reason": "ThreatFox: Mirai - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Mirai]",
       "tags": [
         "Mirai"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-21 12:58:07 UTC",
-      "reported_time_iso": "2026-12-21T12:58:07.000Z",
-      "domain": "option.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: compromised, etherhide]",
-      "tags": [
-        "compromised",
-        "etherhide"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-21 12:58:05 UTC",
-      "reported_time_iso": "2026-12-21T12:58:05.000Z",
-      "domain": "rehdainstitute.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: compromised, etherhide]",
-      "tags": [
-        "compromised",
-        "etherhide"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-21 12:50:34 UTC",
-      "reported_time_iso": "2026-12-21T12:50:34.000Z",
-      "domain": "va7ifqyr.mypicsartmodapk.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake, mac-0x68dc, macOS]",
-      "tags": [
-        "ClearFake",
-        "mac-0x68dc",
-        "macOS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-21 12:46:07 UTC",
-      "reported_time_iso": "2026-12-21T12:46:07.000Z",
-      "domain": "mypicsartmodapk.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake]",
-      "tags": [
-        "ClearFake"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-21 12:40:34 UTC",
-      "reported_time_iso": "2026-12-21T12:40:34.000Z",
-      "domain": "bb.binatang88.org",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
-      "tags": [
-        "Vidar"
       ],
       "confidence_tier": "HIGH"
     },
