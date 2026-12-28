@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-28T15:00:44.000Z",
+  "updated_utc": "2026-12-28T15:30:24.000Z",
   "count": 2325,
   "items": [
     {
@@ -579,6 +579,22 @@
       "priority_tier": "HIGH"
     },
     {
+      "reported_time": "2026-12-26 15:31:37 UTC",
+      "reported_time_iso": "2026-12-26T15:31:37.000Z",
+      "cve_id": "CVE-2026-160222",
+      "affected_systems": "get_timedelta()",
+      "title": "[GHSA CVSS 9.8] Kotori through 0.29.1 contains an eval injection vulnerability in get_timedelta() that allows...",
+      "source": "GHSA",
+      "cisa_kev": false,
+      "known_ransomware": false,
+      "cvss": 9.8,
+      "epss": 0.0081,
+      "epss_percentile": 0.5874,
+      "kev": false,
+      "priority_score": 45,
+      "priority_tier": "HIGH"
+    },
+    {
       "reported_time": "2026-12-26 15:31:33 UTC",
       "reported_time_iso": "2026-12-26T15:31:33.000Z",
       "cve_id": "CVE-2026-160212",
@@ -611,6 +627,22 @@
       "priority_tier": "MEDIUM"
     },
     {
+      "reported_time": "2026-12-26 15:31:30 UTC",
+      "reported_time_iso": "2026-12-26T15:31:30.000Z",
+      "cve_id": "CVE-2026-160205",
+      "affected_systems": "demo",
+      "title": "[GHSA CVSS 9.8] dots.ocr through commit 36d7248 contains a code injection vulnerability in demo/demo_gradio_batch...",
+      "source": "GHSA",
+      "cisa_kev": false,
+      "known_ransomware": false,
+      "cvss": 9.8,
+      "epss": 0.00848,
+      "epss_percentile": 0.5998,
+      "kev": false,
+      "priority_score": 45,
+      "priority_tier": "HIGH"
+    },
+    {
       "reported_time": "2026-12-26 14:19:12 UTC",
       "reported_time_iso": "2026-12-26T14:19:12.000Z",
       "cve_id": "CVE-2026-160235",
@@ -638,38 +670,6 @@
       "cvss": 9.8,
       "epss": 0.00742,
       "epss_percentile": 0.5641,
-      "kev": false,
-      "priority_score": 45,
-      "priority_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-26 14:19:10 UTC",
-      "reported_time_iso": "2026-12-26T14:19:10.000Z",
-      "cve_id": "CVE-2026-160222",
-      "affected_systems": "Kotori",
-      "title": "[NVD CVSS 9.8] Kotori through 0.29.1 contains an eval injection vulnerability in get_timedelta() that allows unauthenticated attackers to execute Python by supplying non-date fr...",
-      "source": "NVD",
-      "cisa_kev": false,
-      "known_ransomware": false,
-      "cvss": 9.8,
-      "epss": 0.0081,
-      "epss_percentile": 0.5874,
-      "kev": false,
-      "priority_score": 45,
-      "priority_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-26 13:18:02 UTC",
-      "reported_time_iso": "2026-12-26T13:18:02.000Z",
-      "cve_id": "CVE-2026-160205",
-      "affected_systems": "dots.ocr",
-      "title": "[NVD CVSS 9.8] dots.ocr through commit 36d7248 contains a code injection vulnerability in demo/demo_gradio_batch.py that allows unauthenticated attackers to run Python via the a...",
-      "source": "NVD",
-      "cisa_kev": false,
-      "known_ransomware": false,
-      "cvss": 9.8,
-      "epss": 0.00848,
-      "epss_percentile": 0.5998,
       "kev": false,
       "priority_score": 45,
       "priority_tier": "HIGH"
@@ -819,6 +819,22 @@
       "priority_tier": "MEDIUM"
     },
     {
+      "reported_time": "2026-12-26 03:31:13 UTC",
+      "reported_time_iso": "2026-12-26T03:31:13.000Z",
+      "cve_id": "CVE-2026-160086",
+      "affected_systems": "authentik",
+      "title": "[GHSA CVSS 9.1] authentik before 2026.5.9 and 2026.8.0 before 2026.8.7 contains an authentication bypass...",
+      "source": "GHSA",
+      "cisa_kev": false,
+      "known_ransomware": false,
+      "cvss": 9.1,
+      "epss": 0.01243,
+      "epss_percentile": 0.7093,
+      "kev": false,
+      "priority_score": 45,
+      "priority_tier": "HIGH"
+    },
+    {
       "reported_time": "2026-12-26 03:31:12 UTC",
       "reported_time_iso": "2026-12-26T03:31:12.000Z",
       "cve_id": "CVE-2026-160082",
@@ -864,22 +880,6 @@
       "epss_percentile": 0.5488,
       "kev": false,
       "priority_score": 40,
-      "priority_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-26 02:18:54 UTC",
-      "reported_time_iso": "2026-12-26T02:18:54.000Z",
-      "cve_id": "CVE-2026-160086",
-      "affected_systems": "authentik",
-      "title": "[NVD CVSS 9.1] authentik before 2026.5.9 and 2026.8.0 before 2026.8.7 contains an authentication bypass vulnerability in the proxy outpost's nginx forward-auth handler that lets...",
-      "source": "NVD",
-      "cisa_kev": false,
-      "known_ransomware": false,
-      "cvss": 9.1,
-      "epss": 0.01243,
-      "epss_percentile": 0.7093,
-      "kev": false,
-      "priority_score": 45,
       "priority_tier": "HIGH"
     },
     {
@@ -1363,6 +1363,22 @@
       "priority_tier": "HIGH"
     },
     {
+      "reported_time": "2026-12-24 00:30:50 UTC",
+      "reported_time_iso": "2026-12-24T00:30:50.000Z",
+      "cve_id": "CVE-2026-159153",
+      "affected_systems": "unauthenticated",
+      "title": "[GHSA CVSS 9.8] Platypush before 1.4.2 contains a path traversal vulnerability in the unauthenticated GET ...",
+      "source": "GHSA",
+      "cisa_kev": false,
+      "known_ransomware": false,
+      "cvss": 9.8,
+      "epss": 0.00864,
+      "epss_percentile": 0.6048,
+      "kev": false,
+      "priority_score": 45,
+      "priority_tier": "HIGH"
+    },
+    {
       "reported_time": "2026-12-24 00:30:38 UTC",
       "reported_time_iso": "2026-12-24T00:30:38.000Z",
       "cve_id": "CVE-2026-159120",
@@ -1440,22 +1456,6 @@
       "epss_percentile": 0.5733,
       "kev": false,
       "priority_score": 40,
-      "priority_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-24 00:19:21 UTC",
-      "reported_time_iso": "2026-12-24T00:19:21.000Z",
-      "cve_id": "CVE-2026-159153",
-      "affected_systems": "Platypush",
-      "title": "[NVD CVSS 9.8] Platypush before 1.4.2 contains a path traversal vulnerability in the unauthenticated GET /resources/<path> route that allows attackers to read files by bypassing...",
-      "source": "NVD",
-      "cisa_kev": false,
-      "known_ransomware": false,
-      "cvss": 9.8,
-      "epss": 0.00864,
-      "epss_percentile": 0.6048,
-      "kev": false,
-      "priority_score": 45,
       "priority_tier": "HIGH"
     },
     {
