@@ -1,4 +1,5 @@
 reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,cisa_kev,known_ransomware,affected_systems,title,source
+2026-12-28T03:18:03.000Z,CVE-2026-160487,45,HIGH,10.0,,,False,False,A security vulnerability has been detected in TRENDnet TEW-632BRP,[NVD CVSS 10.0] A security vulnerability has been detected in TRENDnet TEW-632BRP 1.10B32,NVD
 2026-12-28T02:19:24.000Z,CVE-2026-160675,45,HIGH,9.8,,,False,False,Magic,[NVD CVSS 9.8] Magic before 24.5.19 contains an unverified password change vulnerability in the magic.auth.change-password slot that allows attackers to reset passwords without...,NVD
 2026-12-28T02:19:20.000Z,CVE-2026-160657,45,HIGH,9.8,,,False,False,Papercut SMTP,[NVD CVSS 9.8] Papercut SMTP 8.0.0 before 8.1.1 contains a missing authentication vulnerability in the PUT /api/rules handler that allows unauthenticated attackers to store Invo...,NVD
 2026-12-28T02:19:19.000Z,CVE-2026-160651,45,HIGH,10.0,,,False,False,sshpiper,"[NVD CVSS 10.0] sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml plugins, whose TestPassword() functions return true without conf...",NVD
@@ -498,7 +499,7 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-10-03T00:00:00.000Z,CVE-2026-97359,65,CRITICAL,,0.06604,0.942,True,False,Rejetto - hfs2,[VulnCheck KEV] Rejetto hfs2 Improper Neutralization of Special Elements Used in a Template Engine,VulnCheck KEV
 2026-10-03T00:00:00.000Z,CVE-2026-96331,55,HIGH,,0.00275,0.206,True,False,wpdreams - Ajax Search Pro,[VulnCheck KEV] wpdreams ajax_search_pro Improper Neutralization of Special Elements used in an SQL Command,VulnCheck KEV
 2026-10-02T00:00:00.000Z,CVE-2026-94541,65,CRITICAL,,0.00513,0.4502,True,False,amauric - WPMobile.App - Android and iOS App Builder,[VulnCheck KEV] amauri wpmobile.app Missing Authorization (1 exploits),VulnCheck KEV
-2026-10-02T00:00:00.000Z,CVE-2026-73382,55,HIGH,,0.00257,0.1781,True,False,geminilabs - site_reviews,[VulnCheck KEV] geminilabs site_reviews Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
+2026-10-02T00:00:00.000Z,CVE-2026-73382,55,HIGH,,,,True,False,geminilabs - site_reviews,[VulnCheck KEV] geminilabs site_reviews Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
 2026-10-02T00:00:00.000Z,CVE-2026-65761,65,CRITICAL,,,,True,False,joomshaper.com - Easy Store extension for Joomla,[VulnCheck KEV] Improper Neutralization of Special Elements used in an SQL Command (2 exploits),VulnCheck KEV
 2026-10-02T00:00:00.000Z,CVE-2026-102490,55,HIGH,,,,True,False,Zammad GmbH - Zammad,[CISA KEV] Zammad GmbH Zammad Improper Privilege Management Vulnerability,CISA KEV
 2026-10-02T00:00:00.000Z,CVE-2026-102489,55,HIGH,,,,True,False,Zammad GmbH - Zammad,[CISA KEV] Zammad GmbH Zammad Session Fixation Vulnerability,CISA KEV
