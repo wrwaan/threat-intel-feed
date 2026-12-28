@@ -1,4 +1,10 @@
 reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,cisa_kev,known_ransomware,affected_systems,title,source
+2026-12-28T06:30:32.000Z,CVE-2026-160697,40,HIGH,,,,False,False,LeedRSS Leed,[GHSA CRITICAL] LeedRSS Leed before 1.16.1 allows unauthenticated remote code execution because the installPlugin...,GHSA
+2026-12-28T06:30:30.000Z,CVE-2026-160694,40,HIGH,9.1,,,False,False,ITfoxtec.Identity.Saml2,[GHSA CVSS 9.1] ITfoxtec.Identity.Saml2 before 4.23.1 verifies the signature of an HTTP-Redirect binding message...,GHSA
+2026-12-28T06:30:29.000Z,CVE-2026-157206,40,HIGH,,,,False,False,See GHSA advisory,[GHSA CRITICAL] Path traversal: '/absolute/pathname/here' and Improper neutralization of special elements used in...,GHSA
+2026-12-28T06:30:23.000Z,CVE-2026-160692,30,MEDIUM,8.3,,,False,False,server) 0.1.0,[GHSA CVSS 8.3] Geode Server (geode-sdk/server) 0.1.0 before 0.61.3 keys GitHub device-flow login attempts by...,GHSA
+2026-12-28T06:30:23.000Z,CVE-2026-160691,40,HIGH,9.0,,,False,False,server) 0.39.2,[GHSA CVSS 9.0] Geode Server (geode-sdk/server) 0.39.2 before 0.61.2 treats a GitHub app installation token...,GHSA
+2026-12-28T06:30:23.000Z,CVE-2026-160690,40,HIGH,9.6,,,False,False,server) 0.36.0,[GHSA CVSS 9.6] Geode Server (geode-sdk/server) 0.36.0 before 0.61.2 does not verify that a GitHub access token...,GHSA
 2026-12-28T03:30:30.000Z,CVE-2026-138599,45,HIGH,9.8,,,False,False,Pexip Infinity,"[GHSA CVSS 9.8] Pexip Infinity before 41.2, plus 42.0, is affected by improper input validation that allows a...",GHSA
 2026-12-28T03:18:03.000Z,CVE-2026-160487,45,HIGH,10.0,,,False,False,A security vulnerability has been detected in TRENDnet TEW-632BRP,[NVD CVSS 10.0] A security vulnerability has been detected in TRENDnet TEW-632BRP 1.10B32,NVD
 2026-12-28T02:19:24.000Z,CVE-2026-160675,45,HIGH,9.8,,,False,False,Magic,[NVD CVSS 9.8] Magic before 24.5.19 contains an unverified password change vulnerability in the magic.auth.change-password slot that allows attackers to reset passwords without...,NVD
@@ -109,10 +115,6 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-12-23T17:18:16.000Z,CVE-2026-158540,50,HIGH,10.0,0.01124,0.6806,False,False,Tenda AC8,[NVD CVSS 10.0] A vulnerability was found in Tenda AC8 02.03.01.90_multi,NVD
 2026-12-23T17:18:15.000Z,CVE-2026-158539,50,HIGH,10.0,0.02438,0.8525,False,False,D-Link DIR-823X 250416,[NVD CVSS 10.0] A vulnerability has been found in D-Link DIR-823X 250416,NVD
 2026-12-23T16:19:45.000Z,CVE-2026-13261,40,HIGH,9.1,0.00792,0.5812,False,False,IBM Security Verify Access,[NVD CVSS 9.1] IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 in certain configurations ma...,NVD
-2026-12-23T15:31:43.000Z,CVE-2026-19180,40,HIGH,,0.00492,0.4357,False,False,XONA,[GHSA CRITICAL] Missing authentication for critical function vulnerability in XONA CSG. This issue affects CSG:...,GHSA
-2026-12-23T15:31:43.000Z,CVE-2026-158897,50,HIGH,9.8,0.0162,0.7753,False,False,tick-stock-panel,[GHSA CVSS 9.8] tick-stock-panel before 0.1.86 contains a code injection vulnerability that allows...,GHSA
-2026-12-23T15:31:40.000Z,CVE-2026-158883,35,MEDIUM,8.7,0.01041,0.6583,False,False,Gravitee API Management,"[GHSA CVSS 8.7] Gravitee API Management through 4.9.42, 4.10.x before 4.10.48, 4.11.x before 4.11.45, 4.12.x...",GHSA
-2026-12-23T15:31:36.000Z,CVE-2026-158827,30,MEDIUM,7.4,0.00773,0.575,False,False,Komodo 2.0.0,[GHSA CVSS 7.4] Komodo 2.0.0 before 2.4.0 contains an authentication bypass vulnerability that allows...,GHSA
 2026-12-23T15:18:54.000Z,CVE-2026-158879,45,HIGH,9.1,0.01083,0.6704,False,False,InsForge,[NVD CVSS 9.1] InsForge through 2.3.5 contains an authentication bypass vulnerability in findOrCreateThirdPartyUser() that links OAuth identities to existing accounts by unverif...,NVD
 2026-12-23T15:18:49.000Z,CVE-2026-158813,50,HIGH,9.8,0.01399,0.7408,False,False,Milvus,[NVD CVSS 9.8] Milvus 2.6.16 before 2.6.25 and 3.0.0 before 3.0.3 contains a missing authentication vulnerability in HandleAlterConfig() that allows unauthenticated attackers to...,NVD
 2026-12-23T14:19:43.000Z,CVE-2026-158535,50,HIGH,10.0,0.01518,0.7607,False,False,A weakness has been identified in TOTOLINK N350RT,[NVD CVSS 10.0] A weakness has been identified in TOTOLINK N350RT 9.3.5u.6466_B20250825/9.3.5u.6468_84ad6c0_B20250827,NVD
@@ -497,8 +499,8 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-10-03T00:00:00.000Z,CVE-2026-97359,65,CRITICAL,,0.06604,0.942,True,False,Rejetto - hfs2,[VulnCheck KEV] Rejetto hfs2 Improper Neutralization of Special Elements Used in a Template Engine,VulnCheck KEV
 2026-10-03T00:00:00.000Z,CVE-2026-96331,55,HIGH,,0.00275,0.206,True,False,wpdreams - Ajax Search Pro,[VulnCheck KEV] wpdreams ajax_search_pro Improper Neutralization of Special Elements used in an SQL Command,VulnCheck KEV
 2026-10-02T00:00:00.000Z,CVE-2026-94541,65,CRITICAL,,0.00513,0.4502,True,False,amauric - WPMobile.App - Android and iOS App Builder,[VulnCheck KEV] amauri wpmobile.app Missing Authorization (1 exploits),VulnCheck KEV
-2026-10-02T00:00:00.000Z,CVE-2026-73382,55,HIGH,,0.00257,0.1781,True,False,geminilabs - site_reviews,[VulnCheck KEV] geminilabs site_reviews Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
-2026-10-02T00:00:00.000Z,CVE-2026-65761,70,CRITICAL,,0.01004,0.6479,True,False,joomshaper.com - Easy Store extension for Joomla,[VulnCheck KEV] Improper Neutralization of Special Elements used in an SQL Command (2 exploits),VulnCheck KEV
+2026-10-02T00:00:00.000Z,CVE-2026-73382,55,HIGH,,,,True,False,geminilabs - site_reviews,[VulnCheck KEV] geminilabs site_reviews Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
+2026-10-02T00:00:00.000Z,CVE-2026-65761,65,CRITICAL,,,,True,False,joomshaper.com - Easy Store extension for Joomla,[VulnCheck KEV] Improper Neutralization of Special Elements used in an SQL Command (2 exploits),VulnCheck KEV
 2026-10-02T00:00:00.000Z,CVE-2026-102490,55,HIGH,,,,True,False,Zammad GmbH - Zammad,[CISA KEV] Zammad GmbH Zammad Improper Privilege Management Vulnerability,CISA KEV
 2026-10-02T00:00:00.000Z,CVE-2026-102489,55,HIGH,,,,True,False,Zammad GmbH - Zammad,[CISA KEV] Zammad GmbH Zammad Session Fixation Vulnerability,CISA KEV
 2026-10-01T00:00:00.000Z,CVE-2026-104286,55,HIGH,,,,True,False,Fortinet - FortiMail,[CISA KEV] Fortinet FortiMail Path Traversal Vulnerability,CISA KEV
