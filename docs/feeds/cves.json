@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-28T19:00:33.000Z",
-  "count": 2317,
+  "updated_utc": "2026-12-28T19:30:47.000Z",
+  "count": 2320,
   "items": [
     {
       "reported_time": "2026-12-28 18:33:18 UTC",
@@ -595,6 +595,54 @@
       "priority_tier": "CRITICAL"
     },
     {
+      "reported_time": "2026-12-28 00:00:00 UTC",
+      "reported_time_iso": "2026-12-28T00:00:00.000Z",
+      "cve_id": "CVE-2026-155261",
+      "affected_systems": "Rocket Software - Rocket Terminal Emulator",
+      "title": "[CISA KEV] Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+      "source": "CISA KEV",
+      "cisa_kev": true,
+      "known_ransomware": false,
+      "cvss": null,
+      "epss": 0.00584,
+      "epss_percentile": 0.4925,
+      "kev": true,
+      "priority_score": 65,
+      "priority_tier": "CRITICAL"
+    },
+    {
+      "reported_time": "2026-12-28 00:00:00 UTC",
+      "reported_time_iso": "2026-12-28T00:00:00.000Z",
+      "cve_id": "CVE-2026-152654",
+      "affected_systems": "SonicWall - SMA1000 Appliances",
+      "title": "[CISA KEV] SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "source": "CISA KEV",
+      "cisa_kev": true,
+      "known_ransomware": false,
+      "cvss": null,
+      "epss": 0.01991,
+      "epss_percentile": 0.8186,
+      "kev": true,
+      "priority_score": 80,
+      "priority_tier": "CRITICAL"
+    },
+    {
+      "reported_time": "2026-12-28 00:00:00 UTC",
+      "reported_time_iso": "2026-12-28T00:00:00.000Z",
+      "cve_id": "CVE-2026-139968",
+      "affected_systems": "Six Apart - Movable Type",
+      "title": "[CISA KEV] Six Apart Movable Type Code Injection Vulnerability",
+      "source": "CISA KEV",
+      "cisa_kev": true,
+      "known_ransomware": false,
+      "cvss": null,
+      "epss": 0.02231,
+      "epss_percentile": 0.8383,
+      "kev": true,
+      "priority_score": 80,
+      "priority_tier": "CRITICAL"
+    },
+    {
       "reported_time": "2026-12-27 23:18:03 UTC",
       "reported_time_iso": "2026-12-27T23:18:03.000Z",
       "cve_id": "CVE-2026-160325",
@@ -851,12 +899,12 @@
       "priority_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-26 22:18:40 UTC",
-      "reported_time_iso": "2026-12-26T22:18:40.000Z",
+      "reported_time": "2026-12-27 00:31:11 UTC",
+      "reported_time_iso": "2026-12-27T00:31:11.000Z",
       "cve_id": "CVE-2026-160414",
       "affected_systems": "OpenSign",
-      "title": "[NVD CVSS 9.1] OpenSign through 3.3.3 contains an authentication bypass vulnerability that allows unauthenticated attackers to log in as contacts by using the contact's email ad...",
-      "source": "NVD",
+      "title": "[GHSA CVSS 9.1] OpenSign through 3.3.3 contains an authentication bypass vulnerability that allows...",
+      "source": "GHSA",
       "cisa_kev": false,
       "known_ransomware": false,
       "cvss": 9.1,
@@ -896,6 +944,22 @@
       "epss_percentile": 0.4069,
       "kev": false,
       "priority_score": 40,
+      "priority_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-26 15:31:38 UTC",
+      "reported_time_iso": "2026-12-26T15:31:38.000Z",
+      "cve_id": "CVE-2026-160227",
+      "affected_systems": "PGYER CodeFever",
+      "title": "[GHSA CVSS 9.8] PGYER CodeFever before commit 21078db contains an improper restriction of excessive...",
+      "source": "GHSA",
+      "cisa_kev": false,
+      "known_ransomware": false,
+      "cvss": 9.8,
+      "epss": 0.00742,
+      "epss_percentile": 0.5641,
+      "kev": false,
+      "priority_score": 45,
       "priority_tier": "HIGH"
     },
     {
@@ -979,22 +1043,6 @@
       "priority_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-26 14:19:11 UTC",
-      "reported_time_iso": "2026-12-26T14:19:11.000Z",
-      "cve_id": "CVE-2026-160227",
-      "affected_systems": "PGYER CodeFever",
-      "title": "[NVD CVSS 9.8] PGYER CodeFever before commit 21078db contains an improper restriction of excessive authentication attempts vulnerability in the resetPassword() action of applica...",
-      "source": "NVD",
-      "cisa_kev": false,
-      "known_ransomware": false,
-      "cvss": 9.8,
-      "epss": 0.00742,
-      "epss_percentile": 0.5641,
-      "kev": false,
-      "priority_score": 45,
-      "priority_tier": "HIGH"
-    },
-    {
       "reported_time": "2026-12-26 12:18:31 UTC",
       "reported_time_iso": "2026-12-26T12:18:31.000Z",
       "cve_id": "CVE-2026-160191",
@@ -1059,12 +1107,12 @@
       "priority_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-26 04:18:14 UTC",
-      "reported_time_iso": "2026-12-26T04:18:14.000Z",
+      "reported_time": "2026-12-26 06:30:27 UTC",
+      "reported_time_iso": "2026-12-26T06:30:27.000Z",
       "cve_id": "CVE-2026-160131",
-      "affected_systems": "See NVD advisory",
-      "title": "[NVD CVSS 9.8] @smenikdov/libreoffice-convert before 1.0.6 contains an OS command injection vulnerability in convertWordFiles() that allows attackers to execute commands via unq...",
-      "source": "NVD",
+      "affected_systems": "libreoffice-convert",
+      "title": "[GHSA CVSS 9.8] @smenikdov/libreoffice-convert before 1.0.6 contains an OS command injection vulnerability in...",
+      "source": "GHSA",
       "cisa_kev": false,
       "known_ransomware": false,
       "cvss": 9.8,
@@ -5423,7 +5471,7 @@
       "epss": 0.00396,
       "epss_percentile": 0.3538,
       "kev": false,
-      "priority_score": 25,
+      "priority_score": 20,
       "priority_tier": "MEDIUM"
     },
     {
@@ -7964,11 +8012,11 @@
       "cisa_kev": true,
       "known_ransomware": false,
       "cvss": null,
-      "epss": 0.80799,
-      "epss_percentile": 0.9964,
+      "epss": null,
+      "epss_percentile": null,
       "kev": true,
-      "priority_score": 75,
-      "priority_tier": "CRITICAL"
+      "priority_score": 55,
+      "priority_tier": "HIGH"
     },
     {
       "reported_time": "2026-09-27 00:00:00 UTC",
@@ -7980,11 +8028,11 @@
       "cisa_kev": true,
       "known_ransomware": false,
       "cvss": null,
-      "epss": 0.83116,
-      "epss_percentile": 0.9969,
+      "epss": null,
+      "epss_percentile": null,
       "kev": true,
-      "priority_score": 75,
-      "priority_tier": "CRITICAL"
+      "priority_score": 55,
+      "priority_tier": "HIGH"
     },
     {
       "reported_time": "2026-09-25 00:00:00 UTC",
@@ -7996,8 +8044,8 @@
       "cisa_kev": true,
       "known_ransomware": false,
       "cvss": null,
-      "epss": 0.00195,
-      "epss_percentile": 0.0907,
+      "epss": null,
+      "epss_percentile": null,
       "kev": true,
       "priority_score": 55,
       "priority_tier": "HIGH"
