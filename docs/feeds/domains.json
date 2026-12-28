@@ -1,7 +1,45 @@
 {
-  "updated_utc": "2026-12-28T05:30:33.000Z",
-  "count": 5843,
+  "updated_utc": "2026-12-28T06:00:36.000Z",
+  "count": 5845,
   "items": [
+    {
+      "reported_time": "2026-12-28 05:58:48 UTC",
+      "reported_time_iso": "2026-12-28T05:58:48.000Z",
+      "domain": "gursimarbindra.com",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: compromised, etherhide]",
+      "tags": [
+        "compromised",
+        "etherhide"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-28 05:57:34 UTC",
+      "reported_time_iso": "2026-12-28T05:57:34.000Z",
+      "domain": "hyperbeamparty.com",
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (online) [tags: hyperbeamparty.com, kitwatch, phishing]",
+      "tags": [
+        "hyperbeamparty.com",
+        "kitwatch",
+        "phishing"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-28 05:39:50 UTC",
+      "reported_time_iso": "2026-12-28T05:39:50.000Z",
+      "domain": "udzauos7.litecoin-pro-2026.org",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake, mac-0xa07e, macOS]",
+      "tags": [
+        "ClearFake",
+        "mac-0xa07e",
+        "macOS"
+      ],
+      "confidence_tier": "HIGH"
+    },
     {
       "reported_time": "2026-12-28 05:30:17 UTC",
       "reported_time_iso": "2026-12-28T05:30:17.000Z",
@@ -63691,20 +63729,6 @@
         "GhostBatRAT",
         "PrivaraUnmask",
         "TAJAPPS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-21 05:59:48 UTC",
-      "reported_time_iso": "2026-12-21T05:59:48.000Z",
-      "domain": "198.71.118.34.bc.googleusercontent.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: php.shin_webshell - Indicator that identifies a malware distribution server (payload delivery), conf 50% [tags: gif, PHP, webshell, WordPress]",
-      "tags": [
-        "gif",
-        "PHP",
-        "webshell",
-        "WordPress"
       ],
       "confidence_tier": "HIGH"
     },
