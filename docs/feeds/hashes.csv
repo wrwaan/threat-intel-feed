@@ -1,50 +1,131 @@
 reported_time_iso,hash_type,hash,confidence_tier,source,reason,tags
-2026-12-28T21:00:11.000Z,MD5,5f90bdebddd36df19e87644c634ad7c8,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: H4-mips)",
-2026-12-28T21:00:11.000Z,SHA256,0e6097df1193f26cd77387bac6c80b88c3edb758028fd5b18ca468056e15d86e,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: H4-mips)",
-2026-12-28T21:00:09.000Z,SHA256,7029dad8221478740a2b45dacc2b071341800138cd21c3b2ea70dd9e4df81738,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: zerarm5) [tags: elf]",elf
+2026-12-28T21:29:37.000Z,MD5,d28fb09c7f390717eaa0ab526e6dc0df,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (sh, file: 599035b6bbce582a506ab265c99ede52f435b8e53a92757f18f846f52eb80bd4) [tags: honeypot, sh]",honeypot;sh
+2026-12-28T21:29:37.000Z,SHA256,599035b6bbce582a506ab265c99ede52f435b8e53a92757f18f846f52eb80bd4,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (sh, file: 599035b6bbce582a506ab265c99ede52f435b8e53a92757f18f846f52eb80bd4) [tags: honeypot, sh]",honeypot;sh
+2026-12-28T21:29:37.000Z,SHA1,508b317ca5cdc848c1feae455bbe487099a0e775,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (sh, file: 599035b6bbce582a506ab265c99ede52f435b8e53a92757f18f846f52eb80bd4) [tags: honeypot, sh]",honeypot;sh
+2026-12-28T21:28:29.000Z,SHA256,e17a18d0974c01f832529c7510560aeca173e0b4a4ed94dbdce50afc2e02e0c8,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: e17a18d0974c01f832529c7510560aeca173e0b4a4ed94dbdce50afc2e02e0c8) [tags: cowrie, elf, honeypot, ssh]",cowrie;elf;honeypot;ssh
+2026-12-28T21:28:29.000Z,MD5,d606c711ac739d12ac755c1a822a3fae,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: e17a18d0974c01f832529c7510560aeca173e0b4a4ed94dbdce50afc2e02e0c8) [tags: cowrie, elf, honeypot, ssh]",cowrie;elf;honeypot;ssh
+2026-12-28T21:28:29.000Z,SHA1,057e576c0b3b3a4a6f7041b235ac56ea898d5990,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: e17a18d0974c01f832529c7510560aeca173e0b4a4ed94dbdce50afc2e02e0c8) [tags: cowrie, elf, honeypot, ssh]",cowrie;elf;honeypot;ssh
+2026-12-28T21:20:11.000Z,SHA256,c3f18aa781d6e2f70a0f4c6779f6ea32cf1265079aca51f817f9c5fcac59514e,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: zerarm6) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:20:11.000Z,MD5,1984fe53ea2cda4ce682ff67078c6cf2,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: zerarm6) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:20:11.000Z,SHA1,0de1aaac5ea0f78fa45a36fcce1eec0007f90832,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: zerarm6) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:20:09.000Z,MD5,956fc2ffa86b2987ca67fc166fcad18f,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: splppc) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:20:09.000Z,SHA1,6dba8b0460278b075f13bca4f2a94ac00c2cfa72,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: splppc) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:20:09.000Z,SHA256,63ba7144a50fd4fe49d84e4f3cb0039fefa56b34674ce782fc9adab229f439d5,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: splppc) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:20:06.000Z,SHA256,25129cd6bf911f4c529e27668b66de467ed73efd8a269ed313451f54b98fdfbd,HIGH,MalwareBazaar,"MalwareBazaar: Prometei malware sample (elf, file: na) [tags: elf, Prometei]",elf;Prometei
+2026-12-28T21:20:06.000Z,SHA1,11952b31d1e4d9e22e1fdc323dc9f64cd93b2881,HIGH,MalwareBazaar,"MalwareBazaar: Prometei malware sample (elf, file: na) [tags: elf, Prometei]",elf;Prometei
+2026-12-28T21:20:06.000Z,MD5,10a0e092455c43b119a91299a8661339,HIGH,MalwareBazaar,"MalwareBazaar: Prometei malware sample (elf, file: na) [tags: elf, Prometei]",elf;Prometei
+2026-12-28T21:19:11.000Z,MD5,e8c3c1bfe135cb5ff6a08543cb8edd8b,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (sh, file: m_fs_stage.sh) [tags: sh]",sh
+2026-12-28T21:19:11.000Z,SHA1,b6a12559f8171858b72a83d7aa2117ab27ff7091,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (sh, file: m_fs_stage.sh) [tags: sh]",sh
+2026-12-28T21:19:11.000Z,SHA256,626a1f04a637da093e2741b65155d0f7962e68c994654207adec9539e6aee283,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (sh, file: m_fs_stage.sh) [tags: sh]",sh
+2026-12-28T21:19:06.000Z,MD5,f4954b7facd62998b5484b3d08e1025a,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: jklarm6) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:19:06.000Z,SHA1,9d9b9543fd190523434838b92c68b4ce986c3158,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: jklarm6) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:19:06.000Z,SHA256,91d5e0aa5260f4190439edb2f012642d2e8029af7bf1361b96fc08bd8035fd6a,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: jklarm6) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:19:03.000Z,SHA256,ebf0d0086d530c8cf3ff2a4eff2bf30c1233a1ec649771f8d04ffbb3bc1feead,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: nklx86) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:19:03.000Z,SHA1,76a7fd51b297b19f0e55d099de96f877d16d2ca8,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: nklx86) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:19:03.000Z,MD5,4dea5d125f49c54f03e4f816b5bd5628,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: nklx86) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:14:07.000Z,SHA1,ba63fd6e53544b1cddd1cec1a623b4978ddb9fdb,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (exe, file: etheral no auth.exe) [tags: anti-cheat-evasion, cheat, driver-mapper, fortnite]",anti-cheat-evasion;cheat;driver-mapper;fortnite
+2026-12-28T21:14:07.000Z,SHA256,95b88ffec399d5c492259fa6e508fc63f07be985153ab2d6b2e0b2c9ebb65745,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (exe, file: etheral no auth.exe) [tags: anti-cheat-evasion, cheat, driver-mapper, fortnite]",anti-cheat-evasion;cheat;driver-mapper;fortnite
+2026-12-28T21:14:07.000Z,MD5,6238a5730dae535fbfb53077fae63578,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (exe, file: etheral no auth.exe) [tags: anti-cheat-evasion, cheat, driver-mapper, fortnite]",anti-cheat-evasion;cheat;driver-mapper;fortnite
+2026-12-28T21:14:03.000Z,MD5,ee930b30f20b53aa14776888d6a5be33,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: nklarm6) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:14:03.000Z,SHA1,b7dfc3e86ede2f4995a5fb892e2e10d659179408,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: nklarm6) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:14:03.000Z,SHA256,3e3389e2ad0e43609d57c91924e1f970edb62848b56a936865a43531ad1bdd69,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: nklarm6) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:12:13.000Z,MD5,f28f32d435daac0f019200c4a38fef85,HIGH,MalwareBazaar,"MalwareBazaar: Prometei malware sample (elf, file: na) [tags: elf, Prometei]",elf;Prometei
+2026-12-28T21:12:13.000Z,SHA256,a36c7404f707f3043762ce6e815b2a9c7065549e59c1272318bcfd64cf866006,HIGH,MalwareBazaar,"MalwareBazaar: Prometei malware sample (elf, file: na) [tags: elf, Prometei]",elf;Prometei
+2026-12-28T21:12:13.000Z,SHA1,310ba333b659354fbe163114ceaba0a309d231f2,HIGH,MalwareBazaar,"MalwareBazaar: Prometei malware sample (elf, file: na) [tags: elf, Prometei]",elf;Prometei
+2026-12-28T21:12:10.000Z,SHA256,f4508ec826c7da2eca8157897115e7aef520b4bc28050f5c124bc77300fc42df,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: powerpc) [tags: elf, Gafgyt, Mirai]",elf;Gafgyt;Mirai
+2026-12-28T21:12:10.000Z,MD5,1d4087febd0ceb0bd1867b7a2af4b3e8,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: powerpc) [tags: elf, Gafgyt, Mirai]",elf;Gafgyt;Mirai
+2026-12-28T21:12:10.000Z,SHA1,0c837acc6ea17928a07008637ec87cec1b514585,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: powerpc) [tags: elf, Gafgyt, Mirai]",elf;Gafgyt;Mirai
+2026-12-28T21:12:07.000Z,MD5,b0aca32998bf2223761411b70ec34c66,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: splx86) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:12:07.000Z,SHA256,a9a7b7c3c211332db3ef7d4c96e3525d9489b99b9393b5e220b896510ef122ff,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: splx86) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:12:07.000Z,SHA1,96c3a5a643c6c93206373d5340fe8e8d321c3f1d,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: splx86) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:12:05.000Z,MD5,87f5f9ab3d2a8598ff31e17bf8d2cb97,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: na) [tags: elf]",elf
+2026-12-28T21:12:05.000Z,SHA256,6e8fe348661e04359528c56f8eba1571f6745bf2de753862e06c288709d6f812,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: na) [tags: elf]",elf
+2026-12-28T21:12:05.000Z,SHA1,4b493fd56b2c20a1d41cebb75afc1bb6e31eba3e,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: na) [tags: elf]",elf
+2026-12-28T21:09:06.000Z,SHA1,b85d69ef3a288cd07e634e11e245c20cd2fae028,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: splarm) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:09:06.000Z,MD5,5d8e23c74dace37ef31568cc34f59942,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: splarm) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:09:06.000Z,SHA256,3aa7ca14f40b6bcdc93d844f746f65d8d591be8fb3bd1e721386de77d5b40b3a,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: splarm) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:09:03.000Z,SHA1,a83457da72467b5b866f7cc59dc3eae5d1dd86f1,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: splspc) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:09:03.000Z,SHA256,5577cbe975ce012614bb67ea555ac606018741feb0c4b21c8306742ea151da9d,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: splspc) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:09:03.000Z,MD5,243b3ba9c61611af9997a636e42a0fc0,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: splspc) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:06:04.000Z,MD5,6ab09ecfea34f488c73dd451f00bc398,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: nabarm7) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:06:04.000Z,SHA1,2453d8ebba5b6a5a0eebb270bd87cfbd45690fd4,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: nabarm7) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:06:04.000Z,SHA256,19d04044cdd6eb95e67a26f44a1ded355c517053b11eea2d57dbbb3bfbfa461c,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: nabarm7) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:05:05.000Z,MD5,f9ab75a85cbb769ebb638dafda3e4fbf,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: splarm6) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:05:05.000Z,SHA1,8e5025a6f2fff2a91068ed0003caf7962fd93034,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: splarm6) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:05:05.000Z,SHA256,4ca07c885aa185b125d4e59269ea11f2848962dbae1a226f7c9869500180b6c5,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: splarm6) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:04:08.000Z,SHA256,bd7fb225616401607857c53733155b324aee34d0f198e6c13ed8850f1c2497c9,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: nabx86) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:04:08.000Z,MD5,bb7f77085c2ff14edd4ec5a64b111bf1,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: nabx86) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:04:08.000Z,SHA1,1baf2a789d0cae6106b925aab7234c80d1da47ac,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: nabx86) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:04:05.000Z,SHA256,c5b3bef6031ec9b848cda0f8ce7efb7c402079fab0ba93b2912ec5029b223981,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: nabm68k) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:04:05.000Z,MD5,a1de3fea1348449e41cd63e82ed8fe58,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: nabm68k) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:04:05.000Z,SHA1,401104df5bb1454e4e8617301ebcbefeb24c9587,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: nabm68k) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:03:09.000Z,SHA1,9704aab2f032987051b4d6a94aa778ae3ace1423,HIGH,MalwareBazaar,"MalwareBazaar: CatStorm malware sample (elf, file: aarch64) [tags: CatStorm, elf]",CatStorm;elf
+2026-12-28T21:03:09.000Z,MD5,5336766c0c6c2c64bc090abdce3543bd,HIGH,MalwareBazaar,"MalwareBazaar: CatStorm malware sample (elf, file: aarch64) [tags: CatStorm, elf]",CatStorm;elf
+2026-12-28T21:03:09.000Z,SHA256,444830695de4ef81d1ca78fa11332452c140a9937e470febedbbafc65c6d7ada,HIGH,MalwareBazaar,"MalwareBazaar: CatStorm malware sample (elf, file: aarch64) [tags: CatStorm, elf]",CatStorm;elf
+2026-12-28T21:03:06.000Z,SHA1,fdcc706ca941241e0ae734c28db33bb790579fb3,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: splmpsl) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:03:06.000Z,SHA256,b9a8a02e0f40e8c1e0f77ad9ef0cbca9bb7cd6bd894e6036b28469cfe2cda409,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: splmpsl) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:03:06.000Z,MD5,9b6a9c8ef854d59cb0671d673a16c51c,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: splmpsl) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:02:06.000Z,MD5,eae066897050cefe7685372bfdab5605,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: m68k) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:02:06.000Z,SHA1,73e26912a6f94baf1f7f50063b04940462f800f2,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: m68k) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:02:06.000Z,SHA256,331d8470be91fb1233536e12e1cb3077c9b7f9556d423a27f76027957d1c67b5,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: m68k) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:02:04.000Z,MD5,afa85176ffca2d3587ed6ff2d7edc43b,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: x86) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:02:04.000Z,SHA256,4734493dc7d9f0fb278e84da9b2dcc573059de3f222d8d71a7ea31fe1a36973a,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: x86) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:02:04.000Z,SHA1,210bb85fe52716b4f1f2a6527008bf1c89f2c982,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: x86) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:01:05.000Z,SHA256,cf32bbf9c3e015c04231536724a207030ed449c31b31ff9a8f6fa48eb977d2ee,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: nklmips) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:01:05.000Z,SHA1,c1d0b0a991a68c4381601ff2a1b74c9ca228a33b,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: nklmips) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:01:05.000Z,MD5,62b98ffcac9a1cd2afd6e924d291fa10,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: nklmips) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:00:11.000Z,MD5,5f90bdebddd36df19e87644c634ad7c8,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: H4-mips) [tags: Mirai]",Mirai
+2026-12-28T21:00:11.000Z,SHA1,5dfdf9004726a7609736c7b9146d4629591eb186,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: H4-mips) [tags: Mirai]",Mirai
+2026-12-28T21:00:11.000Z,SHA256,0e6097df1193f26cd77387bac6c80b88c3edb758028fd5b18ca468056e15d86e,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: H4-mips) [tags: Mirai]",Mirai
+2026-12-28T21:00:09.000Z,SHA1,e10c3deca1e618cd5adac16b874e98cab8716f2e,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: arm)",
+2026-12-28T21:00:09.000Z,SHA256,7029dad8221478740a2b45dacc2b071341800138cd21c3b2ea70dd9e4df81738,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: zerarm5) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
 2026-12-28T21:00:09.000Z,SHA256,5ae6692ec63dbefd7d2b66332772cbfe2ec6be417ed1f62056b21782cc6fc9ae,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: arm)",
-2026-12-28T21:00:09.000Z,MD5,2509ff123c3ce085be9288d5afa2a4bf,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: zerarm5) [tags: elf]",elf
+2026-12-28T21:00:09.000Z,MD5,2509ff123c3ce085be9288d5afa2a4bf,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: zerarm5) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
 2026-12-28T21:00:09.000Z,MD5,243e9b659391ec07bc1e05dc9c327396,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: arm)",
-2026-12-28T21:00:07.000Z,MD5,e8d9d4cfe72aa73464e130ba6b429581,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: na) [tags: elf]",elf
-2026-12-28T21:00:07.000Z,SHA256,5d655dbc52bffe5b2aad4b1a4f3d91b6f7ff55e8536a32b2b56966330acae715,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: na) [tags: elf]",elf
-2026-12-28T21:00:04.000Z,MD5,ed9ef4b0b79aa715d395fbb1d15952a5,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: H4-arm)",
-2026-12-28T21:00:04.000Z,SHA256,024e4343bb479fec73691fb9a41277e803dc009d53626902d7b9c4e6697f36bf,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: H4-arm)",
-2026-12-28T21:00:02.000Z,SHA1,9de0178305656dee6d10b8bd8e693c1fd53454cb,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: H4-mipsel)",
-2026-12-28T21:00:02.000Z,MD5,256ee45af6e71fb3318975f85fcfc340,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: H4-mipsel)",
-2026-12-28T21:00:02.000Z,SHA256,0352c9705df0253f8c19242d8a67b03f749e28156d25b9b7e5e0ddf6ab5bedae,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: H4-mipsel)",
-2026-12-28T21:00:00.000Z,MD5,f9c327839c155aaab75da802a0464ab5,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: hello-mipsel)",
-2026-12-28T21:00:00.000Z,SHA256,17ce57cc60cb4ead30b5613630a53106dc0cf9a6ff22d9acb4958da9a3cce625,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: hello-mipsel)",
-2026-12-28T20:59:58.000Z,MD5,3820f8c199196fb6b0927423f51ff71a,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: hello-mips)",
-2026-12-28T20:59:58.000Z,SHA1,1f80aa2512bfb3fd7ed20e499f02d4f959e38ecc,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: hello-mips)",
-2026-12-28T20:59:58.000Z,SHA256,08b23aa5ccd158f064ce5609f520de48d093a7c85d475ba3aa5a68570679769f,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: hello-mips)",
-2026-12-28T20:59:56.000Z,SHA1,eace1fd9c5678a1be49b7de02934dd314d3deede,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: H4-x86_64)",
-2026-12-28T20:59:56.000Z,SHA256,e9a5cdcba9e8753c047bc361bcbd9f08fc37aa05d553dfbb2588672f69bc9217,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: H4-x86_64)",
-2026-12-28T20:59:56.000Z,MD5,6d93af0668495091832c42213189efae,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: H4-x86_64)",
+2026-12-28T21:00:09.000Z,SHA1,22216d5f6a65e0e717fd653f3142b898f8fc97bd,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: zerarm5) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T21:00:07.000Z,MD5,e8d9d4cfe72aa73464e130ba6b429581,HIGH,MalwareBazaar,"MalwareBazaar: Prometei malware sample (elf, file: na) [tags: elf, Prometei]",elf;Prometei
+2026-12-28T21:00:07.000Z,SHA1,d5ae59fca5d006b48c049530c72b661e8e97ec21,HIGH,MalwareBazaar,"MalwareBazaar: Prometei malware sample (elf, file: na) [tags: elf, Prometei]",elf;Prometei
+2026-12-28T21:00:07.000Z,SHA256,5d655dbc52bffe5b2aad4b1a4f3d91b6f7ff55e8536a32b2b56966330acae715,HIGH,MalwareBazaar,"MalwareBazaar: Prometei malware sample (elf, file: na) [tags: elf, Prometei]",elf;Prometei
+2026-12-28T21:00:04.000Z,MD5,ed9ef4b0b79aa715d395fbb1d15952a5,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: H4-arm) [tags: Mirai]",Mirai
+2026-12-28T21:00:04.000Z,SHA1,be5b730dd7429b25c84bb0d1373f90d2d1d06ccb,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: H4-arm) [tags: Mirai]",Mirai
+2026-12-28T21:00:04.000Z,SHA256,024e4343bb479fec73691fb9a41277e803dc009d53626902d7b9c4e6697f36bf,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: H4-arm) [tags: Mirai]",Mirai
+2026-12-28T21:00:02.000Z,SHA1,9de0178305656dee6d10b8bd8e693c1fd53454cb,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: H4-mipsel) [tags: Mirai]",Mirai
+2026-12-28T21:00:02.000Z,MD5,256ee45af6e71fb3318975f85fcfc340,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: H4-mipsel) [tags: Mirai]",Mirai
+2026-12-28T21:00:02.000Z,SHA256,0352c9705df0253f8c19242d8a67b03f749e28156d25b9b7e5e0ddf6ab5bedae,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: H4-mipsel) [tags: Mirai]",Mirai
+2026-12-28T21:00:00.000Z,MD5,f9c327839c155aaab75da802a0464ab5,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: hello-mipsel) [tags: Mirai]",Mirai
+2026-12-28T21:00:00.000Z,SHA1,f3d45bec7ca0b0baac5f2c216aee092c631fabd4,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: hello-mipsel) [tags: Mirai]",Mirai
+2026-12-28T21:00:00.000Z,SHA256,17ce57cc60cb4ead30b5613630a53106dc0cf9a6ff22d9acb4958da9a3cce625,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: hello-mipsel) [tags: Mirai]",Mirai
+2026-12-28T20:59:58.000Z,MD5,3820f8c199196fb6b0927423f51ff71a,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: hello-mips) [tags: Mirai]",Mirai
+2026-12-28T20:59:58.000Z,SHA1,1f80aa2512bfb3fd7ed20e499f02d4f959e38ecc,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: hello-mips) [tags: Mirai]",Mirai
+2026-12-28T20:59:58.000Z,SHA256,08b23aa5ccd158f064ce5609f520de48d093a7c85d475ba3aa5a68570679769f,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: hello-mips) [tags: Mirai]",Mirai
+2026-12-28T20:59:56.000Z,SHA1,eace1fd9c5678a1be49b7de02934dd314d3deede,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: H4-x86_64) [tags: Mirai]",Mirai
+2026-12-28T20:59:56.000Z,SHA256,e9a5cdcba9e8753c047bc361bcbd9f08fc37aa05d553dfbb2588672f69bc9217,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: H4-x86_64) [tags: Mirai]",Mirai
+2026-12-28T20:59:56.000Z,MD5,6d93af0668495091832c42213189efae,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: H4-x86_64) [tags: Mirai]",Mirai
 2026-12-28T20:59:23.000Z,SHA256,111e5c7d3b8218fa03251482150e04ad0dcb88d06921601fd4b42ee59d81a28b,HIGH,ThreatFox,"ThreatFox: Mirai - Indicator that identifies a malware sample (payload), conf 91% [tags: armv6l, BlackfishSecurity, ddos_botnet, elf]",armv6l;BlackfishSecurity;ddos_botnet;elf
-2026-12-28T20:59:06.000Z,SHA1,a25cac4cf4167a7ddbb8508c55b6eb39e091e45e,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: nabmpsl) [tags: elf]",elf
-2026-12-28T20:59:06.000Z,SHA256,0efe0c23a13bdf1932d3fc4da489cd9c27216afaed6ca4c9589af0264769bfbd,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: nabmpsl) [tags: elf]",elf
-2026-12-28T20:59:06.000Z,MD5,04daa2fa6b91d80e35d18c46ca0bcb9d,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: nabmpsl) [tags: elf]",elf
-2026-12-28T20:59:03.000Z,SHA1,dd402bf566f12cf0d83f38af7474d502091e9e20,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: b) [tags: elf]",elf
-2026-12-28T20:59:03.000Z,SHA256,c71a324cb92c9a20127a5598e60071904ca5d8ced7b098c463ee9dbe67a9cec6,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: b) [tags: elf]",elf
-2026-12-28T20:59:03.000Z,MD5,6aaf587077e74c1b3a50f0e5d7961957,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: b) [tags: elf]",elf
-2026-12-28T20:57:09.000Z,SHA1,bb5b8906cd4318d35c708f21100247fd6fe8b3a7,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: nabsh4) [tags: elf]",elf
-2026-12-28T20:57:09.000Z,SHA256,895a49abcb0ae2d6bac037f78ad49f8941404da227a6ce54803aad294f6a97f4,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: nabsh4) [tags: elf]",elf
-2026-12-28T20:57:09.000Z,MD5,43a4d65e5f092879ce415902117ee0ff,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: nabsh4) [tags: elf]",elf
-2026-12-28T20:57:06.000Z,MD5,ea2b78d7a7fc350a4b8348c678635538,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: zerspc) [tags: elf]",elf
-2026-12-28T20:57:06.000Z,SHA256,6d1a097fa2999beda16c79efec5f67ed06b8ab23c3408f3e437c308260ddf4bd,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: zerspc) [tags: elf]",elf
-2026-12-28T20:57:06.000Z,SHA1,4e6ee4b5ad6dee8677ac12db1f5d6e924907b393,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: zerspc) [tags: elf]",elf
-2026-12-28T20:56:12.000Z,MD5,6c653507a09cf0a0e837d4895901aed5,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: na) [tags: elf]",elf
-2026-12-28T20:56:12.000Z,SHA256,5f66264cf7327867e8f085e56cb14ee0614a2bf1defb054ccf67a1135a56276f,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: na) [tags: elf]",elf
-2026-12-28T20:56:12.000Z,SHA1,0c3fedc811c0d40a1ceb9454564ee05d89c25d60,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: na) [tags: elf]",elf
-2026-12-28T20:56:09.000Z,SHA1,ad30643800a6c30c387bc21cb8166371b19f1c9b,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: zerm68k) [tags: elf]",elf
-2026-12-28T20:56:09.000Z,SHA256,38922d363df9096cfdd9419b5250fd36721d44c9334cb3a49d406fac7ba0bed6,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: zerm68k) [tags: elf]",elf
-2026-12-28T20:56:09.000Z,MD5,0639de6d10a6c5d93ae6b7123142aef4,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: zerm68k) [tags: elf]",elf
-2026-12-28T20:56:06.000Z,SHA256,d28498556c277b79fe81b14268ab8f818b168969e14e2b93d4f1f39c45bd1e77,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: nklppc) [tags: elf]",elf
-2026-12-28T20:56:06.000Z,SHA1,4fc5cd5745a38a103c11fb8dc2413c8baf642d58,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: nklppc) [tags: elf]",elf
-2026-12-28T20:56:06.000Z,MD5,3078ad3db98486aeee3680d98cade35a,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: nklppc) [tags: elf]",elf
-2026-12-28T20:56:03.000Z,SHA256,cd6b66818d2f6de49fc640ed69f19ff1c5d61fb8260f0d1badd50c7fd34bd119,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: jklmpsl) [tags: elf]",elf
-2026-12-28T20:56:03.000Z,SHA1,5f5c675c2d4b8542e6ceb866792806c85c56984e,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: jklmpsl) [tags: elf]",elf
-2026-12-28T20:56:03.000Z,MD5,008dbb4cec78e4e7e8456d6eedd48f0f,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (elf, file: jklmpsl) [tags: elf]",elf
+2026-12-28T20:59:06.000Z,SHA1,a25cac4cf4167a7ddbb8508c55b6eb39e091e45e,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: nabmpsl) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T20:59:06.000Z,SHA256,0efe0c23a13bdf1932d3fc4da489cd9c27216afaed6ca4c9589af0264769bfbd,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: nabmpsl) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T20:59:06.000Z,MD5,04daa2fa6b91d80e35d18c46ca0bcb9d,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: nabmpsl) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T20:59:03.000Z,SHA1,dd402bf566f12cf0d83f38af7474d502091e9e20,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: b) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T20:59:03.000Z,SHA256,c71a324cb92c9a20127a5598e60071904ca5d8ced7b098c463ee9dbe67a9cec6,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: b) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T20:59:03.000Z,MD5,6aaf587077e74c1b3a50f0e5d7961957,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: b) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T20:57:09.000Z,SHA1,bb5b8906cd4318d35c708f21100247fd6fe8b3a7,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: nabsh4) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T20:57:09.000Z,SHA256,895a49abcb0ae2d6bac037f78ad49f8941404da227a6ce54803aad294f6a97f4,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: nabsh4) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T20:57:09.000Z,MD5,43a4d65e5f092879ce415902117ee0ff,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: nabsh4) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T20:57:06.000Z,MD5,ea2b78d7a7fc350a4b8348c678635538,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: zerspc) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T20:57:06.000Z,SHA256,6d1a097fa2999beda16c79efec5f67ed06b8ab23c3408f3e437c308260ddf4bd,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: zerspc) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T20:57:06.000Z,SHA1,4e6ee4b5ad6dee8677ac12db1f5d6e924907b393,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: zerspc) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T20:56:12.000Z,MD5,6c653507a09cf0a0e837d4895901aed5,HIGH,MalwareBazaar,"MalwareBazaar: Prometei malware sample (elf, file: na) [tags: elf, Prometei]",elf;Prometei
+2026-12-28T20:56:12.000Z,SHA256,5f66264cf7327867e8f085e56cb14ee0614a2bf1defb054ccf67a1135a56276f,HIGH,MalwareBazaar,"MalwareBazaar: Prometei malware sample (elf, file: na) [tags: elf, Prometei]",elf;Prometei
+2026-12-28T20:56:12.000Z,SHA1,0c3fedc811c0d40a1ceb9454564ee05d89c25d60,HIGH,MalwareBazaar,"MalwareBazaar: Prometei malware sample (elf, file: na) [tags: elf, Prometei]",elf;Prometei
+2026-12-28T20:56:09.000Z,SHA1,ad30643800a6c30c387bc21cb8166371b19f1c9b,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: zerm68k) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T20:56:09.000Z,SHA256,38922d363df9096cfdd9419b5250fd36721d44c9334cb3a49d406fac7ba0bed6,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: zerm68k) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T20:56:09.000Z,MD5,0639de6d10a6c5d93ae6b7123142aef4,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: zerm68k) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T20:56:06.000Z,SHA256,d28498556c277b79fe81b14268ab8f818b168969e14e2b93d4f1f39c45bd1e77,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: nklppc) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T20:56:06.000Z,SHA1,4fc5cd5745a38a103c11fb8dc2413c8baf642d58,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: nklppc) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T20:56:06.000Z,MD5,3078ad3db98486aeee3680d98cade35a,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: nklppc) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T20:56:03.000Z,SHA256,cd6b66818d2f6de49fc640ed69f19ff1c5d61fb8260f0d1badd50c7fd34bd119,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: jklmpsl) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T20:56:03.000Z,SHA1,5f5c675c2d4b8542e6ceb866792806c85c56984e,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: jklmpsl) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
+2026-12-28T20:56:03.000Z,MD5,008dbb4cec78e4e7e8456d6eedd48f0f,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: jklmpsl) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
 2026-12-28T20:53:04.000Z,SHA1,bb230c3bdc8342d9ba91a98b23b29edbbb4e1610,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: jklsh4) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
 2026-12-28T20:53:04.000Z,SHA256,388c5b71212265d8102886921c1677e10baeaac13ed2552d45c0f16ebe9791b0,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: jklsh4) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
 2026-12-28T20:53:04.000Z,MD5,150fa10768de9c9d0665c0ad1406be37,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: jklsh4) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
@@ -277,105 +358,30 @@ reported_time_iso,hash_type,hash,confidence_tier,source,reason,tags
 2026-12-28T20:03:02.000Z,MD5,08823efb93ea0a92a0e926ef62a99c8e,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: splppc) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
 2026-12-28T20:03:01.000Z,SHA1,f5e747b85462ccc93c9499bcdbe6f38daaf0972e,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (apk, file: 60881e94e618a15a9db7447302ac8009150f2fe59ef49a63cc5eac1bff858852.apk) [tags: apk, GhostBatRAT, signed, TAJAPPS]",apk;GhostBatRAT;signed;TAJAPPS
 2026-12-28T20:03:01.000Z,MD5,09d4fb7bb8093f07276c325fb83f47c9,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (apk, file: 60881e94e618a15a9db7447302ac8009150f2fe59ef49a63cc5eac1bff858852.apk) [tags: apk, GhostBatRAT, signed, TAJAPPS]",apk;GhostBatRAT;signed;TAJAPPS
-2026-12-28T20:02:48.000Z,MD5,9405fa73f8bd1904a6da8bd29f761297,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (sh, file: 6518a74fef042ce148c25e6351b344570418c9e97059d65f73a65a92c3667f54) [tags: honeypot, sh]",honeypot;sh
-2026-12-28T20:02:48.000Z,SHA1,87e8130125092eb00e95b1bf9a9624831b9bc696,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (sh, file: 6518a74fef042ce148c25e6351b344570418c9e97059d65f73a65a92c3667f54) [tags: honeypot, sh]",honeypot;sh
-2026-12-28T20:02:48.000Z,SHA256,6518a74fef042ce148c25e6351b344570418c9e97059d65f73a65a92c3667f54,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (sh, file: 6518a74fef042ce148c25e6351b344570418c9e97059d65f73a65a92c3667f54) [tags: honeypot, sh]",honeypot;sh
-2026-12-28T20:00:10.000Z,SHA256,fc7afadf3d8bf1e3a4e62c6d697e0643bae3336decdd2b6ff09477f7dc71524a,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: windy.mpsl) [tags: elf, Gafgyt, Mirai]",elf;Gafgyt;Mirai
-2026-12-28T20:00:10.000Z,MD5,c27c5778edaf5be3e321f0a5dff393b7,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: windy.mpsl) [tags: elf, Gafgyt, Mirai]",elf;Gafgyt;Mirai
-2026-12-28T20:00:10.000Z,SHA1,a6461f3021121d714ce633c55725bb169966cf7c,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: windy.mpsl) [tags: elf, Gafgyt, Mirai]",elf;Gafgyt;Mirai
 2026-12-28T19:59:40.000Z,MD5,ef26f6be11f74273215182939016c359,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 100/100),
 2026-12-28T19:59:40.000Z,SHA1,a8e4eaacec3f3a634f6c58c8d83e534a000beb37,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 100/100),
 2026-12-28T19:59:40.000Z,SHA256,497840c98d2c67b2923ecc4b948411f25597b5d17801ebfb7c9a25d522ef0c7d,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 100/100),
 2026-12-28T19:59:24.000Z,MD5,c47cf4762c46ba9b4871d282df920f74,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32+ executable for MS Win...)",
 2026-12-28T19:59:24.000Z,SHA1,a76f5c4edb67af428d4d962cdbe687c5f979b295,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32+ executable for MS Win...)",
 2026-12-28T19:59:24.000Z,SHA256,69ccfc44bd62293b4cbfcdc6f30d21478d8ac11f0aed33a3b3ad7abdeddb7b19,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32+ executable for MS Win...)",
-2026-12-28T19:59:13.000Z,SHA1,e1cbfa6745b3a28a9d28daff1c50ab41d6a42a69,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: splsh4) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:59:13.000Z,MD5,41cacea7665c6425d16de18a44ec05a5,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: splsh4) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:59:13.000Z,SHA256,1ff2a7c4168a08886faa6a575b3ba4f0aeffd25abe4db07c50f4babb7bec7691,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: splsh4) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
 2026-12-28T19:59:10.000Z,SHA1,fbb6ebf944febbbc54368fcb5af665a017419bd6,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 70/100, PE32 executable for MS Wind...)",
-2026-12-28T19:59:10.000Z,MD5,8259a2a5f5c7470ef3093403277c2f02,HIGH,MalwareBazaar,"MalwareBazaar: Prometei malware sample (elf, file: na) [tags: elf, Prometei]",elf;Prometei
 2026-12-28T19:59:10.000Z,MD5,6da382966289a18e03d3d4ef0f4abeb0,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 70/100, PE32 executable for MS Wind...)",
-2026-12-28T19:59:10.000Z,SHA1,4dee11064020f3ba9e8ca3d98e51c33ba0790ee2,HIGH,MalwareBazaar,"MalwareBazaar: Prometei malware sample (elf, file: na) [tags: elf, Prometei]",elf;Prometei
-2026-12-28T19:59:10.000Z,SHA256,4967b36a2e2e59ac5509b18455fa6c8f32c7885ce8458a81b4db0670a1242271,HIGH,MalwareBazaar,"MalwareBazaar: Prometei malware sample (elf, file: na) [tags: elf, Prometei]",elf;Prometei
 2026-12-28T19:59:10.000Z,SHA256,0fe09ecfe5b3e751c23046113cabefc194ad89c128853e5c67c8660a4f85dea6,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 70/100, PE32 executable for MS Wind...)",
-2026-12-28T19:59:08.000Z,SHA1,d464c92fc86ee450c11ca65a4968b64ac38df8d4,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: splarm6) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:59:08.000Z,MD5,8c3b184b6575948f8a4e67421c12ef07,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: splarm6) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:59:08.000Z,SHA256,21067aa308aae355f4a7301add0ad94d0b69c7e5744de3096cd4111e0903169b,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: splarm6) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:59:05.000Z,SHA1,a34d2d25d76e595529e0e6a02bcad45c1220ca87,HIGH,MalwareBazaar,"MalwareBazaar: Prometei malware sample (elf, file: na) [tags: elf, Prometei]",elf;Prometei
-2026-12-28T19:59:05.000Z,SHA256,86fdcdb9427d4ceca85f744562f32b2b56f5e72da24b533085d1cf79eab22747,HIGH,MalwareBazaar,"MalwareBazaar: Prometei malware sample (elf, file: na) [tags: elf, Prometei]",elf;Prometei
-2026-12-28T19:59:05.000Z,MD5,2242b51256e4911d3fa279ce8ebec84a,HIGH,MalwareBazaar,"MalwareBazaar: Prometei malware sample (elf, file: na) [tags: elf, Prometei]",elf;Prometei
-2026-12-28T19:57:07.000Z,SHA256,e731a7f24483eb43a9921281a550fd5599d992593d01ceece8d1767f946318cc,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: nabm68k) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:57:07.000Z,MD5,e12444bacab2b06dec0d410db861ea2a,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: nabm68k) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:57:07.000Z,SHA1,4c9b77484f67a8c6826ed3d1e788862726a599b2,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: nabm68k) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:57:04.000Z,MD5,c7e1ff7ad4d18b6f8ad7a675105149f9,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: jklmips) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:57:04.000Z,SHA256,94da436d031d7e2347d6fa81878dd79a7084c4e1b8e8f37b82d3c65d537805e3,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: jklmips) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:57:04.000Z,SHA1,609dd589ac7ab08d555d3fe587d91ef9fbcb3bc4,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: jklmips) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:56:39.000Z,MD5,864b127f54f9da259b33867394838dc5,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (sh, file: 30e40035d212c990daad52690021196d571e12186728ab864e28b700fa91df3b) [tags: CoinMiner, sh]",CoinMiner;sh
-2026-12-28T19:56:39.000Z,SHA1,3cebe7713118532c643e94f5f2093a182d562536,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (sh, file: 30e40035d212c990daad52690021196d571e12186728ab864e28b700fa91df3b) [tags: CoinMiner, sh]",CoinMiner;sh
-2026-12-28T19:56:39.000Z,SHA256,30e40035d212c990daad52690021196d571e12186728ab864e28b700fa91df3b,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (sh, file: 30e40035d212c990daad52690021196d571e12186728ab864e28b700fa91df3b) [tags: CoinMiner, sh]",CoinMiner;sh
 2026-12-28T19:55:13.000Z,SHA1,93ca22aa550a41f2851e1c0332b46d134a146d7e,HIGH,Hybrid Analysis,"Hybrid Analysis: TrojanDldr.OffLoader.gen malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)",
 2026-12-28T19:55:13.000Z,MD5,879fbf2e8b6e5f7545d9ab390e7fbd93,HIGH,Hybrid Analysis,"Hybrid Analysis: TrojanDldr.OffLoader.gen malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)",
 2026-12-28T19:55:13.000Z,SHA256,459281f1cd2dddd298a2834c54ecb2ef224c9dd07398278a132dadf18809fb1c,HIGH,Hybrid Analysis,"Hybrid Analysis: TrojanDldr.OffLoader.gen malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)",
 2026-12-28T19:54:53.000Z,SHA256,f6cccee28a58492683080fbaf2a73fa5f7bdbea385dc7b2fc1abd4e4b4a82a85,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 93/100),
 2026-12-28T19:54:53.000Z,SHA1,54801ec2b1baa1b3d682626fc7a33908047c9e97,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 93/100),
 2026-12-28T19:54:53.000Z,MD5,3e8a0f9af591a3afd2b983375fdd9bfb,HIGH,Hybrid Analysis,Hybrid Analysis: Malware malicious sandbox sample (score 93/100),
-2026-12-28T19:54:47.000Z,MD5,bedc21adc05288f4bd0300accca123f7,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (sh, file: 79315594ee5797b2821960123bf06d65ca61e2383164391e776c7ceff789391f) [tags: honeypot, sh]",honeypot;sh
-2026-12-28T19:54:47.000Z,SHA256,79315594ee5797b2821960123bf06d65ca61e2383164391e776c7ceff789391f,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (sh, file: 79315594ee5797b2821960123bf06d65ca61e2383164391e776c7ceff789391f) [tags: honeypot, sh]",honeypot;sh
-2026-12-28T19:54:47.000Z,SHA1,6a7cff3b36797652a791f19d32782122a26ef191,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (sh, file: 79315594ee5797b2821960123bf06d65ca61e2383164391e776c7ceff789391f) [tags: honeypot, sh]",honeypot;sh
-2026-12-28T19:54:26.000Z,MD5,f65bface0ecf00937c2a815af02fafa5,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: 4608a53a1e2f844ef67ea625e7f6d8a26aae43e3f4fdded554479dac9b25bb21) [tags: arm, elf, Mirai, Torii]",arm;elf;Mirai;Torii
-2026-12-28T19:54:26.000Z,SHA1,58419d29a5889e67744a0326a9fb1c6bd9882ef8,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: 4608a53a1e2f844ef67ea625e7f6d8a26aae43e3f4fdded554479dac9b25bb21) [tags: arm, elf, Mirai, Torii]",arm;elf;Mirai;Torii
-2026-12-28T19:54:26.000Z,SHA256,4608a53a1e2f844ef67ea625e7f6d8a26aae43e3f4fdded554479dac9b25bb21,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: 4608a53a1e2f844ef67ea625e7f6d8a26aae43e3f4fdded554479dac9b25bb21) [tags: arm, elf, Mirai, Torii]",arm;elf;Mirai;Torii
 2026-12-28T19:54:21.000Z,MD5,9770f283ff74f0072d2e62ee6cce96e6,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32+ executable for MS Win...)",
 2026-12-28T19:54:21.000Z,SHA256,56b24ca8909037bf2ea168a8fa9ead791580610bab5e662fde4501be2d829c5d,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32+ executable for MS Win...)",
 2026-12-28T19:54:21.000Z,SHA1,267e044bf7c939681fa5e958a544a417705e26cf,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32+ executable for MS Win...)",
-2026-12-28T19:54:16.000Z,SHA1,aa095ad812d32ad7fe44e22186a331aa93a10e5a,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: arm6) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:54:16.000Z,MD5,8b16568a4471d67d8d46450dfbe43a2f,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: arm6) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:54:16.000Z,SHA256,6f51aa58aa2725b107298d92a2730cd88db9e84f0fd3313cf30537f6bb8784ad,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: arm6) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:54:13.000Z,SHA1,f8e78e1da43365366cc30d8060fcbabc2c7b8ddb,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: 2714f3a012f46efe986f4465c0bf55cd05346d81c896019b3537a5502e2c69b7) [tags: cowrie, elf, honeypot, Mirai]",cowrie;elf;honeypot;Mirai
-2026-12-28T19:54:13.000Z,SHA1,d543240366c5727e2dddd91108903968d15a245f,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: zerarm) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:54:13.000Z,MD5,8ac3bc53c5cdf690d42813ed597eef26,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: zerarm) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:54:13.000Z,SHA256,39e5028b34a9e3fc8091e28db593ed6384a0f22e893449d081816e55de35c48f,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: zerarm) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:54:13.000Z,SHA256,2714f3a012f46efe986f4465c0bf55cd05346d81c896019b3537a5502e2c69b7,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: 2714f3a012f46efe986f4465c0bf55cd05346d81c896019b3537a5502e2c69b7) [tags: cowrie, elf, honeypot, Mirai]",cowrie;elf;honeypot;Mirai
-2026-12-28T19:54:13.000Z,MD5,0626d780fb0210088ad71ad060c55272,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: 2714f3a012f46efe986f4465c0bf55cd05346d81c896019b3537a5502e2c69b7) [tags: cowrie, elf, honeypot, Mirai]",cowrie;elf;honeypot;Mirai
-2026-12-28T19:54:11.000Z,SHA1,c1e93b384bbb78fbe424e41f3b80e1cfa481d832,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: zerarm7) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:54:11.000Z,MD5,636d0a5890cad323426fb4c40d03bd95,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: zerarm7) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:54:11.000Z,SHA256,394bbd5f7215c2acfbf79bce836b2a0e1f7db7b88a04ccfd4c4dffcf8dfd0802,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: zerarm7) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:53:24.000Z,SHA256,e2ccc46e0ede903ae98c96414793d96e4c166b962d8301757175cc2073fc9600,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: jklspc) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:53:24.000Z,SHA1,3f86c54f1ac137c26baf13c49341e9e4162f5850,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: jklspc) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:53:24.000Z,MD5,2ab2d0e4887cae6f98f27a8f33b2b8af,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: jklspc) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:53:21.000Z,SHA256,d6b70cb48b7061d797fcaada37c8ffdea83bdf1328ed4ac0f33424dce8eb9683,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: jklmpsl) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:53:21.000Z,MD5,c6dc2e294c05d3b56d204e377f697188,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: jklmpsl) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:53:21.000Z,SHA1,411e50d4b0cb74e203e2ebed817ee33aae7d46f9,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: jklmpsl) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:53:19.000Z,MD5,af6ab356876b63cc409179b718ff6c21,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: iran.armv4l) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:53:19.000Z,SHA256,9ecfa5b668c73f427c557d13c4e39494cce5902c0bd611f602db15103d79c7cc,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: iran.armv4l) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:53:19.000Z,SHA1,7a412cfe5ec02b7b519e1a6444f8f409e3d6c947,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: iran.armv4l) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:53:16.000Z,SHA256,72697d54f890d872bdf3ef71ede77b15feb706e187c380929855c8b09a7a6612,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: arm5) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:53:16.000Z,MD5,63202802102a68a687d59d4a4ab62570,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: arm5) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:53:16.000Z,SHA1,0414fc45e98ab2a0b1cfdfcded1b2332df8f8c40,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: arm5) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:53:14.000Z,SHA1,a08c65bcddb242b61a97dd3de8ab8e25711b9e34,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: windy.m68k) [tags: elf, Mirai]",elf;Mirai
-2026-12-28T19:53:14.000Z,MD5,79030af57b1f2f306be6432ac23117ae,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: windy.m68k) [tags: elf, Mirai]",elf;Mirai
-2026-12-28T19:53:14.000Z,SHA256,3346c7205cccf08c8b33cac5c66a53b60a6a36f0fd289f4b09f8391dd0bc0877,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: windy.m68k) [tags: elf, Mirai]",elf;Mirai
-2026-12-28T19:53:11.000Z,MD5,d70fc3460b806d3a939bf0932a38a6c7,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: iran.mipsrouter) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:53:11.000Z,SHA1,ae5a83448f3695931b1b48114a558323fb0dbed6,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: iran.mipsrouter) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:53:11.000Z,SHA256,90e804a03979088f64db260c9753eb631e7f65fd6db22b9ddfab4aeb665db2d6,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: iran.mipsrouter) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:53:08.000Z,SHA1,98f0d1a1ada1dea8a745939b6dc7503159ac6c61,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: nklsh4) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:53:08.000Z,MD5,4f186363a813bc2b01fcbc385921e148,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: nklsh4) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:53:08.000Z,SHA256,10463ca2baf045c1937ebe6525cf463cb9b4529fa8b37f869cf22546e2356e1a,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: nklsh4) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:53:06.000Z,SHA1,752da2762a4d8aeae398021ef130259d6747ee12,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: ppc) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:53:06.000Z,SHA256,63f08cbd49221d34cfd56cfbec2b0462c9ff4059be731af7e926953b711451eb,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: ppc) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:53:06.000Z,MD5,57aafce9184a36f0158f24633c6622a4,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: ppc) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:53:03.000Z,MD5,f98f238693f75e9ad0a60f688fbbc95c,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: x86) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:53:03.000Z,SHA256,eef0adf4071e8e0c0c74a55cc050109eb1b568beb8deb273bc059cbc0dae3e6e,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: x86) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
-2026-12-28T19:53:03.000Z,SHA1,6e7b14de5ecb2203bc5b3b231c79d14496c2f371,HIGH,MalwareBazaar,"MalwareBazaar: Mirai malware sample (elf, file: x86) [tags: elf, Mirai, Torii]",elf;Mirai;Torii
 2026-12-28T19:52:11.000Z,MD5,c15bc83bd6dcd62f7519a6e9390ddb48,HIGH,Hybrid Analysis,"Hybrid Analysis: W64.Evo malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)",
 2026-12-28T19:52:11.000Z,SHA1,90b9f282c83090989a161a3e9caeedf91ee0f4a0,HIGH,Hybrid Analysis,"Hybrid Analysis: W64.Evo malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)",
 2026-12-28T19:52:11.000Z,SHA256,6e05473bcebdf3336d0fae2a249da7b41fcb33e6470abf50dc77c2a307346c26,HIGH,Hybrid Analysis,"Hybrid Analysis: W64.Evo malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)",
 2026-12-28T19:51:46.000Z,MD5,8bbea36f41351b51da914267600f3210,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
 2026-12-28T19:51:46.000Z,SHA1,56c9ae106f8901e78e3eb171abd387a033acebcd,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
 2026-12-28T19:51:46.000Z,SHA256,2b6a94eabeea2dc28ef7ee157c723bfda03d336f6c56630c5844c1d50999baaa,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
-2026-12-28T19:49:47.000Z,MD5,d0c4721a9cdb03c349e16fd05f61c1ce,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (sh, file: c92d9b01d4fd190d0626732fd74013fc732f985507ac6efed9ac25ed8b437a29) [tags: honeypot, sh]",honeypot;sh
-2026-12-28T19:49:47.000Z,SHA256,c92d9b01d4fd190d0626732fd74013fc732f985507ac6efed9ac25ed8b437a29,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (sh, file: c92d9b01d4fd190d0626732fd74013fc732f985507ac6efed9ac25ed8b437a29) [tags: honeypot, sh]",honeypot;sh
-2026-12-28T19:49:47.000Z,SHA1,279c073845327a8fc7f0bc6cc46cfebfcde78793,LOW,MalwareBazaar,"MalwareBazaar: Unclassified malware sample (sh, file: c92d9b01d4fd190d0626732fd74013fc732f985507ac6efed9ac25ed8b437a29) [tags: honeypot, sh]",honeypot;sh
 2026-12-28T19:49:20.000Z,MD5,d729317b866cf63ed73ee890396cd553,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 70/100, PE32 executable for MS Wind...)",
 2026-12-28T19:49:20.000Z,SHA256,2af6d3ae7409258c95715d465d06b7c6a69b9e108406201e4d8b728a886e8d1a,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 70/100, PE32 executable for MS Wind...)",
 2026-12-28T19:49:20.000Z,SHA1,13dd72e0aca40946c3d7f4e1e7a73a660634ee4a,HIGH,Hybrid Analysis,"Hybrid Analysis: Malware malicious sandbox sample (score 70/100, PE32 executable for MS Wind...)",
@@ -2808,4 +2814,3 @@ reported_time_iso,hash_type,hash,confidence_tier,source,reason,tags
 2026-12-21T21:43:05.000Z,SHA256,7f8f6268d15d35b676854dbac43f1d1df6823895ee81b13b40334b337027eb69,HIGH,ThreatFox,"ThreatFox: Unknown Stealer - Indicator that identifies a malware sample (payload), conf 100% [tags: DonutSMP, etherhiding, infostealer, jar]",DonutSMP;etherhiding;infostealer;jar
 2026-12-21T21:43:05.000Z,SHA256,1ae13b2206db02d3ba7d6061416f03293ec3247a3d069c2470e7d94ea84416f0,HIGH,ThreatFox,"ThreatFox: Unknown Stealer - Indicator that identifies a malware sample (payload), conf 100% [tags: DonutSMP, etherhiding, infostealer, jar]",DonutSMP;etherhiding;infostealer;jar
 2026-12-21T21:43:04.000Z,SHA256,48a1e570787f0e2b36a73be18fb87496af81b49c2fffb361813205c8e04ec467,HIGH,ThreatFox,"ThreatFox: Unknown Stealer - Indicator that identifies a malware sample (payload), conf 100% [tags: DonutSMP, etherhiding, infostealer, jar]",DonutSMP;etherhiding;infostealer;jar
-2026-12-21T21:11:11.000Z,SHA256,453686a83b25ef3c89b4fabe9edf1a06e9cee8fb56e25852643842b7b5e0d089,HIGH,ThreatFox,"ThreatFox: ClearFake - Indicator that identifies a malware sample (payload), conf 90% [tags: ClearFake, ClickFix, ErrTraffic, etherhiding]",ClearFake;ClickFix;ErrTraffic;etherhiding
