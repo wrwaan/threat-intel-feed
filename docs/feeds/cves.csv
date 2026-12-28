@@ -1,4 +1,5 @@
 reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,cisa_kev,known_ransomware,affected_systems,title,source
+2026-12-28T22:19:27.000Z,CVE-2026-160777,45,HIGH,9.8,,,False,False,HaloPSA,"[NVD CVSS 9.8] HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slac...",NVD
 2026-12-28T21:32:04.000Z,CVE-2026-160357,40,HIGH,,,,False,False,See GHSA advisory,[GHSA CRITICAL] The issue involves the HCP metadata query (MQE Search) interface. The vulnerability results from...,GHSA
 2026-12-28T20:30:37.000Z,CVE-2026-161211,45,HIGH,9.8,,,False,False,"maven: nu.validator:validator, npm: vnu-jar",[GHSA CVSS 9.8] Validator has remote code execution in the checker service through request-supplied schemas,GHSA
 2026-12-28T18:33:18.000Z,CVE-2026-160967,40,HIGH,,,,False,False,See GHSA advisory,[GHSA CRITICAL] TestLink version 1.9.20 and prior contains an unauthenticated code injection vulnerability in...,GHSA
@@ -208,8 +209,8 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-12-15T00:00:00.000Z,CVE-2026-59526,65,CRITICAL,,0.00229,0.1401,True,False,PT Norther Lights Production - MapSVG,[VulnCheck KEV] romancode mapsvg Improper Neutralization of Special Elements used in an SQL Command,VulnCheck KEV
 2026-12-15T00:00:00.000Z,CVE-2026-142119,80,CRITICAL,,0.34091,0.9848,True,False,ONLYOFFICE - Workspace,[CISA KEV] ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability,CISA KEV
 2026-12-15T00:00:00.000Z,CVE-2026-123903,85,CRITICAL,,0.83139,0.9969,True,False,Broadcom - VMware vCenter Server,[CISA KEV] Broadcom VMware vCenter Server Improper Authentication Vulnerability,CISA KEV
-2026-12-14T22:19:23.000Z,CVE-2026-151898,40,HIGH,9.1,0.00867,0.6057,False,False,BaaRai ARTEX,[NVD CVSS 9.1] BaaRai ARTEX before 0.7.2 contains a sandbox escape vulnerability that allows remote attackers to run shell commands in the panel container by steering worker mod...,NVD
-2026-12-14T22:19:19.000Z,CVE-2026-151302,50,HIGH,10.0,0.02802,0.873,False,False,Tenda W18E,[NVD CVSS 10.0] A vulnerability was identified in Tenda W18E 16.01.0.23(5258),NVD
+2026-12-14T22:19:23.000Z,CVE-2026-151898,35,MEDIUM,9.1,0.00867,0.6057,False,False,BaaRai ARTEX,[NVD CVSS 9.1] BaaRai ARTEX before 0.7.2 contains a sandbox escape vulnerability that allows remote attackers to run shell commands in the panel container by steering worker mod...,NVD
+2026-12-14T22:19:19.000Z,CVE-2026-151302,45,HIGH,10.0,0.02802,0.873,False,False,Tenda W18E,[NVD CVSS 10.0] A vulnerability was identified in Tenda W18E 16.01.0.23(5258),NVD
 2026-12-14T00:00:00.000Z,CVE-2026-93680,80,CRITICAL,,0.11427,0.9624,True,False,Langflow - Langflow,[VulnCheck KEV] Langflow Langflow Improper Authentication (1 exploits),VulnCheck KEV
 2026-12-11T00:00:00.000Z,CVE-2026-9148,60,HIGH,,0.00292,0.2278,True,False,advancedcoding - Comments - wpDiscuz,[VulnCheck KEV] gvectors wpdiscuz Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
 2026-12-11T00:00:00.000Z,CVE-2026-140097,80,CRITICAL,,0.59478,0.9917,True,False,Vite - Vite,[CISA KEV] Vite Improper Encoding or Escaping of Output Vulnerability,CISA KEV
@@ -498,7 +499,7 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-09-25T00:00:00.000Z,CVE-2026-93622,55,HIGH,,0.00195,0.0907,True,False,NicolasKulka - WPS Limit Login,[VulnCheck KEV] nicolaskulka wps_limit_login Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
 2026-09-25T00:00:00.000Z,CVE-2026-93399,70,CRITICAL,,0.02443,0.8529,True,False,ladela - Online Scheduling and Appointment Booking System - Bookly,[VulnCheck KEV] booking-wp-plugin bookly Authorization Bypass Through User-Controlled Key (2 exploits),VulnCheck KEV
 2026-09-25T00:00:00.000Z,CVE-2026-88996,65,CRITICAL,,0.00386,0.342,True,False,"smub - WPForms - AI Form Builder for WordPress - Contact Forms,...",[VulnCheck KEV] wpforms wpforms Improper Neutralization of Input During Web Page Generation (1 exploits),VulnCheck KEV
-2026-09-25T00:00:00.000Z,CVE-2026-87902,75,CRITICAL,,0.95769,0.9987,True,False,WordPress - Core,[CISA KEV] WordPress Core Remote File Inclusion Vulnerability,CISA KEV
+2026-09-25T00:00:00.000Z,CVE-2026-87902,55,HIGH,,,,True,False,WordPress - Core,[CISA KEV] WordPress Core Remote File Inclusion Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-85103,65,CRITICAL,,,,True,False,Check Point - Quantum Security Gateway,[VulnCheck KEV] checkpoint quantum_security_management Heap-based Buffer Overflow,VulnCheck KEV
 2026-09-25T00:00:00.000Z,CVE-2026-67279,55,HIGH,,,,True,False,MikroTik - RouterOS,[CISA KEV] Mikrotik RouterOS Improper Enforcement of Behavioral Workflow Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-65660,65,CRITICAL,,,,True,False,Microsoft - SharePoint,[CISA KEV] Microsoft SharePoint Code Injection Vulnerability,CISA KEV
