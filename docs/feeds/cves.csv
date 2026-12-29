@@ -1,4 +1,7 @@
 reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,cisa_kev,known_ransomware,affected_systems,title,source
+2026-12-29T12:19:30.000Z,CVE-2026-161571,45,HIGH,9.8,,,False,False,Manage My Damn Life,[NVD CVSS 9.8] Manage My Damn Life 0.10.5 before 0.11.1 contains a weak password recovery vulnerability in otpIsValid() that validates reset codes against stored submission atte...,NVD
+2026-12-29T12:19:29.000Z,CVE-2026-161567,45,HIGH,9.8,,,False,False,Magic,[NVD CVSS 9.8] Magic before 24.5.10 contains an incorrect authorization vulnerability in the Hyperlambda whitelist sandbox because the io.file.execute and execute-file slots do...,NVD
+2026-12-29T12:19:27.000Z,CVE-2026-161556,40,HIGH,9.0,,,False,False,Multica Desktop,[NVD CVSS 9.0] Multica Desktop through 0.19.0 contains an origin validation vulnerability in createRendererWebPreferences() that disables webSecurity for file:// renderer window...,NVD
 2026-12-29T09:18:04.000Z,CVE-2026-161469,45,HIGH,9.8,,,False,False,The MeetingHub developed by HAMASTAR Technology,[NVD CVSS 9.8] The MeetingHub developed by HAMASTAR Technology has a Use of Hard-coded Cryptographic Key vulnerability,NVD
 2026-12-29T06:30:28.000Z,CVE-2026-156984,40,HIGH,9.6,,,False,False,See GHSA advisory,[GHSA CVSS 9.6] The debug server under /debug/ is limited to root-org SERVER_ADMIN users. The server displays a...,GHSA
 2026-12-29T03:31:24.000Z,CVE-2026-161355,30,MEDIUM,8.6,,,False,False,Tunarr,[GHSA CVSS 8.6] Tunarr before 2026.12.1 contains an insufficiently protected credentials vulnerability that...,GHSA
@@ -202,7 +205,7 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-12-15T22:19:13.000Z,CVE-2026-127430,45,HIGH,9.9,0.00503,0.4436,False,False,See NVD advisory,[NVD CVSS 9.9] Vulnerability in the Service Delivery Platform product of Oracle Fusion Middleware (component: Messaging Enabler),NVD
 2026-12-15T16:19:01.000Z,CVE-2026-152638,45,HIGH,9.1,0.01038,0.6576,False,False,EDM115 unzip-bot,[NVD CVSS 9.1] EDM115 unzip-bot before 7.4.1 contains a path traversal vulnerability in the thumbrename rename callback that lets Telegram users move files outside their downloa...,NVD
 2026-12-15T16:18:57.000Z,CVE-2026-152163,50,HIGH,10.0,0.03029,0.8825,False,False,D-Link DIR-629,[NVD CVSS 10.0] A vulnerability was identified in D-Link DIR-629 1.03.B01,NVD
-2026-12-15T12:20:19.000Z,CVE-2026-151623,50,HIGH,10.0,0.01052,0.6616,False,False,Linksys E2500,[NVD CVSS 10.0] A vulnerability was detected in Linksys E2500 2.0.00.001,NVD
+2026-12-15T12:20:19.000Z,CVE-2026-151623,45,HIGH,10.0,0.01052,0.6616,False,False,Linksys E2500,[NVD CVSS 10.0] A vulnerability was detected in Linksys E2500 2.0.00.001,NVD
 2026-12-15T00:00:00.000Z,CVE-2026-83542,75,CRITICAL,,0.02161,0.833,True,False,Apache - OFBiz,[VulnCheck KEV] Apache OFBiz Improper Control of Generation of Code (1 exploits),VulnCheck KEV
 2026-12-15T00:00:00.000Z,CVE-2026-77244,65,CRITICAL,,0.0129,0.7194,True,False,mcp-atlassian - mcp_atlassian,[VulnCheck KEV] mcp-atlassian mcp_atlassian Improper Authentication,VulnCheck KEV
 2026-12-15T00:00:00.000Z,CVE-2026-63645,65,CRITICAL,,0.0139,0.7397,True,False,openobserve - openobserve,[VulnCheck KEV] openobserve openobserve Exposure of Sensitive Information to an Unauthorized Actor,VulnCheck KEV
@@ -496,9 +499,9 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-09-27T00:00:00.000Z,CVE-2026-88771,75,CRITICAL,,0.83116,0.9969,True,False,Citrix - NetScaler,[CISA KEV] Citrix NetScaler Improper Input Validation Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-93622,55,HIGH,,0.00195,0.0907,True,False,NicolasKulka - WPS Limit Login,[VulnCheck KEV] nicolaskulka wps_limit_login Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
 2026-09-25T00:00:00.000Z,CVE-2026-93399,70,CRITICAL,,0.02443,0.8529,True,False,ladela - Online Scheduling and Appointment Booking System - Bookly,[VulnCheck KEV] booking-wp-plugin bookly Authorization Bypass Through User-Controlled Key (2 exploits),VulnCheck KEV
-2026-09-25T00:00:00.000Z,CVE-2026-88996,65,CRITICAL,,0.00386,0.342,True,False,"smub - WPForms - AI Form Builder for WordPress - Contact Forms,...",[VulnCheck KEV] wpforms wpforms Improper Neutralization of Input During Web Page Generation (1 exploits),VulnCheck KEV
-2026-09-25T00:00:00.000Z,CVE-2026-87902,75,CRITICAL,,0.95769,0.9987,True,False,WordPress - Core,[CISA KEV] WordPress Core Remote File Inclusion Vulnerability,CISA KEV
-2026-09-25T00:00:00.000Z,CVE-2026-85103,70,CRITICAL,,0.04287,0.9165,True,False,Check Point - Quantum Security Gateway,[VulnCheck KEV] checkpoint quantum_security_management Heap-based Buffer Overflow,VulnCheck KEV
+2026-09-25T00:00:00.000Z,CVE-2026-88996,65,CRITICAL,,,,True,False,"smub - WPForms - AI Form Builder for WordPress - Contact Forms,...",[VulnCheck KEV] wpforms wpforms Improper Neutralization of Input During Web Page Generation (1 exploits),VulnCheck KEV
+2026-09-25T00:00:00.000Z,CVE-2026-87902,55,HIGH,,,,True,False,WordPress - Core,[CISA KEV] WordPress Core Remote File Inclusion Vulnerability,CISA KEV
+2026-09-25T00:00:00.000Z,CVE-2026-85103,65,CRITICAL,,,,True,False,Check Point - Quantum Security Gateway,[VulnCheck KEV] checkpoint quantum_security_management Heap-based Buffer Overflow,VulnCheck KEV
 2026-09-25T00:00:00.000Z,CVE-2026-67279,55,HIGH,,,,True,False,MikroTik - RouterOS,[CISA KEV] Mikrotik RouterOS Improper Enforcement of Behavioral Workflow Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-65660,65,CRITICAL,,,,True,False,Microsoft - SharePoint,[CISA KEV] Microsoft SharePoint Code Injection Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-62062,65,CRITICAL,,,,True,False,Elementor - Website Builder,[VulnCheck KEV] Elementor Website Builder Cross-Site Request Forgery (1 exploits),VulnCheck KEV
