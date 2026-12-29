@@ -1,9 +1,16 @@
 reported_time_iso,domain,confidence_tier,source,reason,tags
+2026-12-29T10:46:59.000Z,5.71.101.34.bc.googleusercontent.com,HIGH,ThreatFox,"ThreatFox: php.shin_webshell - Indicator that identifies a malware distribution server (payload delivery), conf 50% [tags: gif, PHP, webshell, WordPress]",gif;PHP;webshell;WordPress
+2026-12-29T10:43:47.000Z,qu4as2r8.compasscanvas.info,HIGH,ThreatFox,"ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake, mac-0xa07e, macOS]",ClearFake;mac-0xa07e;macOS
+2026-12-29T10:42:19.000Z,dl.ashveil.org,HIGH,ThreatFox,"ThreatFox: Unknown Stealer - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: botnet, linux, Umbra]",botnet;linux;Umbra
+2026-12-29T10:42:19.000Z,ashveil.org,HIGH,ThreatFox,"ThreatFox: Unknown Stealer - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: botnet, linux, Umbra]",botnet;linux;Umbra
+2026-12-29T10:38:37.000Z,green-box-77f.cf-rkem5e60.workers.dev,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, InfernoDrainer, WalletDrainer]",drainer;InfernoDrainer;WalletDrainer
+2026-12-29T10:30:40.000Z,my.cliudbet.com,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: exe]",exe
+2026-12-29T10:30:31.000Z,rupy.clicktaptaptapjkdssakdjjkasl.space,HIGH,ThreatFox,"ThreatFox: Unknown Loader - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: Dropper, Sh]",Dropper;Sh
+2026-12-29T10:30:29.000Z,hsn3.eu,HIGH,ThreatFox,"ThreatFox: Mirai - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: Dropper, Mirai, Sh]",Dropper;Mirai;Sh
 2026-12-29T10:14:56.000Z,axis.fwh.is,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: Android, PrivaraUnmask, TAJAPPS]",Android;PrivaraUnmask;TAJAPPS
 2026-12-29T10:05:34.000Z,h7.buktijoss.org,HIGH,ThreatFox,"ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",Vidar
 2026-12-29T10:01:05.000Z,edge-cd3cf5bd.cf-7jtqrsm2.workers.dev,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",drainer;WalletDrainer
 2026-12-29T09:42:14.000Z,rare-olives-live-vc6t.loca.lt,MEDIUM,URLhaus,"URLhaus: malware_download (offline) [tags: CoinMiner, sh]",CoinMiner;sh
-2026-12-29T09:42:06.000Z,dl.ashveil.org,HIGH,URLhaus,"URLhaus: malware_download (online) [tags: docker, elf, persistence, Umbra]",docker;elf;persistence;Umbra
 2026-12-29T09:41:25.000Z,n6uh0fdd.bestmobileeditor.info,HIGH,ThreatFox,"ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake, mac-0x0f14, macOS]",ClearFake;mac-0x0f14;macOS
 2026-12-29T09:41:19.000Z,tn2rplox.chronoscompass.live,HIGH,ThreatFox,"ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake, mac-0xdcf2, macOS]",ClearFake;mac-0xdcf2;macOS
 2026-12-29T09:29:47.000Z,bot-clean.cc,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClickFix, hotwall, infostealer]",ClickFix;hotwall;infostealer
@@ -2793,7 +2800,6 @@ reported_time_iso,domain,confidence_tier,source,reason,tags
 2026-12-28T08:23:37.000Z,edge-052353f9.cf-7jtqrsm2.workers.dev,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",drainer;WalletDrainer
 2026-12-28T08:23:36.000Z,smart-net-9c5.cf-x5yc6mjs.workers.dev,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, InfernoDrainer, WalletDrainer]",drainer;InfernoDrainer;WalletDrainer
 2026-12-28T08:23:35.000Z,cdn-40e28883.cf-jrj1i5hf.workers.dev,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",drainer;WalletDrainer
-2026-12-28T08:23:34.000Z,hsn3.eu,HIGH,ThreatFox,"ThreatFox: Mirai - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: http]",http
 2026-12-28T08:23:30.000Z,blue-box-fc.cf-5zng3z6e.workers.dev,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, InfernoDrainer, WalletDrainer]",drainer;InfernoDrainer;WalletDrainer
 2026-12-28T08:23:27.000Z,app-e7ce8510.cf-ydnmkcdw.workers.dev,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",drainer;WalletDrainer
 2026-12-28T08:23:25.000Z,roblotools.lat,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: phishing, roblotools, roblox, sdcrypto]",phishing;roblotools;roblox;sdcrypto
@@ -5633,9 +5639,6 @@ reported_time_iso,domain,confidence_tier,source,reason,tags
 2026-12-22T11:05:35.000Z,pz.bongsai7.org,HIGH,ThreatFox,"ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",Vidar
 2026-12-22T11:05:35.000Z,in.pp44.org,HIGH,ThreatFox,"ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",Vidar
 2026-12-22T11:05:34.000Z,e.pp124.org,HIGH,ThreatFox,"ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",Vidar
-2026-12-22T10:56:31.000Z,c795aoc7.aafinaganraya.org,HIGH,ThreatFox,"ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake, mac-0x236d, macOS]",ClearFake;mac-0x236d;macOS
-2026-12-22T10:48:16.000Z,aafinaganraya.org,HIGH,ThreatFox,"ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: 22December2026, ClearFake, Commandline, macOS]",22December2026;ClearFake;Commandline;macOS
-2026-12-22T10:34:44.000Z,rbxshade.com,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: hotwall, infostealer, roblox, roshade]",hotwall;infostealer;roblox;roshade
 2022-04-24T00:28:34.000Z,39d55ab4eb80bdd08aa4072dc3327502.co.cc,HIGH,Maltiverse,"Maltiverse: bamital [tags: c&c, c2, dga]",c&c;c2;dga
 2022-04-23T01:04:54.000Z,pa6a5ca2feba311e7c8c8ad4d002dc0f3f.ws,HIGH,Maltiverse,"Maltiverse: dyre [tags: c&c, c2, dga]",c&c;c2;dga
 2021-11-11T05:42:30.000Z,h52cd82829b5e34844521ff72b8dfb3347.ws,HIGH,Maltiverse,"Maltiverse: dyre [tags: c&c, c2, dga]",c&c;c2;dga

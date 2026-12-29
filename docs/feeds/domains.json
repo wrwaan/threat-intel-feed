@@ -1,7 +1,109 @@
 {
-  "updated_utc": "2026-12-29T10:30:25.000Z",
-  "count": 5737,
+  "updated_utc": "2026-12-29T11:00:32.000Z",
+  "count": 5740,
   "items": [
+    {
+      "reported_time": "2026-12-29 10:46:59 UTC",
+      "reported_time_iso": "2026-12-29T10:46:59.000Z",
+      "domain": "5.71.101.34.bc.googleusercontent.com",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: php.shin_webshell - Indicator that identifies a malware distribution server (payload delivery), conf 50% [tags: gif, PHP, webshell, WordPress]",
+      "tags": [
+        "gif",
+        "PHP",
+        "webshell",
+        "WordPress"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 10:43:47 UTC",
+      "reported_time_iso": "2026-12-29T10:43:47.000Z",
+      "domain": "qu4as2r8.compasscanvas.info",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake, mac-0xa07e, macOS]",
+      "tags": [
+        "ClearFake",
+        "mac-0xa07e",
+        "macOS"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 10:42:19 UTC",
+      "reported_time_iso": "2026-12-29T10:42:19.000Z",
+      "domain": "dl.ashveil.org",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown Stealer - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: botnet, linux, Umbra]",
+      "tags": [
+        "botnet",
+        "linux",
+        "Umbra"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 10:42:19 UTC",
+      "reported_time_iso": "2026-12-29T10:42:19.000Z",
+      "domain": "ashveil.org",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown Stealer - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: botnet, linux, Umbra]",
+      "tags": [
+        "botnet",
+        "linux",
+        "Umbra"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 10:38:37 UTC",
+      "reported_time_iso": "2026-12-29T10:38:37.000Z",
+      "domain": "green-box-77f.cf-rkem5e60.workers.dev",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, InfernoDrainer, WalletDrainer]",
+      "tags": [
+        "drainer",
+        "InfernoDrainer",
+        "WalletDrainer"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 10:30:40 UTC",
+      "reported_time_iso": "2026-12-29T10:30:40.000Z",
+      "domain": "my.cliudbet.com",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: exe]",
+      "tags": [
+        "exe"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 10:30:31 UTC",
+      "reported_time_iso": "2026-12-29T10:30:31.000Z",
+      "domain": "rupy.clicktaptaptapjkdssakdjjkasl.space",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown Loader - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: Dropper, Sh]",
+      "tags": [
+        "Dropper",
+        "Sh"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 10:30:29 UTC",
+      "reported_time_iso": "2026-12-29T10:30:29.000Z",
+      "domain": "hsn3.eu",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Mirai - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: Dropper, Mirai, Sh]",
+      "tags": [
+        "Dropper",
+        "Mirai",
+        "Sh"
+      ],
+      "confidence_tier": "HIGH"
+    },
     {
       "reported_time": "2026-12-29 10:14:56 UTC",
       "reported_time_iso": "2026-12-29T10:14:56.000Z",
@@ -49,20 +151,6 @@
         "sh"
       ],
       "confidence_tier": "MEDIUM"
-    },
-    {
-      "reported_time": "2026-12-29 09:42:06 UTC",
-      "reported_time_iso": "2026-12-29T09:42:06.000Z",
-      "domain": "dl.ashveil.org",
-      "source": "URLhaus",
-      "reason": "URLhaus: malware_download (online) [tags: docker, elf, persistence, Umbra]",
-      "tags": [
-        "docker",
-        "elf",
-        "persistence",
-        "Umbra"
-      ],
-      "confidence_tier": "HIGH"
     },
     {
       "reported_time": "2026-12-29 09:41:25 UTC",
@@ -26232,17 +26320,6 @@
       "tags": [
         "drainer",
         "WalletDrainer"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-28 08:23:34 UTC",
-      "reported_time_iso": "2026-12-28T08:23:34.000Z",
-      "domain": "hsn3.eu",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Mirai - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: http]",
-      "tags": [
-        "http"
       ],
       "confidence_tier": "HIGH"
     },
@@ -62091,47 +62168,6 @@
       "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
       "tags": [
         "Vidar"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 10:56:31 UTC",
-      "reported_time_iso": "2026-12-22T10:56:31.000Z",
-      "domain": "c795aoc7.aafinaganraya.org",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake, mac-0x236d, macOS]",
-      "tags": [
-        "ClearFake",
-        "mac-0x236d",
-        "macOS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 10:48:16 UTC",
-      "reported_time_iso": "2026-12-22T10:48:16.000Z",
-      "domain": "aafinaganraya.org",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: 22December2026, ClearFake, Commandline, macOS]",
-      "tags": [
-        "22December2026",
-        "ClearFake",
-        "Commandline",
-        "macOS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 10:34:44 UTC",
-      "reported_time_iso": "2026-12-22T10:34:44.000Z",
-      "domain": "rbxshade.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: hotwall, infostealer, roblox, roshade]",
-      "tags": [
-        "hotwall",
-        "infostealer",
-        "roblox",
-        "roshade"
       ],
       "confidence_tier": "HIGH"
     },
