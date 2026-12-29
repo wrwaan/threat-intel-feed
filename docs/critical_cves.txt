@@ -1,6 +1,6 @@
 # Critical & Actively Exploited CVE Feed (Sorted Newest First)
-# Last Updated: 2026-12-29 20:30:26 UTC
-# Total Entries: 2317
+# Last Updated: 2026-12-29 21:00:30 UTC
+# Total Entries: 2311
 # Sources: CISA KEV, VulnCheck KEV, NVD Critical, GitHub Security Advisories (GHSA)
 # Format: REPORTED_TIME | CVE_ID | AFFECTED_SYSTEMS | CVE_TITLE
 
@@ -406,12 +406,6 @@
 2026-11-02 00:00:00 UTC | CVE-2026-82244 | budibase - budibase | [VulnCheck KEV] budibase budibase Improper Control of Generation of Code
 2026-11-02 00:00:00 UTC | CVE-2026-81799 | WP Swings - Return Refund and Exchange For WooCommerce | [VulnCheck KEV] wpswings return_refund_and_exchange_for_woocommerce Missing Authorization
 2026-11-02 00:00:00 UTC | CVE-2026-81648 | CryptoPayment Gateway - CryptoPayment Gateway | [VulnCheck KEV] cryptopayment_gateway_project cryptopayment_gateway Missing Authorization (1 exploits)
-2026-10-30 20:17:05 UTC | CVE-2026-116249 | pgadmin pgadmin 4 | [NVD CVSS 8.4] In server mode pgAdmin 4 resolves a server's password file, SSL certificate, key, CRL and SSH tunnel identity file relative to the user's storage directory, but g...
-2026-10-30 20:17:04 UTC | CVE-2026-116247 | pgadmin pgadmin 4 | [NVD CVSS 8.2] When a server in pgAdmin 4 had no password file, client certificate or client key configured, or the configured one could not be found, pgAdmin left the parameter...
-2026-10-30 20:17:04 UTC | CVE-2026-116245 | pgadmin pgadmin 4 | [NVD CVSS 8.2] libpq looks a connection service up in the service file of the operating-system account running pgAdmin 4, and an entry there can hold a password or name a passwo...
-2026-10-30 20:17:04 UTC | CVE-2026-116244 | pgadmin pgadmin 4 | [NVD CVSS 8.2] When a pgAdmin 4 connection was not meant to use a Kerberos user's delegated credentials, pgAdmin removed KRB5CCNAME from its environment, so the Kerberos library...
-2026-10-30 20:17:03 UTC | CVE-2026-116242 | pgadmin pgadmin 4 | [NVD CVSS 8.2] pgAdmin 4 opens SSH tunnels with the sshtunnel library but gave it neither host_pkey_directories nor ssh_config_file, so it always loaded the unencrypted private...
-2026-10-30 20:17:02 UTC | CVE-2026-116238 | pgadmin pgadmin 4 | [NVD CVSS 8.1] In server mode pgAdmin 4 locks an internal account after MAX_LOGIN_ATTEMPTS failed logins (3 by default)
 2026-10-30 00:00:00 UTC | CVE-2026-118527 | Ivanti - Connect Secure | [CISA KEV] Ivanti Connect Secure Generation of Predictable Numbers or Identifiers Vulnerability
 2026-10-30 00:00:00 UTC | CVE-2026-111357 | Ivanti - Connect Secure | [CISA KEV] Ivanti Connect Secure Missing Authentication for Critical Function Vulnerability
 2026-10-29 00:00:00 UTC | CVE-2026-97229 | GitLab - Community Edition and Enterprise Edition | [CISA KEV] GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability
