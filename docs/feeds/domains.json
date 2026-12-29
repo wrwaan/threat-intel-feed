@@ -1,23 +1,674 @@
 {
-  "updated_utc": "2026-12-29T15:00:29.000Z",
-  "count": 5751,
+  "updated_utc": "2026-12-29T15:30:27.000Z",
+  "count": 5758,
   "items": [
     {
-      "reported_time": "2026-12-29 14:36:56 UTC",
-      "reported_time_iso": "2026-12-29T14:36:56.000Z",
-      "domain": "c9mexo.nyu9.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown Loader - Indicator that identifies a malware distribution server (payload delivery), conf 75%",
+      "reported_time": "2026-12-29 15:30:18 UTC",
+      "reported_time_iso": "2026-12-29T15:30:18.000Z",
+      "domain": "6762330791-telefony.storage.googleapis.com",
+      "source": "Phishing Army",
+      "reason": "Phishing Army: Verified active phishing domain",
       "tags": [],
       "confidence_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-29 14:36:40 UTC",
-      "reported_time_iso": "2026-12-29T14:36:40.000Z",
+      "reported_time": "2026-12-29 15:30:18 UTC",
+      "reported_time_iso": "2026-12-29T15:30:18.000Z",
+      "domain": "6762330791-rejestr.storage.googleapis.com",
+      "source": "Phishing Army",
+      "reason": "Phishing Army: Verified active phishing domain",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:26:09 UTC",
+      "reported_time_iso": "2026-12-29T15:26:09.000Z",
+      "domain": "svc-b55cc43f.cf-7t1nkdcm.workers.dev",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",
+      "tags": [
+        "drainer",
+        "WalletDrainer"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:23:10 UTC",
+      "reported_time_iso": "2026-12-29T15:23:10.000Z",
+      "domain": "vvs7c9x0.bitxchange.live",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake, mac-0x0f14, macOS]",
+      "tags": [
+        "ClearFake",
+        "mac-0x0f14",
+        "macOS"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:23:07 UTC",
+      "reported_time_iso": "2026-12-29T15:23:07.000Z",
+      "domain": "5a3vp4ys.claycastcollective.live",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake, mac-0xdcf2, macOS]",
+      "tags": [
+        "ClearFake",
+        "mac-0xdcf2",
+        "macOS"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:18:02 UTC",
+      "reported_time_iso": "2026-12-29T15:18:02.000Z",
+      "domain": "ahnexamia.icu",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: IClickFix - Indicator that identifies a malware distribution server (payload delivery), conf 95% [tags: ClickFix, IClickFix, powershell]",
+      "tags": [
+        "ClickFix",
+        "IClickFix",
+        "powershell"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:15:45 UTC",
+      "reported_time_iso": "2026-12-29T15:15:45.000Z",
+      "domain": "word.hostnac.com",
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (offline) [tags: dropper, Loader, Snowlight]",
+      "tags": [
+        "dropper",
+        "Loader",
+        "Snowlight"
+      ],
+      "confidence_tier": "MEDIUM"
+    },
+    {
+      "reported_time": "2026-12-29 15:15:40 UTC",
+      "reported_time_iso": "2026-12-29T15:15:40.000Z",
+      "domain": "toscana-fascicolosanitarioelettronico.online",
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (online) [tags: apk , BTMobRat, TAJAPPS]",
+      "tags": [
+        "apk",
+        "BTMobRat",
+        "TAJAPPS"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:15:38 UTC",
+      "reported_time_iso": "2026-12-29T15:15:38.000Z",
+      "domain": "medianews.dothome.co.kr",
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (online) [tags: dropper, exe, pe]",
+      "tags": [
+        "dropper",
+        "exe",
+        "pe"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:15:37 UTC",
+      "reported_time_iso": "2026-12-29T15:15:37.000Z",
+      "domain": "c9mexo.nyu9.com",
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (online) [tags: dockerapi, honeypot, sh]",
+      "tags": [
+        "dockerapi",
+        "honeypot",
+        "sh"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:15:36 UTC",
+      "reported_time_iso": "2026-12-29T15:15:36.000Z",
+      "domain": "tunnel-patch.sbs",
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (online) [tags: ClickFix, powershell]",
+      "tags": [
+        "ClickFix",
+        "powershell"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:15:36 UTC",
+      "reported_time_iso": "2026-12-29T15:15:36.000Z",
+      "domain": "6534654.xyz",
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (offline) [tags: 6534654-xyz, ua-wget]",
+      "tags": [
+        "6534654-xyz",
+        "ua-wget"
+      ],
+      "confidence_tier": "MEDIUM"
+    },
+    {
+      "reported_time": "2026-12-29 15:15:32 UTC",
+      "reported_time_iso": "2026-12-29T15:15:32.000Z",
+      "domain": "cyleryon.com",
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (online) [tags: pw-cyleryon.com, zip]",
+      "tags": [
+        "pw-cyleryon.com",
+        "zip"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:15:30 UTC",
+      "reported_time_iso": "2026-12-29T15:15:30.000Z",
+      "domain": "u6yx2l9p3sy8.wucunhtgeng.com",
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (offline) [tags: apk , RatHat, TAJAPPS]",
+      "tags": [
+        "apk",
+        "RatHat",
+        "TAJAPPS"
+      ],
+      "confidence_tier": "MEDIUM"
+    },
+    {
+      "reported_time": "2026-12-29 15:15:28 UTC",
+      "reported_time_iso": "2026-12-29T15:15:28.000Z",
+      "domain": "xdyx.eu.cc",
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (online) [tags: SilverFox, ValleyRAT]",
+      "tags": [
+        "SilverFox",
+        "ValleyRAT"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:15:27 UTC",
+      "reported_time_iso": "2026-12-29T15:15:27.000Z",
+      "domain": "tkfiles.com",
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (online) [tags: dat, dropper, payload]",
+      "tags": [
+        "dat",
+        "dropper",
+        "payload"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:15:19 UTC",
+      "reported_time_iso": "2026-12-29T15:15:19.000Z",
+      "domain": "trek-pearl.com",
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (offline) [tags: ClickFix, json]",
+      "tags": [
+        "ClickFix",
+        "json"
+      ],
+      "confidence_tier": "MEDIUM"
+    },
+    {
+      "reported_time": "2026-12-29 15:15:13 UTC",
+      "reported_time_iso": "2026-12-29T15:15:13.000Z",
+      "domain": "shadowsplay.io",
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (online) [tags: dropper, js, Loader]",
+      "tags": [
+        "dropper",
+        "js",
+        "Loader"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:15:13 UTC",
+      "reported_time_iso": "2026-12-29T15:15:13.000Z",
+      "domain": "leathercares.com",
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (online) [tags: dll, dropper, pe]",
+      "tags": [
+        "dll",
+        "dropper",
+        "pe"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:15:12 UTC",
+      "reported_time_iso": "2026-12-29T15:15:12.000Z",
+      "domain": "cdn.showopenai.com",
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (online) [tags: dropper, powershell, ps1]",
+      "tags": [
+        "dropper",
+        "powershell",
+        "ps1"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:15:10 UTC",
+      "reported_time_iso": "2026-12-29T15:15:10.000Z",
+      "domain": "cornflowersacristy.net",
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (offline) [tags: dropper, js, SmartApeSG]",
+      "tags": [
+        "dropper",
+        "js",
+        "SmartApeSG"
+      ],
+      "confidence_tier": "MEDIUM"
+    },
+    {
+      "reported_time": "2026-12-29 15:15:09 UTC",
+      "reported_time_iso": "2026-12-29T15:15:09.000Z",
+      "domain": "axis.fwh.is",
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (offline) [tags: apk , TAJAPPS]",
+      "tags": [
+        "apk",
+        "TAJAPPS"
+      ],
+      "confidence_tier": "MEDIUM"
+    },
+    {
+      "reported_time": "2026-12-29 15:11:47 UTC",
+      "reported_time_iso": "2026-12-29T15:11:47.000Z",
+      "domain": "sfqt6.com",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: IClickFix - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: ClickFix, etherhiding, IClickFix]",
+      "tags": [
+        "ClickFix",
+        "etherhiding",
+        "IClickFix"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:11:46 UTC",
+      "reported_time_iso": "2026-12-29T15:11:46.000Z",
+      "domain": "sharingip.com",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown Loader - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: ClickFix, ErrTraffic, etherhiding]",
+      "tags": [
+        "ClickFix",
+        "ErrTraffic",
+        "etherhiding"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:08:20 UTC",
+      "reported_time_iso": "2026-12-29T15:08:20.000Z",
+      "domain": "edge-cd3cf5bd.cf-7jtqrsm2.workers.dev",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",
+      "tags": [
+        "drainer",
+        "WalletDrainer"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:08:11 UTC",
+      "reported_time_iso": "2026-12-29T15:08:11.000Z",
+      "domain": "hsn3.eu",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Mirai - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: Dropper, Mirai, Sh]",
+      "tags": [
+        "Dropper",
+        "Mirai",
+        "Sh"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:08:09 UTC",
+      "reported_time_iso": "2026-12-29T15:08:09.000Z",
+      "domain": "rupy.clicktaptaptapjkdssakdjjkasl.space",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown Loader - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: Dropper, Sh]",
+      "tags": [
+        "Dropper",
+        "Sh"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:08:06 UTC",
+      "reported_time_iso": "2026-12-29T15:08:06.000Z",
+      "domain": "my.cliudbet.com",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: exe]",
+      "tags": [
+        "exe"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:08:05 UTC",
+      "reported_time_iso": "2026-12-29T15:08:05.000Z",
+      "domain": "green-box-77f.cf-rkem5e60.workers.dev",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, InfernoDrainer, WalletDrainer]",
+      "tags": [
+        "drainer",
+        "InfernoDrainer",
+        "WalletDrainer"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:08:04 UTC",
+      "reported_time_iso": "2026-12-29T15:08:04.000Z",
+      "domain": "dl.ashveil.org",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown Stealer - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: botnet, linux, Umbra]",
+      "tags": [
+        "botnet",
+        "linux",
+        "Umbra"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:08:04 UTC",
+      "reported_time_iso": "2026-12-29T15:08:04.000Z",
+      "domain": "ashveil.org",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown Stealer - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: botnet, linux, Umbra]",
+      "tags": [
+        "botnet",
+        "linux",
+        "Umbra"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:08:02 UTC",
+      "reported_time_iso": "2026-12-29T15:08:02.000Z",
+      "domain": "svc-3e2a5058.cf-u7abgr11.workers.dev",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",
+      "tags": [
+        "drainer",
+        "WalletDrainer"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:08:00 UTC",
+      "reported_time_iso": "2026-12-29T15:08:00.000Z",
+      "domain": "topzen.ma",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: ClickFix]",
+      "tags": [
+        "ClickFix"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:08:00 UTC",
+      "reported_time_iso": "2026-12-29T15:08:00.000Z",
+      "domain": "tendancevision.ma",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: ClickFix]",
+      "tags": [
+        "ClickFix"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:07:59 UTC",
+      "reported_time_iso": "2026-12-29T15:07:59.000Z",
+      "domain": "ticconsulting.ma",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: ClickFix]",
+      "tags": [
+        "ClickFix"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:07:55 UTC",
+      "reported_time_iso": "2026-12-29T15:07:55.000Z",
+      "domain": "smart.mysmartlife.ma",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: ClickFix]",
+      "tags": [
+        "ClickFix"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:07:55 UTC",
+      "reported_time_iso": "2026-12-29T15:07:55.000Z",
+      "domain": "hub-d1b1f177.cf-11n2tbgu.workers.dev",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",
+      "tags": [
+        "drainer",
+        "WalletDrainer"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:07:54 UTC",
+      "reported_time_iso": "2026-12-29T15:07:54.000Z",
+      "domain": "app-81308e93.cf-gd8qraxm.workers.dev",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",
+      "tags": [
+        "drainer",
+        "WalletDrainer"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:07:53 UTC",
+      "reported_time_iso": "2026-12-29T15:07:53.000Z",
+      "domain": "marmorariaserrana.com.br",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: ClickFix, validin]",
+      "tags": [
+        "ClickFix",
+        "validin"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:07:53 UTC",
+      "reported_time_iso": "2026-12-29T15:07:53.000Z",
+      "domain": "kotatsublog.net",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: ClickFix, validin]",
+      "tags": [
+        "ClickFix",
+        "validin"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:07:53 UTC",
+      "reported_time_iso": "2026-12-29T15:07:53.000Z",
+      "domain": "jenniferawesome.hansstrock.com",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: ClickFix, validin]",
+      "tags": [
+        "ClickFix",
+        "validin"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:07:51 UTC",
+      "reported_time_iso": "2026-12-29T15:07:51.000Z",
+      "domain": "akcamur.ru",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: ClickFix, validin]",
+      "tags": [
+        "ClickFix",
+        "validin"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:07:50 UTC",
+      "reported_time_iso": "2026-12-29T15:07:50.000Z",
+      "domain": "svc-b6059e53.cf-9nq3a63r.workers.dev",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",
+      "tags": [
+        "drainer",
+        "WalletDrainer"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:07:50 UTC",
+      "reported_time_iso": "2026-12-29T15:07:50.000Z",
+      "domain": "blood-soft.com",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 100%",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:07:49 UTC",
+      "reported_time_iso": "2026-12-29T15:07:49.000Z",
+      "domain": "run-c968a906.cf-o0s3ofyn.workers.dev",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",
+      "tags": [
+        "drainer",
+        "WalletDrainer"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:07:48 UTC",
+      "reported_time_iso": "2026-12-29T15:07:48.000Z",
+      "domain": "liveworth.shop",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Mirai - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Mirai]",
+      "tags": [
+        "Mirai"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:07:44 UTC",
+      "reported_time_iso": "2026-12-29T15:07:44.000Z",
+      "domain": "cloudflare.apiproxying.com",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: magecart - Indicator that identifies credit card skimming infrastructure (NOT phishing), conf 90% [tags: etherhiding, Magecart, skimmer, WebRTC]",
+      "tags": [
+        "etherhiding",
+        "Magecart",
+        "skimmer",
+        "WebRTC"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:07:44 UTC",
+      "reported_time_iso": "2026-12-29T15:07:44.000Z",
+      "domain": "cloudflare.apiconteiner.com",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: magecart - Indicator that identifies credit card skimming infrastructure (NOT phishing), conf 90% [tags: etherhiding, Magecart, skimmer, WebRTC]",
+      "tags": [
+        "etherhiding",
+        "Magecart",
+        "skimmer",
+        "WebRTC"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:07:43 UTC",
+      "reported_time_iso": "2026-12-29T15:07:43.000Z",
+      "domain": "cloudflare.apitelemost.com",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: magecart - Indicator that identifies credit card skimming infrastructure (NOT phishing), conf 90% [tags: etherhiding, Magecart, skimmer, WebRTC]",
+      "tags": [
+        "etherhiding",
+        "Magecart",
+        "skimmer",
+        "WebRTC"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:07:43 UTC",
+      "reported_time_iso": "2026-12-29T15:07:43.000Z",
+      "domain": "cloud.protectionflare.com",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: magecart - Indicator that identifies credit card skimming infrastructure (NOT phishing), conf 90% [tags: etherhiding, Magecart, skimmer, TURN]",
+      "tags": [
+        "etherhiding",
+        "Magecart",
+        "skimmer",
+        "TURN"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:07:42 UTC",
+      "reported_time_iso": "2026-12-29T15:07:42.000Z",
+      "domain": "cloudflare.apisynchro.com",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: magecart - Indicator that identifies credit card skimming infrastructure (NOT phishing), conf 90% [tags: etherhiding, Magecart, skimmer, WebRTC]",
+      "tags": [
+        "etherhiding",
+        "Magecart",
+        "skimmer",
+        "WebRTC"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:07:41 UTC",
+      "reported_time_iso": "2026-12-29T15:07:41.000Z",
       "domain": "pg.vietnam852.com",
       "source": "ThreatFox",
       "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75%",
       "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:07:41 UTC",
+      "reported_time_iso": "2026-12-29T15:07:41.000Z",
+      "domain": "app-86f29278.cf-whumu3kr.workers.dev",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",
+      "tags": [
+        "drainer",
+        "WalletDrainer"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:05:34 UTC",
+      "reported_time_iso": "2026-12-29T15:05:34.000Z",
+      "domain": "ub.bukuimpi138.org",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
+      "tags": [
+        "Vidar"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 15:05:34 UTC",
+      "reported_time_iso": "2026-12-29T15:05:34.000Z",
+      "domain": "ev.bropegas.org",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
+      "tags": [
+        "Vidar"
+      ],
       "confidence_tier": "HIGH"
     },
     {
@@ -242,18 +893,6 @@
       "confidence_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-29 14:14:35 UTC",
-      "reported_time_iso": "2026-12-29T14:14:35.000Z",
-      "domain": "app-86f29278.cf-whumu3kr.workers.dev",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",
-      "tags": [
-        "drainer",
-        "WalletDrainer"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
       "reported_time": "2026-12-29 14:14:01 UTC",
       "reported_time_iso": "2026-12-29T14:14:01.000Z",
       "domain": "info-vahan.help",
@@ -309,76 +948,6 @@
       "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
       "tags": [
         "Vidar"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 14:04:26 UTC",
-      "reported_time_iso": "2026-12-29T14:04:26.000Z",
-      "domain": "cloud.protectionflare.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: magecart - Indicator that identifies credit card skimming infrastructure (NOT phishing), conf 90% [tags: etherhiding, Magecart, skimmer, TURN]",
-      "tags": [
-        "etherhiding",
-        "Magecart",
-        "skimmer",
-        "TURN"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 14:04:23 UTC",
-      "reported_time_iso": "2026-12-29T14:04:23.000Z",
-      "domain": "cloudflare.apisynchro.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: magecart - Indicator that identifies credit card skimming infrastructure (NOT phishing), conf 90% [tags: etherhiding, Magecart, skimmer, WebRTC]",
-      "tags": [
-        "etherhiding",
-        "Magecart",
-        "skimmer",
-        "WebRTC"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 14:04:20 UTC",
-      "reported_time_iso": "2026-12-29T14:04:20.000Z",
-      "domain": "cloudflare.apitelemost.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: magecart - Indicator that identifies credit card skimming infrastructure (NOT phishing), conf 90% [tags: etherhiding, Magecart, skimmer, WebRTC]",
-      "tags": [
-        "etherhiding",
-        "Magecart",
-        "skimmer",
-        "WebRTC"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 14:04:16 UTC",
-      "reported_time_iso": "2026-12-29T14:04:16.000Z",
-      "domain": "cloudflare.apiconteiner.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: magecart - Indicator that identifies credit card skimming infrastructure (NOT phishing), conf 90% [tags: etherhiding, Magecart, skimmer, WebRTC]",
-      "tags": [
-        "etherhiding",
-        "Magecart",
-        "skimmer",
-        "WebRTC"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 14:04:13 UTC",
-      "reported_time_iso": "2026-12-29T14:04:13.000Z",
-      "domain": "cloudflare.apiproxying.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: magecart - Indicator that identifies credit card skimming infrastructure (NOT phishing), conf 90% [tags: etherhiding, Magecart, skimmer, WebRTC]",
-      "tags": [
-        "etherhiding",
-        "Magecart",
-        "skimmer",
-        "WebRTC"
       ],
       "confidence_tier": "HIGH"
     },
@@ -441,20 +1010,6 @@
         "Android",
         "PrivaraUnmask",
         "Remo",
-        "TAJAPPS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 13:35:26 UTC",
-      "reported_time_iso": "2026-12-29T13:35:26.000Z",
-      "domain": "toscana-fascicolosanitarioelettronico.online",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: BTMOB RAT - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: Android, BTMOBRAT, PrivaraUnmask, TAJAPPS]",
-      "tags": [
-        "Android",
-        "BTMOBRAT",
-        "PrivaraUnmask",
         "TAJAPPS"
       ],
       "confidence_tier": "HIGH"
@@ -1720,29 +2275,6 @@
       "confidence_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-29 13:20:15 UTC",
-      "reported_time_iso": "2026-12-29T13:20:15.000Z",
-      "domain": "liveworth.shop",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Mirai - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Mirai]",
-      "tags": [
-        "Mirai"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 13:18:12 UTC",
-      "reported_time_iso": "2026-12-29T13:18:12.000Z",
-      "domain": "run-c968a906.cf-o0s3ofyn.workers.dev",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",
-      "tags": [
-        "drainer",
-        "WalletDrainer"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
       "reported_time": "2026-12-29 13:11:04 UTC",
       "reported_time_iso": "2026-12-29T13:11:04.000Z",
       "domain": "imperialcleaning.com",
@@ -1777,20 +2309,6 @@
       "confidence_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-29 13:02:51 UTC",
-      "reported_time_iso": "2026-12-29T13:02:51.000Z",
-      "domain": "u6yx2l9p3sy8.wucunhtgeng.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 95% [tags: Android, PrivaraUnmask, RatHat, TAJAPPS]",
-      "tags": [
-        "Android",
-        "PrivaraUnmask",
-        "RatHat",
-        "TAJAPPS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
       "reported_time": "2026-12-29 13:02:24 UTC",
       "reported_time_iso": "2026-12-29T13:02:24.000Z",
       "domain": "4umkk84t.learnvideomaking.com",
@@ -1801,15 +2319,6 @@
         "mac-0x68dc",
         "macOS"
       ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 13:01:39 UTC",
-      "reported_time_iso": "2026-12-29T13:01:39.000Z",
-      "domain": "blood-soft.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 100%",
-      "tags": [],
       "confidence_tier": "HIGH"
     },
     {
@@ -2074,66 +2583,6 @@
       "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake]",
       "tags": [
         "ClearFake"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 12:51:48 UTC",
-      "reported_time_iso": "2026-12-29T12:51:48.000Z",
-      "domain": "svc-b6059e53.cf-9nq3a63r.workers.dev",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",
-      "tags": [
-        "drainer",
-        "WalletDrainer"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 12:33:56 UTC",
-      "reported_time_iso": "2026-12-29T12:33:56.000Z",
-      "domain": "marmorariaserrana.com.br",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: ClickFix, validin]",
-      "tags": [
-        "ClickFix",
-        "validin"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 12:33:56 UTC",
-      "reported_time_iso": "2026-12-29T12:33:56.000Z",
-      "domain": "kotatsublog.net",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: ClickFix, validin]",
-      "tags": [
-        "ClickFix",
-        "validin"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 12:33:56 UTC",
-      "reported_time_iso": "2026-12-29T12:33:56.000Z",
-      "domain": "jenniferawesome.hansstrock.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: ClickFix, validin]",
-      "tags": [
-        "ClickFix",
-        "validin"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 12:33:56 UTC",
-      "reported_time_iso": "2026-12-29T12:33:56.000Z",
-      "domain": "akcamur.ru",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: ClickFix, validin]",
-      "tags": [
-        "ClickFix",
-        "validin"
       ],
       "confidence_tier": "HIGH"
     },
@@ -2912,18 +3361,6 @@
       "confidence_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-29 12:23:37 UTC",
-      "reported_time_iso": "2026-12-29T12:23:37.000Z",
-      "domain": "app-81308e93.cf-gd8qraxm.workers.dev",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",
-      "tags": [
-        "drainer",
-        "WalletDrainer"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
       "reported_time": "2026-12-29 12:05:34 UTC",
       "reported_time_iso": "2026-12-29T12:05:34.000Z",
       "domain": "h2.buktijoss.org",
@@ -2931,18 +3368,6 @@
       "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
       "tags": [
         "Vidar"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 11:49:32 UTC",
-      "reported_time_iso": "2026-12-29T11:49:32.000Z",
-      "domain": "hub-d1b1f177.cf-11n2tbgu.workers.dev",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",
-      "tags": [
-        "drainer",
-        "WalletDrainer"
       ],
       "confidence_tier": "HIGH"
     },
@@ -2957,50 +3382,6 @@
         "PrivaraUnmask",
         "RootRemote",
         "TAJAPPS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 11:31:13 UTC",
-      "reported_time_iso": "2026-12-29T11:31:13.000Z",
-      "domain": "topzen.ma",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: ClickFix]",
-      "tags": [
-        "ClickFix"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 11:31:13 UTC",
-      "reported_time_iso": "2026-12-29T11:31:13.000Z",
-      "domain": "ticconsulting.ma",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: ClickFix]",
-      "tags": [
-        "ClickFix"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 11:31:13 UTC",
-      "reported_time_iso": "2026-12-29T11:31:13.000Z",
-      "domain": "tendancevision.ma",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: ClickFix]",
-      "tags": [
-        "ClickFix"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 11:31:13 UTC",
-      "reported_time_iso": "2026-12-29T11:31:13.000Z",
-      "domain": "smart.mysmartlife.ma",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: ClickFix]",
-      "tags": [
-        "ClickFix"
       ],
       "confidence_tier": "HIGH"
     },
@@ -18503,18 +18884,6 @@
       "confidence_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-29 11:13:20 UTC",
-      "reported_time_iso": "2026-12-29T11:13:20.000Z",
-      "domain": "svc-3e2a5058.cf-u7abgr11.workers.dev",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",
-      "tags": [
-        "drainer",
-        "WalletDrainer"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
       "reported_time": "2026-12-29 11:10:34 UTC",
       "reported_time_iso": "2026-12-29T11:10:34.000Z",
       "domain": "e.rt-99.org",
@@ -21916,18 +22285,6 @@
       "confidence_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-29 11:00:44 UTC",
-      "reported_time_iso": "2026-12-29T11:00:44.000Z",
-      "domain": "xdyx.eu.cc",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: ValleyRAT - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: SilverFox, ValleyRAT]",
-      "tags": [
-        "SilverFox",
-        "ValleyRAT"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
       "reported_time": "2026-12-29 10:46:59 UTC",
       "reported_time_iso": "2026-12-29T10:46:59.000Z",
       "domain": "5.71.101.34.bc.googleusercontent.com",
@@ -21955,94 +22312,6 @@
       "confidence_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-29 10:42:19 UTC",
-      "reported_time_iso": "2026-12-29T10:42:19.000Z",
-      "domain": "dl.ashveil.org",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown Stealer - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: botnet, linux, Umbra]",
-      "tags": [
-        "botnet",
-        "linux",
-        "Umbra"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 10:42:19 UTC",
-      "reported_time_iso": "2026-12-29T10:42:19.000Z",
-      "domain": "ashveil.org",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown Stealer - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: botnet, linux, Umbra]",
-      "tags": [
-        "botnet",
-        "linux",
-        "Umbra"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 10:38:37 UTC",
-      "reported_time_iso": "2026-12-29T10:38:37.000Z",
-      "domain": "green-box-77f.cf-rkem5e60.workers.dev",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, InfernoDrainer, WalletDrainer]",
-      "tags": [
-        "drainer",
-        "InfernoDrainer",
-        "WalletDrainer"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 10:30:40 UTC",
-      "reported_time_iso": "2026-12-29T10:30:40.000Z",
-      "domain": "my.cliudbet.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: exe]",
-      "tags": [
-        "exe"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 10:30:31 UTC",
-      "reported_time_iso": "2026-12-29T10:30:31.000Z",
-      "domain": "rupy.clicktaptaptapjkdssakdjjkasl.space",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown Loader - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: Dropper, Sh]",
-      "tags": [
-        "Dropper",
-        "Sh"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 10:30:29 UTC",
-      "reported_time_iso": "2026-12-29T10:30:29.000Z",
-      "domain": "hsn3.eu",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Mirai - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: Dropper, Mirai, Sh]",
-      "tags": [
-        "Dropper",
-        "Mirai",
-        "Sh"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 10:14:56 UTC",
-      "reported_time_iso": "2026-12-29T10:14:56.000Z",
-      "domain": "axis.fwh.is",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: Android, PrivaraUnmask, TAJAPPS]",
-      "tags": [
-        "Android",
-        "PrivaraUnmask",
-        "TAJAPPS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
       "reported_time": "2026-12-29 10:05:34 UTC",
       "reported_time_iso": "2026-12-29T10:05:34.000Z",
       "domain": "h7.buktijoss.org",
@@ -22050,18 +22319,6 @@
       "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
       "tags": [
         "Vidar"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 10:01:05 UTC",
-      "reported_time_iso": "2026-12-29T10:01:05.000Z",
-      "domain": "edge-cd3cf5bd.cf-7jtqrsm2.workers.dev",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",
-      "tags": [
-        "drainer",
-        "WalletDrainer"
       ],
       "confidence_tier": "HIGH"
     },
@@ -22763,7 +23020,7 @@
       "reported_time_iso": "2026-12-29T08:26:26.000Z",
       "domain": "push.shortad.net",
       "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: Downloader, Node.js, persistence]",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: Downloader, Node.js, persistence]",
       "tags": [
         "Downloader",
         "Node.js",
@@ -23083,20 +23340,6 @@
       "confidence_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-29 07:36:09 UTC",
-      "reported_time_iso": "2026-12-29T07:36:09.000Z",
-      "domain": "trek-pearl.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: AMOS - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: Amos, ClickFix, Foxveil, macOS]",
-      "tags": [
-        "Amos",
-        "ClickFix",
-        "Foxveil",
-        "macOS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
       "reported_time": "2026-12-29 07:05:35 UTC",
       "reported_time_iso": "2026-12-29T07:05:35.000Z",
       "domain": "v9.bropegas.org",
@@ -23318,24 +23561,6 @@
       "tags": [
         "Vidar"
       ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 05:00:23 UTC",
-      "reported_time_iso": "2026-12-29T05:00:23.000Z",
-      "domain": "6762330791-telefony.storage.googleapis.com",
-      "source": "Phishing Army",
-      "reason": "Phishing Army: Verified active phishing domain",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 05:00:23 UTC",
-      "reported_time_iso": "2026-12-29T05:00:23.000Z",
-      "domain": "6762330791-rejestr.storage.googleapis.com",
-      "source": "Phishing Army",
-      "reason": "Phishing Army: Verified active phishing domain",
-      "tags": [],
       "confidence_tier": "HIGH"
     },
     {
@@ -24009,18 +24234,6 @@
       "tags": [
         "BadIIS",
         "UAT-8099"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-28 17:12:25 UTC",
-      "reported_time_iso": "2026-12-28T17:12:25.000Z",
-      "domain": "word.hostnac.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: SNOWLIGHT - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: SNOWLIGHT, xtz]",
-      "tags": [
-        "SNOWLIGHT",
-        "xtz"
       ],
       "confidence_tier": "HIGH"
     },
@@ -28039,17 +28252,6 @@
       "confidence_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-27 19:51:54 UTC",
-      "reported_time_iso": "2026-12-27T19:51:54.000Z",
-      "domain": "cornflowersacristy.net",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: SmartApeSG - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: SmartApeSG]",
-      "tags": [
-        "SmartApeSG"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
       "reported_time": "2026-12-27 19:35:12 UTC",
       "reported_time_iso": "2026-12-27T19:35:12.000Z",
       "domain": "66.44.110.136.bc.googleusercontent.com",
@@ -30371,20 +30573,6 @@
       "tags": [
         "drainer",
         "WalletDrainer"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-27 08:50:15 UTC",
-      "reported_time_iso": "2026-12-27T08:50:15.000Z",
-      "domain": "shadowsplay.io",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: PlaySharp, R2, ShadowsPlay, Wave3]",
-      "tags": [
-        "PlaySharp",
-        "R2",
-        "ShadowsPlay",
-        "Wave3"
       ],
       "confidence_tier": "HIGH"
     },
@@ -52923,15 +53111,6 @@
       "confidence_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-26 08:21:25 UTC",
-      "reported_time_iso": "2026-12-26T08:21:25.000Z",
-      "domain": "cdn.showopenai.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown Loader - Indicator that identifies a malware distribution server (payload delivery), conf 50%",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
       "reported_time": "2026-12-26 08:21:24 UTC",
       "reported_time_iso": "2026-12-26T08:21:24.000Z",
       "domain": "hub-7631e60d.cf-ivlqurat.workers.dev",
@@ -54818,20 +54997,6 @@
     {
       "reported_time": "2026-12-25 09:38:23 UTC",
       "reported_time_iso": "2026-12-25T09:38:23.000Z",
-      "domain": "medianews.dothome.co.kr",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: GitPower, LNK, powershell, VelvetCake]",
-      "tags": [
-        "GitPower",
-        "LNK",
-        "powershell",
-        "VelvetCake"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 09:38:23 UTC",
-      "reported_time_iso": "2026-12-25T09:38:23.000Z",
       "domain": "kovalenko.page.gd",
       "source": "ThreatFox",
       "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: GitPower, LNK, powershell, VelvetCake]",
@@ -55285,15 +55450,6 @@
         "drainer",
         "WalletDrainer"
       ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-25 09:37:04 UTC",
-      "reported_time_iso": "2026-12-25T09:37:04.000Z",
-      "domain": "leathercares.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown Loader - Indicator that identifies a malware distribution server (payload delivery), conf 50%",
-      "tags": [],
       "confidence_tier": "HIGH"
     },
     {
@@ -57728,15 +57884,6 @@
         "ClearFake"
       ],
       "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-24 12:08:41 UTC",
-      "reported_time_iso": "2026-12-24T12:08:41.000Z",
-      "domain": "sfqt6.com",
-      "source": "AlienVault OTX",
-      "reason": "AlienVault OTX: pyxcp Supply Chain Compromise Uncovers Widespread Malware Distribution Across GitHub",
-      "tags": [],
-      "confidence_tier": "MEDIUM"
     },
     {
       "reported_time": "2026-12-24 12:08:41 UTC",
@@ -62334,50 +62481,6 @@
       "reason": "ThreatFox: StrelaStealer - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: StrelaStealer]",
       "tags": [
         "StrelaStealer"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 15:05:36 UTC",
-      "reported_time_iso": "2026-12-22T15:05:36.000Z",
-      "domain": "y9.bongsai7.org",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
-      "tags": [
-        "Vidar"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 15:05:36 UTC",
-      "reported_time_iso": "2026-12-22T15:05:36.000Z",
-      "domain": "x.pvv77.org",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
-      "tags": [
-        "Vidar"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 15:05:36 UTC",
-      "reported_time_iso": "2026-12-22T15:05:36.000Z",
-      "domain": "pvv77.org",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
-      "tags": [
-        "Vidar"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 15:05:36 UTC",
-      "reported_time_iso": "2026-12-22T15:05:36.000Z",
-      "domain": "g4.bonsai7.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
-      "tags": [
-        "Vidar"
       ],
       "confidence_tier": "HIGH"
     },
