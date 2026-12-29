@@ -1,4 +1,5 @@
 reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,cisa_kev,known_ransomware,affected_systems,title,source
+2026-12-29T14:19:58.000Z,CVE-2026-82515,45,HIGH,9.8,,,False,False,See NVD advisory,"[NVD CVSS 9.8] Pulumi MCP Server (@pulumi/mcp-server) from 0.1.6 and prior to 0.3.0 contains a missing authentication vulnerability in its HTTP transport, which binds to all int...",NVD
 2026-12-29T12:31:40.000Z,CVE-2026-161567,45,HIGH,9.8,,,False,False,Hyperlambda,[GHSA CVSS 9.8] Magic before 24.5.10 contains an incorrect authorization vulnerability in the Hyperlambda...,GHSA
 2026-12-29T12:31:34.000Z,CVE-2026-161548,30,MEDIUM,8.3,,,False,False,its,[GHSA CVSS 8.3] REDCELL before 0.23.0 contains a default credentials vulnerability in its production docker...,GHSA
 2026-12-29T12:31:34.000Z,CVE-2026-161543,30,MEDIUM,8.1,,,False,False,unpack_from,[GHSA CVSS 8.1] cbitstruct before 1.2.2 contains an out-of-bounds read and write vulnerability in the unpack_from...,GHSA
@@ -498,7 +499,7 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-09-25T00:00:00.000Z,CVE-2026-93399,70,CRITICAL,,0.02443,0.8529,True,False,ladela - Online Scheduling and Appointment Booking System - Bookly,[VulnCheck KEV] booking-wp-plugin bookly Authorization Bypass Through User-Controlled Key (2 exploits),VulnCheck KEV
 2026-09-25T00:00:00.000Z,CVE-2026-88996,65,CRITICAL,,0.00386,0.342,True,False,"smub - WPForms - AI Form Builder for WordPress - Contact Forms,...",[VulnCheck KEV] wpforms wpforms Improper Neutralization of Input During Web Page Generation (1 exploits),VulnCheck KEV
 2026-09-25T00:00:00.000Z,CVE-2026-87902,75,CRITICAL,,0.95769,0.9987,True,False,WordPress - Core,[CISA KEV] WordPress Core Remote File Inclusion Vulnerability,CISA KEV
-2026-09-25T00:00:00.000Z,CVE-2026-85103,70,CRITICAL,,0.04287,0.9165,True,False,Check Point - Quantum Security Gateway,[VulnCheck KEV] checkpoint quantum_security_management Heap-based Buffer Overflow,VulnCheck KEV
+2026-09-25T00:00:00.000Z,CVE-2026-85103,65,CRITICAL,,,,True,False,Check Point - Quantum Security Gateway,[VulnCheck KEV] checkpoint quantum_security_management Heap-based Buffer Overflow,VulnCheck KEV
 2026-09-25T00:00:00.000Z,CVE-2026-67279,55,HIGH,,,,True,False,MikroTik - RouterOS,[CISA KEV] Mikrotik RouterOS Improper Enforcement of Behavioral Workflow Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-65660,65,CRITICAL,,,,True,False,Microsoft - SharePoint,[CISA KEV] Microsoft SharePoint Code Injection Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-62062,65,CRITICAL,,,,True,False,Elementor - Website Builder,[VulnCheck KEV] Elementor Website Builder Cross-Site Request Forgery (1 exploits),VulnCheck KEV
