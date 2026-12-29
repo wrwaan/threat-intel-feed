@@ -1,7 +1,64 @@
 {
-  "updated_utc": "2026-12-29T16:00:41.000Z",
-  "count": 5762,
+  "updated_utc": "2026-12-29T16:30:31.000Z",
+  "count": 5761,
   "items": [
+    {
+      "reported_time": "2026-12-29 16:30:19 UTC",
+      "reported_time_iso": "2026-12-29T16:30:19.000Z",
+      "domain": "onixone.com.co",
+      "source": "OpenPhish",
+      "reason": "OpenPhish: Active phishing domain",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 16:10:40 UTC",
+      "reported_time_iso": "2026-12-29T16:10:40.000Z",
+      "domain": "lofiewuw.xyz",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown Loader - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: etherhiding, FakeAgent, SectopRAT]",
+      "tags": [
+        "etherhiding",
+        "FakeAgent",
+        "SectopRAT"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 16:05:34 UTC",
+      "reported_time_iso": "2026-12-29T16:05:34.000Z",
+      "domain": "bf.bukuimpi138.org",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
+      "tags": [
+        "Vidar"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 16:04:14 UTC",
+      "reported_time_iso": "2026-12-29T16:04:14.000Z",
+      "domain": "kotatsublog.net",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: ClickFix, compromised]",
+      "tags": [
+        "ClickFix",
+        "compromised"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 16:04:14 UTC",
+      "reported_time_iso": "2026-12-29T16:04:14.000Z",
+      "domain": "apartvision.com",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: compromised, etherhide]",
+      "tags": [
+        "compromised",
+        "etherhide"
+      ],
+      "confidence_tier": "HIGH"
+    },
     {
       "reported_time": "2026-12-29 16:00:24 UTC",
       "reported_time_iso": "2026-12-29T16:00:24.000Z",
@@ -457,18 +514,6 @@
       "reported_time": "2026-12-29 15:07:53 UTC",
       "reported_time_iso": "2026-12-29T15:07:53.000Z",
       "domain": "marmorariaserrana.com.br",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: ClickFix, validin]",
-      "tags": [
-        "ClickFix",
-        "validin"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 15:07:53 UTC",
-      "reported_time_iso": "2026-12-29T15:07:53.000Z",
-      "domain": "kotatsublog.net",
       "source": "ThreatFox",
       "reason": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: ClickFix, validin]",
       "tags": [
@@ -22521,15 +22566,6 @@
       "confidence_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-29 08:41:16 UTC",
-      "reported_time_iso": "2026-12-29T08:41:16.000Z",
-      "domain": "onixone.com.co",
-      "source": "OpenPhish",
-      "reason": "OpenPhish: Active phishing domain",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
       "reported_time": "2026-12-29 08:27:43 UTC",
       "reported_time_iso": "2026-12-29T08:27:43.000Z",
       "domain": "a.googlle.win",
@@ -23045,7 +23081,7 @@
       "reported_time_iso": "2026-12-29T08:26:26.000Z",
       "domain": "push.shortad.net",
       "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: Downloader, Node.js, persistence]",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: Downloader, Node.js, persistence]",
       "tags": [
         "Downloader",
         "Node.js",
@@ -62469,68 +62505,13 @@
       "confidence_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-22 16:14:47 UTC",
-      "reported_time_iso": "2026-12-22T16:14:47.000Z",
-      "domain": "eyxsy28j.marshalassociates.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake, mac-0x0f14, macOS]",
-      "tags": [
-        "ClearFake",
-        "mac-0x0f14",
-        "macOS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 16:14:09 UTC",
-      "reported_time_iso": "2026-12-22T16:14:09.000Z",
-      "domain": "2wnrx7kz.aafimukomuko.org",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake, mac-0xa07e, macOS]",
-      "tags": [
-        "ClearFake",
-        "mac-0xa07e",
-        "macOS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 16:12:08 UTC",
-      "reported_time_iso": "2026-12-22T16:12:08.000Z",
-      "domain": "aafimukomuko.org",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: 22December2026, ClearFake, Commandline, macOS]",
-      "tags": [
-        "22December2026",
-        "ClearFake",
-        "Commandline",
-        "macOS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 16:11:18 UTC",
-      "reported_time_iso": "2026-12-22T16:11:18.000Z",
-      "domain": "tfz3os9fi7lrt.s3.ap-south-1.amazonaws.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 95% [tags: Android, PrivaraUnmask, TAJAPPS]",
-      "tags": [
-        "Android",
-        "PrivaraUnmask",
-        "TAJAPPS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 16:05:34 UTC",
-      "reported_time_iso": "2026-12-22T16:05:34.000Z",
-      "domain": "n2.bonsai7.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
-      "tags": [
-        "Vidar"
-      ],
-      "confidence_tier": "HIGH"
+      "reported_time": "2026-11-30 10:35:38 UTC",
+      "reported_time_iso": "2026-11-30T10:35:38.000Z",
+      "domain": "licensering.com",
+      "source": "AlienVault OTX",
+      "reason": "AlienVault OTX: Caught in 4K: The Rhysida Files",
+      "tags": [],
+      "confidence_tier": "MEDIUM"
     },
     {
       "reported_time": "2026-02-16 12:59:18 UTC",
