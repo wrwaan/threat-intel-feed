@@ -1,7 +1,55 @@
 {
-  "updated_utc": "2026-12-29T04:00:45.000Z",
-  "count": 5902,
+  "updated_utc": "2026-12-29T04:30:28.000Z",
+  "count": 5901,
   "items": [
+    {
+      "reported_time": "2026-12-29 04:20:46 UTC",
+      "reported_time_iso": "2026-12-29T04:20:46.000Z",
+      "domain": "svc-4e13c920.cf-gdkotpp0.workers.dev",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",
+      "tags": [
+        "drainer",
+        "WalletDrainer"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 04:05:34 UTC",
+      "reported_time_iso": "2026-12-29T04:05:34.000Z",
+      "domain": "h.buktijos.org",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
+      "tags": [
+        "Vidar"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 04:05:14 UTC",
+      "reported_time_iso": "2026-12-29T04:05:14.000Z",
+      "domain": "rbxlop.pro",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Discord, infostealer, nvidia, rbxlop]",
+      "tags": [
+        "Discord",
+        "infostealer",
+        "nvidia",
+        "rbxlop"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 04:00:34 UTC",
+      "reported_time_iso": "2026-12-29T04:00:34.000Z",
+      "domain": "k.qq988.org",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
+      "tags": [
+        "Vidar"
+      ],
+      "confidence_tier": "HIGH"
+    },
     {
       "reported_time": "2026-12-29 03:48:42 UTC",
       "reported_time_iso": "2026-12-29T03:48:42.000Z",
@@ -113,19 +161,6 @@
       "confidence_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-29 02:46:25 UTC",
-      "reported_time_iso": "2026-12-29T02:46:25.000Z",
-      "domain": "hyperbeamparty.com",
-      "source": "URLhaus",
-      "reason": "URLhaus: malware_download (online) [tags: hyperbeamparty.com, kitwatch, phishing]",
-      "tags": [
-        "hyperbeamparty.com",
-        "kitwatch",
-        "phishing"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
       "reported_time": "2026-12-29 02:36:21 UTC",
       "reported_time_iso": "2026-12-29T02:36:21.000Z",
       "domain": "edge-954c2663.cf-svrb5zjw.workers.dev",
@@ -213,12 +248,12 @@
       "reported_time_iso": "2026-12-29T02:01:04.000Z",
       "domain": "rbxdom.top",
       "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Discord, infostealer, nvidia, rbxdom]",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Discord, infostealer, rbxdom, roblox]",
       "tags": [
         "Discord",
         "infostealer",
-        "nvidia",
-        "rbxdom"
+        "rbxdom",
+        "roblox"
       ],
       "confidence_tier": "HIGH"
     },
@@ -64363,50 +64398,6 @@
       "tags": [
         "compromised",
         "etherhide"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 04:29:49 UTC",
-      "reported_time_iso": "2026-12-22T04:29:49.000Z",
-      "domain": "tletnaa.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 90% [tags: WARDENStealer]",
-      "tags": [
-        "WARDENStealer"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 04:05:34 UTC",
-      "reported_time_iso": "2026-12-22T04:05:34.000Z",
-      "domain": "p4.bonazaslot88.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
-      "tags": [
-        "Vidar"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 04:00:07 UTC",
-      "reported_time_iso": "2026-12-22T04:00:07.000Z",
-      "domain": "fusswaesche.de",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: ClickFix]",
-      "tags": [
-        "ClickFix"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 04:00:07 UTC",
-      "reported_time_iso": "2026-12-22T04:00:07.000Z",
-      "domain": "davidtyler.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: ClickFix]",
-      "tags": [
-        "ClickFix"
       ],
       "confidence_tier": "HIGH"
     },
