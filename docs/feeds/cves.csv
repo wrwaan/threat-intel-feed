@@ -1,15 +1,16 @@
 reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,cisa_kev,known_ransomware,affected_systems,title,source
+2026-12-29T23:18:09.000Z,CVE-2026-161531,45,HIGH,10.0,,,False,False,TRENDnet TEW-673GRU 1,[NVD CVSS 10.0] A vulnerability was determined in TRENDnet TEW-673GRU 1.00B40,NVD
 2026-12-29T22:19:36.000Z,CVE-2026-162164,40,HIGH,9.1,,,False,False,Meteor,[NVD CVSS 9.1] Meteor before 3.4.4 and 3.5 before 3.5.5 contains a NoSQL injection vulnerability in the accounts-passwordless requestLoginTokenForUser DDP method that allows una...,NVD
 2026-12-29T22:19:36.000Z,CVE-2026-162163,40,HIGH,9.1,,,False,False,Meteor,"[NVD CVSS 9.1] Meteor before 3.3.4, 3.4 before 3.4.3, and 3.5 before 3.5.4 contains a prototype pollution vulnerability in the EJSON $escape decoder that bypasses the restricted...",NVD
+2026-12-29T21:32:44.000Z,CVE-2026-89015,45,HIGH,9.8,,,False,False,and 962C running DrayOS5 firmware,"[GHSA CVSS 9.8] DrayTek VigorAP 805, 905, and 962C running DrayOS5 firmware before 5.1.2 contain an...",GHSA
+2026-12-29T21:32:42.000Z,CVE-2026-65691,45,HIGH,9.8,,,False,False,the,[GHSA CVSS 9.8] Microweber CMS before 2.0.21 contains an unsafe reflection vulnerability in the /api/{all} route...,GHSA
 2026-12-29T21:32:32.000Z,CVE-2026-161295,30,MEDIUM,8.1,,,False,False,See GHSA advisory,[GHSA CVSS 8.1] Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) store a...,GHSA
 2026-12-29T21:32:31.000Z,CVE-2026-126502,40,HIGH,,,,False,False,its,[GHSA CRITICAL] The Omada Controller contains an arbitrary code execution vulnerability in its internal cluster...,GHSA
 2026-12-29T21:32:26.000Z,CVE-2026-162081,30,MEDIUM,7.4,,,False,False,newClient(),[GHSA CVSS 7.4] CoAI through 4.0.0 contains an improper certificate validation vulnerability in newClient() in...,GHSA
 2026-12-29T21:32:25.000Z,CVE-2026-162076,30,MEDIUM,8.1,,,False,False,Rasa,[GHSA CVSS 8.1] Rasa through 3.6.21 contains a path traversal vulnerability in _pull_model_and_fingerprint() in...,GHSA
 2026-12-29T21:32:20.000Z,CVE-2026-162058,30,MEDIUM,7.4,,,False,False,backend,[GHSA CVSS 7.4] Nebulynk before 0.8.6 contains an authentication bypass vulnerability in backend/src...,GHSA
 2026-12-29T21:32:19.000Z,CVE-2026-162050,30,MEDIUM,7.4,,,False,False,dj-rest-auth 7.2.0,[GHSA CVSS 7.4] dj-rest-auth 7.2.0 before 7.3.2 contains an authentication bypass by capture-replay vulnerability...,GHSA
-2026-12-29T21:18:50.000Z,CVE-2026-89015,45,HIGH,9.8,,,False,False,See NVD advisory,"[NVD CVSS 9.8] DrayTek VigorAP 805, 905, and 962C running DrayOS5 firmware before 5.1.2 contain an authentication bypass vulnerability in /cgi-bin/webproc.cgi",NVD
 2026-12-29T21:18:50.000Z,CVE-2026-89014,45,HIGH,9.8,,,False,False,See NVD advisory,"[NVD CVSS 9.8] DrayTek VigorAP 805, 905, and 962C running DrayOS5 firmware before 5.1.2 contain an unauthenticated OS command injection vulnerability in the json_proc handler of...",NVD
-2026-12-29T21:18:49.000Z,CVE-2026-65691,45,HIGH,9.8,,,False,False,Microweber CMS,[NVD CVSS 9.8] Microweber CMS before 2.0.21 contains an unsafe reflection vulnerability in the /api/{all} route handled by ApiController::api() that allows unauthenticated attac...,NVD
 2026-12-29T21:18:49.000Z,CVE-2026-61522,45,HIGH,9.8,,,False,False,cohere-terrarium,[NVD CVSS 9.8] cohere-terrarium through 1.0.1 contains a sandbox escape vulnerability in its Pyodide-based Python sandbox that allows attackers who can submit code for execution...,NVD
 2026-12-29T19:25:56.000Z,CVE-2026-162078,45,HIGH,9.8,,,False,False,UVdesk core-framework,[NVD CVSS 9.8] UVdesk core-framework through 1.1.7 contains a path traversal vulnerability in TicketService::saveThreadEmailAttachments() that allows unauthenticated attackers t...,NVD
 2026-12-29T19:25:53.000Z,CVE-2026-162065,45,HIGH,9.8,,,False,False,jiuwenswarm,"[NVD CVSS 9.8] jiuwenswarm through 0.2.11 contains a missing authentication vulnerability in the JiuwenBox sandbox server, which listens on all interfaces and skips token checks...",NVD
@@ -108,8 +109,6 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-12-27T21:30:31.000Z,CVE-2026-158212,40,HIGH,9.1,0.00312,0.2525,False,False,ActiveMQ,[GHSA CVSS 9.1] Connection take over by connectionId in ActiveMQ Broker in Apache ActiveMQ versions before 6.4.1...,GHSA
 2026-12-27T21:30:31.000Z,CVE-2026-154290,45,HIGH,9.8,0.00312,0.2525,False,False,Apache,[GHSA CVSS 9.8] A stronger security context may be inadvertently lost in Apache ActiveMQ server in Apache...,GHSA
 2026-12-27T21:30:29.000Z,CVE-2026-149112,40,HIGH,9.1,0.00378,0.3322,False,False,See GHSA advisory,[GHSA CVSS 9.1] Apache ActiveMQ may accept unauthenticated clients when a broker uses LDAPLoginModule or...,GHSA
-2026-12-27T21:30:27.000Z,CVE-2026-148989,40,HIGH,9.1,0.00281,0.2133,False,False,its,[GHSA CVSS 9.1] Apache ActiveMQ contains a startup-ordering and error-handling flaw in its blocking SSL transport...,GHSA
-2026-12-27T21:30:27.000Z,CVE-2026-148953,45,HIGH,9.8,0.00433,0.389,False,False,activemq-client,[GHSA CVSS 9.8] A deserialization allowlist bypass in the activemq-client component of Apache ActiveMQ Classic...,GHSA
 2026-12-27T14:19:39.000Z,CVE-2026-160180,50,HIGH,10.0,0.01196,0.6986,False,False,A security vulnerability has been detected in Linksys E5600,[NVD CVSS 10.0] A security vulnerability has been detected in Linksys E5600 1.1.0.26,NVD
 2026-12-26T00:00:00.000Z,CVE-2026-94182,75,CRITICAL,,0.0076,0.5708,True,False,PaperCut - PaperCut NG/MF,[VulnCheck KEV] Weak Authentication (1 exploits),VulnCheck KEV
 2026-12-26T00:00:00.000Z,CVE-2026-81735,65,CRITICAL,,0.00547,0.4714,True,False,bytedance - UI-TARS-desktop,[VulnCheck KEV] Missing Authentication for Critical Functionality,VulnCheck KEV
@@ -499,7 +498,7 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-09-25T00:00:00.000Z,CVE-2026-85103,70,CRITICAL,,0.04287,0.9166,True,False,Check Point - Quantum Security Gateway,[VulnCheck KEV] checkpoint quantum_security_management Heap-based Buffer Overflow,VulnCheck KEV
 2026-09-25T00:00:00.000Z,CVE-2026-67279,70,CRITICAL,,0.36657,0.9858,True,False,MikroTik - RouterOS,[CISA KEV] Mikrotik RouterOS Improper Enforcement of Behavioral Workflow Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-65660,75,CRITICAL,,0.09852,0.9582,True,False,Microsoft - SharePoint,[CISA KEV] Microsoft SharePoint Code Injection Vulnerability,CISA KEV
-2026-09-25T00:00:00.000Z,CVE-2026-62062,65,CRITICAL,,,,True,False,Elementor - Website Builder,[VulnCheck KEV] Elementor Website Builder Cross-Site Request Forgery (1 exploits),VulnCheck KEV
+2026-09-25T00:00:00.000Z,CVE-2026-62062,65,CRITICAL,,0.00189,0.0828,True,False,Elementor - Website Builder,[VulnCheck KEV] Elementor Website Builder Cross-Site Request Forgery (1 exploits),VulnCheck KEV
 2026-09-24T00:00:00.000Z,CVE-2026-97246,65,CRITICAL,,,,True,False,ShortPixel - image_optimizer,[VulnCheck KEV] ShortPixel image_optimizer Deserialization of Untrusted Data,VulnCheck KEV
 2026-09-24T00:00:00.000Z,CVE-2026-71362,55,HIGH,,,,True,False,Adobe - Commerce and Magento,[CISA KEV] Adobe Commerce and Magento Incorrect Authorization Vulnerability,CISA KEV
 2026-09-24T00:00:00.000Z,CVE-2026-5430,55,HIGH,,,,True,False,WSO2 - Multiple Products,[CISA KEV] WSO2 Multiple Products Path Traversal Vulnerability,CISA KEV
