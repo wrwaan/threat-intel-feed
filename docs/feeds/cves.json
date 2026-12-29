@@ -1,7 +1,39 @@
 {
-  "updated_utc": "2026-12-29T22:00:43.000Z",
-  "count": 2309,
+  "updated_utc": "2026-12-29T22:30:25.000Z",
+  "count": 2311,
   "items": [
+    {
+      "reported_time": "2026-12-29 22:19:36 UTC",
+      "reported_time_iso": "2026-12-29T22:19:36.000Z",
+      "cve_id": "CVE-2026-162164",
+      "affected_systems": "Meteor",
+      "title": "[NVD CVSS 9.1] Meteor before 3.4.4 and 3.5 before 3.5.5 contains a NoSQL injection vulnerability in the accounts-passwordless requestLoginTokenForUser DDP method that allows una...",
+      "source": "NVD",
+      "cisa_kev": false,
+      "known_ransomware": false,
+      "cvss": 9.1,
+      "epss": null,
+      "epss_percentile": null,
+      "kev": false,
+      "priority_score": 40,
+      "priority_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 22:19:36 UTC",
+      "reported_time_iso": "2026-12-29T22:19:36.000Z",
+      "cve_id": "CVE-2026-162163",
+      "affected_systems": "Meteor",
+      "title": "[NVD CVSS 9.1] Meteor before 3.3.4, 3.4 before 3.4.3, and 3.5 before 3.5.4 contains a prototype pollution vulnerability in the EJSON $escape decoder that bypasses the restricted...",
+      "source": "NVD",
+      "cisa_kev": false,
+      "known_ransomware": false,
+      "cvss": 9.1,
+      "epss": null,
+      "epss_percentile": null,
+      "kev": false,
+      "priority_score": 40,
+      "priority_tier": "HIGH"
+    },
     {
       "reported_time": "2026-12-29 21:32:32 UTC",
       "reported_time_iso": "2026-12-29T21:32:32.000Z",
@@ -3135,7 +3167,7 @@
       "epss": 0.0057,
       "epss_percentile": 0.4846,
       "kev": false,
-      "priority_score": 45,
+      "priority_score": 40,
       "priority_tier": "HIGH"
     },
     {
@@ -3151,8 +3183,8 @@
       "epss": 0.00467,
       "epss_percentile": 0.4172,
       "kev": false,
-      "priority_score": 40,
-      "priority_tier": "HIGH"
+      "priority_score": 35,
+      "priority_tier": "MEDIUM"
     },
     {
       "reported_time": "2026-12-15 22:19:24 UTC",
@@ -3167,7 +3199,7 @@
       "epss": 0.01137,
       "epss_percentile": 0.684,
       "kev": false,
-      "priority_score": 50,
+      "priority_score": 45,
       "priority_tier": "HIGH"
     },
     {
@@ -3183,8 +3215,8 @@
       "epss": 0.00878,
       "epss_percentile": 0.6094,
       "kev": false,
-      "priority_score": 40,
-      "priority_tier": "HIGH"
+      "priority_score": 35,
+      "priority_tier": "MEDIUM"
     },
     {
       "reported_time": "2026-12-15 22:19:19 UTC",
@@ -3199,7 +3231,7 @@
       "epss": 0.00639,
       "epss_percentile": 0.5208,
       "kev": false,
-      "priority_score": 45,
+      "priority_score": 40,
       "priority_tier": "HIGH"
     },
     {
@@ -3215,8 +3247,8 @@
       "epss": 0.00777,
       "epss_percentile": 0.5764,
       "kev": false,
-      "priority_score": 40,
-      "priority_tier": "HIGH"
+      "priority_score": 35,
+      "priority_tier": "MEDIUM"
     },
     {
       "reported_time": "2026-12-15 22:19:14 UTC",
@@ -3231,8 +3263,8 @@
       "epss": 0.00279,
       "epss_percentile": 0.2103,
       "kev": false,
-      "priority_score": 40,
-      "priority_tier": "HIGH"
+      "priority_score": 35,
+      "priority_tier": "MEDIUM"
     },
     {
       "reported_time": "2026-12-15 22:19:14 UTC",
@@ -3247,8 +3279,8 @@
       "epss": 0.00436,
       "epss_percentile": 0.3921,
       "kev": false,
-      "priority_score": 40,
-      "priority_tier": "HIGH"
+      "priority_score": 35,
+      "priority_tier": "MEDIUM"
     },
     {
       "reported_time": "2026-12-15 22:19:13 UTC",
@@ -3263,7 +3295,7 @@
       "epss": 0.00503,
       "epss_percentile": 0.4435,
       "kev": false,
-      "priority_score": 45,
+      "priority_score": 40,
       "priority_tier": "HIGH"
     },
     {
@@ -7980,8 +8012,8 @@
       "cisa_kev": true,
       "known_ransomware": false,
       "cvss": null,
-      "epss": 0.00189,
-      "epss_percentile": 0.0828,
+      "epss": null,
+      "epss_percentile": null,
       "kev": true,
       "priority_score": 65,
       "priority_tier": "CRITICAL"
@@ -7996,8 +8028,8 @@
       "cisa_kev": true,
       "known_ransomware": false,
       "cvss": null,
-      "epss": 0.00208,
-      "epss_percentile": 0.1088,
+      "epss": null,
+      "epss_percentile": null,
       "kev": true,
       "priority_score": 65,
       "priority_tier": "CRITICAL"

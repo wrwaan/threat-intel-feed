@@ -1,12 +1,603 @@
 {
-  "updated_utc": "2026-12-29T22:00:43.000Z",
-  "count": 2910,
+  "updated_utc": "2026-12-29T22:30:25.000Z",
+  "count": 2913,
   "items": [
+    {
+      "reported_time": "2026-12-29 22:30:08 UTC",
+      "reported_time_iso": "2026-12-29T22:30:08.000Z",
+      "hash_type": "SHA256",
+      "hash": "f6077a28228d0831271ff22c41cbf66a1c0aad7677cc777c2ebb54c5e1031892",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (exe, file: 3563D087C6731B4D9BD68CF11ADDCA98.exe) [tags: exe, njrat, RAT]",
+      "tags": [
+        "exe",
+        "njrat",
+        "RAT"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 22:30:08 UTC",
+      "reported_time_iso": "2026-12-29T22:30:08.000Z",
+      "hash_type": "MD5",
+      "hash": "3563d087c6731b4d9bd68cf11addca98",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (exe, file: 3563D087C6731B4D9BD68CF11ADDCA98.exe) [tags: exe, njrat, RAT]",
+      "tags": [
+        "exe",
+        "njrat",
+        "RAT"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 22:20:54 UTC",
+      "reported_time_iso": "2026-12-29T22:20:54.000Z",
+      "hash_type": "SHA256",
+      "hash": "855bb27cd19489a7582d3a6f6f641fa40283c1e9e211220f007d7b7dba090aa6",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 100% [tags: Android, GhostBatRAT, PrivaraUnmask, TAJAPPS]",
+      "tags": [
+        "Android",
+        "GhostBatRAT",
+        "PrivaraUnmask",
+        "TAJAPPS"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 22:20:52 UTC",
+      "reported_time_iso": "2026-12-29T22:20:52.000Z",
+      "hash_type": "SHA256",
+      "hash": "43c48698a326dbdec798ecfc2273a9745dc49e196395882763fd0908217349f0",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: BTMOB RAT - Indicator that identifies a malware sample (payload), conf 100% [tags: Android, BTMOBRAT, PrivaraUnmask, TAJAPPS]",
+      "tags": [
+        "Android",
+        "BTMOBRAT",
+        "PrivaraUnmask",
+        "TAJAPPS"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 22:20:48 UTC",
+      "reported_time_iso": "2026-12-29T22:20:48.000Z",
+      "hash_type": "SHA1",
+      "hash": "3f5d4076ef0acfd3307a97785e9b0301aaedbd9c",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (apk, file: 855bb27cd19489a7582d3a6f6f641fa40283c1e9e211220f007d7b7dba090aa6.apk) [tags: apk, GhostBatRAT, signed, TAJAPPS]",
+      "tags": [
+        "apk",
+        "GhostBatRAT",
+        "signed",
+        "TAJAPPS"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 22:20:48 UTC",
+      "reported_time_iso": "2026-12-29T22:20:48.000Z",
+      "hash_type": "MD5",
+      "hash": "3d1858f5d2213751916d16bf0fe95700",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (apk, file: 855bb27cd19489a7582d3a6f6f641fa40283c1e9e211220f007d7b7dba090aa6.apk) [tags: apk, GhostBatRAT, signed, TAJAPPS]",
+      "tags": [
+        "apk",
+        "GhostBatRAT",
+        "signed",
+        "TAJAPPS"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 22:20:17 UTC",
+      "reported_time_iso": "2026-12-29T22:20:17.000Z",
+      "hash_type": "MD5",
+      "hash": "b8cd9a7d9024fa960bdd83b369a5c7e4",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (apk, file: 43c48698a326dbdec798ecfc2273a9745dc49e196395882763fd0908217349f0.apk) [tags: apk, BTMOBRAT, TAJAPPS]",
+      "tags": [
+        "apk",
+        "BTMOBRAT",
+        "TAJAPPS"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 22:20:17 UTC",
+      "reported_time_iso": "2026-12-29T22:20:17.000Z",
+      "hash_type": "SHA1",
+      "hash": "27ec9a237443f307ae6a7c2f26607fa22967c20f",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (apk, file: 43c48698a326dbdec798ecfc2273a9745dc49e196395882763fd0908217349f0.apk) [tags: apk, BTMOBRAT, TAJAPPS]",
+      "tags": [
+        "apk",
+        "BTMOBRAT",
+        "TAJAPPS"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 22:15:04 UTC",
+      "reported_time_iso": "2026-12-29T22:15:04.000Z",
+      "hash_type": "MD5",
+      "hash": "d3bb04ca346c84b81cd7e8be8786fe00",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Mirai malware sample (elf, file: zersh4) [tags: elf, Mirai, Torii]",
+      "tags": [
+        "elf",
+        "Mirai",
+        "Torii"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 22:15:04 UTC",
+      "reported_time_iso": "2026-12-29T22:15:04.000Z",
+      "hash_type": "SHA1",
+      "hash": "6ffbdbce50e4f069e8dcfae4327bafd013a2808a",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Mirai malware sample (elf, file: zersh4) [tags: elf, Mirai, Torii]",
+      "tags": [
+        "elf",
+        "Mirai",
+        "Torii"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 22:15:04 UTC",
+      "reported_time_iso": "2026-12-29T22:15:04.000Z",
+      "hash_type": "SHA256",
+      "hash": "3ec9f45e27fb22d790ac690657105de9ce35247a06463327f356c1330d245043",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Mirai malware sample (elf, file: zersh4) [tags: elf, Mirai, Torii]",
+      "tags": [
+        "elf",
+        "Mirai",
+        "Torii"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 22:11:00 UTC",
+      "reported_time_iso": "2026-12-29T22:11:00.000Z",
+      "hash_type": "SHA256",
+      "hash": "e590f85db21887f114800475dc51a6dcc4377cbdc53d0310621e1a76b7427cce",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (sh, file: sagent2)",
+      "tags": [],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 22:11:00 UTC",
+      "reported_time_iso": "2026-12-29T22:11:00.000Z",
+      "hash_type": "SHA1",
+      "hash": "12c9218d44f91f006ae71c49aa243c83f0d4c2d6",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (sh, file: sagent2)",
+      "tags": [],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 22:11:00 UTC",
+      "reported_time_iso": "2026-12-29T22:11:00.000Z",
+      "hash_type": "MD5",
+      "hash": "01cafdaecf1a3097122f750397300750",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (sh, file: sagent2)",
+      "tags": [],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 22:09:34 UTC",
+      "reported_time_iso": "2026-12-29T22:09:34.000Z",
+      "hash_type": "SHA1",
+      "hash": "e161f9bb0ede27def0a89d5141da94f74e3a860b",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (jar, file: final-rat-unpacked.jar) [tags: jar, java, minecraft, rat]",
+      "tags": [
+        "jar",
+        "java",
+        "minecraft",
+        "rat"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 22:09:34 UTC",
+      "reported_time_iso": "2026-12-29T22:09:34.000Z",
+      "hash_type": "MD5",
+      "hash": "c4817a0f4b9bd4e396713538814239d9",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (jar, file: final-rat-unpacked.jar) [tags: jar, java, minecraft, rat]",
+      "tags": [
+        "jar",
+        "java",
+        "minecraft",
+        "rat"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 22:09:34 UTC",
+      "reported_time_iso": "2026-12-29T22:09:34.000Z",
+      "hash_type": "SHA256",
+      "hash": "780bffcf64ce5c6eaa021bd97e742acbce9d850bcd51b6d5f65806af53591c43",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (jar, file: final-rat-unpacked.jar) [tags: jar, java, minecraft, rat]",
+      "tags": [
+        "jar",
+        "java",
+        "minecraft",
+        "rat"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 22:09:26 UTC",
+      "reported_time_iso": "2026-12-29T22:09:26.000Z",
+      "hash_type": "MD5",
+      "hash": "c4444a4f7dcfae354abe6ed1df3121bd",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (jar, file: stage3-unpacked.jar) [tags: jar, java, minecraft, rat]",
+      "tags": [
+        "jar",
+        "java",
+        "minecraft",
+        "rat"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 22:09:26 UTC",
+      "reported_time_iso": "2026-12-29T22:09:26.000Z",
+      "hash_type": "SHA1",
+      "hash": "9b562a03d190fbbbbde4bc0567633a1f79e23ba7",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (jar, file: stage3-unpacked.jar) [tags: jar, java, minecraft, rat]",
+      "tags": [
+        "jar",
+        "java",
+        "minecraft",
+        "rat"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 22:09:26 UTC",
+      "reported_time_iso": "2026-12-29T22:09:26.000Z",
+      "hash_type": "SHA256",
+      "hash": "95849c17d48ee8654c46a87440508fae3eba977d1ef0f6b22a634775948180cf",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (jar, file: stage3-unpacked.jar) [tags: jar, java, minecraft, rat]",
+      "tags": [
+        "jar",
+        "java",
+        "minecraft",
+        "rat"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 22:09:19 UTC",
+      "reported_time_iso": "2026-12-29T22:09:19.000Z",
+      "hash_type": "SHA256",
+      "hash": "7313ab90e99769d129d154a898d3446a8a51c01c56dc755955f66c41d304f57f",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (jar, file: font-cache-decoded.jar) [tags: jar, java, minecraft, rat]",
+      "tags": [
+        "jar",
+        "java",
+        "minecraft",
+        "rat"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 22:09:19 UTC",
+      "reported_time_iso": "2026-12-29T22:09:19.000Z",
+      "hash_type": "MD5",
+      "hash": "30709e1d93e8d5476df8402765580aa9",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (jar, file: font-cache-decoded.jar) [tags: jar, java, minecraft, rat]",
+      "tags": [
+        "jar",
+        "java",
+        "minecraft",
+        "rat"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 22:09:19 UTC",
+      "reported_time_iso": "2026-12-29T22:09:19.000Z",
+      "hash_type": "SHA1",
+      "hash": "05ef58d01d5a2d848e2b5dc5eef3e63cf6752834",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (jar, file: font-cache-decoded.jar) [tags: jar, java, minecraft, rat]",
+      "tags": [
+        "jar",
+        "java",
+        "minecraft",
+        "rat"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 22:09:11 UTC",
+      "reported_time_iso": "2026-12-29T22:09:11.000Z",
+      "hash_type": "SHA1",
+      "hash": "fbe17a9a83792c662744002f4cdb1142768610d6",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (jar, file: fontpipeline-stage.jar) [tags: jar, java, minecraft, rat]",
+      "tags": [
+        "jar",
+        "java",
+        "minecraft",
+        "rat"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 22:09:11 UTC",
+      "reported_time_iso": "2026-12-29T22:09:11.000Z",
+      "hash_type": "MD5",
+      "hash": "db2eb243db7b22edb05f4dc895ffbf2a",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (jar, file: fontpipeline-stage.jar) [tags: jar, java, minecraft, rat]",
+      "tags": [
+        "jar",
+        "java",
+        "minecraft",
+        "rat"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 22:09:11 UTC",
+      "reported_time_iso": "2026-12-29T22:09:11.000Z",
+      "hash_type": "SHA256",
+      "hash": "d71d83dc08f04482a766f497229f8911caf8c55f4c9589f1e57676ef6a4ee4b3",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (jar, file: fontpipeline-stage.jar) [tags: jar, java, minecraft, rat]",
+      "tags": [
+        "jar",
+        "java",
+        "minecraft",
+        "rat"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 22:09:04 UTC",
+      "reported_time_iso": "2026-12-29T22:09:04.000Z",
+      "hash_type": "SHA256",
+      "hash": "8b061c35bc4a1b0731eee225cabdf3cf22f38c0eb926614598da4efdb5795089",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (jar, file: Anubis_Client_1.0.jar) [tags: jar, java, minecraft, rat]",
+      "tags": [
+        "jar",
+        "java",
+        "minecraft",
+        "rat"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 22:09:04 UTC",
+      "reported_time_iso": "2026-12-29T22:09:04.000Z",
+      "hash_type": "MD5",
+      "hash": "39aee043590e40a201e5835fa8b4de9c",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (jar, file: Anubis_Client_1.0.jar) [tags: jar, java, minecraft, rat]",
+      "tags": [
+        "jar",
+        "java",
+        "minecraft",
+        "rat"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 22:09:04 UTC",
+      "reported_time_iso": "2026-12-29T22:09:04.000Z",
+      "hash_type": "SHA1",
+      "hash": "03e4398d1aed7f7aaf0c1de3cfe837609794ea61",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (jar, file: Anubis_Client_1.0.jar) [tags: jar, java, minecraft, rat]",
+      "tags": [
+        "jar",
+        "java",
+        "minecraft",
+        "rat"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 22:00:30 UTC",
+      "reported_time_iso": "2026-12-29T22:00:30.000Z",
+      "hash_type": "MD5",
+      "hash": "c0c70b3e0fc1179fffde48c192faa373",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (sh, file: a6720317d3aa85d61339b8b4270ea6a1e35c84c73e69cf285ec97b4a661542cf) [tags: honeypot, sh]",
+      "tags": [
+        "honeypot",
+        "sh"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 22:00:30 UTC",
+      "reported_time_iso": "2026-12-29T22:00:30.000Z",
+      "hash_type": "SHA256",
+      "hash": "a6720317d3aa85d61339b8b4270ea6a1e35c84c73e69cf285ec97b4a661542cf",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (sh, file: a6720317d3aa85d61339b8b4270ea6a1e35c84c73e69cf285ec97b4a661542cf) [tags: honeypot, sh]",
+      "tags": [
+        "honeypot",
+        "sh"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 22:00:30 UTC",
+      "reported_time_iso": "2026-12-29T22:00:30.000Z",
+      "hash_type": "SHA1",
+      "hash": "0ae7c010e8ae3fb90eb9a6496547fd0e65481103",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (sh, file: a6720317d3aa85d61339b8b4270ea6a1e35c84c73e69cf285ec97b4a661542cf) [tags: honeypot, sh]",
+      "tags": [
+        "honeypot",
+        "sh"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 22:00:26 UTC",
+      "reported_time_iso": "2026-12-29T22:00:26.000Z",
+      "hash_type": "MD5",
+      "hash": "fdeec99a8e90ce3968352a4827a679c0",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (elf, file: 9a2b5126847e0e1c379f6b886f0946016e3f73df0349ee37a3797cb268f2299c) [tags: elf, honeypot, x86_64]",
+      "tags": [
+        "elf",
+        "honeypot",
+        "x86_64"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 22:00:26 UTC",
+      "reported_time_iso": "2026-12-29T22:00:26.000Z",
+      "hash_type": "SHA1",
+      "hash": "d5d11c46f9bd15cb88d59dc653e65838bf1dc1d0",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (elf, file: 9a2b5126847e0e1c379f6b886f0946016e3f73df0349ee37a3797cb268f2299c) [tags: elf, honeypot, x86_64]",
+      "tags": [
+        "elf",
+        "honeypot",
+        "x86_64"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 22:00:26 UTC",
+      "reported_time_iso": "2026-12-29T22:00:26.000Z",
+      "hash_type": "SHA256",
+      "hash": "9a2b5126847e0e1c379f6b886f0946016e3f73df0349ee37a3797cb268f2299c",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (elf, file: 9a2b5126847e0e1c379f6b886f0946016e3f73df0349ee37a3797cb268f2299c) [tags: elf, honeypot, x86_64]",
+      "tags": [
+        "elf",
+        "honeypot",
+        "x86_64"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 22:00:20 UTC",
+      "reported_time_iso": "2026-12-29T22:00:20.000Z",
+      "hash_type": "SHA256",
+      "hash": "ecb0c530ca746b1a2bc44a9766dc9286e09744c27bfee3adb4bd62086cf56d3c",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (elf, file: ecb0c530ca746b1a2bc44a9766dc9286e09744c27bfee3adb4bd62086cf56d3c) [tags: elf, honeypot, x86]",
+      "tags": [
+        "elf",
+        "honeypot",
+        "x86"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 22:00:20 UTC",
+      "reported_time_iso": "2026-12-29T22:00:20.000Z",
+      "hash_type": "MD5",
+      "hash": "e98e8d24a8ba757868ef6dbd90288eaf",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (elf, file: ecb0c530ca746b1a2bc44a9766dc9286e09744c27bfee3adb4bd62086cf56d3c) [tags: elf, honeypot, x86]",
+      "tags": [
+        "elf",
+        "honeypot",
+        "x86"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 22:00:20 UTC",
+      "reported_time_iso": "2026-12-29T22:00:20.000Z",
+      "hash_type": "SHA1",
+      "hash": "990999fe94242b12667dd9d6d66ead0543b21c48",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (elf, file: ecb0c530ca746b1a2bc44a9766dc9286e09744c27bfee3adb4bd62086cf56d3c) [tags: elf, honeypot, x86]",
+      "tags": [
+        "elf",
+        "honeypot",
+        "x86"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 22:00:14 UTC",
+      "reported_time_iso": "2026-12-29T22:00:14.000Z",
+      "hash_type": "SHA256",
+      "hash": "99126dbfe8d0e33c5d259e14e7f462464b052011bdb6b51d7650721de839e4c8",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (elf, file: 99126dbfe8d0e33c5d259e14e7f462464b052011bdb6b51d7650721de839e4c8) [tags: arm, elf, honeypot]",
+      "tags": [
+        "arm",
+        "elf",
+        "honeypot"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 22:00:14 UTC",
+      "reported_time_iso": "2026-12-29T22:00:14.000Z",
+      "hash_type": "SHA1",
+      "hash": "758d3c397baf1d3eeedc68948e1ce6bef3242934",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (elf, file: 99126dbfe8d0e33c5d259e14e7f462464b052011bdb6b51d7650721de839e4c8) [tags: arm, elf, honeypot]",
+      "tags": [
+        "arm",
+        "elf",
+        "honeypot"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 22:00:14 UTC",
+      "reported_time_iso": "2026-12-29T22:00:14.000Z",
+      "hash_type": "MD5",
+      "hash": "102571445ebb421cd2f18e18a038213f",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (elf, file: 99126dbfe8d0e33c5d259e14e7f462464b052011bdb6b51d7650721de839e4c8) [tags: arm, elf, honeypot]",
+      "tags": [
+        "arm",
+        "elf",
+        "honeypot"
+      ],
+      "confidence_tier": "LOW"
+    },
     {
       "reported_time": "2026-12-29 22:00:13 UTC",
       "reported_time_iso": "2026-12-29T22:00:13.000Z",
       "hash_type": "SHA256",
       "hash": "e4fd0dba731a243cba6b8377d9b23e0efd28372ac41e827c12e77766d3da6319",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (exe, file: e4fd0dba731a243cba6b8377d9b23e0efd28372ac41e827c12e77766d3da6319) [tags: exe, LBG1]",
+      "tags": [
+        "exe",
+        "LBG1"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 22:00:13 UTC",
+      "reported_time_iso": "2026-12-29T22:00:13.000Z",
+      "hash_type": "SHA1",
+      "hash": "c6b541ea2880be307869e77b01cb2b7e5d877383",
       "source": "MalwareBazaar",
       "reason": "MalwareBazaar: Unclassified malware sample (exe, file: e4fd0dba731a243cba6b8377d9b23e0efd28372ac41e827c12e77766d3da6319) [tags: exe, LBG1]",
       "tags": [
@@ -38,6 +629,33 @@
       "tags": [
         "CoinMiner",
         "exe"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 22:00:09 UTC",
+      "reported_time_iso": "2026-12-29T22:00:09.000Z",
+      "hash_type": "SHA1",
+      "hash": "e6567b47e3c8de4feae19f03b3ab7e4ed3694e6a",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (exe, file: ec38e68386d26268fa14344a8ecb10d98d15e67a8b8687d752239e597c8c3da8) [tags: CoinMiner, exe]",
+      "tags": [
+        "CoinMiner",
+        "exe"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 22:00:09 UTC",
+      "reported_time_iso": "2026-12-29T22:00:09.000Z",
+      "hash_type": "SHA1",
+      "hash": "c7534fe771fead386ebc1257c5511e037e58ce14",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (elf, file: 39ca83b560d1789dcdce67cc12a54dc68dcc268d8173a52b2a4b0885e98d9ef4) [tags: arm, elf, honeypot]",
+      "tags": [
+        "arm",
+        "elf",
+        "honeypot"
       ],
       "confidence_tier": "LOW"
     },
@@ -87,6 +705,20 @@
       "reported_time_iso": "2026-12-29T22:00:03.000Z",
       "hash_type": "SHA256",
       "hash": "cdc5c76521ce589e52304f1318ae14f11f39e1fff9cffd267178d9301e015a13",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (elf, file: cdc5c76521ce589e52304f1318ae14f11f39e1fff9cffd267178d9301e015a13) [tags: elf, honeypot, mips]",
+      "tags": [
+        "elf",
+        "honeypot",
+        "mips"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 22:00:03 UTC",
+      "reported_time_iso": "2026-12-29T22:00:03.000Z",
+      "hash_type": "SHA1",
+      "hash": "6dd57e048bde4c2b1bfeefe660acb08a36b43018",
       "source": "MalwareBazaar",
       "reason": "MalwareBazaar: Unclassified malware sample (elf, file: cdc5c76521ce589e52304f1318ae14f11f39e1fff9cffd267178d9301e015a13) [tags: elf, honeypot, mips]",
       "tags": [
@@ -6477,21 +7109,6 @@
       "reported_time": "2026-12-29 20:45:01 UTC",
       "reported_time_iso": "2026-12-29T20:45:01.000Z",
       "hash_type": "SHA1",
-      "hash": "d7f4e16ca1d436b26eaf897b632ee3c9b109ca44",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Mirai malware sample (elf, file: 52a5d771a090c1ed58a1d30b34638ac45ade2b6341754f15d0229b8151845367) [tags: arm, elf, honeypot, Mirai]",
-      "tags": [
-        "arm",
-        "elf",
-        "honeypot",
-        "Mirai"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 20:45:01 UTC",
-      "reported_time_iso": "2026-12-29T20:45:01.000Z",
-      "hash_type": "SHA1",
       "hash": "bfeee55efcfe5d79d857466dbad7100c1261789f",
       "source": "MalwareBazaar",
       "reason": "MalwareBazaar: Unclassified malware sample (sh, file: url_81cff0a99d9bb3fa.bin) [tags: dropper, honeypot, redispot, sh]",
@@ -6521,21 +7138,6 @@
     {
       "reported_time": "2026-12-29 20:45:01 UTC",
       "reported_time_iso": "2026-12-29T20:45:01.000Z",
-      "hash_type": "MD5",
-      "hash": "9c1ca82cd287072959a7bcafec13be86",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Mirai malware sample (elf, file: 52a5d771a090c1ed58a1d30b34638ac45ade2b6341754f15d0229b8151845367) [tags: arm, elf, honeypot, Mirai]",
-      "tags": [
-        "arm",
-        "elf",
-        "honeypot",
-        "Mirai"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 20:45:01 UTC",
-      "reported_time_iso": "2026-12-29T20:45:01.000Z",
       "hash_type": "SHA256",
       "hash": "81cff0a99d9bb3fac4778d4511f725d3f3188f2cc4d8535c0e5d1b267659875e",
       "source": "MalwareBazaar",
@@ -6547,561 +7149,6 @@
         "sh"
       ],
       "confidence_tier": "LOW"
-    },
-    {
-      "reported_time": "2026-12-29 20:45:01 UTC",
-      "reported_time_iso": "2026-12-29T20:45:01.000Z",
-      "hash_type": "SHA256",
-      "hash": "52a5d771a090c1ed58a1d30b34638ac45ade2b6341754f15d0229b8151845367",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Mirai malware sample (elf, file: 52a5d771a090c1ed58a1d30b34638ac45ade2b6341754f15d0229b8151845367) [tags: arm, elf, honeypot, Mirai]",
-      "tags": [
-        "arm",
-        "elf",
-        "honeypot",
-        "Mirai"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 20:44:56 UTC",
-      "reported_time_iso": "2026-12-29T20:44:56.000Z",
-      "hash_type": "SHA256",
-      "hash": "c09a0ea54dda64f434da6b2780da33bd8cb3ce33dcf2a3f7246d009741cfaf78",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Mirai malware sample (elf, file: c09a0ea54dda64f434da6b2780da33bd8cb3ce33dcf2a3f7246d009741cfaf78) [tags: elf, honeypot, Mirai, upx]",
-      "tags": [
-        "elf",
-        "honeypot",
-        "Mirai",
-        "upx"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 20:44:56 UTC",
-      "reported_time_iso": "2026-12-29T20:44:56.000Z",
-      "hash_type": "MD5",
-      "hash": "44fe1f3375b00fc01a6b125557b30520",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Mirai malware sample (elf, file: c09a0ea54dda64f434da6b2780da33bd8cb3ce33dcf2a3f7246d009741cfaf78) [tags: elf, honeypot, Mirai, upx]",
-      "tags": [
-        "elf",
-        "honeypot",
-        "Mirai",
-        "upx"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 20:44:56 UTC",
-      "reported_time_iso": "2026-12-29T20:44:56.000Z",
-      "hash_type": "SHA1",
-      "hash": "099ba20815a68f9ca25f4cbb1aa309a0df04dd3a",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Mirai malware sample (elf, file: c09a0ea54dda64f434da6b2780da33bd8cb3ce33dcf2a3f7246d009741cfaf78) [tags: elf, honeypot, Mirai, upx]",
-      "tags": [
-        "elf",
-        "honeypot",
-        "Mirai",
-        "upx"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 20:44:52 UTC",
-      "reported_time_iso": "2026-12-29T20:44:52.000Z",
-      "hash_type": "MD5",
-      "hash": "d0f168e31afe97dc202366006428397d",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Mirai malware sample (elf, file: 0e7a986b68225fb477ebbe10bccbb50849ba82506b2c37140315d8096f6e32e3) [tags: elf, honeypot, Mirai, Torii]",
-      "tags": [
-        "elf",
-        "honeypot",
-        "Mirai",
-        "Torii"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 20:44:52 UTC",
-      "reported_time_iso": "2026-12-29T20:44:52.000Z",
-      "hash_type": "SHA1",
-      "hash": "22d78e810cf97c1cea05c2c508cb7708eb50e5e7",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Mirai malware sample (elf, file: 0e7a986b68225fb477ebbe10bccbb50849ba82506b2c37140315d8096f6e32e3) [tags: elf, honeypot, Mirai, Torii]",
-      "tags": [
-        "elf",
-        "honeypot",
-        "Mirai",
-        "Torii"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 20:44:52 UTC",
-      "reported_time_iso": "2026-12-29T20:44:52.000Z",
-      "hash_type": "SHA256",
-      "hash": "0e7a986b68225fb477ebbe10bccbb50849ba82506b2c37140315d8096f6e32e3",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Mirai malware sample (elf, file: 0e7a986b68225fb477ebbe10bccbb50849ba82506b2c37140315d8096f6e32e3) [tags: elf, honeypot, Mirai, Torii]",
-      "tags": [
-        "elf",
-        "honeypot",
-        "Mirai",
-        "Torii"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 20:44:48 UTC",
-      "reported_time_iso": "2026-12-29T20:44:48.000Z",
-      "hash_type": "MD5",
-      "hash": "f501b74cb87989c740015b4d929553ca",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Mirai malware sample (elf, file: 1af50877e3d8f3fba098b028f719c4a5e60f952ff35a6f64c5a0a67853d2ea9e) [tags: elf, honeypot, mips, Mirai]",
-      "tags": [
-        "elf",
-        "honeypot",
-        "mips",
-        "Mirai"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 20:44:48 UTC",
-      "reported_time_iso": "2026-12-29T20:44:48.000Z",
-      "hash_type": "SHA1",
-      "hash": "5f18d0cdc1d38b30b99a9a7fc035bbcddf41ea2d",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Mirai malware sample (elf, file: 1af50877e3d8f3fba098b028f719c4a5e60f952ff35a6f64c5a0a67853d2ea9e) [tags: elf, honeypot, mips, Mirai]",
-      "tags": [
-        "elf",
-        "honeypot",
-        "mips",
-        "Mirai"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 20:44:48 UTC",
-      "reported_time_iso": "2026-12-29T20:44:48.000Z",
-      "hash_type": "SHA256",
-      "hash": "1af50877e3d8f3fba098b028f719c4a5e60f952ff35a6f64c5a0a67853d2ea9e",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Mirai malware sample (elf, file: 1af50877e3d8f3fba098b028f719c4a5e60f952ff35a6f64c5a0a67853d2ea9e) [tags: elf, honeypot, mips, Mirai]",
-      "tags": [
-        "elf",
-        "honeypot",
-        "mips",
-        "Mirai"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 20:44:11 UTC",
-      "reported_time_iso": "2026-12-29T20:44:11.000Z",
-      "hash_type": "SHA256",
-      "hash": "88794e1d5d1b74c4d8dee3d0d06ff2952fa2054fafeee81302c9db963ef04909",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Mirai malware sample (elf, file: zerarm5) [tags: elf, Mirai, Torii]",
-      "tags": [
-        "elf",
-        "Mirai",
-        "Torii"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 20:44:11 UTC",
-      "reported_time_iso": "2026-12-29T20:44:11.000Z",
-      "hash_type": "MD5",
-      "hash": "2223bf68661ba3d80edfc7b83b53a012",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Mirai malware sample (elf, file: zerarm5) [tags: elf, Mirai, Torii]",
-      "tags": [
-        "elf",
-        "Mirai",
-        "Torii"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 20:44:11 UTC",
-      "reported_time_iso": "2026-12-29T20:44:11.000Z",
-      "hash_type": "SHA1",
-      "hash": "1c1104462867878f91f4dc335ea133466977dec2",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Mirai malware sample (elf, file: zerarm5) [tags: elf, Mirai, Torii]",
-      "tags": [
-        "elf",
-        "Mirai",
-        "Torii"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 20:44:09 UTC",
-      "reported_time_iso": "2026-12-29T20:44:09.000Z",
-      "hash_type": "SHA1",
-      "hash": "f085ff9b3c29bccab140cf0563f98d50a6914497",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Mirai malware sample (elf, file: zerppc) [tags: elf, Mirai, Torii]",
-      "tags": [
-        "elf",
-        "Mirai",
-        "Torii"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 20:44:09 UTC",
-      "reported_time_iso": "2026-12-29T20:44:09.000Z",
-      "hash_type": "MD5",
-      "hash": "771d63d2785db9938ee486986dd75bcd",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Mirai malware sample (elf, file: zerppc) [tags: elf, Mirai, Torii]",
-      "tags": [
-        "elf",
-        "Mirai",
-        "Torii"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 20:44:09 UTC",
-      "reported_time_iso": "2026-12-29T20:44:09.000Z",
-      "hash_type": "SHA256",
-      "hash": "122e5220b7a78724d1b233be135c785bb641ee2bb1fa3330452cfbb943ce94a6",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Mirai malware sample (elf, file: zerppc) [tags: elf, Mirai, Torii]",
-      "tags": [
-        "elf",
-        "Mirai",
-        "Torii"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 20:44:06 UTC",
-      "reported_time_iso": "2026-12-29T20:44:06.000Z",
-      "hash_type": "MD5",
-      "hash": "e7d5ab912550603d9dc38a3f28cd6f54",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Mirai malware sample (elf, file: m68k) [tags: elf, Mirai, Torii]",
-      "tags": [
-        "elf",
-        "Mirai",
-        "Torii"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 20:44:06 UTC",
-      "reported_time_iso": "2026-12-29T20:44:06.000Z",
-      "hash_type": "SHA256",
-      "hash": "ccd2f17fc3cb40a92e084c2d4b4a3b2b59f4e06d1ff406db75a92b92d4d21e9a",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Mirai malware sample (elf, file: m68k) [tags: elf, Mirai, Torii]",
-      "tags": [
-        "elf",
-        "Mirai",
-        "Torii"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 20:44:06 UTC",
-      "reported_time_iso": "2026-12-29T20:44:06.000Z",
-      "hash_type": "SHA1",
-      "hash": "be854b0c44af39e6e9526b95804736bf55952c79",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Mirai malware sample (elf, file: m68k) [tags: elf, Mirai, Torii]",
-      "tags": [
-        "elf",
-        "Mirai",
-        "Torii"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 20:43:09 UTC",
-      "reported_time_iso": "2026-12-29T20:43:09.000Z",
-      "hash_type": "SHA256",
-      "hash": "c3472a512ff06b3fd42ecc6dc37e07fc3b27ec29132cfa6294de29f4de31c90f",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Mirai malware sample (elf, file: nklmips) [tags: elf, Mirai, Torii]",
-      "tags": [
-        "elf",
-        "Mirai",
-        "Torii"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 20:43:09 UTC",
-      "reported_time_iso": "2026-12-29T20:43:09.000Z",
-      "hash_type": "MD5",
-      "hash": "abb8165a322178f3f8323749cf4007b2",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Mirai malware sample (elf, file: nklmips) [tags: elf, Mirai, Torii]",
-      "tags": [
-        "elf",
-        "Mirai",
-        "Torii"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 20:43:09 UTC",
-      "reported_time_iso": "2026-12-29T20:43:09.000Z",
-      "hash_type": "SHA1",
-      "hash": "5e9e8607f3aecec3fb34c6ff25a3a198019bac2b",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Mirai malware sample (elf, file: nklmips) [tags: elf, Mirai, Torii]",
-      "tags": [
-        "elf",
-        "Mirai",
-        "Torii"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 20:43:07 UTC",
-      "reported_time_iso": "2026-12-29T20:43:07.000Z",
-      "hash_type": "SHA256",
-      "hash": "c113b75429d082403abb72313f3cc064cbb01e70aa76905ab041620af7b2f496",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Mirai malware sample (elf, file: nabarm7) [tags: elf, Mirai, Torii]",
-      "tags": [
-        "elf",
-        "Mirai",
-        "Torii"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 20:43:07 UTC",
-      "reported_time_iso": "2026-12-29T20:43:07.000Z",
-      "hash_type": "MD5",
-      "hash": "5b32ae7c6d396bf9e6621c0aea075fbd",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Mirai malware sample (elf, file: nabarm7) [tags: elf, Mirai, Torii]",
-      "tags": [
-        "elf",
-        "Mirai",
-        "Torii"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 20:43:07 UTC",
-      "reported_time_iso": "2026-12-29T20:43:07.000Z",
-      "hash_type": "SHA1",
-      "hash": "09c6c6fa4823518f5a435d03761c1b1f0271ff7d",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Mirai malware sample (elf, file: nabarm7) [tags: elf, Mirai, Torii]",
-      "tags": [
-        "elf",
-        "Mirai",
-        "Torii"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 20:42:25 UTC",
-      "reported_time_iso": "2026-12-29T20:42:25.000Z",
-      "hash_type": "MD5",
-      "hash": "ba89640896dbfb1ebd64b6aeb7a64d44",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Unclassified malware sample (sh, file: s) [tags: sh]",
-      "tags": [
-        "sh"
-      ],
-      "confidence_tier": "LOW"
-    },
-    {
-      "reported_time": "2026-12-29 20:42:25 UTC",
-      "reported_time_iso": "2026-12-29T20:42:25.000Z",
-      "hash_type": "SHA256",
-      "hash": "9bfd0aef5bab34a9702025b091fcd1bc51fed58b7498b225fd587b195425b18f",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Unclassified malware sample (sh, file: s) [tags: sh]",
-      "tags": [
-        "sh"
-      ],
-      "confidence_tier": "LOW"
-    },
-    {
-      "reported_time": "2026-12-29 20:42:25 UTC",
-      "reported_time_iso": "2026-12-29T20:42:25.000Z",
-      "hash_type": "SHA1",
-      "hash": "78a17cb39a83475c7b191cb38727336d232f1930",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Unclassified malware sample (sh, file: s) [tags: sh]",
-      "tags": [
-        "sh"
-      ],
-      "confidence_tier": "LOW"
-    },
-    {
-      "reported_time": "2026-12-29 20:42:22 UTC",
-      "reported_time_iso": "2026-12-29T20:42:22.000Z",
-      "hash_type": "SHA1",
-      "hash": "a2bbc007faf060f2b2f82d0bcf3aaebc04a83ec6",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Unclassified malware sample (sh, file: curl.sh) [tags: sh]",
-      "tags": [
-        "sh"
-      ],
-      "confidence_tier": "LOW"
-    },
-    {
-      "reported_time": "2026-12-29 20:42:22 UTC",
-      "reported_time_iso": "2026-12-29T20:42:22.000Z",
-      "hash_type": "SHA256",
-      "hash": "201887670b2e84cc2ed9f05f598132a848e5235995d0819e752da21d91621761",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Unclassified malware sample (sh, file: curl.sh) [tags: sh]",
-      "tags": [
-        "sh"
-      ],
-      "confidence_tier": "LOW"
-    },
-    {
-      "reported_time": "2026-12-29 20:42:22 UTC",
-      "reported_time_iso": "2026-12-29T20:42:22.000Z",
-      "hash_type": "MD5",
-      "hash": "03ac6e0e98ca63e33719f3e3dcda41f3",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Unclassified malware sample (sh, file: curl.sh) [tags: sh]",
-      "tags": [
-        "sh"
-      ],
-      "confidence_tier": "LOW"
-    },
-    {
-      "reported_time": "2026-12-29 20:42:13 UTC",
-      "reported_time_iso": "2026-12-29T20:42:13.000Z",
-      "hash_type": "SHA256",
-      "hash": "d0619c8df4fec72ea5c4684fee2635a82f013c9f65cfe91c47a4b948902d9daa",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Prometei malware sample (elf, file: na) [tags: elf, Prometei]",
-      "tags": [
-        "elf",
-        "Prometei"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 20:42:13 UTC",
-      "reported_time_iso": "2026-12-29T20:42:13.000Z",
-      "hash_type": "MD5",
-      "hash": "b5c33fefd3e053b5d8e08a267d6d1bf7",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Prometei malware sample (elf, file: na) [tags: elf, Prometei]",
-      "tags": [
-        "elf",
-        "Prometei"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 20:42:13 UTC",
-      "reported_time_iso": "2026-12-29T20:42:13.000Z",
-      "hash_type": "SHA1",
-      "hash": "412f3f59f45cb712d6a3929f78909e9c03dd2c10",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Prometei malware sample (elf, file: na) [tags: elf, Prometei]",
-      "tags": [
-        "elf",
-        "Prometei"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 20:42:10 UTC",
-      "reported_time_iso": "2026-12-29T20:42:10.000Z",
-      "hash_type": "SHA256",
-      "hash": "ff4b80d95ed38b1c02c7cc5d5ac82da8f2f43f0fa746286114600b94a96c56a1",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Mirai malware sample (elf, file: zerspc) [tags: elf, Mirai, Torii]",
-      "tags": [
-        "elf",
-        "Mirai",
-        "Torii"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 20:42:10 UTC",
-      "reported_time_iso": "2026-12-29T20:42:10.000Z",
-      "hash_type": "SHA1",
-      "hash": "13c3a68331cd772432ec28349327467ea873bfc6",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Mirai malware sample (elf, file: zerspc) [tags: elf, Mirai, Torii]",
-      "tags": [
-        "elf",
-        "Mirai",
-        "Torii"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 20:42:10 UTC",
-      "reported_time_iso": "2026-12-29T20:42:10.000Z",
-      "hash_type": "MD5",
-      "hash": "1042dcb9d66a10a8a336ce90e60653e2",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Mirai malware sample (elf, file: zerspc) [tags: elf, Mirai, Torii]",
-      "tags": [
-        "elf",
-        "Mirai",
-        "Torii"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 20:42:07 UTC",
-      "reported_time_iso": "2026-12-29T20:42:07.000Z",
-      "hash_type": "SHA256",
-      "hash": "fbfdce72659358c64feba26b078a41043b04156a5a48a453289d8e2061506ffc",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Mirai malware sample (elf, file: splspc) [tags: elf, Mirai, Torii]",
-      "tags": [
-        "elf",
-        "Mirai",
-        "Torii"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 20:42:07 UTC",
-      "reported_time_iso": "2026-12-29T20:42:07.000Z",
-      "hash_type": "SHA1",
-      "hash": "4040ad29feafddc0de87088b64f4688012a77354",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Mirai malware sample (elf, file: splspc) [tags: elf, Mirai, Torii]",
-      "tags": [
-        "elf",
-        "Mirai",
-        "Torii"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 20:42:07 UTC",
-      "reported_time_iso": "2026-12-29T20:42:07.000Z",
-      "hash_type": "MD5",
-      "hash": "2865991e1a067a9a1f3db01a90cc7243",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Mirai malware sample (elf, file: splspc) [tags: elf, Mirai, Torii]",
-      "tags": [
-        "elf",
-        "Mirai",
-        "Torii"
-      ],
-      "confidence_tier": "HIGH"
     },
     {
       "reported_time": "2026-12-29 20:41:49 UTC",

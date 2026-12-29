@@ -1,7 +1,27 @@
 {
-  "updated_utc": "2026-12-29T22:00:43.000Z",
-  "count": 5988,
+  "updated_utc": "2026-12-29T22:30:25.000Z",
+  "count": 5986,
   "items": [
+    {
+      "reported_time": "2026-12-29 22:13:39 UTC",
+      "reported_time_iso": "2026-12-29T22:13:39.000Z",
+      "domain": "telegram.me",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 75%",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 22:05:34 UTC",
+      "reported_time_iso": "2026-12-29T22:05:34.000Z",
+      "domain": "ay.bukumimpi128.com",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
+      "tags": [
+        "Vidar"
+      ],
+      "confidence_tier": "HIGH"
+    },
     {
       "reported_time": "2026-12-29 21:51:42 UTC",
       "reported_time_iso": "2026-12-29T21:51:42.000Z",
@@ -26271,7 +26291,7 @@
       "reported_time_iso": "2026-12-29T08:26:26.000Z",
       "domain": "push.shortad.net",
       "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: Downloader, Node.js, persistence]",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: Downloader, Node.js, persistence]",
       "tags": [
         "Downloader",
         "Node.js",
@@ -65360,44 +65380,6 @@
       "tags": [
         "Vidar"
       ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 22:15:36 UTC",
-      "reported_time_iso": "2026-12-22T22:15:36.000Z",
-      "domain": "htdebps3mj75li59.s3.ap-south-1.amazonaws.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 95% [tags: ADBpairingRATKADBstyledelivere, Android, PrivaraUnmask,...",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 22:15:34 UTC",
-      "reported_time_iso": "2026-12-22T22:15:34.000Z",
-      "domain": "5ecq0a3kczhnf.s3.ap-south-1.amazonaws.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 95% [tags: ADBpairingRATKADBstyledelivere, Android, PrivaraUnmask,...",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 22:05:34 UTC",
-      "reported_time_iso": "2026-12-22T22:05:34.000Z",
-      "domain": "af.bonsay33.org",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
-      "tags": [
-        "Vidar"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 22:05:26 UTC",
-      "reported_time_iso": "2026-12-22T22:05:26.000Z",
-      "domain": "4ib99n6fastdxa.s3.ap-south-1.amazonaws.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 95% [tags: ADBpairingRATKADBstyledelivere, Android, PrivaraUnmask,...",
-      "tags": [],
       "confidence_tier": "HIGH"
     },
     {
