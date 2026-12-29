@@ -1,4 +1,7 @@
 reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,cisa_kev,known_ransomware,affected_systems,title,source
+2026-12-29T18:32:41.000Z,CVE-2026-155580,40,HIGH,,,,False,False,list,[GHSA CRITICAL] Joomla Extension - fabrikar.com - Unauthenticated SQL injection in list filters in Fabrik 1.0.0-4...,GHSA
+2026-12-29T18:32:40.000Z,CVE-2026-155583,40,HIGH,,,,False,False,list,[GHSA CRITICAL] Joomla Extension - fabrikar.com - Unauthenticated SQL injection in list filter conditions in and...,GHSA
+2026-12-29T18:32:22.000Z,CVE-2026-161950,30,MEDIUM,7.4,,,False,False,AuthService,[GHSA CVSS 7.4] Twenty before 2.36.0 contains an improper authentication vulnerability in AuthService...,GHSA
 2026-12-29T18:19:19.000Z,CVE-2026-161499,45,HIGH,9.9,,,False,False,Netis WF2419E,[NVD CVSS 9.9] A vulnerability was detected in Netis WF2419E 2.2.40982/3.2.40537,NVD
 2026-12-29T17:19:45.000Z,CVE-2026-162003,40,HIGH,9.1,,,False,False,HentaiPark,[NVD CVSS 9.1] HentaiPark 0.14.5 before 0.17.3 contains an authentication bypass vulnerability in the Web build API server because the onRequest hook in session.ts checks the un...,NVD
 2026-12-29T17:19:44.000Z,CVE-2026-162000,45,HIGH,9.8,,,False,False,upload-server-1,[NVD CVSS 9.8] upload-server-1 through 3.0.0 contains a missing authentication vulnerability in backend/application.ts that leaves the /api/command-executor and /api/log-watcher...,NVD
@@ -21,6 +24,7 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-12-29T00:30:47.000Z,CVE-2026-160620,40,HIGH,,0.00761,0.571,False,False,See GHSA advisory,[GHSA CRITICAL] PaperCut MF/NG determines a user's access rights from a normalized form of their username rather...,GHSA
 2026-12-29T00:30:47.000Z,CVE-2026-160619,45,HIGH,,0.01247,0.7107,False,False,See GHSA advisory,"[GHSA CRITICAL] Under some circumstances, a PaperCut MF device integration will deserialize untrusted data. This...",GHSA
 2026-12-29T00:30:39.000Z,CVE-2026-160778,30,MEDIUM,8.1,0.00872,0.6074,False,False,See GHSA advisory,"[GHSA CVSS 8.1] HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains a missing authorization...",GHSA
+2026-12-29T00:30:38.000Z,CVE-2026-155619,45,HIGH,9.8,0.00399,0.3574,False,False,Parser,[GHSA CVSS 9.8] Template::Parser versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL...,GHSA
 2026-12-29T00:00:00.000Z,CVE-2026-6460,75,CRITICAL,,0.00635,0.5191,True,False,postgresql - postgresql,[VulnCheck KEV] postgresql postgresql Access of Resource Using Incompatible Type (4 exploits),VulnCheck KEV
 2026-12-29T00:00:00.000Z,CVE-2026-52728,65,CRITICAL,,0.00685,0.5423,True,False,pluginsGLPI - GenericObject,[CISA KEV] pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability,CISA KEV
 2026-12-29T00:00:00.000Z,CVE-2026-161211,70,CRITICAL,,0.02955,0.8799,True,False,Validator - Nu.Validator,[CISA KEV] Validator Nu.Validator Improper Control of Generation of Code Vulnerability,CISA KEV
@@ -107,12 +111,6 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-12-26T00:00:00.000Z,CVE-2026-81735,65,CRITICAL,,0.00547,0.4714,True,False,bytedance - UI-TARS-desktop,[VulnCheck KEV] Missing Authentication for Critical Functionality,VulnCheck KEV
 2026-12-26T00:00:00.000Z,CVE-2026-80428,90,CRITICAL,,0.04637,0.9222,True,False,ilias - ilias,[VulnCheck KEV] ilias ilias Deserialization of Untrusted Data (2 exploits),VulnCheck KEV
 2026-12-25T12:31:08.000Z,CVE-2026-159700,30,MEDIUM,8.7,0.00331,0.2758,False,False,the,[GHSA CVSS 8.7] TastyIgniter core 4.0.0 before 4.6.5 contains a stored cross-site scripting vulnerability in the...,GHSA
-2026-12-25T09:30:19.000Z,CVE-2026-143802,40,HIGH,,0.00465,0.4157,False,False,Vestel,"[GHSA CRITICAL] Authorization Bypass Through User-Controlled Key vulnerability in the Vestel Smart Life API, part...",GHSA
-2026-12-25T06:31:21.000Z,CVE-2026-115737,40,HIGH,9.1,0.00549,0.4724,False,False,Bigship REST API WordPress plugin,[GHSA CVSS 9.1] The Bigship REST API WordPress plugin before 1.0.11 does not correctly restrict access to several...,GHSA
-2026-12-25T06:31:21.000Z,CVE-2026-113346,40,HIGH,,0.00677,0.5387,False,False,Authentication,"[GHSA CRITICAL] Missing Critical Step in Authentication in NEC Platforms,Ltd UNIVERGE SV9100 UC Suite V7.7.3 and...",GHSA
-2026-12-25T03:30:36.000Z,CVE-2026-159640,50,HIGH,9.9,0.03136,0.8867,False,False,Dokploy 0.28.0,[GHSA CVSS 9.9] Dokploy 0.28.0 before 0.31.0 contains an OS command injection and path traversal vulnerability in...,GHSA
-2026-12-24T21:31:01.000Z,CVE-2026-159580,30,MEDIUM,8.5,0.00455,0.4078,False,False,Argo CD from 2.8.0,[GHSA CVSS 8.5] Argo CD from 2.8.0 before 2.10.0 fails to enforce the --allowed-scm-providers allowlist for...,GHSA
-2026-12-24T21:30:58.000Z,CVE-2026-159568,30,MEDIUM,8.7,0.00371,0.3253,False,False,Argo CD from 1.2.0,"[GHSA CVSS 8.7] Argo CD from 1.2.0 before 3.4.19, 3.5.x before 3.5.13, and 3.6.x before 3.6.7 contains a stored...",GHSA
 2026-12-23T18:19:24.000Z,CVE-2026-158545,45,HIGH,9.6,0.01856,0.8048,False,False,TOTOLINK A950RG,[NVD CVSS 9.6] A vulnerability was identified in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104,NVD
 2026-12-23T17:18:16.000Z,CVE-2026-158540,50,HIGH,10.0,0.01124,0.681,False,False,Tenda AC8,[NVD CVSS 10.0] A vulnerability was found in Tenda AC8 02.03.01.90_multi,NVD
 2026-12-23T17:18:15.000Z,CVE-2026-158539,50,HIGH,10.0,0.02438,0.8528,False,False,D-Link DIR-823X 250416,[NVD CVSS 10.0] A vulnerability has been found in D-Link DIR-823X 250416,NVD
@@ -499,8 +497,8 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-09-27T00:00:00.000Z,CVE-2026-88771,75,CRITICAL,,0.83116,0.9969,True,False,Citrix - NetScaler,[CISA KEV] Citrix NetScaler Improper Input Validation Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-93622,55,HIGH,,0.00195,0.0906,True,False,NicolasKulka - WPS Limit Login,[VulnCheck KEV] nicolaskulka wps_limit_login Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
 2026-09-25T00:00:00.000Z,CVE-2026-93399,70,CRITICAL,,0.02443,0.853,True,False,ladela - Online Scheduling and Appointment Booking System - Bookly,[VulnCheck KEV] booking-wp-plugin bookly Authorization Bypass Through User-Controlled Key (2 exploits),VulnCheck KEV
-2026-09-25T00:00:00.000Z,CVE-2026-88996,65,CRITICAL,,,,True,False,"smub - WPForms - AI Form Builder for WordPress - Contact Forms,...",[VulnCheck KEV] wpforms wpforms Improper Neutralization of Input During Web Page Generation (1 exploits),VulnCheck KEV
-2026-09-25T00:00:00.000Z,CVE-2026-87902,55,HIGH,,,,True,False,WordPress - Core,[CISA KEV] WordPress Core Remote File Inclusion Vulnerability,CISA KEV
+2026-09-25T00:00:00.000Z,CVE-2026-88996,65,CRITICAL,,0.00386,0.3418,True,False,"smub - WPForms - AI Form Builder for WordPress - Contact Forms,...",[VulnCheck KEV] wpforms wpforms Improper Neutralization of Input During Web Page Generation (1 exploits),VulnCheck KEV
+2026-09-25T00:00:00.000Z,CVE-2026-87902,75,CRITICAL,,0.95769,0.9987,True,False,WordPress - Core,[CISA KEV] WordPress Core Remote File Inclusion Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-85103,65,CRITICAL,,,,True,False,Check Point - Quantum Security Gateway,[VulnCheck KEV] checkpoint quantum_security_management Heap-based Buffer Overflow,VulnCheck KEV
 2026-09-25T00:00:00.000Z,CVE-2026-67279,55,HIGH,,,,True,False,MikroTik - RouterOS,[CISA KEV] Mikrotik RouterOS Improper Enforcement of Behavioral Workflow Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-65660,65,CRITICAL,,,,True,False,Microsoft - SharePoint,[CISA KEV] Microsoft SharePoint Code Injection Vulnerability,CISA KEV
