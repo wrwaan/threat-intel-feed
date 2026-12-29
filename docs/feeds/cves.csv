@@ -1,4 +1,6 @@
 reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,cisa_kev,known_ransomware,affected_systems,title,source
+2026-12-29T12:31:34.000Z,CVE-2026-161548,30,MEDIUM,8.3,,,False,False,its,[GHSA CVSS 8.3] REDCELL before 0.23.0 contains a default credentials vulnerability in its production docker...,GHSA
+2026-12-29T12:31:34.000Z,CVE-2026-161543,30,MEDIUM,8.1,,,False,False,unpack_from,[GHSA CVSS 8.1] cbitstruct before 1.2.2 contains an out-of-bounds read and write vulnerability in the unpack_from...,GHSA
 2026-12-29T12:19:30.000Z,CVE-2026-161571,45,HIGH,9.8,,,False,False,Manage My Damn Life,[NVD CVSS 9.8] Manage My Damn Life 0.10.5 before 0.11.1 contains a weak password recovery vulnerability in otpIsValid() that validates reset codes against stored submission atte...,NVD
 2026-12-29T12:19:29.000Z,CVE-2026-161567,45,HIGH,9.8,,,False,False,Magic,[NVD CVSS 9.8] Magic before 24.5.10 contains an incorrect authorization vulnerability in the Hyperlambda whitelist sandbox because the io.file.execute and execute-file slots do...,NVD
 2026-12-29T12:19:27.000Z,CVE-2026-161556,40,HIGH,9.0,,,False,False,Multica Desktop,[NVD CVSS 9.0] Multica Desktop through 0.19.0 contains an origin validation vulnerability in createRendererWebPreferences() that disables webSecurity for file:// renderer window...,NVD
@@ -106,12 +108,7 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-12-24T15:31:35.000Z,CVE-2026-159443,45,HIGH,10.0,0.00838,0.5965,False,False,facileManager,[GHSA CVSS 10.0] facileManager before 6.0.11 contains an sql injection vulnerability that allows unauthenticated...,GHSA
 2026-12-24T15:31:29.000Z,CVE-2026-159426,30,MEDIUM,7.4,0.00335,0.2808,False,False,Certimate,[GHSA CVSS 7.4] Certimate through 0.4.42 contains a key exchange without entity authentication vulnerability that...,GHSA
 2026-12-24T15:31:29.000Z,CVE-2026-159425,30,MEDIUM,7.4,0.00343,0.2912,False,False,Certimate,[GHSA CVSS 7.4] Certimate before 0.4.41 contains an improper certificate validation vulnerability in...,GHSA
-2026-12-24T15:31:28.000Z,CVE-2026-159421,30,MEDIUM,7.4,0.00602,0.5017,False,False,Convex Auth 0.0.25,[GHSA CVSS 7.4] Convex Auth 0.0.25 before 0.0.98 contains an improper restriction of excessive authentication...,GHSA
 2026-12-24T15:31:28.000Z,CVE-2026-159420,30,MEDIUM,7.4,0.00573,0.4863,False,False,Convex Auth,[GHSA CVSS 7.4] Convex Auth before 0.0.100 contains an improper restriction of excessive authentication attempts...,GHSA
-2026-12-24T15:31:28.000Z,CVE-2026-159417,40,HIGH,9.1,0.00611,0.5064,False,False,Convex Auth,[GHSA CVSS 9.1] Convex Auth before 0.0.99 contains an improper authentication vulnerability in...,GHSA
-2026-12-24T15:31:24.000Z,CVE-2026-128955,45,HIGH,9.8,0.00677,0.5388,False,False,See GHSA advisory,"[GHSA CVSS 9.8] Dell System Update, versions prior to 2.3.0.2, contains a Stack-based Buffer Overflow...",GHSA
-2026-12-24T15:31:24.000Z,CVE-2026-128953,40,HIGH,9.0,0.00685,0.5423,False,False,See GHSA advisory,"[GHSA CVSS 9.0] Dell System Update, versions prior to 2.3.0.2, contains an Improper Limitation of a Pathname to a...",GHSA
-2026-12-24T15:31:24.000Z,CVE-2020-37295,50,HIGH,9.8,0.02086,0.827,False,False,add(),[GHSA CVSS 9.8] node-git-lib through 1.6.0 contains an OS command injection vulnerability in the add() function...,GHSA
 2026-12-23T18:19:24.000Z,CVE-2026-158545,45,HIGH,9.6,0.01856,0.8046,False,False,TOTOLINK A950RG,[NVD CVSS 9.6] A vulnerability was identified in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104,NVD
 2026-12-23T17:18:16.000Z,CVE-2026-158540,50,HIGH,10.0,0.01124,0.6807,False,False,Tenda AC8,[NVD CVSS 10.0] A vulnerability was found in Tenda AC8 02.03.01.90_multi,NVD
 2026-12-23T17:18:15.000Z,CVE-2026-158539,50,HIGH,10.0,0.02438,0.8526,False,False,D-Link DIR-823X 250416,[NVD CVSS 10.0] A vulnerability has been found in D-Link DIR-823X 250416,NVD
@@ -499,9 +496,9 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-09-27T00:00:00.000Z,CVE-2026-88771,75,CRITICAL,,0.83116,0.9969,True,False,Citrix - NetScaler,[CISA KEV] Citrix NetScaler Improper Input Validation Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-93622,55,HIGH,,0.00195,0.0907,True,False,NicolasKulka - WPS Limit Login,[VulnCheck KEV] nicolaskulka wps_limit_login Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
 2026-09-25T00:00:00.000Z,CVE-2026-93399,70,CRITICAL,,0.02443,0.8529,True,False,ladela - Online Scheduling and Appointment Booking System - Bookly,[VulnCheck KEV] booking-wp-plugin bookly Authorization Bypass Through User-Controlled Key (2 exploits),VulnCheck KEV
-2026-09-25T00:00:00.000Z,CVE-2026-88996,65,CRITICAL,,,,True,False,"smub - WPForms - AI Form Builder for WordPress - Contact Forms,...",[VulnCheck KEV] wpforms wpforms Improper Neutralization of Input During Web Page Generation (1 exploits),VulnCheck KEV
-2026-09-25T00:00:00.000Z,CVE-2026-87902,55,HIGH,,,,True,False,WordPress - Core,[CISA KEV] WordPress Core Remote File Inclusion Vulnerability,CISA KEV
-2026-09-25T00:00:00.000Z,CVE-2026-85103,65,CRITICAL,,,,True,False,Check Point - Quantum Security Gateway,[VulnCheck KEV] checkpoint quantum_security_management Heap-based Buffer Overflow,VulnCheck KEV
+2026-09-25T00:00:00.000Z,CVE-2026-88996,65,CRITICAL,,0.00386,0.342,True,False,"smub - WPForms - AI Form Builder for WordPress - Contact Forms,...",[VulnCheck KEV] wpforms wpforms Improper Neutralization of Input During Web Page Generation (1 exploits),VulnCheck KEV
+2026-09-25T00:00:00.000Z,CVE-2026-87902,75,CRITICAL,,0.95769,0.9987,True,False,WordPress - Core,[CISA KEV] WordPress Core Remote File Inclusion Vulnerability,CISA KEV
+2026-09-25T00:00:00.000Z,CVE-2026-85103,70,CRITICAL,,0.04287,0.9165,True,False,Check Point - Quantum Security Gateway,[VulnCheck KEV] checkpoint quantum_security_management Heap-based Buffer Overflow,VulnCheck KEV
 2026-09-25T00:00:00.000Z,CVE-2026-67279,55,HIGH,,,,True,False,MikroTik - RouterOS,[CISA KEV] Mikrotik RouterOS Improper Enforcement of Behavioral Workflow Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-65660,65,CRITICAL,,,,True,False,Microsoft - SharePoint,[CISA KEV] Microsoft SharePoint Code Injection Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-62062,65,CRITICAL,,,,True,False,Elementor - Website Builder,[VulnCheck KEV] Elementor Website Builder Cross-Site Request Forgery (1 exploits),VulnCheck KEV
