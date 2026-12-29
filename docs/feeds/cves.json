@@ -1,7 +1,23 @@
 {
-  "updated_utc": "2026-12-29T18:00:33.000Z",
-  "count": 2314,
+  "updated_utc": "2026-12-29T18:30:36.000Z",
+  "count": 2316,
   "items": [
+    {
+      "reported_time": "2026-12-29 18:19:19 UTC",
+      "reported_time_iso": "2026-12-29T18:19:19.000Z",
+      "cve_id": "CVE-2026-161499",
+      "affected_systems": "Netis WF2419E",
+      "title": "[NVD CVSS 9.9] A vulnerability was detected in Netis WF2419E 2.2.40982/3.2.40537",
+      "source": "NVD",
+      "cisa_kev": false,
+      "known_ransomware": false,
+      "cvss": 9.9,
+      "epss": null,
+      "epss_percentile": null,
+      "kev": false,
+      "priority_score": 45,
+      "priority_tier": "HIGH"
+    },
     {
       "reported_time": "2026-12-29 17:19:45 UTC",
       "reported_time_iso": "2026-12-29T17:19:45.000Z",
@@ -355,6 +371,70 @@
       "priority_tier": "CRITICAL"
     },
     {
+      "reported_time": "2026-12-29 00:00:00 UTC",
+      "reported_time_iso": "2026-12-29T00:00:00.000Z",
+      "cve_id": "CVE-2026-52728",
+      "affected_systems": "pluginsGLPI - GenericObject",
+      "title": "[CISA KEV] pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+      "source": "CISA KEV",
+      "cisa_kev": true,
+      "known_ransomware": false,
+      "cvss": null,
+      "epss": 0.00685,
+      "epss_percentile": 0.5423,
+      "kev": true,
+      "priority_score": 65,
+      "priority_tier": "CRITICAL"
+    },
+    {
+      "reported_time": "2026-12-29 00:00:00 UTC",
+      "reported_time_iso": "2026-12-29T00:00:00.000Z",
+      "cve_id": "CVE-2026-161211",
+      "affected_systems": "Validator - Nu.Validator",
+      "title": "[CISA KEV] Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+      "source": "CISA KEV",
+      "cisa_kev": true,
+      "known_ransomware": false,
+      "cvss": null,
+      "epss": 0.02955,
+      "epss_percentile": 0.8799,
+      "kev": true,
+      "priority_score": 70,
+      "priority_tier": "CRITICAL"
+    },
+    {
+      "reported_time": "2026-12-29 00:00:00 UTC",
+      "reported_time_iso": "2026-12-29T00:00:00.000Z",
+      "cve_id": "CVE-2026-149358",
+      "affected_systems": "CAREL - boss Supervisors",
+      "title": "[CISA KEV] CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+      "source": "CISA KEV",
+      "cisa_kev": true,
+      "known_ransomware": false,
+      "cvss": null,
+      "epss": null,
+      "epss_percentile": null,
+      "kev": true,
+      "priority_score": 65,
+      "priority_tier": "CRITICAL"
+    },
+    {
+      "reported_time": "2026-12-29 00:00:00 UTC",
+      "reported_time_iso": "2026-12-29T00:00:00.000Z",
+      "cve_id": "CVE-2020-15175",
+      "affected_systems": "GLPI Project / Teclib - GLPI",
+      "title": "[CISA KEV] Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+      "source": "CISA KEV",
+      "cisa_kev": true,
+      "known_ransomware": false,
+      "cvss": null,
+      "epss": 0.69859,
+      "epss_percentile": 0.994,
+      "kev": true,
+      "priority_score": 85,
+      "priority_tier": "CRITICAL"
+    },
+    {
       "reported_time": "2026-12-28 22:19:27 UTC",
       "reported_time_iso": "2026-12-28T22:19:27.000Z",
       "cve_id": "CVE-2026-160777",
@@ -384,22 +464,6 @@
       "epss_percentile": 0.6136,
       "kev": false,
       "priority_score": 40,
-      "priority_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-28 20:30:37 UTC",
-      "reported_time_iso": "2026-12-28T20:30:37.000Z",
-      "cve_id": "CVE-2026-161211",
-      "affected_systems": "maven: nu.validator:validator, npm: vnu-jar",
-      "title": "[GHSA CVSS 9.8] Validator has remote code execution in the checker service through request-supplied schemas",
-      "source": "GHSA",
-      "cisa_kev": false,
-      "known_ransomware": false,
-      "cvss": 9.8,
-      "epss": 0.02955,
-      "epss_percentile": 0.8799,
-      "kev": false,
-      "priority_score": 50,
       "priority_tier": "HIGH"
     },
     {
@@ -577,22 +641,6 @@
       "kev": false,
       "priority_score": 35,
       "priority_tier": "MEDIUM"
-    },
-    {
-      "reported_time": "2026-12-28 17:25:13 UTC",
-      "reported_time_iso": "2026-12-28T17:25:13.000Z",
-      "cve_id": "CVE-2026-160960",
-      "affected_systems": "TranslateBooksWithLLMs",
-      "title": "[NVD CVSS 9.1] TranslateBooksWithLLMs before 1.8.2 contains a path traversal vulnerability in CheckpointManager.delete_checkpoint() that allows remote attackers to delete direct...",
-      "source": "NVD",
-      "cisa_kev": false,
-      "known_ransomware": false,
-      "cvss": 9.1,
-      "epss": 0.00649,
-      "epss_percentile": 0.526,
-      "kev": false,
-      "priority_score": 40,
-      "priority_tier": "HIGH"
     },
     {
       "reported_time": "2026-12-28 17:25:11 UTC",
@@ -1104,22 +1152,6 @@
       "epss_percentile": 0.8578,
       "kev": false,
       "priority_score": 50,
-      "priority_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-27 14:19:41 UTC",
-      "reported_time_iso": "2026-12-27T14:19:41.000Z",
-      "cve_id": "CVE-2026-160556",
-      "affected_systems": "omxremote",
-      "title": "[NVD CVSS 9.1] omxremote through 0.2.0 contains a path traversal vulnerability in httpRemoveFile() that allows unauthenticated attackers to delete files outside the media direct...",
-      "source": "NVD",
-      "cisa_kev": false,
-      "known_ransomware": false,
-      "cvss": 9.1,
-      "epss": 0.0098,
-      "epss_percentile": 0.6413,
-      "kev": false,
-      "priority_score": 40,
       "priority_tier": "HIGH"
     },
     {
@@ -7980,8 +8012,8 @@
       "cisa_kev": true,
       "known_ransomware": false,
       "cvss": null,
-      "epss": 0.00386,
-      "epss_percentile": 0.3418,
+      "epss": null,
+      "epss_percentile": null,
       "kev": true,
       "priority_score": 65,
       "priority_tier": "CRITICAL"
@@ -7996,11 +8028,11 @@
       "cisa_kev": true,
       "known_ransomware": false,
       "cvss": null,
-      "epss": 0.95769,
-      "epss_percentile": 0.9987,
+      "epss": null,
+      "epss_percentile": null,
       "kev": true,
-      "priority_score": 75,
-      "priority_tier": "CRITICAL"
+      "priority_score": 55,
+      "priority_tier": "HIGH"
     },
     {
       "reported_time": "2026-09-25 00:00:00 UTC",
