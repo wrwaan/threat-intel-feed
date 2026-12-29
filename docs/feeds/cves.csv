@@ -1,4 +1,6 @@
 reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,cisa_kev,known_ransomware,affected_systems,title,source
+2026-12-29T02:25:34.000Z,CVE-2026-161356,45,HIGH,9.8,,,False,False,DRYTRIX TimeTracker,[NVD CVSS 9.8] DRYTRIX TimeTracker 5.20.0 before 5.23.0 contains an authentication bypass vulnerability in the login() view of app/routes/auth.py when AUTH_METHOD is saml,NVD
+2026-12-29T02:25:32.000Z,CVE-2026-161347,40,HIGH,9.1,,,False,False,Unmark,[NVD CVSS 9.1] Unmark before 2026.2 contains an SQL injection vulnerability in Plain_Controller::getUserInfo() that allows unauthenticated attackers to inject SQL through the us...,NVD
 2026-12-29T00:30:47.000Z,CVE-2026-160620,40,HIGH,,,,False,False,See GHSA advisory,[GHSA CRITICAL] PaperCut MF/NG determines a user's access rights from a normalized form of their username rather...,GHSA
 2026-12-29T00:30:47.000Z,CVE-2026-160619,40,HIGH,,,,False,False,See GHSA advisory,"[GHSA CRITICAL] Under some circumstances, a PaperCut MF device integration will deserialize untrusted data. This...",GHSA
 2026-12-29T00:30:39.000Z,CVE-2026-160778,30,MEDIUM,8.1,,,False,False,See GHSA advisory,"[GHSA CVSS 8.1] HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains a missing authorization...",GHSA
@@ -497,8 +499,8 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-09-27T00:00:00.000Z,CVE-2026-88771,75,CRITICAL,,0.83116,0.9969,True,False,Citrix - NetScaler,[CISA KEV] Citrix NetScaler Improper Input Validation Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-93622,55,HIGH,,0.00195,0.0907,True,False,NicolasKulka - WPS Limit Login,[VulnCheck KEV] nicolaskulka wps_limit_login Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
 2026-09-25T00:00:00.000Z,CVE-2026-93399,70,CRITICAL,,0.02443,0.8529,True,False,ladela - Online Scheduling and Appointment Booking System - Bookly,[VulnCheck KEV] booking-wp-plugin bookly Authorization Bypass Through User-Controlled Key (2 exploits),VulnCheck KEV
-2026-09-25T00:00:00.000Z,CVE-2026-88996,65,CRITICAL,,0.00386,0.342,True,False,"smub - WPForms - AI Form Builder for WordPress - Contact Forms,...",[VulnCheck KEV] wpforms wpforms Improper Neutralization of Input During Web Page Generation (1 exploits),VulnCheck KEV
-2026-09-25T00:00:00.000Z,CVE-2026-87902,75,CRITICAL,,0.95769,0.9987,True,False,WordPress - Core,[CISA KEV] WordPress Core Remote File Inclusion Vulnerability,CISA KEV
+2026-09-25T00:00:00.000Z,CVE-2026-88996,65,CRITICAL,,,,True,False,"smub - WPForms - AI Form Builder for WordPress - Contact Forms,...",[VulnCheck KEV] wpforms wpforms Improper Neutralization of Input During Web Page Generation (1 exploits),VulnCheck KEV
+2026-09-25T00:00:00.000Z,CVE-2026-87902,55,HIGH,,,,True,False,WordPress - Core,[CISA KEV] WordPress Core Remote File Inclusion Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-85103,65,CRITICAL,,,,True,False,Check Point - Quantum Security Gateway,[VulnCheck KEV] checkpoint quantum_security_management Heap-based Buffer Overflow,VulnCheck KEV
 2026-09-25T00:00:00.000Z,CVE-2026-67279,55,HIGH,,,,True,False,MikroTik - RouterOS,[CISA KEV] Mikrotik RouterOS Improper Enforcement of Behavioral Workflow Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-65660,65,CRITICAL,,,,True,False,Microsoft - SharePoint,[CISA KEV] Microsoft SharePoint Code Injection Vulnerability,CISA KEV

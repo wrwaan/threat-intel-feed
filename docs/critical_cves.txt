@@ -1,9 +1,11 @@
 # Critical & Actively Exploited CVE Feed (Sorted Newest First)
-# Last Updated: 2026-12-29 02:00:31 UTC
-# Total Entries: 2314
+# Last Updated: 2026-12-29 02:30:22 UTC
+# Total Entries: 2316
 # Sources: CISA KEV, VulnCheck KEV, NVD Critical, GitHub Security Advisories (GHSA)
 # Format: REPORTED_TIME | CVE_ID | AFFECTED_SYSTEMS | CVE_TITLE
 
+2026-12-29 02:25:34 UTC | CVE-2026-161356 | DRYTRIX TimeTracker | [NVD CVSS 9.8] DRYTRIX TimeTracker 5.20.0 before 5.23.0 contains an authentication bypass vulnerability in the login() view of app/routes/auth.py when AUTH_METHOD is saml
+2026-12-29 02:25:32 UTC | CVE-2026-161347 | Unmark | [NVD CVSS 9.1] Unmark before 2026.2 contains an SQL injection vulnerability in Plain_Controller::getUserInfo() that allows unauthenticated attackers to inject SQL through the us...
 2026-12-29 00:30:47 UTC | CVE-2026-160620 | See GHSA advisory | [GHSA CRITICAL] PaperCut MF/NG determines a user's access rights from a normalized form of their username rather...
 2026-12-29 00:30:47 UTC | CVE-2026-160619 | See GHSA advisory | [GHSA CRITICAL] Under some circumstances, a PaperCut MF device integration will deserialize untrusted data. This...
 2026-12-29 00:30:39 UTC | CVE-2026-160778 | See GHSA advisory | [GHSA CVSS 8.1] HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains a missing authorization...
