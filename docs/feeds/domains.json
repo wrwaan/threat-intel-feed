@@ -1,7 +1,43 @@
 {
-  "updated_utc": "2026-12-29T10:00:32.000Z",
-  "count": 5742,
+  "updated_utc": "2026-12-29T10:30:25.000Z",
+  "count": 5737,
   "items": [
+    {
+      "reported_time": "2026-12-29 10:14:56 UTC",
+      "reported_time_iso": "2026-12-29T10:14:56.000Z",
+      "domain": "axis.fwh.is",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: Android, PrivaraUnmask, TAJAPPS]",
+      "tags": [
+        "Android",
+        "PrivaraUnmask",
+        "TAJAPPS"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 10:05:34 UTC",
+      "reported_time_iso": "2026-12-29T10:05:34.000Z",
+      "domain": "h7.buktijoss.org",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
+      "tags": [
+        "Vidar"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 10:01:05 UTC",
+      "reported_time_iso": "2026-12-29T10:01:05.000Z",
+      "domain": "edge-cd3cf5bd.cf-7jtqrsm2.workers.dev",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",
+      "tags": [
+        "drainer",
+        "WalletDrainer"
+      ],
+      "confidence_tier": "HIGH"
+    },
     {
       "reported_time": "2026-12-29 09:42:14 UTC",
       "reported_time_iso": "2026-12-29T09:42:14.000Z",
@@ -1419,7 +1455,7 @@
       "reported_time_iso": "2026-12-29T08:26:10.000Z",
       "domain": "jokthpoliza-mm.mom",
       "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100%",
+      "reason": "ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 100%",
       "tags": [],
       "confidence_tier": "HIGH"
     },
@@ -62096,108 +62132,6 @@
         "infostealer",
         "roblox",
         "roshade"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 10:28:25 UTC",
-      "reported_time_iso": "2026-12-22T10:28:25.000Z",
-      "domain": "ws.sconnect.icu",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 50% [tags: Android, PrivaraUnmask, TAJAPPS]",
-      "tags": [
-        "Android",
-        "PrivaraUnmask",
-        "TAJAPPS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 10:24:38 UTC",
-      "reported_time_iso": "2026-12-22T10:24:38.000Z",
-      "domain": "l4737gfo.marklawrence.org",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake, mac-0x0f14, macOS]",
-      "tags": [
-        "ClearFake",
-        "mac-0x0f14",
-        "macOS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 10:24:30 UTC",
-      "reported_time_iso": "2026-12-22T10:24:30.000Z",
-      "domain": "t2ahd4kx.teprestamosalinstante.net",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake, mac-0x68dc, macOS]",
-      "tags": [
-        "ClearFake",
-        "mac-0x68dc",
-        "macOS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 10:23:54 UTC",
-      "reported_time_iso": "2026-12-22T10:23:54.000Z",
-      "domain": "zr46pxpf.aafimugalolo.org",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake, mac-0xa07e, macOS]",
-      "tags": [
-        "ClearFake",
-        "mac-0xa07e",
-        "macOS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 10:20:52 UTC",
-      "reported_time_iso": "2026-12-22T10:20:52.000Z",
-      "domain": "teprestamosalinstante.net",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake]",
-      "tags": [
-        "ClearFake"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 10:20:47 UTC",
-      "reported_time_iso": "2026-12-22T10:20:47.000Z",
-      "domain": "aafimugalolo.org",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: 22December2026, ClearFake, Commandline, macOS]",
-      "tags": [
-        "22December2026",
-        "ClearFake",
-        "Commandline",
-        "macOS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 10:20:32 UTC",
-      "reported_time_iso": "2026-12-22T10:20:32.000Z",
-      "domain": "marklawrence.org",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: 22December2026, ClearFake, Commandline, macOS]",
-      "tags": [
-        "22December2026",
-        "ClearFake",
-        "Commandline",
-        "macOS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 10:05:34 UTC",
-      "reported_time_iso": "2026-12-22T10:05:34.000Z",
-      "domain": "g9.bonbon7.org",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
-      "tags": [
-        "Vidar"
       ],
       "confidence_tier": "HIGH"
     },
