@@ -1,7 +1,889 @@
 {
-  "updated_utc": "2026-12-29T06:30:25.000Z",
-  "count": 2757,
+  "updated_utc": "2026-12-29T07:00:39.000Z",
+  "count": 2854,
   "items": [
+    {
+      "reported_time": "2026-12-29 06:57:12 UTC",
+      "reported_time_iso": "2026-12-29T06:57:12.000Z",
+      "hash_type": "SHA256",
+      "hash": "61557e97be00c7f4aa7ccf1d4911d7be37ddb1cfd37785dedb079a87d70a4a05",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 85% [tags: elf]",
+      "tags": [
+        "elf"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:54:49 UTC",
+      "reported_time_iso": "2026-12-29T06:54:49.000Z",
+      "hash_type": "SHA256",
+      "hash": "f7f26accb1d0b480256d7f73d8c5cb898df50024c3d91f86069ae6e2961f5a44",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:54:49 UTC",
+      "reported_time_iso": "2026-12-29T06:54:49.000Z",
+      "hash_type": "SHA1",
+      "hash": "db8602e2491a0a75409f47b8635cba1dfbe41981",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:54:49 UTC",
+      "reported_time_iso": "2026-12-29T06:54:49.000Z",
+      "hash_type": "MD5",
+      "hash": "711ebfe03e6ac3cd40afde0b8662641f",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:54:08 UTC",
+      "reported_time_iso": "2026-12-29T06:54:08.000Z",
+      "hash_type": "MD5",
+      "hash": "6980e1a000883e543660e3e076edf6b4",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: W64.Evo malicious sandbox sample (score 87/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:54:08 UTC",
+      "reported_time_iso": "2026-12-29T06:54:08.000Z",
+      "hash_type": "SHA1",
+      "hash": "3150f2cb02d80c82e979df517c2a1041cd81245f",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: W64.Evo malicious sandbox sample (score 87/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:54:08 UTC",
+      "reported_time_iso": "2026-12-29T06:54:08.000Z",
+      "hash_type": "SHA256",
+      "hash": "2534d668775bc0f0ecfa059189ee4953c2325a60381651ff59cbe7c33bae1fa6",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: W64.Evo malicious sandbox sample (score 87/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:51:48 UTC",
+      "reported_time_iso": "2026-12-29T06:51:48.000Z",
+      "hash_type": "MD5",
+      "hash": "9c408f8bf4a578ecd8f9b9a624e05782",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (sh, file: 0333c900388fa27f7977e39e08b25f8d0ed515b88c7f93298cf555fae95f69e0) [tags: honeypot, sh]",
+      "tags": [
+        "honeypot",
+        "sh"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 06:51:48 UTC",
+      "reported_time_iso": "2026-12-29T06:51:48.000Z",
+      "hash_type": "SHA1",
+      "hash": "88b296f19044ea981bf29298b9682c9a08fbb921",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (sh, file: 0333c900388fa27f7977e39e08b25f8d0ed515b88c7f93298cf555fae95f69e0) [tags: honeypot, sh]",
+      "tags": [
+        "honeypot",
+        "sh"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 06:51:48 UTC",
+      "reported_time_iso": "2026-12-29T06:51:48.000Z",
+      "hash_type": "SHA256",
+      "hash": "0333c900388fa27f7977e39e08b25f8d0ed515b88c7f93298cf555fae95f69e0",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (sh, file: 0333c900388fa27f7977e39e08b25f8d0ed515b88c7f93298cf555fae95f69e0) [tags: honeypot, sh]",
+      "tags": [
+        "honeypot",
+        "sh"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 06:51:35 UTC",
+      "reported_time_iso": "2026-12-29T06:51:35.000Z",
+      "hash_type": "SHA1",
+      "hash": "984fd937b273accb49b302bd07358fdc82b81cd2",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:51:35 UTC",
+      "reported_time_iso": "2026-12-29T06:51:35.000Z",
+      "hash_type": "SHA256",
+      "hash": "94637d8736f9fa732abe1d10caef4b2d528e3fe5edd246cb1278e61612899faf",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:51:35 UTC",
+      "reported_time_iso": "2026-12-29T06:51:35.000Z",
+      "hash_type": "MD5",
+      "hash": "583990d9bf5f6686510d131586a11dc7",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:46:55 UTC",
+      "reported_time_iso": "2026-12-29T06:46:55.000Z",
+      "hash_type": "SHA1",
+      "hash": "79d3e94fa9200a4df3766a9623d934c54bcbf0a9",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 70/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:46:55 UTC",
+      "reported_time_iso": "2026-12-29T06:46:55.000Z",
+      "hash_type": "SHA256",
+      "hash": "75f45034c91eb4a752dd1ba0994a88700f26c30def9f944023a64c8cdf5c2637",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 70/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:46:55 UTC",
+      "reported_time_iso": "2026-12-29T06:46:55.000Z",
+      "hash_type": "MD5",
+      "hash": "1f4511c30884d1cc6c543888d0491bc0",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 70/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:46:29 UTC",
+      "reported_time_iso": "2026-12-29T06:46:29.000Z",
+      "hash_type": "MD5",
+      "hash": "d84f24a9cef79f06736260b6eca0a317",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:46:29 UTC",
+      "reported_time_iso": "2026-12-29T06:46:29.000Z",
+      "hash_type": "SHA1",
+      "hash": "c5a13c6599c94091e42ed87dea1977a86d4b1081",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:46:29 UTC",
+      "reported_time_iso": "2026-12-29T06:46:29.000Z",
+      "hash_type": "SHA256",
+      "hash": "b4d0c0df2b2c28c87efc02286a8be8d6de0d013e3d0db593d41b74a8c583fd74",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:46:04 UTC",
+      "reported_time_iso": "2026-12-29T06:46:04.000Z",
+      "hash_type": "MD5",
+      "hash": "a6a81de140a542dd90e85c316740e583",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (elf, file: riscv32) [tags: elf]",
+      "tags": [
+        "elf"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 06:46:04 UTC",
+      "reported_time_iso": "2026-12-29T06:46:04.000Z",
+      "hash_type": "SHA256",
+      "hash": "71fb97db4de6dccea5726c11876570070843943bf4c627fb60dddf59ed27a13a",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (elf, file: riscv32) [tags: elf]",
+      "tags": [
+        "elf"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 06:46:04 UTC",
+      "reported_time_iso": "2026-12-29T06:46:04.000Z",
+      "hash_type": "SHA1",
+      "hash": "1eb8712aa32b9228a3e508e64ef08710b0cfd88b",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (elf, file: riscv32) [tags: elf]",
+      "tags": [
+        "elf"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 06:44:44 UTC",
+      "reported_time_iso": "2026-12-29T06:44:44.000Z",
+      "hash_type": "SHA256",
+      "hash": "e95a086d4cde7997766b10827be0c9e7f16e80cd09e6b7d2e4f33af04ab553f5",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:44:44 UTC",
+      "reported_time_iso": "2026-12-29T06:44:44.000Z",
+      "hash_type": "MD5",
+      "hash": "d96485815e4abc99e7dc5327aae811a9",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:44:44 UTC",
+      "reported_time_iso": "2026-12-29T06:44:44.000Z",
+      "hash_type": "SHA1",
+      "hash": "1c07aedf8ef2537d0903f960bd178125d6820185",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:43:48 UTC",
+      "reported_time_iso": "2026-12-29T06:43:48.000Z",
+      "hash_type": "SHA1",
+      "hash": "b1bfda7c47efe72d4d1dba92981caa782a7d8be6",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (elf, file: 3d6177c61ea6c1b9d6b1ca36ce8d03bae3816b6307d2bd285380c2aefef61078) [tags: arm, elf, honeypot]",
+      "tags": [
+        "arm",
+        "elf",
+        "honeypot"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 06:43:48 UTC",
+      "reported_time_iso": "2026-12-29T06:43:48.000Z",
+      "hash_type": "SHA256",
+      "hash": "3d6177c61ea6c1b9d6b1ca36ce8d03bae3816b6307d2bd285380c2aefef61078",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (elf, file: 3d6177c61ea6c1b9d6b1ca36ce8d03bae3816b6307d2bd285380c2aefef61078) [tags: arm, elf, honeypot]",
+      "tags": [
+        "arm",
+        "elf",
+        "honeypot"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 06:43:48 UTC",
+      "reported_time_iso": "2026-12-29T06:43:48.000Z",
+      "hash_type": "MD5",
+      "hash": "18a3fd10df461094d4234bd5f8ceb721",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (elf, file: 3d6177c61ea6c1b9d6b1ca36ce8d03bae3816b6307d2bd285380c2aefef61078) [tags: arm, elf, honeypot]",
+      "tags": [
+        "arm",
+        "elf",
+        "honeypot"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 06:43:34 UTC",
+      "reported_time_iso": "2026-12-29T06:43:34.000Z",
+      "hash_type": "SHA1",
+      "hash": "b0fea63b69467acc7d99f948eb256b98e8abc34f",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:43:34 UTC",
+      "reported_time_iso": "2026-12-29T06:43:34.000Z",
+      "hash_type": "MD5",
+      "hash": "824cf03a0e7c19648cc3a0edcb4a940e",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:43:34 UTC",
+      "reported_time_iso": "2026-12-29T06:43:34.000Z",
+      "hash_type": "SHA256",
+      "hash": "51fb9863b2837c00d2d2c636af2fa8d2ea643c8157fbbb4d0095cb8b27864210",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:42:45 UTC",
+      "reported_time_iso": "2026-12-29T06:42:45.000Z",
+      "hash_type": "SHA1",
+      "hash": "b684dc482db45200fd5263a2e2c241014dc5d890",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:42:45 UTC",
+      "reported_time_iso": "2026-12-29T06:42:45.000Z",
+      "hash_type": "SHA256",
+      "hash": "5064f4ebe5dcac3ba989335abd707b9269117d20881d6ca46a2e5ce2e110bf2d",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:42:45 UTC",
+      "reported_time_iso": "2026-12-29T06:42:45.000Z",
+      "hash_type": "MD5",
+      "hash": "2bf9b5b9412bd2b5fb53cb4d03e0d53b",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:42:26 UTC",
+      "reported_time_iso": "2026-12-29T06:42:26.000Z",
+      "hash_type": "SHA256",
+      "hash": "ed949079a993f19d3483f0300c5950365a82d9196492d88c2957570f076b3372",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Dakkatoni malware sample (elf, file: ed949079a993f19d3483f0300c5950365a82d9196492d88c2957570f076b3372) [tags: cowrie, Dakkatoni, elf, honeypot]",
+      "tags": [
+        "cowrie",
+        "Dakkatoni",
+        "elf",
+        "honeypot"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:42:26 UTC",
+      "reported_time_iso": "2026-12-29T06:42:26.000Z",
+      "hash_type": "MD5",
+      "hash": "9436c3f3d25579b04796e19d79e8fbc6",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Dakkatoni malware sample (elf, file: ed949079a993f19d3483f0300c5950365a82d9196492d88c2957570f076b3372) [tags: cowrie, Dakkatoni, elf, honeypot]",
+      "tags": [
+        "cowrie",
+        "Dakkatoni",
+        "elf",
+        "honeypot"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:42:26 UTC",
+      "reported_time_iso": "2026-12-29T06:42:26.000Z",
+      "hash_type": "SHA1",
+      "hash": "8975fb17f0f6e73ec3a64301d110326dddfaf6f4",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Dakkatoni malware sample (elf, file: ed949079a993f19d3483f0300c5950365a82d9196492d88c2957570f076b3372) [tags: cowrie, Dakkatoni, elf, honeypot]",
+      "tags": [
+        "cowrie",
+        "Dakkatoni",
+        "elf",
+        "honeypot"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:40:14 UTC",
+      "reported_time_iso": "2026-12-29T06:40:14.000Z",
+      "hash_type": "SHA256",
+      "hash": "b66b6d482818af3a669d704a9279d8b1637b574f1c1d7f48729ebbe92d55abae",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Exploit.Rozena malicious sandbox sample (score 77/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:40:14 UTC",
+      "reported_time_iso": "2026-12-29T06:40:14.000Z",
+      "hash_type": "MD5",
+      "hash": "54295e1443627bf7f590c080a3065a30",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Exploit.Rozena malicious sandbox sample (score 77/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:40:14 UTC",
+      "reported_time_iso": "2026-12-29T06:40:14.000Z",
+      "hash_type": "SHA1",
+      "hash": "32c3832fd8a5b0a9864184018f482934a5bd4b8a",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Exploit.Rozena malicious sandbox sample (score 77/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:39:34 UTC",
+      "reported_time_iso": "2026-12-29T06:39:34.000Z",
+      "hash_type": "SHA256",
+      "hash": "a5ce12caf8def4df00075a758d296d26c7d328b4e9dc9f8c312fc877475b94e7",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:39:34 UTC",
+      "reported_time_iso": "2026-12-29T06:39:34.000Z",
+      "hash_type": "SHA1",
+      "hash": "39d8fe89ab7a2771fd1acda41a8b7741f3218a6b",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:39:34 UTC",
+      "reported_time_iso": "2026-12-29T06:39:34.000Z",
+      "hash_type": "MD5",
+      "hash": "3846a62b76aa60fdce338a649b169a1f",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:38:26 UTC",
+      "reported_time_iso": "2026-12-29T06:38:26.000Z",
+      "hash_type": "SHA256",
+      "hash": "d737b3c6c73b384e3fdefeeb0c359f648b7dfb6e515e8f33538cd991ac2dd33c",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:38:26 UTC",
+      "reported_time_iso": "2026-12-29T06:38:26.000Z",
+      "hash_type": "SHA1",
+      "hash": "a410015b7345564a3f0ff47b1dc9261268f3e553",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:38:26 UTC",
+      "reported_time_iso": "2026-12-29T06:38:26.000Z",
+      "hash_type": "MD5",
+      "hash": "4fb48922f1c92a6aafb0a68d48685817",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:38:21 UTC",
+      "reported_time_iso": "2026-12-29T06:38:21.000Z",
+      "hash_type": "SHA256",
+      "hash": "8890bb1becc8045c0201e9ec7180611d18989d62ca56c7f1c0e798a117d7cba5",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:38:21 UTC",
+      "reported_time_iso": "2026-12-29T06:38:21.000Z",
+      "hash_type": "SHA1",
+      "hash": "3df56b525f0fc5a6b9a735ca406e0408e1506f22",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:38:21 UTC",
+      "reported_time_iso": "2026-12-29T06:38:21.000Z",
+      "hash_type": "MD5",
+      "hash": "299b1a6a6daea004a352050c91aae8d9",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:37:40 UTC",
+      "reported_time_iso": "2026-12-29T06:37:40.000Z",
+      "hash_type": "SHA1",
+      "hash": "cbb417e83265805cd55cd2fea80bd8dbfa8dfe09",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 85/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:37:40 UTC",
+      "reported_time_iso": "2026-12-29T06:37:40.000Z",
+      "hash_type": "MD5",
+      "hash": "76289b0a638821939bbfa75eb661ceaa",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 85/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:37:40 UTC",
+      "reported_time_iso": "2026-12-29T06:37:40.000Z",
+      "hash_type": "SHA256",
+      "hash": "4aa32a738e8118217f22e0c35a7f3f4c43708d07de82bc855e1367dc6f97f8dc",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 85/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:37:21 UTC",
+      "reported_time_iso": "2026-12-29T06:37:21.000Z",
+      "hash_type": "SHA256",
+      "hash": "c58c7f1400a695a69ed39fbde87bd8ca9850e5c9230493c0245f8c06efad8dcb",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Gen:Variant.Application.Bundler.OfferCore malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:37:21 UTC",
+      "reported_time_iso": "2026-12-29T06:37:21.000Z",
+      "hash_type": "MD5",
+      "hash": "9200ac13e194eac69112a3da081c85e1",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Gen:Variant.Application.Bundler.OfferCore malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:37:21 UTC",
+      "reported_time_iso": "2026-12-29T06:37:21.000Z",
+      "hash_type": "SHA1",
+      "hash": "8ce10cb7f194177064ac9c83222624c4adb9d6bf",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Gen:Variant.Application.Bundler.OfferCore malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:37:15 UTC",
+      "reported_time_iso": "2026-12-29T06:37:15.000Z",
+      "hash_type": "MD5",
+      "hash": "e578a3499471cd3bec3da37a7eba42f4",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 87/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:37:15 UTC",
+      "reported_time_iso": "2026-12-29T06:37:15.000Z",
+      "hash_type": "SHA256",
+      "hash": "9368986c5bb88dde1ac1202c48b8b203d300e4deae6ae0899f04b278b503adc0",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 87/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:37:15 UTC",
+      "reported_time_iso": "2026-12-29T06:37:15.000Z",
+      "hash_type": "SHA1",
+      "hash": "1ae37846cb993fcb38178d070d3f2980eccf8bba",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 87/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:34:40 UTC",
+      "reported_time_iso": "2026-12-29T06:34:40.000Z",
+      "hash_type": "SHA1",
+      "hash": "cc5040dda0c01e0a9b2e2e78390ff336845f3641",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:34:40 UTC",
+      "reported_time_iso": "2026-12-29T06:34:40.000Z",
+      "hash_type": "MD5",
+      "hash": "a95a69a7e1ec4b19c41069914a55526e",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:34:40 UTC",
+      "reported_time_iso": "2026-12-29T06:34:40.000Z",
+      "hash_type": "SHA256",
+      "hash": "4893209c18838e0919d43f6b8064fc84bf1c5f3ec30cfb8ad70ba698ef6ecdb0",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:34:33 UTC",
+      "reported_time_iso": "2026-12-29T06:34:33.000Z",
+      "hash_type": "MD5",
+      "hash": "86d5868882538efbb4811064e4c8bfb7",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 87/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:34:33 UTC",
+      "reported_time_iso": "2026-12-29T06:34:33.000Z",
+      "hash_type": "SHA256",
+      "hash": "64d3fb00a0fa898eabab94f68804a71efdd311a57202cb3f131078b543967302",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 87/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:34:33 UTC",
+      "reported_time_iso": "2026-12-29T06:34:33.000Z",
+      "hash_type": "SHA1",
+      "hash": "41455fd43177a81f6b5cc06b46529f91d4dd6361",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 87/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:33:18 UTC",
+      "reported_time_iso": "2026-12-29T06:33:18.000Z",
+      "hash_type": "MD5",
+      "hash": "a65e10872fccebaa5e451acd5931be4f",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:33:18 UTC",
+      "reported_time_iso": "2026-12-29T06:33:18.000Z",
+      "hash_type": "SHA256",
+      "hash": "76bd2b86cc7244d99405ff95f681e982309438dd835ffb3b888b111ed9306cd9",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:33:18 UTC",
+      "reported_time_iso": "2026-12-29T06:33:18.000Z",
+      "hash_type": "SHA1",
+      "hash": "6af9a36df6ef4fbc711740bf0ec1c6d188a79244",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:32:25 UTC",
+      "reported_time_iso": "2026-12-29T06:32:25.000Z",
+      "hash_type": "SHA1",
+      "hash": "fb4c6b61cc6c9a68a74fcc02f678dd1cb730b118",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: RevStealer malware sample (exe, file: 90b17aa4e3a4db6aace9489da03b644e15dc1be515ea288448ca8ad4b3cfe3c2.exe) [tags: exe, RevStealer]",
+      "tags": [
+        "exe",
+        "RevStealer"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:32:25 UTC",
+      "reported_time_iso": "2026-12-29T06:32:25.000Z",
+      "hash_type": "SHA256",
+      "hash": "90b17aa4e3a4db6aace9489da03b644e15dc1be515ea288448ca8ad4b3cfe3c2",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: RevStealer malware sample (exe, file: 90b17aa4e3a4db6aace9489da03b644e15dc1be515ea288448ca8ad4b3cfe3c2.exe) [tags: exe, RevStealer]",
+      "tags": [
+        "exe",
+        "RevStealer"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:32:25 UTC",
+      "reported_time_iso": "2026-12-29T06:32:25.000Z",
+      "hash_type": "MD5",
+      "hash": "346fead1745c7e8a3fe8fe3b29088021",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: RevStealer malware sample (exe, file: 90b17aa4e3a4db6aace9489da03b644e15dc1be515ea288448ca8ad4b3cfe3c2.exe) [tags: exe, RevStealer]",
+      "tags": [
+        "exe",
+        "RevStealer"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:32:18 UTC",
+      "reported_time_iso": "2026-12-29T06:32:18.000Z",
+      "hash_type": "SHA1",
+      "hash": "994e11bb6bbd5ffa2c460016a9e52029d926994d",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: CoinMiner malware sample (exe, file: 08c5cbe3050f0a5df2b698e05e28c6ed256807096a92d2b07578aa5e59a563d6.exe) [tags: CoinMiner, exe]",
+      "tags": [
+        "CoinMiner",
+        "exe"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:32:18 UTC",
+      "reported_time_iso": "2026-12-29T06:32:18.000Z",
+      "hash_type": "MD5",
+      "hash": "65464de8fd9a9d6d90a05a1692f23e96",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: CoinMiner malware sample (exe, file: 08c5cbe3050f0a5df2b698e05e28c6ed256807096a92d2b07578aa5e59a563d6.exe) [tags: CoinMiner, exe]",
+      "tags": [
+        "CoinMiner",
+        "exe"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:32:18 UTC",
+      "reported_time_iso": "2026-12-29T06:32:18.000Z",
+      "hash_type": "SHA256",
+      "hash": "08c5cbe3050f0a5df2b698e05e28c6ed256807096a92d2b07578aa5e59a563d6",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: CoinMiner malware sample (exe, file: 08c5cbe3050f0a5df2b698e05e28c6ed256807096a92d2b07578aa5e59a563d6.exe) [tags: CoinMiner, exe]",
+      "tags": [
+        "CoinMiner",
+        "exe"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:27:51 UTC",
+      "reported_time_iso": "2026-12-29T06:27:51.000Z",
+      "hash_type": "SHA256",
+      "hash": "edc7c848467cf6a75c580c71af00ff5b1b19d92bff574e3006ee6f121a30db64",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:27:51 UTC",
+      "reported_time_iso": "2026-12-29T06:27:51.000Z",
+      "hash_type": "MD5",
+      "hash": "612a62e56f0997f1a299f35669bde0e2",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:27:51 UTC",
+      "reported_time_iso": "2026-12-29T06:27:51.000Z",
+      "hash_type": "SHA1",
+      "hash": "0b1aae2b5fea60028b8342404db0f69f06a8508a",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:27:40 UTC",
+      "reported_time_iso": "2026-12-29T06:27:40.000Z",
+      "hash_type": "MD5",
+      "hash": "b0936b866aaef7ef450928b40de25e37",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: WinGo.J.gen malicious sandbox sample (score 87/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:27:40 UTC",
+      "reported_time_iso": "2026-12-29T06:27:40.000Z",
+      "hash_type": "SHA256",
+      "hash": "7589ddde2a4c90c924fac2a8afd05228654f6456a534bef86828e6abaf35c0c4",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: WinGo.J.gen malicious sandbox sample (score 87/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:27:40 UTC",
+      "reported_time_iso": "2026-12-29T06:27:40.000Z",
+      "hash_type": "SHA1",
+      "hash": "196b485a1df821c65b4f38188f14ff9f9dfc1905",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: WinGo.J.gen malicious sandbox sample (score 87/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:26:38 UTC",
+      "reported_time_iso": "2026-12-29T06:26:38.000Z",
+      "hash_type": "MD5",
+      "hash": "a211e6179b5032e22928f7e3469005ee",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: LINUX.Agent malicious sandbox sample (score 100/100, ELF 64-bit LSB executable,...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:26:38 UTC",
+      "reported_time_iso": "2026-12-29T06:26:38.000Z",
+      "hash_type": "SHA256",
+      "hash": "91949616a9de02e5d3606fa28ec80892294edd32b13551de4f37a3be80856690",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: LINUX.Agent malicious sandbox sample (score 100/100, ELF 64-bit LSB executable,...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:26:38 UTC",
+      "reported_time_iso": "2026-12-29T06:26:38.000Z",
+      "hash_type": "SHA1",
+      "hash": "1b0633186afae36a8fcb2393bf4f71761f9f7c37",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: LINUX.Agent malicious sandbox sample (score 100/100, ELF 64-bit LSB executable,...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
     {
       "reported_time": "2026-12-29 06:24:39 UTC",
       "reported_time_iso": "2026-12-29T06:24:39.000Z",
@@ -39,6 +921,96 @@
         "macho",
         "snowlight"
       ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:24:34 UTC",
+      "reported_time_iso": "2026-12-29T06:24:34.000Z",
+      "hash_type": "MD5",
+      "hash": "eeddd0f3d41b0d36795f9af3c377feb7",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:24:34 UTC",
+      "reported_time_iso": "2026-12-29T06:24:34.000Z",
+      "hash_type": "SHA1",
+      "hash": "1eab1195e045c1b1f95e7fe7315ae747439cff02",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:24:34 UTC",
+      "reported_time_iso": "2026-12-29T06:24:34.000Z",
+      "hash_type": "SHA256",
+      "hash": "0cb663a2fc2a4b698ce98d709d5f5dbb3f928cc77aefc051a6f6c3288fde4e6c",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:24:25 UTC",
+      "reported_time_iso": "2026-12-29T06:24:25.000Z",
+      "hash_type": "SHA256",
+      "hash": "2de0040d23dec76d5c66892c8acc2f6601ee6793a9e9e506c46bfcf78423f9ab",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 90/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:24:25 UTC",
+      "reported_time_iso": "2026-12-29T06:24:25.000Z",
+      "hash_type": "MD5",
+      "hash": "2417c5828e5158653c9fda1501f00571",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 90/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:24:25 UTC",
+      "reported_time_iso": "2026-12-29T06:24:25.000Z",
+      "hash_type": "SHA1",
+      "hash": "14403ded9ea638aed35ee27ea56114b57dbe5dea",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 90/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:22:31 UTC",
+      "reported_time_iso": "2026-12-29T06:22:31.000Z",
+      "hash_type": "SHA1",
+      "hash": "9307e0efa1d59b008f31b2a3ac63d30cb2ea625c",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 85/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:22:31 UTC",
+      "reported_time_iso": "2026-12-29T06:22:31.000Z",
+      "hash_type": "MD5",
+      "hash": "90023852fb93779b09548875bedcc39a",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 85/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:22:31 UTC",
+      "reported_time_iso": "2026-12-29T06:22:31.000Z",
+      "hash_type": "SHA256",
+      "hash": "7c943c333a05378a5d01541b1a6b4e4ec4992e2afe0f505de76f2563c708c530",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 85/100)",
+      "tags": [],
       "confidence_tier": "HIGH"
     },
     {
@@ -168,6 +1140,246 @@
       "confidence_tier": "HIGH"
     },
     {
+      "reported_time": "2026-12-29 06:21:38 UTC",
+      "reported_time_iso": "2026-12-29T06:21:38.000Z",
+      "hash_type": "SHA1",
+      "hash": "fbb1124353e241a8dd61de295ed7400f6a131527",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Backdoor.MSIL.Crysan.gen malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:21:38 UTC",
+      "reported_time_iso": "2026-12-29T06:21:38.000Z",
+      "hash_type": "MD5",
+      "hash": "79ff1606324ed062e9a2b90f4fffc3e5",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Backdoor.MSIL.Crysan.gen malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:21:38 UTC",
+      "reported_time_iso": "2026-12-29T06:21:38.000Z",
+      "hash_type": "SHA256",
+      "hash": "6603de0aea8f607a0ebcafbe3269d5b2538fa022b47b98aa3f8828548ba57619",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Backdoor.MSIL.Crysan.gen malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:19:59 UTC",
+      "reported_time_iso": "2026-12-29T06:19:59.000Z",
+      "hash_type": "MD5",
+      "hash": "ef88877d4844172227b884448c64f152",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:19:59 UTC",
+      "reported_time_iso": "2026-12-29T06:19:59.000Z",
+      "hash_type": "SHA256",
+      "hash": "beb96f5f91c6bcf539efd5ae498c8515e5bd3cc73eb9d25a6d00e43bed282abc",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:19:59 UTC",
+      "reported_time_iso": "2026-12-29T06:19:59.000Z",
+      "hash_type": "SHA1",
+      "hash": "3b133850b865145a700b235dee36c70a5852831f",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:19:43 UTC",
+      "reported_time_iso": "2026-12-29T06:19:43.000Z",
+      "hash_type": "MD5",
+      "hash": "7406349ee39d4e7928aeec221533e428",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: IL:Trojan.AsyncRAT malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:19:43 UTC",
+      "reported_time_iso": "2026-12-29T06:19:43.000Z",
+      "hash_type": "SHA256",
+      "hash": "4f5715b10adc5e3f63bf76ca220ee7a2a20a795bc5bfee602ab5fb13647f6271",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: IL:Trojan.AsyncRAT malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:19:43 UTC",
+      "reported_time_iso": "2026-12-29T06:19:43.000Z",
+      "hash_type": "SHA1",
+      "hash": "0d7676b8d4b2f38c017cd8b43d2fee1ee5054069",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: IL:Trojan.AsyncRAT malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:17:26 UTC",
+      "reported_time_iso": "2026-12-29T06:17:26.000Z",
+      "hash_type": "MD5",
+      "hash": "98ce805b4c43f9570c6a9e1ab3a6c423",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Backdoor.MSIL.Crysan.gen malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:17:26 UTC",
+      "reported_time_iso": "2026-12-29T06:17:26.000Z",
+      "hash_type": "SHA1",
+      "hash": "8eaa2dde72fab99d48c4c80c05194db2999cacc5",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Backdoor.MSIL.Crysan.gen malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:17:26 UTC",
+      "reported_time_iso": "2026-12-29T06:17:26.000Z",
+      "hash_type": "SHA256",
+      "hash": "559e7e025e815ffab81e1a66c6c516dc214bab5c0ee4fa3fc0aec7568d9fc37a",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Backdoor.MSIL.Crysan.gen malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:17:19 UTC",
+      "reported_time_iso": "2026-12-29T06:17:19.000Z",
+      "hash_type": "MD5",
+      "hash": "f4e24d8eeaf78acfb43ce75a801cab03",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:17:19 UTC",
+      "reported_time_iso": "2026-12-29T06:17:19.000Z",
+      "hash_type": "SHA1",
+      "hash": "6eccf2d0157daf6b2c296728e7be54ca964bcbd2",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:17:19 UTC",
+      "reported_time_iso": "2026-12-29T06:17:19.000Z",
+      "hash_type": "SHA256",
+      "hash": "1b7201af54606c97e90ab3e9cf0ffaa51157d6da9d0592f2e4a14b94788fb54a",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:17:02 UTC",
+      "reported_time_iso": "2026-12-29T06:17:02.000Z",
+      "hash_type": "SHA256",
+      "hash": "ea79ef4199bb90902de8f34cbc5d692186c4704c0f810e84f415d4e80dc12333",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Packed.VMProtect malicious sandbox sample (score 89/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:17:02 UTC",
+      "reported_time_iso": "2026-12-29T06:17:02.000Z",
+      "hash_type": "MD5",
+      "hash": "cd212f41779c8536b7be2f28518eff05",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Packed.VMProtect malicious sandbox sample (score 89/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:17:02 UTC",
+      "reported_time_iso": "2026-12-29T06:17:02.000Z",
+      "hash_type": "SHA1",
+      "hash": "1aee9f7d7423dd1907cd154a353765923a12d005",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Packed.VMProtect malicious sandbox sample (score 89/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:14:28 UTC",
+      "reported_time_iso": "2026-12-29T06:14:28.000Z",
+      "hash_type": "MD5",
+      "hash": "c565e1436bd23f965c21a886d175350c",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:14:28 UTC",
+      "reported_time_iso": "2026-12-29T06:14:28.000Z",
+      "hash_type": "SHA256",
+      "hash": "5fd787af3d9fa13e06dbfa70cd4d76e2e9204f328892697750f4222c5ea7c70d",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:14:28 UTC",
+      "reported_time_iso": "2026-12-29T06:14:28.000Z",
+      "hash_type": "SHA1",
+      "hash": "55b2fa52eb38594b9c292a7c1c7ca867f4a095fc",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:13:55 UTC",
+      "reported_time_iso": "2026-12-29T06:13:55.000Z",
+      "hash_type": "SHA1",
+      "hash": "4e6a8cde8a3bc323ab086d5be0c7b4cd940a2575",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:13:55 UTC",
+      "reported_time_iso": "2026-12-29T06:13:55.000Z",
+      "hash_type": "SHA256",
+      "hash": "4611a5c63d932734090f67f30e3c30f13fd77cab777fbab04c88a4503e55a139",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:13:55 UTC",
+      "reported_time_iso": "2026-12-29T06:13:55.000Z",
+      "hash_type": "MD5",
+      "hash": "1dc7621c905b3af3696c2cf02091d944",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
       "reported_time": "2026-12-29 06:12:42 UTC",
       "reported_time_iso": "2026-12-29T06:12:42.000Z",
       "hash_type": "SHA256",
@@ -205,6 +1417,186 @@
         "exe"
       ],
       "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 06:12:03 UTC",
+      "reported_time_iso": "2026-12-29T06:12:03.000Z",
+      "hash_type": "SHA1",
+      "hash": "abe93e90162da1d8981dfdd8fb7f8dc8decffe44",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 90/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:12:03 UTC",
+      "reported_time_iso": "2026-12-29T06:12:03.000Z",
+      "hash_type": "SHA256",
+      "hash": "3d927ed20fb8e64537d5f976ce8dcc34fefd883257f3b3f408bea71a2aa512c1",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 90/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:12:03 UTC",
+      "reported_time_iso": "2026-12-29T06:12:03.000Z",
+      "hash_type": "MD5",
+      "hash": "316328535f3dc230e7a9cd58b397f04b",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 90/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:11:25 UTC",
+      "reported_time_iso": "2026-12-29T06:11:25.000Z",
+      "hash_type": "SHA1",
+      "hash": "9a8e3b65d57d7f833644c0844af02210742aaac8",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Trojan.EmotetU.Gen malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:11:25 UTC",
+      "reported_time_iso": "2026-12-29T06:11:25.000Z",
+      "hash_type": "MD5",
+      "hash": "6c4c21efcd4eba78b1dae2b450c6c665",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Trojan.EmotetU.Gen malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:11:25 UTC",
+      "reported_time_iso": "2026-12-29T06:11:25.000Z",
+      "hash_type": "SHA256",
+      "hash": "0df9e7a7cabc046c8c11cebc3a74f01a419d7cc06fdf1d770bddd4b61b08856f",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Trojan.EmotetU.Gen malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:10:56 UTC",
+      "reported_time_iso": "2026-12-29T06:10:56.000Z",
+      "hash_type": "SHA256",
+      "hash": "d02805100a1d87669c9fda7acf84a74975b66a45709740cf7b178c4bbce54da8",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:10:56 UTC",
+      "reported_time_iso": "2026-12-29T06:10:56.000Z",
+      "hash_type": "MD5",
+      "hash": "ad7ef35718c8cb17f5b715496c4b18ae",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:10:56 UTC",
+      "reported_time_iso": "2026-12-29T06:10:56.000Z",
+      "hash_type": "SHA1",
+      "hash": "1699e2ede04c376a36584b8115a76a378d8dff80",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:10:52 UTC",
+      "reported_time_iso": "2026-12-29T06:10:52.000Z",
+      "hash_type": "MD5",
+      "hash": "ab75202a505166042243d15388e11784",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:10:52 UTC",
+      "reported_time_iso": "2026-12-29T06:10:52.000Z",
+      "hash_type": "SHA256",
+      "hash": "7051467823efa30f08c8753a9002686378b3aed6468f31d96b5e14ea4e776b9c",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:10:52 UTC",
+      "reported_time_iso": "2026-12-29T06:10:52.000Z",
+      "hash_type": "SHA1",
+      "hash": "357f23a8deb7ef9f4f45b76daeaa25b232347dd5",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:09:49 UTC",
+      "reported_time_iso": "2026-12-29T06:09:49.000Z",
+      "hash_type": "MD5",
+      "hash": "ced5247add65aadc8a1b7bf3d7c8e867",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:09:49 UTC",
+      "reported_time_iso": "2026-12-29T06:09:49.000Z",
+      "hash_type": "SHA256",
+      "hash": "cb6818eeaeaa207518b527521be1b9aa87e91b93bf6195bc08962b6a72e79c26",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:09:49 UTC",
+      "reported_time_iso": "2026-12-29T06:09:49.000Z",
+      "hash_type": "SHA1",
+      "hash": "8df2a5b21218fa4ec48173e93809ade34bde7816",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:09:45 UTC",
+      "reported_time_iso": "2026-12-29T06:09:45.000Z",
+      "hash_type": "MD5",
+      "hash": "eccc20d4c162eb1ca7c6d8767a739ed7",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:09:45 UTC",
+      "reported_time_iso": "2026-12-29T06:09:45.000Z",
+      "hash_type": "SHA256",
+      "hash": "d4d39ae010ec5cdbc72760dbd10c072fa095d74b5cef5d287d1210f657d12df6",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:09:45 UTC",
+      "reported_time_iso": "2026-12-29T06:09:45.000Z",
+      "hash_type": "SHA1",
+      "hash": "34b8e72e75c3bbf21fa3b9de1cd0eda0565151d2",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
     },
     {
       "reported_time": "2026-12-29 06:08:56 UTC",
@@ -576,6 +1968,156 @@
       "confidence_tier": "LOW"
     },
     {
+      "reported_time": "2026-12-29 06:05:00 UTC",
+      "reported_time_iso": "2026-12-29T06:05:00.000Z",
+      "hash_type": "SHA256",
+      "hash": "e5f3430598d38b369b59002109afbcdfe737ea9d2027bd489b04963c9f59877b",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:05:00 UTC",
+      "reported_time_iso": "2026-12-29T06:05:00.000Z",
+      "hash_type": "MD5",
+      "hash": "c4cc9adffeb267777eff855387ce3cba",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:05:00 UTC",
+      "reported_time_iso": "2026-12-29T06:05:00.000Z",
+      "hash_type": "SHA1",
+      "hash": "9d926b2a132bdd0619f2f0ccf5574db0c0e20e34",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:04:48 UTC",
+      "reported_time_iso": "2026-12-29T06:04:48.000Z",
+      "hash_type": "SHA256",
+      "hash": "e5fcf2ff852e00be4ad2e9e2e5f6cf7a69586360c724ae66eec2f6ce1d6c32c0",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: QD:Trojan.GenericQ malicious sandbox sample (score 90/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:04:48 UTC",
+      "reported_time_iso": "2026-12-29T06:04:48.000Z",
+      "hash_type": "SHA1",
+      "hash": "558b6948cab6d56fc7b38d9751adca9b6048b5c5",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: QD:Trojan.GenericQ malicious sandbox sample (score 90/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:04:48 UTC",
+      "reported_time_iso": "2026-12-29T06:04:48.000Z",
+      "hash_type": "MD5",
+      "hash": "4ca190a3dc986fa7c4788f0cc6dca112",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: QD:Trojan.GenericQ malicious sandbox sample (score 90/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:04:22 UTC",
+      "reported_time_iso": "2026-12-29T06:04:22.000Z",
+      "hash_type": "SHA256",
+      "hash": "921aaf69321b314fae62cea09d1a63da6821712151b82c5d8bbd61e4e79b07ba",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:04:22 UTC",
+      "reported_time_iso": "2026-12-29T06:04:22.000Z",
+      "hash_type": "SHA1",
+      "hash": "59eeaa03fc3092f201f5d27d6eb05bdf17347c73",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:04:22 UTC",
+      "reported_time_iso": "2026-12-29T06:04:22.000Z",
+      "hash_type": "MD5",
+      "hash": "34b589b4bb5862e07be68495d2280bc9",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:02:38 UTC",
+      "reported_time_iso": "2026-12-29T06:02:38.000Z",
+      "hash_type": "SHA256",
+      "hash": "dd163a342bcf74d5b008d865a6f2b4b844a70bebbf5724e1d0aa577b7d693f47",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:02:38 UTC",
+      "reported_time_iso": "2026-12-29T06:02:38.000Z",
+      "hash_type": "SHA1",
+      "hash": "1e2f3885c092d9ae96aa92b2fe1f1329a993e2f0",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:02:38 UTC",
+      "reported_time_iso": "2026-12-29T06:02:38.000Z",
+      "hash_type": "MD5",
+      "hash": "1a93024b8c4e49578cc826c63848995e",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:02:05 UTC",
+      "reported_time_iso": "2026-12-29T06:02:05.000Z",
+      "hash_type": "MD5",
+      "hash": "3001d5fafb75324cba0d0605146a4249",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 80/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:02:05 UTC",
+      "reported_time_iso": "2026-12-29T06:02:05.000Z",
+      "hash_type": "SHA256",
+      "hash": "23a7480780f28c916b3189ce08dae39ea52d2683333260e38fc3da6f645132a9",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 80/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:02:05 UTC",
+      "reported_time_iso": "2026-12-29T06:02:05.000Z",
+      "hash_type": "SHA1",
+      "hash": "1e02775c0fe6c6a0dbcd7514be315648e9644511",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 80/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
       "reported_time": "2026-12-29 06:01:49 UTC",
       "reported_time_iso": "2026-12-29T06:01:49.000Z",
       "hash_type": "MD5",
@@ -696,6 +2238,186 @@
       "confidence_tier": "LOW"
     },
     {
+      "reported_time": "2026-12-29 05:58:18 UTC",
+      "reported_time_iso": "2026-12-29T05:58:18.000Z",
+      "hash_type": "SHA256",
+      "hash": "9d19287ac3fa078a8c5bd0540e4811d034ff98d3084d217293075364758ac838",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 72/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:58:18 UTC",
+      "reported_time_iso": "2026-12-29T05:58:18.000Z",
+      "hash_type": "MD5",
+      "hash": "2e577e9fb5421a4fd23f212d3dda5584",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 72/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:58:18 UTC",
+      "reported_time_iso": "2026-12-29T05:58:18.000Z",
+      "hash_type": "SHA1",
+      "hash": "18d996d29f563fed456de6eeb5e74676c30acb73",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 72/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:56:33 UTC",
+      "reported_time_iso": "2026-12-29T05:56:33.000Z",
+      "hash_type": "SHA1",
+      "hash": "9a422afdbe55831b1a882f21bfe20e0e5d98cf57",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 76/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:56:33 UTC",
+      "reported_time_iso": "2026-12-29T05:56:33.000Z",
+      "hash_type": "SHA256",
+      "hash": "0f8eb821ea49f1bb82e97ddaf001c7b2c3261c79da0af5bf05c8eec224bf47b0",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 76/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:56:33 UTC",
+      "reported_time_iso": "2026-12-29T05:56:33.000Z",
+      "hash_type": "MD5",
+      "hash": "01e8e4487a0ebb9a364a335a8ba7a502",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 76/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:54:40 UTC",
+      "reported_time_iso": "2026-12-29T05:54:40.000Z",
+      "hash_type": "MD5",
+      "hash": "a856673f22f86258b72db3984152a926",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware_100.0 malicious sandbox sample (score 76/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:54:40 UTC",
+      "reported_time_iso": "2026-12-29T05:54:40.000Z",
+      "hash_type": "SHA1",
+      "hash": "72cf0a672b9b06233cc4bb9e5c02b82cb41944fb",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware_100.0 malicious sandbox sample (score 76/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:54:40 UTC",
+      "reported_time_iso": "2026-12-29T05:54:40.000Z",
+      "hash_type": "SHA256",
+      "hash": "1b2bdb34825446349258aab7089cb4ffdc8a007ba08ba28a1e6b93f76a1e0888",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware_100.0 malicious sandbox sample (score 76/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:54:16 UTC",
+      "reported_time_iso": "2026-12-29T05:54:16.000Z",
+      "hash_type": "SHA1",
+      "hash": "c70472aaab0ba3fb1cc0785276effe13f82e50fd",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:54:16 UTC",
+      "reported_time_iso": "2026-12-29T05:54:16.000Z",
+      "hash_type": "SHA256",
+      "hash": "54eb66d96ca080446829538b22e9f119df67f07e9151733d7b80f77c373f0ca4",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:54:16 UTC",
+      "reported_time_iso": "2026-12-29T05:54:16.000Z",
+      "hash_type": "MD5",
+      "hash": "2fbf82907c52ddc3eb1cafa003efbe58",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:52:12 UTC",
+      "reported_time_iso": "2026-12-29T05:52:12.000Z",
+      "hash_type": "SHA256",
+      "hash": "c5dc40154d1b98ef75ace4b377b15ad914c4ff714c7be65759893d2ad7b77521",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:52:12 UTC",
+      "reported_time_iso": "2026-12-29T05:52:12.000Z",
+      "hash_type": "SHA1",
+      "hash": "26a5b89f486f8a9a6e257820386dba38acbc3b15",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:52:12 UTC",
+      "reported_time_iso": "2026-12-29T05:52:12.000Z",
+      "hash_type": "MD5",
+      "hash": "0facc9d986c6a154169e14136cb1a8a6",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:51:44 UTC",
+      "reported_time_iso": "2026-12-29T05:51:44.000Z",
+      "hash_type": "SHA256",
+      "hash": "b8414e727341cb7ba735f283dcbb4a3f383cf82dab61984141516f64b7492668",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:51:44 UTC",
+      "reported_time_iso": "2026-12-29T05:51:44.000Z",
+      "hash_type": "SHA1",
+      "hash": "a779dbc0a310b9f4a1dd836b056c8dd94f66fd6d",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:51:44 UTC",
+      "reported_time_iso": "2026-12-29T05:51:44.000Z",
+      "hash_type": "MD5",
+      "hash": "86cc5024f99e92a20353fdb8f4f50937",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
       "reported_time": "2026-12-29 05:49:51 UTC",
       "reported_time_iso": "2026-12-29T05:49:51.000Z",
       "hash_type": "MD5",
@@ -730,6 +2452,126 @@
         "exe"
       ],
       "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 05:46:44 UTC",
+      "reported_time_iso": "2026-12-29T05:46:44.000Z",
+      "hash_type": "MD5",
+      "hash": "6b63b4f16bc425ef8443de43618a9061",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:46:44 UTC",
+      "reported_time_iso": "2026-12-29T05:46:44.000Z",
+      "hash_type": "SHA256",
+      "hash": "5a959e66fe06b19649d39d10fb3beaa726ad10fe662e943f1d42cbac98d6d0e8",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:46:44 UTC",
+      "reported_time_iso": "2026-12-29T05:46:44.000Z",
+      "hash_type": "SHA1",
+      "hash": "1e8c1b525d20079e630bd1a8f469e7081e94d1da",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:45:23 UTC",
+      "reported_time_iso": "2026-12-29T05:45:23.000Z",
+      "hash_type": "MD5",
+      "hash": "f54bae329f8ee0be4491bed15cd6ef07",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:45:23 UTC",
+      "reported_time_iso": "2026-12-29T05:45:23.000Z",
+      "hash_type": "SHA1",
+      "hash": "d255e90714b2fc25b2d722a3f50d16f47553f004",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:45:23 UTC",
+      "reported_time_iso": "2026-12-29T05:45:23.000Z",
+      "hash_type": "SHA256",
+      "hash": "23dd97c9629db956ba0c678a8ea24510ab35a55252d5a617b6e7d8c37dde17cf",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:44:10 UTC",
+      "reported_time_iso": "2026-12-29T05:44:10.000Z",
+      "hash_type": "SHA1",
+      "hash": "e2735f974b323df39fbf7ed9bf9e5e05cfa49c45",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:44:10 UTC",
+      "reported_time_iso": "2026-12-29T05:44:10.000Z",
+      "hash_type": "SHA256",
+      "hash": "afdd8339c4fc3df2215c6e8f717040bc07b7652404e58c29b0859f6b4acc4b3b",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:44:10 UTC",
+      "reported_time_iso": "2026-12-29T05:44:10.000Z",
+      "hash_type": "MD5",
+      "hash": "af72275e59f7514eabdf98c5c1d50302",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:44:03 UTC",
+      "reported_time_iso": "2026-12-29T05:44:03.000Z",
+      "hash_type": "SHA256",
+      "hash": "af9866d3be3fbfc4279c8ee70c4a6da3ba286441479f2016e4e53ae6748fe4a0",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: W64.Loader malicious sandbox sample (score 81/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:44:03 UTC",
+      "reported_time_iso": "2026-12-29T05:44:03.000Z",
+      "hash_type": "MD5",
+      "hash": "70d1754abb0c831d55844457af9b3b82",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: W64.Loader malicious sandbox sample (score 81/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:44:03 UTC",
+      "reported_time_iso": "2026-12-29T05:44:03.000Z",
+      "hash_type": "SHA1",
+      "hash": "4d779cc305d2f1e9f21da987991af35437c2f4a5",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: W64.Loader malicious sandbox sample (score 81/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
     },
     {
       "reported_time": "2026-12-29 05:41:28 UTC",
@@ -822,6 +2664,96 @@
       "confidence_tier": "HIGH"
     },
     {
+      "reported_time": "2026-12-29 05:38:47 UTC",
+      "reported_time_iso": "2026-12-29T05:38:47.000Z",
+      "hash_type": "MD5",
+      "hash": "e61239744db65a8c4728f23fc690ab10",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:38:47 UTC",
+      "reported_time_iso": "2026-12-29T05:38:47.000Z",
+      "hash_type": "SHA1",
+      "hash": "ab7a59568a1b32cf58f01f27e33f82943475c580",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:38:47 UTC",
+      "reported_time_iso": "2026-12-29T05:38:47.000Z",
+      "hash_type": "SHA256",
+      "hash": "a26d74173a8a91cd51ef75a40a4b447e1cb3f68c6c79a7ffcd7107a6715d3cd6",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:38:25 UTC",
+      "reported_time_iso": "2026-12-29T05:38:25.000Z",
+      "hash_type": "SHA1",
+      "hash": "c2a3ee2553878449da9d50a2c36e2557c0a298dd",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Trojan.Generic malicious sandbox sample (score 90/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:38:25 UTC",
+      "reported_time_iso": "2026-12-29T05:38:25.000Z",
+      "hash_type": "MD5",
+      "hash": "a878e6e92d8d3f9460ed7b4977ea9e36",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Trojan.Generic malicious sandbox sample (score 90/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:38:25 UTC",
+      "reported_time_iso": "2026-12-29T05:38:25.000Z",
+      "hash_type": "SHA256",
+      "hash": "581bf052b30a905b3ac6f73c4a4df7fb705b9da0f0ecdcc215672b9e037bca55",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Trojan.Generic malicious sandbox sample (score 90/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:36:46 UTC",
+      "reported_time_iso": "2026-12-29T05:36:46.000Z",
+      "hash_type": "SHA1",
+      "hash": "f8d3fde18ce691eb651b7f1cd72d443a4667d92b",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Gen:Variant.Stealer malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:36:46 UTC",
+      "reported_time_iso": "2026-12-29T05:36:46.000Z",
+      "hash_type": "MD5",
+      "hash": "710b8e8e4b96b026478f99ed1e81d02c",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Gen:Variant.Stealer malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:36:46 UTC",
+      "reported_time_iso": "2026-12-29T05:36:46.000Z",
+      "hash_type": "SHA256",
+      "hash": "4ec7dc5d728cd0624b340179154798d6f1e06461c1e66ecfc2b0643c34e91739",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Gen:Variant.Stealer malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
       "reported_time": "2026-12-29 05:35:48 UTC",
       "reported_time_iso": "2026-12-29T05:35:48.000Z",
       "hash_type": "SHA1",
@@ -867,6 +2799,216 @@
       "confidence_tier": "HIGH"
     },
     {
+      "reported_time": "2026-12-29 05:34:55 UTC",
+      "reported_time_iso": "2026-12-29T05:34:55.000Z",
+      "hash_type": "SHA1",
+      "hash": "afd600bef3d11fed7e7ac678d6cd08e8d163d82e",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 70/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:34:55 UTC",
+      "reported_time_iso": "2026-12-29T05:34:55.000Z",
+      "hash_type": "MD5",
+      "hash": "7f2b810581fa58f5340b13e906b476a1",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 70/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:34:55 UTC",
+      "reported_time_iso": "2026-12-29T05:34:55.000Z",
+      "hash_type": "SHA256",
+      "hash": "4524850ea5be0820051a88c6eaf797734da95690c4b4456cf3666e1f1d194fdf",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 70/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:34:06 UTC",
+      "reported_time_iso": "2026-12-29T05:34:06.000Z",
+      "hash_type": "MD5",
+      "hash": "cef5ebcf01d2d1a00a1151cffb9b3d91",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:34:06 UTC",
+      "reported_time_iso": "2026-12-29T05:34:06.000Z",
+      "hash_type": "SHA1",
+      "hash": "c4f1776f301af91ca30c8f0509cef2a2cde193a5",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:34:06 UTC",
+      "reported_time_iso": "2026-12-29T05:34:06.000Z",
+      "hash_type": "SHA256",
+      "hash": "4dcb1cd5cfcbeb04242c8c570a54fd0773e7285f6bee5f582479d12d4e07448e",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:33:41 UTC",
+      "reported_time_iso": "2026-12-29T05:33:41.000Z",
+      "hash_type": "MD5",
+      "hash": "ef977278bbd4bd20d62eff0c0b7704ef",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:33:41 UTC",
+      "reported_time_iso": "2026-12-29T05:33:41.000Z",
+      "hash_type": "SHA1",
+      "hash": "96488913e6d0a23f74b2c5426e2a946a01a823d6",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:33:41 UTC",
+      "reported_time_iso": "2026-12-29T05:33:41.000Z",
+      "hash_type": "SHA256",
+      "hash": "8b453f0256307e323e26cc350186896d78e46054a7d9ed4d5df7c2cd71ee6562",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:31:59 UTC",
+      "reported_time_iso": "2026-12-29T05:31:59.000Z",
+      "hash_type": "SHA256",
+      "hash": "8f7a86405e7ac0cd9d9dcf28151a664c95ab430f9cb5025bc734effc5550e3e4",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:31:59 UTC",
+      "reported_time_iso": "2026-12-29T05:31:59.000Z",
+      "hash_type": "SHA1",
+      "hash": "715cc97fb54887abf935b4e273245c8b0b916306",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:31:59 UTC",
+      "reported_time_iso": "2026-12-29T05:31:59.000Z",
+      "hash_type": "MD5",
+      "hash": "420f856c41a3423b0e81671595e99c0d",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:31:47 UTC",
+      "reported_time_iso": "2026-12-29T05:31:47.000Z",
+      "hash_type": "SHA1",
+      "hash": "eb6b898f5fe8d9b732d00cc10b31986f44a79b21",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Trojan.Generic malicious sandbox sample (score 76/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:31:47 UTC",
+      "reported_time_iso": "2026-12-29T05:31:47.000Z",
+      "hash_type": "SHA256",
+      "hash": "75d3f00d824fe3f5af9d0c03e2ed4a03b83c373dc2fb11ec14aa5fcfcf1e22c0",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Trojan.Generic malicious sandbox sample (score 76/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:31:47 UTC",
+      "reported_time_iso": "2026-12-29T05:31:47.000Z",
+      "hash_type": "MD5",
+      "hash": "4592e5048e5f2a099fcebae2e63f0395",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Trojan.Generic malicious sandbox sample (score 76/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:30:48 UTC",
+      "reported_time_iso": "2026-12-29T05:30:48.000Z",
+      "hash_type": "SHA1",
+      "hash": "e2ed2c375d8fd0c49f07fe433ca71b8a1e36ed77",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:30:48 UTC",
+      "reported_time_iso": "2026-12-29T05:30:48.000Z",
+      "hash_type": "SHA256",
+      "hash": "7c7d658f04b040fa1e93f1625da96185f8a224be7368564f0a429dedd0d4cc55",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:30:48 UTC",
+      "reported_time_iso": "2026-12-29T05:30:48.000Z",
+      "hash_type": "MD5",
+      "hash": "70db07bf62d8c70beeff2d7eb6cb9d09",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:29:55 UTC",
+      "reported_time_iso": "2026-12-29T05:29:55.000Z",
+      "hash_type": "MD5",
+      "hash": "97729d20a9dec4c273e55ca275a8d216",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:29:55 UTC",
+      "reported_time_iso": "2026-12-29T05:29:55.000Z",
+      "hash_type": "SHA256",
+      "hash": "5f3a08d736e153601fe87ec3f1195cfaba21f7d247a7cda7d0fc33023212df0a",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:29:55 UTC",
+      "reported_time_iso": "2026-12-29T05:29:55.000Z",
+      "hash_type": "SHA1",
+      "hash": "00cdb7ca00ac09a06aea091bb6478a6d0569b69a",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
       "reported_time": "2026-12-29 05:28:04 UTC",
       "reported_time_iso": "2026-12-29T05:28:04.000Z",
       "hash_type": "SHA1",
@@ -906,6 +3048,66 @@
         "Mirai",
         "Torii"
       ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:27:35 UTC",
+      "reported_time_iso": "2026-12-29T05:27:35.000Z",
+      "hash_type": "MD5",
+      "hash": "daae88fda51bee788e3f2a523040a95b",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Packed.VMProtect malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:27:35 UTC",
+      "reported_time_iso": "2026-12-29T05:27:35.000Z",
+      "hash_type": "SHA1",
+      "hash": "9600bc10431d7b8f0f97bf5fb7e09c609287a2c5",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Packed.VMProtect malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:27:35 UTC",
+      "reported_time_iso": "2026-12-29T05:27:35.000Z",
+      "hash_type": "SHA256",
+      "hash": "6a37818de1bc48a83bc2cab23cf95ee79302429e2f0f3e9a5e8c2ef218136620",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Packed.VMProtect malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:27:26 UTC",
+      "reported_time_iso": "2026-12-29T05:27:26.000Z",
+      "hash_type": "SHA1",
+      "hash": "f351da6e4bb1c8f5a65664e4c7c727440dd61ebd",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: AdaptixC2.A trojan malicious sandbox sample (score 74/100, ELF 64-bit LSB executable,...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:27:26 UTC",
+      "reported_time_iso": "2026-12-29T05:27:26.000Z",
+      "hash_type": "SHA256",
+      "hash": "36fe79c6f535be067a3d3166033d53091dd0b932d0f936ad663d6fd7917304ce",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: AdaptixC2.A trojan malicious sandbox sample (score 74/100, ELF 64-bit LSB executable,...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:27:26 UTC",
+      "reported_time_iso": "2026-12-29T05:27:26.000Z",
+      "hash_type": "MD5",
+      "hash": "1e064e10acd4af830996fc02c6a8a7a8",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: AdaptixC2.A trojan malicious sandbox sample (score 74/100, ELF 64-bit LSB executable,...)",
+      "tags": [],
       "confidence_tier": "HIGH"
     },
     {
@@ -952,6 +3154,36 @@
         "Mach-O"
       ],
       "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-29 05:26:29 UTC",
+      "reported_time_iso": "2026-12-29T05:26:29.000Z",
+      "hash_type": "SHA256",
+      "hash": "81f804837247c6d39ff75a553ec066ac5526b4cc3de7441eddb486f3bc396e1d",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.Dacic.17669 malicious sandbox sample (score 92/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:26:29 UTC",
+      "reported_time_iso": "2026-12-29T05:26:29.000Z",
+      "hash_type": "MD5",
+      "hash": "69d12461c1ee8e2cb32d8fc7e0a516b4",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.Dacic.17669 malicious sandbox sample (score 92/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:26:29 UTC",
+      "reported_time_iso": "2026-12-29T05:26:29.000Z",
+      "hash_type": "SHA1",
+      "hash": "64395f703831629e463cfe374fac24344aeb70d3",
+      "source": "Hybrid Analysis",
+      "reason": "Hybrid Analysis: Generic.Dacic.17669 malicious sandbox sample (score 92/100, PE32+ executable for MS Win...)",
+      "tags": [],
+      "confidence_tier": "HIGH"
     },
     {
       "reported_time": "2026-12-29 05:24:09 UTC",
@@ -1563,36 +3795,6 @@
       "confidence_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-29 05:00:29 UTC",
-      "reported_time_iso": "2026-12-29T05:00:29.000Z",
-      "hash_type": "MD5",
-      "hash": "e6d0e3e1c92a35d4638fd34969a6d755",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 05:00:29 UTC",
-      "reported_time_iso": "2026-12-29T05:00:29.000Z",
-      "hash_type": "SHA1",
-      "hash": "1f0b12a2229581c5854f56b4141d26cf568efccb",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 05:00:29 UTC",
-      "reported_time_iso": "2026-12-29T05:00:29.000Z",
-      "hash_type": "SHA256",
-      "hash": "1a099a2d87c4d083ca7a20dbde42e259cf2bb73d2b1d3cfe655151414a88221d",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
       "reported_time": "2026-12-29 05:00:09 UTC",
       "reported_time_iso": "2026-12-29T05:00:09.000Z",
       "hash_type": "MD5",
@@ -1633,116 +3835,6 @@
         "enthec"
       ],
       "confidence_tier": "LOW"
-    },
-    {
-      "reported_time": "2026-12-29 04:59:40 UTC",
-      "reported_time_iso": "2026-12-29T04:59:40.000Z",
-      "hash_type": "MD5",
-      "hash": "e8619cf01fba6175eddc19850f199da7",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Remcos malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:59:40 UTC",
-      "reported_time_iso": "2026-12-29T04:59:40.000Z",
-      "hash_type": "SHA1",
-      "hash": "d900104c1ae39f773310965f7584f6b1bd3a7d14",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Remcos malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:59:40 UTC",
-      "reported_time_iso": "2026-12-29T04:59:40.000Z",
-      "hash_type": "SHA256",
-      "hash": "805147dfd40f0d643b79fd6a0e24589b73f68edb7aa88bc0812fca2ad20ca93d",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Remcos malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:58:19 UTC",
-      "reported_time_iso": "2026-12-29T04:58:19.000Z",
-      "hash_type": "SHA1",
-      "hash": "9bec21a324a7fbda0aa0d5149a6d4cbc228a5657",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Bladabindi.HK.gen malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:58:19 UTC",
-      "reported_time_iso": "2026-12-29T04:58:19.000Z",
-      "hash_type": "MD5",
-      "hash": "6463052eaa0db45d0a25b1312ac324be",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Bladabindi.HK.gen malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:57:33 UTC",
-      "reported_time_iso": "2026-12-29T04:57:33.000Z",
-      "hash_type": "SHA1",
-      "hash": "b8bfe5417c40405f439ba9e7e697a027c2ec3eb4",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 70/100)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:57:33 UTC",
-      "reported_time_iso": "2026-12-29T04:57:33.000Z",
-      "hash_type": "MD5",
-      "hash": "05cb431b5b10e6fcb125610f7e7d0e02",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 70/100)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:57:33 UTC",
-      "reported_time_iso": "2026-12-29T04:57:33.000Z",
-      "hash_type": "SHA256",
-      "hash": "0180f7f733ef71e6d204aeb4dac4f79b7c534f0610db39169a7393f94b913155",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 70/100)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:56:04 UTC",
-      "reported_time_iso": "2026-12-29T04:56:04.000Z",
-      "hash_type": "SHA1",
-      "hash": "e56e6bea1b88d1ffc5032e7020303cf1d88deea8",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 95/100, ASCII text, with CRLF line...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:56:04 UTC",
-      "reported_time_iso": "2026-12-29T04:56:04.000Z",
-      "hash_type": "SHA256",
-      "hash": "9e9a3aa89866a025dda2db24584a152fa16cfd5d5589c8ff4ae892cb1ae1fe8f",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 95/100, ASCII text, with CRLF line...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:56:04 UTC",
-      "reported_time_iso": "2026-12-29T04:56:04.000Z",
-      "hash_type": "MD5",
-      "hash": "23d1f2a645b99b89f4d38bc494351da5",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 95/100, ASCII text, with CRLF line...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
     },
     {
       "reported_time": "2026-12-29 04:54:10 UTC",
@@ -1877,156 +3969,6 @@
       "confidence_tier": "LOW"
     },
     {
-      "reported_time": "2026-12-29 04:51:08 UTC",
-      "reported_time_iso": "2026-12-29T04:51:08.000Z",
-      "hash_type": "SHA256",
-      "hash": "94177dd2c0dfde353dcc1a5e08f43a73cff860955047271a84b5f05a777933fa",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 85/100, PE32+ executable for MS Win...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:51:08 UTC",
-      "reported_time_iso": "2026-12-29T04:51:08.000Z",
-      "hash_type": "MD5",
-      "hash": "34e4004bca7f35d2a8ad901ace388616",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 85/100, PE32+ executable for MS Win...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:51:08 UTC",
-      "reported_time_iso": "2026-12-29T04:51:08.000Z",
-      "hash_type": "SHA1",
-      "hash": "3434cf67173212f5ef03d85695b4973eee4e51e3",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 85/100, PE32+ executable for MS Win...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:50:53 UTC",
-      "reported_time_iso": "2026-12-29T04:50:53.000Z",
-      "hash_type": "SHA1",
-      "hash": "eb5311ab6658b06e424448f3672f20227ea90701",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Remcos malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:50:53 UTC",
-      "reported_time_iso": "2026-12-29T04:50:53.000Z",
-      "hash_type": "MD5",
-      "hash": "7bdef3f807a243f5b096c82f64658afe",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Remcos malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:50:53 UTC",
-      "reported_time_iso": "2026-12-29T04:50:53.000Z",
-      "hash_type": "SHA256",
-      "hash": "66ba947daf097f468a671e4413a747586ceb29ea67cfe396c30bb9e4e16bb426",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Remcos malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:49:49 UTC",
-      "reported_time_iso": "2026-12-29T04:49:49.000Z",
-      "hash_type": "MD5",
-      "hash": "c57cb7b040f542fb2d1edc59c0151c95",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 85/100, PE32+ executable for MS Win...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:49:49 UTC",
-      "reported_time_iso": "2026-12-29T04:49:49.000Z",
-      "hash_type": "SHA256",
-      "hash": "3c0111b721464673cede389e8a7263817bd50f6220d036bb4f3343d29ec13629",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 85/100, PE32+ executable for MS Win...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:49:49 UTC",
-      "reported_time_iso": "2026-12-29T04:49:49.000Z",
-      "hash_type": "SHA1",
-      "hash": "302eea3f13da2c4a0fe83c9f5b94a442a096c9ba",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 85/100, PE32+ executable for MS Win...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:49:12 UTC",
-      "reported_time_iso": "2026-12-29T04:49:12.000Z",
-      "hash_type": "SHA1",
-      "hash": "98402140332b0b723e96a5d578cf42a5482a74b1",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:49:12 UTC",
-      "reported_time_iso": "2026-12-29T04:49:12.000Z",
-      "hash_type": "SHA256",
-      "hash": "58b32ba76d5e575e26595a1d1fc860576fd95dff93c2b5c30736d8de075d9e34",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:49:12 UTC",
-      "reported_time_iso": "2026-12-29T04:49:12.000Z",
-      "hash_type": "MD5",
-      "hash": "456aba9da6c08f7f393b26701f1d9b40",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:47:47 UTC",
-      "reported_time_iso": "2026-12-29T04:47:47.000Z",
-      "hash_type": "MD5",
-      "hash": "e7bad2ef2a596f37257f994f639a6d1e",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Remcos malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:47:47 UTC",
-      "reported_time_iso": "2026-12-29T04:47:47.000Z",
-      "hash_type": "SHA1",
-      "hash": "b471ebdf8e37cfd6c2d3f825f92771172ade24b3",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Remcos malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:47:47 UTC",
-      "reported_time_iso": "2026-12-29T04:47:47.000Z",
-      "hash_type": "SHA256",
-      "hash": "838c98e0877326127fbf3579fb653532e48aa90290c5017dfe554c16f190d224",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Remcos malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
       "reported_time": "2026-12-29 04:42:15 UTC",
       "reported_time_iso": "2026-12-29T04:42:15.000Z",
       "hash_type": "SHA256",
@@ -2070,36 +4012,6 @@
         "sh"
       ],
       "confidence_tier": "LOW"
-    },
-    {
-      "reported_time": "2026-12-29 04:42:10 UTC",
-      "reported_time_iso": "2026-12-29T04:42:10.000Z",
-      "hash_type": "SHA1",
-      "hash": "bc9ab108c91ceb89cbad2222f685a7208427f7f9",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Trojan.Generic malicious sandbox sample (score 76/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:42:10 UTC",
-      "reported_time_iso": "2026-12-29T04:42:10.000Z",
-      "hash_type": "MD5",
-      "hash": "4ce62e2b85e5b589638a6e173d8298b7",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Trojan.Generic malicious sandbox sample (score 76/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:42:10 UTC",
-      "reported_time_iso": "2026-12-29T04:42:10.000Z",
-      "hash_type": "SHA256",
-      "hash": "1eb096f3e09ce31ec8db9a03337cfce9794d22f27e47fe7da4a12fc7a6022a93",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Trojan.Generic malicious sandbox sample (score 76/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
     },
     {
       "reported_time": "2026-12-29 04:42:05 UTC",
@@ -2183,36 +4095,6 @@
       "confidence_tier": "LOW"
     },
     {
-      "reported_time": "2026-12-29 04:41:24 UTC",
-      "reported_time_iso": "2026-12-29T04:41:24.000Z",
-      "hash_type": "MD5",
-      "hash": "fddc5972e1e43f91f39f6fb163ee431b",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Gen:Variant.MSILHeracles malicious sandbox sample (score 90/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:41:24 UTC",
-      "reported_time_iso": "2026-12-29T04:41:24.000Z",
-      "hash_type": "SHA256",
-      "hash": "b72e087c08d3346164f1e4b4e8266e32856079900789e06fc92aab2f89bb4cb6",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Gen:Variant.MSILHeracles malicious sandbox sample (score 90/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:41:24 UTC",
-      "reported_time_iso": "2026-12-29T04:41:24.000Z",
-      "hash_type": "SHA1",
-      "hash": "7bd8e4f3f7022e724536392a67c900de1e47bd4c",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Gen:Variant.MSILHeracles malicious sandbox sample (score 90/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
       "reported_time": "2026-12-29 04:40:44 UTC",
       "reported_time_iso": "2026-12-29T04:40:44.000Z",
       "hash_type": "SHA256",
@@ -2255,36 +4137,6 @@
         "honeypot",
         "Mirai"
       ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:40:29 UTC",
-      "reported_time_iso": "2026-12-29T04:40:29.000Z",
-      "hash_type": "MD5",
-      "hash": "ad25f7ebfaa283ba7dfde63346c3c2d0",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 85/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:40:29 UTC",
-      "reported_time_iso": "2026-12-29T04:40:29.000Z",
-      "hash_type": "SHA1",
-      "hash": "2bb00308db14c2c231ef713b5d5386ab7216eee5",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 85/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:40:29 UTC",
-      "reported_time_iso": "2026-12-29T04:40:29.000Z",
-      "hash_type": "SHA256",
-      "hash": "2840e0656e0c4c3bde3951a34237d1637d55259b18ab9c7f409b745d1b7d4b59",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 85/100, PE32 executable for MS Wind...)",
-      "tags": [],
       "confidence_tier": "HIGH"
     },
     {
@@ -2378,516 +4230,6 @@
       "confidence_tier": "LOW"
     },
     {
-      "reported_time": "2026-12-29 04:37:14 UTC",
-      "reported_time_iso": "2026-12-29T04:37:14.000Z",
-      "hash_type": "MD5",
-      "hash": "dabe7391b4eeb82e3a902f8435b4f71f",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:37:14 UTC",
-      "reported_time_iso": "2026-12-29T04:37:14.000Z",
-      "hash_type": "SHA1",
-      "hash": "2a1564863c4fc2edd8fbe32913b85d22261680f7",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:37:14 UTC",
-      "reported_time_iso": "2026-12-29T04:37:14.000Z",
-      "hash_type": "SHA256",
-      "hash": "265f21977abaae331dfd5d58e8afa65eaf780f6571c155926af6cbba0f493984",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:32:04 UTC",
-      "reported_time_iso": "2026-12-29T04:32:04.000Z",
-      "hash_type": "SHA256",
-      "hash": "e4638d24b6fcf6a87f219f16eb11d9c8fdab60ff7b139bd1eb4fd9c9c819f0c4",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: IL:Trojan.AsyncRAT malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:32:04 UTC",
-      "reported_time_iso": "2026-12-29T04:32:04.000Z",
-      "hash_type": "MD5",
-      "hash": "9a1d0c74b369ce63cdd64bfd4c826084",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: IL:Trojan.AsyncRAT malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:32:04 UTC",
-      "reported_time_iso": "2026-12-29T04:32:04.000Z",
-      "hash_type": "SHA1",
-      "hash": "54ba8015f482f305011d397d5cdb7f2efeec8d35",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: IL:Trojan.AsyncRAT malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:31:18 UTC",
-      "reported_time_iso": "2026-12-29T04:31:18.000Z",
-      "hash_type": "SHA1",
-      "hash": "f545b1fd95a34d85618cc77aa952b697b22f9c64",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32+ executable for MS Win...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:31:18 UTC",
-      "reported_time_iso": "2026-12-29T04:31:18.000Z",
-      "hash_type": "SHA256",
-      "hash": "e2354c7cb02306666e9c02a8702c3948f34233a48fa85e72bd7da2b40267f88a",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32+ executable for MS Win...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:31:18 UTC",
-      "reported_time_iso": "2026-12-29T04:31:18.000Z",
-      "hash_type": "MD5",
-      "hash": "8dfac71c2c1f1993d77a9e9224b93308",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32+ executable for MS Win...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:27:40 UTC",
-      "reported_time_iso": "2026-12-29T04:27:40.000Z",
-      "hash_type": "MD5",
-      "hash": "f62e0d79f8f442903fd5f4f5e9bc47ee",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Filecoder.Locky malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:27:40 UTC",
-      "reported_time_iso": "2026-12-29T04:27:40.000Z",
-      "hash_type": "SHA256",
-      "hash": "8a58444a95e38acdb229aa1fcbfe207e685d1fb095b4915b7e85ea37a940bab0",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Filecoder.Locky malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:27:40 UTC",
-      "reported_time_iso": "2026-12-29T04:27:40.000Z",
-      "hash_type": "SHA1",
-      "hash": "1f735d691e92301fe06447028f92949bf385301b",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Filecoder.Locky malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:27:37 UTC",
-      "reported_time_iso": "2026-12-29T04:27:37.000Z",
-      "hash_type": "SHA256",
-      "hash": "c373461d6bb5cc0cfc8f71d5ee8cc1b309b8491c854353ad3142323f0e5ec959",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:27:37 UTC",
-      "reported_time_iso": "2026-12-29T04:27:37.000Z",
-      "hash_type": "SHA1",
-      "hash": "61df0dc590ec954880efdce32171c47e230bcdb2",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:27:37 UTC",
-      "reported_time_iso": "2026-12-29T04:27:37.000Z",
-      "hash_type": "MD5",
-      "hash": "02870d11597fa1069245d59eff108a2d",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:26:16 UTC",
-      "reported_time_iso": "2026-12-29T04:26:16.000Z",
-      "hash_type": "SHA256",
-      "hash": "d7b5612c236258349b0da8929440782e2b7d3a635adadb99b3d3f66c1f9cdf94",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: LINUX.Agent malicious sandbox sample (score 100/100, ELF 64-bit LSB executable,...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:26:16 UTC",
-      "reported_time_iso": "2026-12-29T04:26:16.000Z",
-      "hash_type": "MD5",
-      "hash": "92a7db686b67ae85cfda4a5836af3fa2",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: LINUX.Agent malicious sandbox sample (score 100/100, ELF 64-bit LSB executable,...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:26:16 UTC",
-      "reported_time_iso": "2026-12-29T04:26:16.000Z",
-      "hash_type": "SHA1",
-      "hash": "37d507f597dbfa4a9b76766eb2eecc66dc865ac9",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: LINUX.Agent malicious sandbox sample (score 100/100, ELF 64-bit LSB executable,...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:26:02 UTC",
-      "reported_time_iso": "2026-12-29T04:26:02.000Z",
-      "hash_type": "SHA1",
-      "hash": "a16f35939c4cbb0a5f9e8ab6de3d6e89e1f65410",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:26:02 UTC",
-      "reported_time_iso": "2026-12-29T04:26:02.000Z",
-      "hash_type": "MD5",
-      "hash": "6d032fa50b9e63b870df3a0935c5e295",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:26:02 UTC",
-      "reported_time_iso": "2026-12-29T04:26:02.000Z",
-      "hash_type": "SHA256",
-      "hash": "5887531df9473ccf2e8ba404fabfd741616917d7e7890a230e3f659b6985458c",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:24:06 UTC",
-      "reported_time_iso": "2026-12-29T04:24:06.000Z",
-      "hash_type": "SHA1",
-      "hash": "c25695c60a78623e996c5e3032c5d4ba734f48b0",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32+ executable for MS Win...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:24:06 UTC",
-      "reported_time_iso": "2026-12-29T04:24:06.000Z",
-      "hash_type": "MD5",
-      "hash": "6fe352426bc19612118315f97042ef96",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32+ executable for MS Win...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:24:06 UTC",
-      "reported_time_iso": "2026-12-29T04:24:06.000Z",
-      "hash_type": "SHA256",
-      "hash": "1a7cfef7ea0317dfebe8bd1222dbe796818cc259e89af64e83fd5e691c25daf7",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32+ executable for MS Win...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:23:59 UTC",
-      "reported_time_iso": "2026-12-29T04:23:59.000Z",
-      "hash_type": "SHA1",
-      "hash": "b48d5587a0cc40a4fb4859ded1a8bb9e030a733f",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware_100.0 malicious sandbox sample (score 81/100, PE32+ executable for MS Win...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:23:59 UTC",
-      "reported_time_iso": "2026-12-29T04:23:59.000Z",
-      "hash_type": "SHA256",
-      "hash": "b3d43e51099094014721fb8ea7c616cba92466d38f3b7257e24062a8862c25d5",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware_100.0 malicious sandbox sample (score 81/100, PE32+ executable for MS Win...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:23:59 UTC",
-      "reported_time_iso": "2026-12-29T04:23:59.000Z",
-      "hash_type": "MD5",
-      "hash": "8fec87d488112ef97dbff03e750bf09b",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware_100.0 malicious sandbox sample (score 81/100, PE32+ executable for MS Win...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:23:37 UTC",
-      "reported_time_iso": "2026-12-29T04:23:37.000Z",
-      "hash_type": "SHA256",
-      "hash": "ea4349aa6496ef6110da885ace7cb0f4134171933ae0ad648dfd0ba7aecb0573",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:23:37 UTC",
-      "reported_time_iso": "2026-12-29T04:23:37.000Z",
-      "hash_type": "SHA1",
-      "hash": "e3a0c052578de380a423c4c8d08fb430ba1ca05f",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:23:37 UTC",
-      "reported_time_iso": "2026-12-29T04:23:37.000Z",
-      "hash_type": "MD5",
-      "hash": "365b3523ae0b24c49274b22a2bd8b302",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:22:24 UTC",
-      "reported_time_iso": "2026-12-29T04:22:24.000Z",
-      "hash_type": "SHA1",
-      "hash": "dd89002761ba9d41b01743fa9728af67573a6708",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 80/100, Composite Document File V2...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:22:24 UTC",
-      "reported_time_iso": "2026-12-29T04:22:24.000Z",
-      "hash_type": "MD5",
-      "hash": "a19e734901871bdf1b8c026a0d2f435c",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 80/100, Composite Document File V2...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:22:24 UTC",
-      "reported_time_iso": "2026-12-29T04:22:24.000Z",
-      "hash_type": "SHA256",
-      "hash": "5220ec4033c3f46d38fa08cc74f399e8f4d1bbd27db63db4795b6511d861cd3b",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 80/100, Composite Document File V2...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:22:21 UTC",
-      "reported_time_iso": "2026-12-29T04:22:21.000Z",
-      "hash_type": "SHA1",
-      "hash": "8b4596566704ec80b51227e03a83077991d22a66",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:22:21 UTC",
-      "reported_time_iso": "2026-12-29T04:22:21.000Z",
-      "hash_type": "MD5",
-      "hash": "63316475f15a3ee9f59b3f1bbb45b66f",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:22:21 UTC",
-      "reported_time_iso": "2026-12-29T04:22:21.000Z",
-      "hash_type": "SHA256",
-      "hash": "5ce7b195e36ddde718d963050fd4f11ed87262c2c6572546fe2ffea6031f159e",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:22:03 UTC",
-      "reported_time_iso": "2026-12-29T04:22:03.000Z",
-      "hash_type": "SHA256",
-      "hash": "787c27ec1b5afaf65cd5083610360d69a1246ec9455e10920a84c0afca848956",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:22:03 UTC",
-      "reported_time_iso": "2026-12-29T04:22:03.000Z",
-      "hash_type": "SHA1",
-      "hash": "7199ffcf98f51b9a8d7b2291d0e34e343467c811",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:22:03 UTC",
-      "reported_time_iso": "2026-12-29T04:22:03.000Z",
-      "hash_type": "MD5",
-      "hash": "31d4c1dbd314bf7e9347f93c4f31369c",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:21:13 UTC",
-      "reported_time_iso": "2026-12-29T04:21:13.000Z",
-      "hash_type": "SHA256",
-      "hash": "886f6fa133c10ce33828ffbf7c42a4c33c579ba16ea887b2cbc035fe3afc33fb",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:21:13 UTC",
-      "reported_time_iso": "2026-12-29T04:21:13.000Z",
-      "hash_type": "SHA1",
-      "hash": "475f805240b3a14b8553a5adaa9e8ee054ccdc94",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:21:13 UTC",
-      "reported_time_iso": "2026-12-29T04:21:13.000Z",
-      "hash_type": "MD5",
-      "hash": "1b54f6eeaa95025fe5709618033133b8",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:19:38 UTC",
-      "reported_time_iso": "2026-12-29T04:19:38.000Z",
-      "hash_type": "SHA1",
-      "hash": "94bf52130c0a2a09f6ffb26111ca06676ebb9bae",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:19:38 UTC",
-      "reported_time_iso": "2026-12-29T04:19:38.000Z",
-      "hash_type": "SHA256",
-      "hash": "5cc4d6b864a27635ebaf3d1fe7a8e184e4d3fff76883b969e3289f7affbda842",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:19:38 UTC",
-      "reported_time_iso": "2026-12-29T04:19:38.000Z",
-      "hash_type": "MD5",
-      "hash": "39fce9fd78281bfd73594e40f492874d",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:17:37 UTC",
-      "reported_time_iso": "2026-12-29T04:17:37.000Z",
-      "hash_type": "SHA256",
-      "hash": "f805af6669b8de3e676a33f56185a30c4cb5f1200483cfcb9f72dd2c9c00b8f5",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 76/100, DOS batch file, ASCII text,...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:17:37 UTC",
-      "reported_time_iso": "2026-12-29T04:17:37.000Z",
-      "hash_type": "SHA1",
-      "hash": "358d469236b382759ba9a1d748d3a0945dce1707",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 76/100, DOS batch file, ASCII text,...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:17:37 UTC",
-      "reported_time_iso": "2026-12-29T04:17:37.000Z",
-      "hash_type": "MD5",
-      "hash": "1e7caea60189f8358995f3e876b61846",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 76/100, DOS batch file, ASCII text,...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:13:56 UTC",
-      "reported_time_iso": "2026-12-29T04:13:56.000Z",
-      "hash_type": "SHA256",
-      "hash": "e8dc5a01f48c8cd0cda5e0c4682b623e79f4b4fcdacc06a1e6afe882308db8ca",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: TrojWare.TrojanDownloader.Redosdru malicious sandbox sample (score 77/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:13:56 UTC",
-      "reported_time_iso": "2026-12-29T04:13:56.000Z",
-      "hash_type": "SHA1",
-      "hash": "d83cb3cfa6e39f5442f2bbf4eb21707c52d6b3f0",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: TrojWare.TrojanDownloader.Redosdru malicious sandbox sample (score 77/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:13:56 UTC",
-      "reported_time_iso": "2026-12-29T04:13:56.000Z",
-      "hash_type": "MD5",
-      "hash": "cfb96c6f9ace82cb1bae0edc3f501ca7",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: TrojWare.TrojanDownloader.Redosdru malicious sandbox sample (score 77/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
       "reported_time": "2026-12-29 04:09:10 UTC",
       "reported_time_iso": "2026-12-29T04:09:10.000Z",
       "hash_type": "MD5",
@@ -2930,96 +4272,6 @@
         "elf",
         "honeypot"
       ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:06:50 UTC",
-      "reported_time_iso": "2026-12-29T04:06:50.000Z",
-      "hash_type": "MD5",
-      "hash": "5b8b96166c1ad3f82bed299d0a73902c",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: W32.MalwareX malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:06:50 UTC",
-      "reported_time_iso": "2026-12-29T04:06:50.000Z",
-      "hash_type": "SHA1",
-      "hash": "415ad99a7d00b7b0c6530a9c3e94614c90e5f1d3",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: W32.MalwareX malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:06:50 UTC",
-      "reported_time_iso": "2026-12-29T04:06:50.000Z",
-      "hash_type": "SHA256",
-      "hash": "09fb4fb538f1ac51884a52cac64a8b51493351a4ab6b32da08dc1af9920143a9",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: W32.MalwareX malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:06:33 UTC",
-      "reported_time_iso": "2026-12-29T04:06:33.000Z",
-      "hash_type": "SHA256",
-      "hash": "dab4df620ada5b75ee0f6990795eb19b03c2c7e238d16600f788cc539180f6ec",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Gen:Variant.Draftor malicious sandbox sample (score 79/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:06:33 UTC",
-      "reported_time_iso": "2026-12-29T04:06:33.000Z",
-      "hash_type": "MD5",
-      "hash": "d9994c6ea392580902b9caf12c2ecc19",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Gen:Variant.Draftor malicious sandbox sample (score 79/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:06:33 UTC",
-      "reported_time_iso": "2026-12-29T04:06:33.000Z",
-      "hash_type": "SHA1",
-      "hash": "6dffda8309407698ae591ee0d36e78abd98ac747",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Gen:Variant.Draftor malicious sandbox sample (score 79/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:06:29 UTC",
-      "reported_time_iso": "2026-12-29T04:06:29.000Z",
-      "hash_type": "SHA1",
-      "hash": "fb3f3a04204f0f10d46f73f39f48dee99a961334",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 74/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:06:29 UTC",
-      "reported_time_iso": "2026-12-29T04:06:29.000Z",
-      "hash_type": "SHA256",
-      "hash": "7b28749d366f248002cfb5381c90e00d50cf9e4a227b0b7a5ac1e65f02fc38a3",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 74/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:06:29 UTC",
-      "reported_time_iso": "2026-12-29T04:06:29.000Z",
-      "hash_type": "MD5",
-      "hash": "16e0c1f00dc9360849917d371659eda8",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: Malware malicious sandbox sample (score 74/100, PE32 executable for MS Wind...)",
-      "tags": [],
       "confidence_tier": "HIGH"
     },
     {
@@ -3111,36 +4363,6 @@
         "polymorphic"
       ],
       "confidence_tier": "LOW"
-    },
-    {
-      "reported_time": "2026-12-29 04:02:42 UTC",
-      "reported_time_iso": "2026-12-29T04:02:42.000Z",
-      "hash_type": "MD5",
-      "hash": "c520849b423038ebb3414df87f3890ea",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: UDS:Hacktool.KMSAuto.gen malicious sandbox sample (score 86/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:02:42 UTC",
-      "reported_time_iso": "2026-12-29T04:02:42.000Z",
-      "hash_type": "SHA256",
-      "hash": "5bc0031184ad07042e9395336030f951c5d4022c2dd318d6a390b9b64c60a94c",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: UDS:Hacktool.KMSAuto.gen malicious sandbox sample (score 86/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 04:02:42 UTC",
-      "reported_time_iso": "2026-12-29T04:02:42.000Z",
-      "hash_type": "SHA1",
-      "hash": "39d9f5e8097faecfa2ebd470acb24ed86f367e2e",
-      "source": "Hybrid Analysis",
-      "reason": "Hybrid Analysis: UDS:Hacktool.KMSAuto.gen malicious sandbox sample (score 86/100, PE32 executable for MS Wind...)",
-      "tags": [],
-      "confidence_tier": "HIGH"
     },
     {
       "reported_time": "2026-12-29 03:52:15 UTC",
@@ -5282,162 +6504,6 @@
       "confidence_tier": "LOW"
     },
     {
-      "reported_time": "2026-12-29 02:41:43 UTC",
-      "reported_time_iso": "2026-12-29T02:41:43.000Z",
-      "hash_type": "SHA256",
-      "hash": "d1dfab7b900a878f3d92f819c01ccaef26b4360b0e6444bd71f9ba29eb48e351",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Unclassified malware sample (sh, file: d1dfab7b900a878f3d92f819c01ccaef26b4360b0e6444bd71f9ba29eb48e351) [tags: CoinMiner, sh]",
-      "tags": [
-        "CoinMiner",
-        "sh"
-      ],
-      "confidence_tier": "LOW"
-    },
-    {
-      "reported_time": "2026-12-29 02:41:43 UTC",
-      "reported_time_iso": "2026-12-29T02:41:43.000Z",
-      "hash_type": "MD5",
-      "hash": "4eac9b6a4f8dabdf6a81e6cb714346fd",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Unclassified malware sample (sh, file: d1dfab7b900a878f3d92f819c01ccaef26b4360b0e6444bd71f9ba29eb48e351) [tags: CoinMiner, sh]",
-      "tags": [
-        "CoinMiner",
-        "sh"
-      ],
-      "confidence_tier": "LOW"
-    },
-    {
-      "reported_time": "2026-12-29 02:41:43 UTC",
-      "reported_time_iso": "2026-12-29T02:41:43.000Z",
-      "hash_type": "SHA1",
-      "hash": "396f3178d4ea6bce739b00f2f92c6b4f70aeb4a5",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Unclassified malware sample (sh, file: d1dfab7b900a878f3d92f819c01ccaef26b4360b0e6444bd71f9ba29eb48e351) [tags: CoinMiner, sh]",
-      "tags": [
-        "CoinMiner",
-        "sh"
-      ],
-      "confidence_tier": "LOW"
-    },
-    {
-      "reported_time": "2026-12-29 02:41:35 UTC",
-      "reported_time_iso": "2026-12-29T02:41:35.000Z",
-      "hash_type": "MD5",
-      "hash": "d4a2804ad7041acb5097418cc51cade3",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Unclassified malware sample (sh, file: 9edb7f4e4058c55ff6d264fcae555a925d2a0abc4401ac0225d44ca5dab164b1) [tags: CoinMiner, sh]",
-      "tags": [
-        "CoinMiner",
-        "sh"
-      ],
-      "confidence_tier": "LOW"
-    },
-    {
-      "reported_time": "2026-12-29 02:41:35 UTC",
-      "reported_time_iso": "2026-12-29T02:41:35.000Z",
-      "hash_type": "SHA1",
-      "hash": "d01dbe353443bcd27bf99de20ae0e6ef485ed4c6",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Unclassified malware sample (sh, file: 9edb7f4e4058c55ff6d264fcae555a925d2a0abc4401ac0225d44ca5dab164b1) [tags: CoinMiner, sh]",
-      "tags": [
-        "CoinMiner",
-        "sh"
-      ],
-      "confidence_tier": "LOW"
-    },
-    {
-      "reported_time": "2026-12-29 02:41:35 UTC",
-      "reported_time_iso": "2026-12-29T02:41:35.000Z",
-      "hash_type": "SHA256",
-      "hash": "9edb7f4e4058c55ff6d264fcae555a925d2a0abc4401ac0225d44ca5dab164b1",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Unclassified malware sample (sh, file: 9edb7f4e4058c55ff6d264fcae555a925d2a0abc4401ac0225d44ca5dab164b1) [tags: CoinMiner, sh]",
-      "tags": [
-        "CoinMiner",
-        "sh"
-      ],
-      "confidence_tier": "LOW"
-    },
-    {
-      "reported_time": "2026-12-29 02:41:28 UTC",
-      "reported_time_iso": "2026-12-29T02:41:28.000Z",
-      "hash_type": "MD5",
-      "hash": "cd4e8de560917c3b5a0e1828d2e384eb",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Unclassified malware sample (sh, file: b86d79ad674e918344834d16e859e8ec819f585a512363aeba9eaa8f36e2337d) [tags: CoinMiner, sh]",
-      "tags": [
-        "CoinMiner",
-        "sh"
-      ],
-      "confidence_tier": "LOW"
-    },
-    {
-      "reported_time": "2026-12-29 02:41:28 UTC",
-      "reported_time_iso": "2026-12-29T02:41:28.000Z",
-      "hash_type": "SHA256",
-      "hash": "b86d79ad674e918344834d16e859e8ec819f585a512363aeba9eaa8f36e2337d",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Unclassified malware sample (sh, file: b86d79ad674e918344834d16e859e8ec819f585a512363aeba9eaa8f36e2337d) [tags: CoinMiner, sh]",
-      "tags": [
-        "CoinMiner",
-        "sh"
-      ],
-      "confidence_tier": "LOW"
-    },
-    {
-      "reported_time": "2026-12-29 02:41:28 UTC",
-      "reported_time_iso": "2026-12-29T02:41:28.000Z",
-      "hash_type": "SHA1",
-      "hash": "11d0032809b4442a0841d8d0701e5225aba55c1b",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Unclassified malware sample (sh, file: b86d79ad674e918344834d16e859e8ec819f585a512363aeba9eaa8f36e2337d) [tags: CoinMiner, sh]",
-      "tags": [
-        "CoinMiner",
-        "sh"
-      ],
-      "confidence_tier": "LOW"
-    },
-    {
-      "reported_time": "2026-12-29 02:41:21 UTC",
-      "reported_time_iso": "2026-12-29T02:41:21.000Z",
-      "hash_type": "MD5",
-      "hash": "ea65037c88e1f6911860d14932fabee0",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Unclassified malware sample (sh, file: e5229fb55ee2482772f276cf8ca67083a41385c098d053fd52b7c4ebcac414de) [tags: CoinMiner, sh]",
-      "tags": [
-        "CoinMiner",
-        "sh"
-      ],
-      "confidence_tier": "LOW"
-    },
-    {
-      "reported_time": "2026-12-29 02:41:21 UTC",
-      "reported_time_iso": "2026-12-29T02:41:21.000Z",
-      "hash_type": "SHA256",
-      "hash": "e5229fb55ee2482772f276cf8ca67083a41385c098d053fd52b7c4ebcac414de",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Unclassified malware sample (sh, file: e5229fb55ee2482772f276cf8ca67083a41385c098d053fd52b7c4ebcac414de) [tags: CoinMiner, sh]",
-      "tags": [
-        "CoinMiner",
-        "sh"
-      ],
-      "confidence_tier": "LOW"
-    },
-    {
-      "reported_time": "2026-12-29 02:41:21 UTC",
-      "reported_time_iso": "2026-12-29T02:41:21.000Z",
-      "hash_type": "SHA1",
-      "hash": "2c254d23ddc1abc28ed514f891add5c91269f241",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Unclassified malware sample (sh, file: e5229fb55ee2482772f276cf8ca67083a41385c098d053fd52b7c4ebcac414de) [tags: CoinMiner, sh]",
-      "tags": [
-        "CoinMiner",
-        "sh"
-      ],
-      "confidence_tier": "LOW"
-    },
-    {
       "reported_time": "2026-12-29 02:37:48 UTC",
       "reported_time_iso": "2026-12-29T02:37:48.000Z",
       "hash_type": "SHA256",
@@ -5449,78 +6515,6 @@
         "ClickFix",
         "Foxveil",
         "macOS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 02:37:46 UTC",
-      "reported_time_iso": "2026-12-29T02:37:46.000Z",
-      "hash_type": "MD5",
-      "hash": "ca703357926729b10295ed858177dd24",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Unclassified malware sample (macho, file: macho_41ef9dea1902.bin) [tags: ClickFix, Foxveil, loader, Mach-O]",
-      "tags": [
-        "ClickFix",
-        "Foxveil",
-        "loader",
-        "Mach-O"
-      ],
-      "confidence_tier": "LOW"
-    },
-    {
-      "reported_time": "2026-12-29 02:37:46 UTC",
-      "reported_time_iso": "2026-12-29T02:37:46.000Z",
-      "hash_type": "SHA1",
-      "hash": "ae7d7454c628b60681a4ab640860f7a1ce68bc95",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Unclassified malware sample (macho, file: macho_41ef9dea1902.bin) [tags: ClickFix, Foxveil, loader, Mach-O]",
-      "tags": [
-        "ClickFix",
-        "Foxveil",
-        "loader",
-        "Mach-O"
-      ],
-      "confidence_tier": "LOW"
-    },
-    {
-      "reported_time": "2026-12-29 02:37:04 UTC",
-      "reported_time_iso": "2026-12-29T02:37:04.000Z",
-      "hash_type": "SHA1",
-      "hash": "d892565ec270f47ca160ec777c91b7f9dac49dc3",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Mirai malware sample (elf, file: nklmpsl) [tags: elf, Mirai, Torii]",
-      "tags": [
-        "elf",
-        "Mirai",
-        "Torii"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 02:37:04 UTC",
-      "reported_time_iso": "2026-12-29T02:37:04.000Z",
-      "hash_type": "SHA256",
-      "hash": "8348371fad00cf6480e0779b30433c3186104fca8dda1b8f9de4b21fae929916",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Mirai malware sample (elf, file: nklmpsl) [tags: elf, Mirai, Torii]",
-      "tags": [
-        "elf",
-        "Mirai",
-        "Torii"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 02:37:04 UTC",
-      "reported_time_iso": "2026-12-29T02:37:04.000Z",
-      "hash_type": "MD5",
-      "hash": "2ee3ad28bbacaf34e474339af36656c6",
-      "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Mirai malware sample (elf, file: nklmpsl) [tags: elf, Mirai, Torii]",
-      "tags": [
-        "elf",
-        "Mirai",
-        "Torii"
       ],
       "confidence_tier": "HIGH"
     },
@@ -33840,34 +34834,6 @@
         "ClickFix",
         "Foxveil",
         "macOS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 06:44:17 UTC",
-      "reported_time_iso": "2026-12-22T06:44:17.000Z",
-      "hash_type": "SHA256",
-      "hash": "c73a434064deacf2e51a13667f853a22b94620f192fc322f512ae745a9dc83da",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 50% [tags: elf, telnet]",
-      "tags": [
-        "elf",
-        "telnet"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 06:36:57 UTC",
-      "reported_time_iso": "2026-12-22T06:36:57.000Z",
-      "hash_type": "SHA256",
-      "hash": "b8615e053aa14736257f9917b4e3218c1a6af6ff563299a2afbd3fcf1f737890",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 100% [tags: Android, GhostBatRAT, PrivaraUnmask, TAJAPPS]",
-      "tags": [
-        "Android",
-        "GhostBatRAT",
-        "PrivaraUnmask",
-        "TAJAPPS"
       ],
       "confidence_tier": "HIGH"
     }
