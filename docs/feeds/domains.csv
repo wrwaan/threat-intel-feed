@@ -1,4 +1,8 @@
 reported_time_iso,domain,confidence_tier,source,reason,tags
+2026-12-29T16:55:37.000Z,akcamur.ru,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: ClickFix, compromised]",ClickFix;compromised
+2026-12-29T16:55:36.000Z,kse.construction,HIGH,ThreatFox,"ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: compromised, etherhide]",compromised;etherhide
+2026-12-29T16:50:29.000Z,edge-ea9e9f33.cf-s3v46mzw.workers.dev,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",drainer;WalletDrainer
+2026-12-29T16:34:43.000Z,offerup-verif.offerverif.help,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 95% [tags: Android, NetAxiom, PrivaraUnmask, TAJAPPS]",Android;NetAxiom;PrivaraUnmask;TAJAPPS
 2026-12-29T16:30:19.000Z,onixone.com.co,HIGH,OpenPhish,OpenPhish: Active phishing domain,
 2026-12-29T16:10:40.000Z,lofiewuw.xyz,HIGH,ThreatFox,"ThreatFox: Unknown Loader - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: etherhiding, FakeAgent, SectopRAT]",etherhiding;FakeAgent;SectopRAT
 2026-12-29T16:05:34.000Z,bf.bukuimpi138.org,HIGH,ThreatFox,"ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",Vidar
@@ -43,7 +47,6 @@ reported_time_iso,domain,confidence_tier,source,reason,tags
 2026-12-29T15:07:55.000Z,hub-d1b1f177.cf-11n2tbgu.workers.dev,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",drainer;WalletDrainer
 2026-12-29T15:07:54.000Z,app-81308e93.cf-gd8qraxm.workers.dev,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",drainer;WalletDrainer
 2026-12-29T15:07:53.000Z,marmorariaserrana.com.br,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: ClickFix, validin]",ClickFix;validin
-2026-12-29T15:07:51.000Z,akcamur.ru,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: ClickFix, validin]",ClickFix;validin
 2026-12-29T15:07:50.000Z,svc-b6059e53.cf-9nq3a63r.workers.dev,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",drainer;WalletDrainer
 2026-12-29T15:07:50.000Z,blood-soft.com,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 100%",
 2026-12-29T15:07:49.000Z,run-c968a906.cf-o0s3ofyn.workers.dev,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",drainer;WalletDrainer
@@ -2511,7 +2514,7 @@ reported_time_iso,domain,confidence_tier,source,reason,tags
 2026-12-29T08:26:29.000Z,app-e79ff442.siostock.workers.dev,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",drainer;WalletDrainer
 2026-12-29T08:26:27.000Z,svc-4e13c920.cf-gdkotpp0.workers.dev,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",drainer;WalletDrainer
 2026-12-29T08:26:27.000Z,rbxlop.pro,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Discord, infostealer, nvidia, rbxlop]",Discord;infostealer;nvidia;rbxlop
-2026-12-29T08:26:26.000Z,push.shortad.net,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: Downloader, Node.js, persistence]",Downloader;Node.js;persistence
+2026-12-29T08:26:26.000Z,push.shortad.net,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: Downloader, Node.js, persistence]",Downloader;Node.js;persistence
 2026-12-29T08:26:25.000Z,loprb.pro,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Discord, infostealer, loprb, roblox]",Discord;infostealer;loprb;roblox
 2026-12-29T08:26:23.000Z,bloxstrap.club,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: chrome-extension, cookie-stealer, roblox, stealer]",chrome-extension;cookie-stealer;roblox;stealer
 2026-12-29T08:26:23.000Z,app-50a4f85a.cf-hya895t3.workers.dev,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",drainer;WalletDrainer
@@ -2603,6 +2606,24 @@ reported_time_iso,domain,confidence_tier,source,reason,tags
 2026-12-28T18:05:34.000Z,j1.bukanslotgacor.com,HIGH,ThreatFox,"ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",Vidar
 2026-12-28T17:44:10.000Z,apkgelora.pages.dev,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: Android, PrivaraUnmask, TAJAPPS]",Android;PrivaraUnmask;TAJAPPS
 2026-12-28T17:27:06.000Z,shopdiscounters.com,HIGH,ThreatFox,"ThreatFox: MacSync - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClickFix, macOS, MacSync]",ClickFix;macOS;MacSync
+2026-12-28T17:24:16.000Z,update.tap-vpns.top,MEDIUM,AlienVault OTX,AlienVault OTX: Abuse With RMMs: The Needle in a Haystack,
+2026-12-28T17:24:16.000Z,support.open-port-vpn.top,MEDIUM,AlienVault OTX,AlienVault OTX: Abuse With RMMs: The Needle in a Haystack,
+2026-12-28T17:24:16.000Z,support.open-port-online.xyz,MEDIUM,AlienVault OTX,AlienVault OTX: Abuse With RMMs: The Needle in a Haystack,
+2026-12-28T17:24:16.000Z,safe.trusts-vpns.top,MEDIUM,AlienVault OTX,AlienVault OTX: Abuse With RMMs: The Needle in a Haystack,
+2026-12-28T17:24:16.000Z,open2.trusts-vpns.top,MEDIUM,AlienVault OTX,AlienVault OTX: Abuse With RMMs: The Needle in a Haystack,
+2026-12-28T17:24:16.000Z,open.open-port-online.xyz,MEDIUM,AlienVault OTX,AlienVault OTX: Abuse With RMMs: The Needle in a Haystack,
+2026-12-28T17:24:16.000Z,enter.open-fast-ports.com,MEDIUM,AlienVault OTX,AlienVault OTX: Abuse With RMMs: The Needle in a Haystack,
+2026-12-28T17:24:16.000Z,enter.fast-ports.com,MEDIUM,AlienVault OTX,AlienVault OTX: Abuse With RMMs: The Needle in a Haystack,
+2026-12-28T17:24:16.000Z,dl.services-manager.org,MEDIUM,AlienVault OTX,AlienVault OTX: Abuse With RMMs: The Needle in a Haystack,
+2026-12-28T17:24:16.000Z,dl.ddu.software,MEDIUM,AlienVault OTX,AlienVault OTX: Abuse With RMMs: The Needle in a Haystack,
+2026-12-28T17:24:16.000Z,442.open-fast-ports.com,MEDIUM,AlienVault OTX,AlienVault OTX: Abuse With RMMs: The Needle in a Haystack,
+2026-12-28T17:24:16.000Z,442.fast-ports.com,MEDIUM,AlienVault OTX,AlienVault OTX: Abuse With RMMs: The Needle in a Haystack,
+2026-12-28T17:24:16.000Z,442.bot-ports.com,MEDIUM,AlienVault OTX,AlienVault OTX: Abuse With RMMs: The Needle in a Haystack,
+2026-12-28T17:24:16.000Z,3-shared-ai.theworkpc.com,MEDIUM,AlienVault OTX,AlienVault OTX: Abuse With RMMs: The Needle in a Haystack,
+2026-12-28T17:22:00.000Z,plcdn.ttsptq.top,MEDIUM,AlienVault OTX,AlienVault OTX: How we traced an AWS intrusion to three hosts,
+2026-12-28T17:22:00.000Z,mmfleyc.w2h4vk8or9.com,MEDIUM,AlienVault OTX,AlienVault OTX: How we traced an AWS intrusion to three hosts,
+2026-12-28T17:22:00.000Z,ewlpbynchzx.cc,MEDIUM,AlienVault OTX,AlienVault OTX: How we traced an AWS intrusion to three hosts,
+2026-12-28T17:22:00.000Z,1b7jb9ty.cc,MEDIUM,AlienVault OTX,AlienVault OTX: How we traced an AWS intrusion to three hosts,
 2026-12-28T17:14:57.000Z,rqufppkc.litecoin-pro.org,HIGH,ThreatFox,"ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake, mac-0xa07e, macOS]",ClearFake;mac-0xa07e;macOS
 2026-12-28T17:12:33.000Z,net-bed38b68.cf-8u2l2e5r.workers.dev,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",drainer;WalletDrainer
 2026-12-28T17:12:29.000Z,pool-cdn.huobo-sep.workers.dev,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: SEO, seo-gate]",SEO;seo-gate
@@ -5298,9 +5319,7 @@ reported_time_iso,domain,confidence_tier,source,reason,tags
 2026-12-24T12:50:59.000Z,m5blzizu.aafipandeglang.org,HIGH,ThreatFox,"ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake, mac-0x236d, macOS]",ClearFake;mac-0x236d;macOS
 2026-12-24T12:31:10.000Z,49fd1ja2.aafipadangpanjang.org,HIGH,ThreatFox,"ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake, mac-0x68dc, macOS]",ClearFake;mac-0x68dc;macOS
 2026-12-24T12:26:57.000Z,aafipadangpanjang.org,HIGH,ThreatFox,"ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake]",ClearFake
-2026-12-24T12:08:41.000Z,dl.deployreport.io,MEDIUM,AlienVault OTX,AlienVault OTX: pyxcp Supply Chain Compromise Uncovers Widespread Malware Distribution Across GitHub,
 2026-12-24T12:05:34.000Z,fj.borong4dlink.org,HIGH,ThreatFox,"ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",Vidar
-2026-12-24T12:01:45.000Z,gabimaru.live,MEDIUM,AlienVault OTX,AlienVault OTX: Operator mass-exploits WordPress file-upload plugins from a university firewall,
 2026-12-24T12:00:07.000Z,voipforbusiness.site,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: ClickFix]",ClickFix
 2026-12-24T11:10:35.000Z,y.prg07.net,HIGH,ThreatFox,"ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",Vidar
 2026-12-24T11:10:34.000Z,n.qq010.org,HIGH,ThreatFox,"ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",Vidar
@@ -5668,7 +5687,6 @@ reported_time_iso,domain,confidence_tier,source,reason,tags
 2026-12-22T17:02:24.000Z,great-jenifer.xyz,HIGH,ThreatFox,"ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: ClearFake, ClickFix, ErrTraffic, etherhiding]",ClearFake;ClickFix;ErrTraffic;etherhiding
 2026-12-22T17:01:56.000Z,ikqeg35j68sy5lfa.s3.ap-south-1.amazonaws.com,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 95% [tags: Android, PrivaraUnmask, TAJAPPS]",Android;PrivaraUnmask;TAJAPPS
 2026-12-22T17:01:54.000Z,ov5u73n2aqehlcb6.s3.ap-south-1.amazonaws.com,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 95% [tags: Android, PrivaraUnmask, RatHat, TAJAPPS]",Android;PrivaraUnmask;RatHat;TAJAPPS
-2026-12-22T16:41:33.000Z,ulnq63f53qhornof.s3.ap-south-1.amazonaws.com,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: Android, PrivaraUnmask, TAJAPPS]",Android;PrivaraUnmask;TAJAPPS
 2026-11-30T10:35:38.000Z,licensering.com,MEDIUM,AlienVault OTX,AlienVault OTX: Caught in 4K: The Rhysida Files,
 2026-02-16T12:59:18.000Z,go.undiksha.ac.id,HIGH,Maltiverse,"Maltiverse: Malicious URL [tags: sumup, discovery, phishing]",sumup;discovery;phishing
 2026-02-16T12:54:07.000Z,cortinaspraga.com,HIGH,Maltiverse,Maltiverse: Generic Malware,
