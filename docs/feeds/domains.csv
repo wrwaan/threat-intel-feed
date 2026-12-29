@@ -1,4 +1,10 @@
 reported_time_iso,domain,confidence_tier,source,reason,tags
+2026-12-29T05:55:26.000Z,edge-eab594ac.cf-alsw34wh.workers.dev,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",drainer;WalletDrainer
+2026-12-29T05:35:34.000Z,n.qq988.org,HIGH,ThreatFox,"ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",Vidar
+2026-12-29T05:33:31.000Z,login.m-microsoft.com,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 50% [tags: GoPhish, phishing, URLQuery]",GoPhish;phishing;URLQuery
+2026-12-29T05:31:57.000Z,simym-176-45-122-219.run.pinggy-free.link,HIGH,ThreatFox,"ThreatFox: XWorm - Indicator that identifies a botnet command&control server (C&C), conf 50% [tags: mwdb, XWorm]",mwdb;XWorm
+2026-12-29T05:31:57.000Z,lv6rl0o8.free.tryportwarp.cc,HIGH,ThreatFox,"ThreatFox: XWorm - Indicator that identifies a botnet command&control server (C&C), conf 50% [tags: mwdb, XWorm]",mwdb;XWorm
+2026-12-29T05:31:56.000Z,89-144-20-217.sslip.io,HIGH,ThreatFox,"ThreatFox: Mirai - Indicator that identifies a botnet command&control server (C&C), conf 50% [tags: Mirai, mwdb]",Mirai;mwdb
 2026-12-29T05:30:16.000Z,sup-robertgaulin359.pages.dev,HIGH,OpenPhish,OpenPhish: Active phishing domain,
 2026-12-29T05:30:16.000Z,kuucoenlogiusa.godaddysites.com,HIGH,OpenPhish,OpenPhish: Active phishing domain,
 2026-12-29T05:30:16.000Z,airbnb-nextjs-delta.vercel.app,HIGH,OpenPhish,OpenPhish: Active phishing domain,
@@ -5795,11 +5801,6 @@ reported_time_iso,domain,confidence_tier,source,reason,tags
 2026-12-22T06:05:10.000Z,techexpressoconsulting.com,HIGH,ThreatFox,"ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: compromised, etherhide]",compromised;etherhide
 2026-12-22T06:05:10.000Z,cadgwithhouse.co.uk,HIGH,ThreatFox,"ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: compromised, etherhide]",compromised;etherhide
 2026-12-22T06:00:20.000Z,vyablecoffee.com,HIGH,ThreatFox,"ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: 22December2026, ClearFake, Commandline, macOS]",22December2026;ClearFake;Commandline;macOS
-2026-12-22T06:00:06.000Z,xcafe.com.vn,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: ClickFix]",ClickFix
-2026-12-22T06:00:04.000Z,cbsnewstv.com,HIGH,ThreatFox,"ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: 22December2026, ClearFake, Commandline, macOS]",22December2026;ClearFake;Commandline;macOS
-2026-12-22T05:54:59.000Z,5pypusis.ericchurchindianapolis.com,HIGH,ThreatFox,"ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake, mac-0x0f14, macOS]",ClearFake;mac-0x0f14;macOS
-2026-12-22T05:49:26.000Z,ericchurchindianapolis.com,HIGH,ThreatFox,"ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: 22December2026, ClearFake, Commandline, macOS]",22December2026;ClearFake;Commandline;macOS
-2026-12-22T05:33:34.000Z,3pj1js8r.plantandvine.com,HIGH,ThreatFox,"ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake, mac-0x68dc, macOS]",ClearFake;mac-0x68dc;macOS
 2026-02-16T12:59:18.000Z,go.undiksha.ac.id,HIGH,Maltiverse,"Maltiverse: Malicious URL [tags: sumup, discovery, phishing]",sumup;discovery;phishing
 2026-02-16T12:54:07.000Z,cortinaspraga.com,HIGH,Maltiverse,Maltiverse: Generic Malware,
 2026-02-16T12:42:52.000Z,sukhumvithomes.com,HIGH,Maltiverse,Maltiverse: Malware Download [tags: exe],exe

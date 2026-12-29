@@ -1,7 +1,79 @@
 {
-  "updated_utc": "2026-12-29T05:30:30.000Z",
-  "count": 5891,
+  "updated_utc": "2026-12-29T06:00:39.000Z",
+  "count": 5892,
   "items": [
+    {
+      "reported_time": "2026-12-29 05:55:26 UTC",
+      "reported_time_iso": "2026-12-29T05:55:26.000Z",
+      "domain": "edge-eab594ac.cf-alsw34wh.workers.dev",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",
+      "tags": [
+        "drainer",
+        "WalletDrainer"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:35:34 UTC",
+      "reported_time_iso": "2026-12-29T05:35:34.000Z",
+      "domain": "n.qq988.org",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
+      "tags": [
+        "Vidar"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:33:31 UTC",
+      "reported_time_iso": "2026-12-29T05:33:31.000Z",
+      "domain": "login.m-microsoft.com",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 50% [tags: GoPhish, phishing, URLQuery]",
+      "tags": [
+        "GoPhish",
+        "phishing",
+        "URLQuery"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:31:57 UTC",
+      "reported_time_iso": "2026-12-29T05:31:57.000Z",
+      "domain": "simym-176-45-122-219.run.pinggy-free.link",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: XWorm - Indicator that identifies a botnet command&control server (C&C), conf 50% [tags: mwdb, XWorm]",
+      "tags": [
+        "mwdb",
+        "XWorm"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:31:57 UTC",
+      "reported_time_iso": "2026-12-29T05:31:57.000Z",
+      "domain": "lv6rl0o8.free.tryportwarp.cc",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: XWorm - Indicator that identifies a botnet command&control server (C&C), conf 50% [tags: mwdb, XWorm]",
+      "tags": [
+        "mwdb",
+        "XWorm"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 05:31:56 UTC",
+      "reported_time_iso": "2026-12-29T05:31:56.000Z",
+      "domain": "89-144-20-217.sslip.io",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Mirai - Indicator that identifies a botnet command&control server (C&C), conf 50% [tags: Mirai, mwdb]",
+      "tags": [
+        "Mirai",
+        "mwdb"
+      ],
+      "confidence_tier": "HIGH"
+    },
     {
       "reported_time": "2026-12-29 05:30:16 UTC",
       "reported_time_iso": "2026-12-29T05:30:16.000Z",
@@ -64235,71 +64307,6 @@
         "22December2026",
         "ClearFake",
         "Commandline",
-        "macOS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 06:00:06 UTC",
-      "reported_time_iso": "2026-12-22T06:00:06.000Z",
-      "domain": "xcafe.com.vn",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: ClickFix]",
-      "tags": [
-        "ClickFix"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 06:00:04 UTC",
-      "reported_time_iso": "2026-12-22T06:00:04.000Z",
-      "domain": "cbsnewstv.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: 22December2026, ClearFake, Commandline, macOS]",
-      "tags": [
-        "22December2026",
-        "ClearFake",
-        "Commandline",
-        "macOS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 05:54:59 UTC",
-      "reported_time_iso": "2026-12-22T05:54:59.000Z",
-      "domain": "5pypusis.ericchurchindianapolis.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake, mac-0x0f14, macOS]",
-      "tags": [
-        "ClearFake",
-        "mac-0x0f14",
-        "macOS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 05:49:26 UTC",
-      "reported_time_iso": "2026-12-22T05:49:26.000Z",
-      "domain": "ericchurchindianapolis.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: 22December2026, ClearFake, Commandline, macOS]",
-      "tags": [
-        "22December2026",
-        "ClearFake",
-        "Commandline",
-        "macOS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 05:33:34 UTC",
-      "reported_time_iso": "2026-12-22T05:33:34.000Z",
-      "domain": "3pj1js8r.plantandvine.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake, mac-0x68dc, macOS]",
-      "tags": [
-        "ClearFake",
-        "mac-0x68dc",
         "macOS"
       ],
       "confidence_tier": "HIGH"
