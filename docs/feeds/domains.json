@@ -1,7 +1,53 @@
 {
-  "updated_utc": "2026-12-29T06:00:39.000Z",
-  "count": 5892,
+  "updated_utc": "2026-12-29T06:30:25.000Z",
+  "count": 5889,
   "items": [
+    {
+      "reported_time": "2026-12-29 06:27:49 UTC",
+      "reported_time_iso": "2026-12-29T06:27:49.000Z",
+      "domain": "security-guard.cc",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 100%",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:23:33 UTC",
+      "reported_time_iso": "2026-12-29T06:23:33.000Z",
+      "domain": "api-64098847.cf-3ogp2e3n.workers.dev",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",
+      "tags": [
+        "drainer",
+        "WalletDrainer"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:07:10 UTC",
+      "reported_time_iso": "2026-12-29T06:07:10.000Z",
+      "domain": "multi-roblox.cc",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: AS214351, deavau, roblox, stealer]",
+      "tags": [
+        "AS214351",
+        "deavau",
+        "roblox",
+        "stealer"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 06:05:34 UTC",
+      "reported_time_iso": "2026-12-29T06:05:34.000Z",
+      "domain": "ws.buktijos.org",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
+      "tags": [
+        "Vidar"
+      ],
+      "confidence_tier": "HIGH"
+    },
     {
       "reported_time": "2026-12-29 05:55:26 UTC",
       "reported_time_iso": "2026-12-29T05:55:26.000Z",
@@ -64219,95 +64265,6 @@
       "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
       "tags": [
         "Vidar"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 06:28:19 UTC",
-      "reported_time_iso": "2026-12-22T06:28:19.000Z",
-      "domain": "posteight.shop",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: BTMOB RAT - Indicator that identifies a botnet command&control server (C&C), conf 50% [tags: Android, BTMOBRAT, PrivaraUnmask, TAJAPPS]",
-      "tags": [
-        "Android",
-        "BTMOBRAT",
-        "PrivaraUnmask",
-        "TAJAPPS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 06:09:24 UTC",
-      "reported_time_iso": "2026-12-22T06:09:24.000Z",
-      "domain": "hfau1jia.vyablecoffee.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake, mac-0xa07e, macOS]",
-      "tags": [
-        "ClearFake",
-        "mac-0xa07e",
-        "macOS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 06:05:42 UTC",
-      "reported_time_iso": "2026-12-22T06:05:42.000Z",
-      "domain": "wo48aed4.cbsnewstv.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake, mac-0xdcf2, macOS]",
-      "tags": [
-        "ClearFake",
-        "mac-0xdcf2",
-        "macOS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 06:05:34 UTC",
-      "reported_time_iso": "2026-12-22T06:05:34.000Z",
-      "domain": "o8.bonazaslot88.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
-      "tags": [
-        "Vidar"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 06:05:10 UTC",
-      "reported_time_iso": "2026-12-22T06:05:10.000Z",
-      "domain": "techexpressoconsulting.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: compromised, etherhide]",
-      "tags": [
-        "compromised",
-        "etherhide"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 06:05:10 UTC",
-      "reported_time_iso": "2026-12-22T06:05:10.000Z",
-      "domain": "cadgwithhouse.co.uk",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: compromised, etherhide]",
-      "tags": [
-        "compromised",
-        "etherhide"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-22 06:00:20 UTC",
-      "reported_time_iso": "2026-12-22T06:00:20.000Z",
-      "domain": "vyablecoffee.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: 22December2026, ClearFake, Commandline, macOS]",
-      "tags": [
-        "22December2026",
-        "ClearFake",
-        "Commandline",
-        "macOS"
       ],
       "confidence_tier": "HIGH"
     },
