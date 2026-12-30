@@ -1,4 +1,5 @@
 reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,cisa_kev,known_ransomware,affected_systems,title,source
+2026-12-30T17:18:20.000Z,CVE-2026-71999,45,HIGH,9.8,,,False,False,Robustel M1200 firmware,[NVD CVSS 9.8] Robustel M1200 firmware before 5.3.7 contains an OS command injection vulnerability in the /weblogin endpoint that allows unauthenticated remote attackers to exec...,NVD
 2026-12-30T16:19:26.000Z,CVE-2026-162585,45,HIGH,9.8,,,False,False,Ycode,[NVD CVSS 9.8] Ycode before 1.45.11 contains a missing authorization vulnerability that allows unauthenticated attackers to gain designer access because resolveRole() in lib/rol...,NVD
 2026-12-30T16:19:24.000Z,CVE-2026-162579,40,HIGH,9.4,,,False,False,Dograh,"[NVD CVSS 9.4] Dograh before 1.56.0 contains an incorrect permission assignment vulnerability in its MinIO storage backend that grants anonymous users write, delete and list acc...",NVD
 2026-12-30T16:19:24.000Z,CVE-2026-162577,45,HIGH,9.8,,,False,False,Youtube-dl-REST,[NVD CVSS 9.8] Youtube-dl-REST through commit 77078080f2f8cfdcc046f172b6c5e40329b6d773 contains an OS command injection vulnerability in the POST /y2b/subtitle handler because l...,NVD
@@ -11,7 +12,6 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-12-30T10:18:09.000Z,CVE-2026-162122,50,HIGH,10.0,0.02824,0.8744,False,False,See NVD advisory,[NVD CVSS 10.0] A security vulnerability has been detected in Universidad de Chile SUCHAI Flight Software up to 3.0.0.rc-2,NVD
 2026-12-30T00:19:15.000Z,CVE-2026-161581,45,HIGH,10.0,0.00957,0.6342,False,False,Mercury B360G,[NVD CVSS 10.0] A vulnerability was identified in Mercury B360G 1.0.5 Build 20241220 Rel.16619,NVD
 2026-12-30T00:19:14.000Z,CVE-2026-161538,45,HIGH,10.0,0.00859,0.6041,False,False,Star Micronics TSP100,[NVD CVSS 10.0] A flaw has been found in Star Micronics TSP100 up to 20261202,NVD
-2026-12-30T00:19:13.000Z,CVE-2023-54432,45,HIGH,9.8,0.00735,0.5623,False,False,PGYER CodeFever,[NVD CVSS 9.8] PGYER CodeFever before commit 21078db contains an authentication bypass vulnerability that allows unauthenticated attackers to reset account passwords by predicti...,NVD
 2026-12-30T00:00:00.000Z,CVE-2026-94182,65,CRITICAL,,0.0076,0.5711,True,False,PaperCut - PaperCut NG/MF,[CISA KEV] PaperCut NG/MF Weak Authentication Vulnerability,CISA KEV
 2026-12-30T00:00:00.000Z,CVE-2026-160619,80,CRITICAL,,0.01479,0.7552,True,False,PaperCut - MF,[CISA KEV] PaperCut MF Deserialization of Untrusted Data Vulnerability,CISA KEV
 2026-12-30T00:00:00.000Z,CVE-2026-160618,65,CRITICAL,,0.00613,0.5077,True,False,PaperCut - NG/MF,[CISA KEV] PaperCut MF External Control of File Name or Path Vulnerability,CISA KEV
