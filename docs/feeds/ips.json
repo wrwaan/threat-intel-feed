@@ -1,7 +1,151 @@
 {
-  "updated_utc": "2026-12-30T14:30:36.000Z",
-  "count": 5523,
+  "updated_utc": "2026-12-30T15:00:43.000Z",
+  "count": 5492,
   "items": [
+    {
+      "reported_time": "2026-12-30 14:51:03 UTC",
+      "reported_time_iso": "2026-12-30T14:51:03.000Z",
+      "ip": "135.126.199.3",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: CoinMiner]",
+      "tags": [
+        "CoinMiner"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-30 14:43:09 UTC",
+      "reported_time_iso": "2026-12-30T14:43:09.000Z",
+      "ip": "185.19.40.68",
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (online) [tags: 185-19-40-68, exe, ua-wget]",
+      "tags": [
+        "185-19-40-68",
+        "exe",
+        "ua-wget"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-30 14:39:40 UTC",
+      "reported_time_iso": "2026-12-30T14:39:40.000Z",
+      "ip": "105.224.79.121",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Mirai - Indicator that identifies a malware distribution server (payload delivery), conf 50% [tags: Dropper, Mirai]",
+      "tags": [
+        "Dropper",
+        "Mirai"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-30 14:39:17 UTC",
+      "reported_time_iso": "2026-12-30T14:39:17.000Z",
+      "ip": "78.141.209.8",
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (online) [tags: 64-bit, AArch64, arm, arm64]",
+      "tags": [
+        "64-bit",
+        "AArch64",
+        "arm",
+        "arm64"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-30 14:34:15 UTC",
+      "reported_time_iso": "2026-12-30T14:34:15.000Z",
+      "ip": "43.130.247.129",
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (online) [tags: elf, honeypot, x86-64]",
+      "tags": [
+        "elf",
+        "honeypot",
+        "x86-64"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-30 14:34:13 UTC",
+      "reported_time_iso": "2026-12-30T14:34:13.000Z",
+      "ip": "218.16.164.158",
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (online) [tags: Mozi]",
+      "tags": [
+        "Mozi"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-30 14:34:11 UTC",
+      "reported_time_iso": "2026-12-30T14:34:11.000Z",
+      "ip": "125.45.55.63",
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (online) [tags: Mozi]",
+      "tags": [
+        "Mozi"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-30 14:34:10 UTC",
+      "reported_time_iso": "2026-12-30T14:34:10.000Z",
+      "ip": "167.172.69.7",
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (online) [tags: elf, mirai]",
+      "tags": [
+        "elf",
+        "mirai"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-30 14:34:10 UTC",
+      "reported_time_iso": "2026-12-30T14:34:10.000Z",
+      "ip": "143.20.185.225",
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (online) [tags: elf, mirai]",
+      "tags": [
+        "elf",
+        "mirai"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-30 14:34:09 UTC",
+      "reported_time_iso": "2026-12-30T14:34:09.000Z",
+      "ip": "222.127.76.238",
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (online) [tags: Mozi]",
+      "tags": [
+        "Mozi"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-30 14:34:06 UTC",
+      "reported_time_iso": "2026-12-30T14:34:06.000Z",
+      "ip": "38.143.109.175",
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (offline) [tags: honeypot, shell-script]",
+      "tags": [
+        "honeypot",
+        "shell-script"
+      ],
+      "confidence_tier": "MEDIUM"
+    },
+    {
+      "reported_time": "2026-12-30 14:32:07 UTC",
+      "reported_time_iso": "2026-12-30T14:32:07.000Z",
+      "ip": "109.69.23.114",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 80% [tags: ARTEX, artex-console-gzip-teamserver]",
+      "tags": [
+        "ARTEX",
+        "artex-console-gzip-teamserver"
+      ],
+      "confidence_tier": "HIGH"
+    },
     {
       "reported_time": "2026-12-30 14:28:38 UTC",
       "reported_time_iso": "2026-12-30T14:28:38.000Z",
@@ -11,17 +155,6 @@
       "tags": [
         "ARTEX",
         "artex-console-teamserver"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-30 14:21:57 UTC",
-      "reported_time_iso": "2026-12-30T14:21:57.000Z",
-      "ip": "222.127.76.238",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Mozi - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: telnet]",
-      "tags": [
-        "telnet"
       ],
       "confidence_tier": "HIGH"
     },
@@ -390,14 +523,14 @@
       "reported_time_iso": "2026-12-30T13:16:57.000Z",
       "ip": "204.116.34.108",
       "source": "URLhaus",
-      "reason": "URLhaus: malware_download (offline) [tags: 32-bit, arm, elf, Mozi]",
+      "reason": "URLhaus: malware_download (online) [tags: 32-bit, arm, elf, Mozi]",
       "tags": [
         "32-bit",
         "arm",
         "elf",
         "Mozi"
       ],
-      "confidence_tier": "MEDIUM"
+      "confidence_tier": "HIGH"
     },
     {
       "reported_time": "2026-12-30 13:16:25 UTC",
@@ -535,28 +668,28 @@
       "reported_time_iso": "2026-12-30T12:53:15.000Z",
       "ip": "46.184.142.32",
       "source": "URLhaus",
-      "reason": "URLhaus: malware_download (online) [tags: arm, elf, hajime, honeypot]",
+      "reason": "URLhaus: malware_download (offline) [tags: arm, elf, hajime, honeypot]",
       "tags": [
         "arm",
         "elf",
         "hajime",
         "honeypot"
       ],
-      "confidence_tier": "HIGH"
+      "confidence_tier": "MEDIUM"
     },
     {
       "reported_time": "2026-12-30 12:53:15 UTC",
       "reported_time_iso": "2026-12-30T12:53:15.000Z",
       "ip": "154.23.36.75",
       "source": "URLhaus",
-      "reason": "URLhaus: malware_download (online) [tags: arm, elf, hajime, honeypot]",
+      "reason": "URLhaus: malware_download (offline) [tags: arm, elf, hajime, honeypot]",
       "tags": [
         "arm",
         "elf",
         "hajime",
         "honeypot"
       ],
-      "confidence_tier": "HIGH"
+      "confidence_tier": "MEDIUM"
     },
     {
       "reported_time": "2026-12-30 12:53:09 UTC",
@@ -582,176 +715,6 @@
         "Strix",
         "strix-viewer-teamserver"
       ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-30 12:35:06 UTC",
-      "reported_time_iso": "2026-12-30T12:35:06.000Z",
-      "ip": "143.20.185.225",
-      "source": "URLhaus",
-      "reason": "URLhaus: malware_download (online) [tags: elf, mirai, ua-wget]",
-      "tags": [
-        "elf",
-        "mirai",
-        "ua-wget"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-30 12:33:19 UTC",
-      "reported_time_iso": "2026-12-30T12:33:19.000Z",
-      "ip": "186.210.245.81",
-      "source": "URLhaus",
-      "reason": "URLhaus: malware_download (offline) [tags: arm, elf, hajime, honeypot]",
-      "tags": [
-        "arm",
-        "elf",
-        "hajime",
-        "honeypot"
-      ],
-      "confidence_tier": "MEDIUM"
-    },
-    {
-      "reported_time": "2026-12-30 12:33:18 UTC",
-      "reported_time_iso": "2026-12-30T12:33:18.000Z",
-      "ip": "37.12.60.129",
-      "source": "URLhaus",
-      "reason": "URLhaus: malware_download (online) [tags: arm, elf, hajime, honeypot]",
-      "tags": [
-        "arm",
-        "elf",
-        "hajime",
-        "honeypot"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-30 12:33:18 UTC",
-      "reported_time_iso": "2026-12-30T12:33:18.000Z",
-      "ip": "200.115.102.246",
-      "source": "URLhaus",
-      "reason": "URLhaus: malware_download (online) [tags: arm, elf, hajime, honeypot]",
-      "tags": [
-        "arm",
-        "elf",
-        "hajime",
-        "honeypot"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-30 12:33:18 UTC",
-      "reported_time_iso": "2026-12-30T12:33:18.000Z",
-      "ip": "154.126.222.153",
-      "source": "URLhaus",
-      "reason": "URLhaus: malware_download (offline) [tags: arm, elf, hajime, honeypot]",
-      "tags": [
-        "arm",
-        "elf",
-        "hajime",
-        "honeypot"
-      ],
-      "confidence_tier": "MEDIUM"
-    },
-    {
-      "reported_time": "2026-12-30 12:33:17 UTC",
-      "reported_time_iso": "2026-12-30T12:33:17.000Z",
-      "ip": "46.184.163.21",
-      "source": "URLhaus",
-      "reason": "URLhaus: malware_download (offline) [tags: arm, elf, hajime, honeypot]",
-      "tags": [
-        "arm",
-        "elf",
-        "hajime",
-        "honeypot"
-      ],
-      "confidence_tier": "MEDIUM"
-    },
-    {
-      "reported_time": "2026-12-30 12:33:17 UTC",
-      "reported_time_iso": "2026-12-30T12:33:17.000Z",
-      "ip": "109.63.118.182",
-      "source": "URLhaus",
-      "reason": "URLhaus: malware_download (offline) [tags: arm, elf, hajime, honeypot]",
-      "tags": [
-        "arm",
-        "elf",
-        "hajime",
-        "honeypot"
-      ],
-      "confidence_tier": "MEDIUM"
-    },
-    {
-      "reported_time": "2026-12-30 12:33:16 UTC",
-      "reported_time_iso": "2026-12-30T12:33:16.000Z",
-      "ip": "213.43.194.202",
-      "source": "URLhaus",
-      "reason": "URLhaus: malware_download (online) [tags: arm, elf, hajime, honeypot]",
-      "tags": [
-        "arm",
-        "elf",
-        "hajime",
-        "honeypot"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-30 12:33:16 UTC",
-      "reported_time_iso": "2026-12-30T12:33:16.000Z",
-      "ip": "197.232.169.41",
-      "source": "URLhaus",
-      "reason": "URLhaus: malware_download (offline) [tags: arm, elf, hajime, honeypot]",
-      "tags": [
-        "arm",
-        "elf",
-        "hajime",
-        "honeypot"
-      ],
-      "confidence_tier": "MEDIUM"
-    },
-    {
-      "reported_time": "2026-12-30 12:33:11 UTC",
-      "reported_time_iso": "2026-12-30T12:33:11.000Z",
-      "ip": "46.42.86.116",
-      "source": "URLhaus",
-      "reason": "URLhaus: malware_download (online) [tags: arm, elf, hajime, honeypot]",
-      "tags": [
-        "arm",
-        "elf",
-        "hajime",
-        "honeypot"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-30 12:33:06 UTC",
-      "reported_time_iso": "2026-12-30T12:33:06.000Z",
-      "ip": "105.225.151.211",
-      "source": "URLhaus",
-      "reason": "URLhaus: malware_download (online) [tags: Mozi]",
-      "tags": [
-        "Mozi"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-30 12:32:06 UTC",
-      "reported_time_iso": "2026-12-30T12:32:06.000Z",
-      "ip": "157.66.146.183",
-      "source": "URLhaus",
-      "reason": "URLhaus: malware_download (online) [tags: Mozi]",
-      "tags": [
-        "Mozi"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-30 12:24:58 UTC",
-      "reported_time_iso": "2026-12-30T12:24:58.000Z",
-      "ip": "47.116.171.18",
-      "source": "URLhaus",
-      "reason": "URLhaus: malware_download (online)",
-      "tags": [],
       "confidence_tier": "HIGH"
     },
     {
@@ -819,20 +782,6 @@
       "confidence_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-30 12:24:34 UTC",
-      "reported_time_iso": "2026-12-30T12:24:34.000Z",
-      "ip": "119.14.87.114",
-      "source": "URLhaus",
-      "reason": "URLhaus: malware_download (online) [tags: 32-bit, arm, elf, Mozi]",
-      "tags": [
-        "32-bit",
-        "arm",
-        "elf",
-        "Mozi"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
       "reported_time": "2026-12-30 12:24:30 UTC",
       "reported_time_iso": "2026-12-30T12:24:30.000Z",
       "ip": "103.26.13.103",
@@ -859,20 +808,6 @@
       "confidence_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-30 12:24:26 UTC",
-      "reported_time_iso": "2026-12-30T12:24:26.000Z",
-      "ip": "2.194.36.47",
-      "source": "URLhaus",
-      "reason": "URLhaus: malware_download (offline) [tags: arm, elf, hajime, honeypot]",
-      "tags": [
-        "arm",
-        "elf",
-        "hajime",
-        "honeypot"
-      ],
-      "confidence_tier": "MEDIUM"
-    },
-    {
       "reported_time": "2026-12-30 12:24:25 UTC",
       "reported_time_iso": "2026-12-30T12:24:25.000Z",
       "ip": "104.167.65.140",
@@ -882,168 +817,6 @@
         "AOF",
         "ARTEX",
         "offensive-agency"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-30 12:24:15 UTC",
-      "reported_time_iso": "2026-12-30T12:24:15.000Z",
-      "ip": "31.140.144.175",
-      "source": "URLhaus",
-      "reason": "URLhaus: malware_download (offline) [tags: arm, elf, hajime, honeypot]",
-      "tags": [
-        "arm",
-        "elf",
-        "hajime",
-        "honeypot"
-      ],
-      "confidence_tier": "MEDIUM"
-    },
-    {
-      "reported_time": "2026-12-30 12:24:15 UTC",
-      "reported_time_iso": "2026-12-30T12:24:15.000Z",
-      "ip": "2.193.69.139",
-      "source": "URLhaus",
-      "reason": "URLhaus: malware_download (offline) [tags: arm, elf, hajime, honeypot]",
-      "tags": [
-        "arm",
-        "elf",
-        "hajime",
-        "honeypot"
-      ],
-      "confidence_tier": "MEDIUM"
-    },
-    {
-      "reported_time": "2026-12-30 12:24:15 UTC",
-      "reported_time_iso": "2026-12-30T12:24:15.000Z",
-      "ip": "2.193.48.80",
-      "source": "URLhaus",
-      "reason": "URLhaus: malware_download (online) [tags: arm, elf, hajime, honeypot]",
-      "tags": [
-        "arm",
-        "elf",
-        "hajime",
-        "honeypot"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-30 12:24:15 UTC",
-      "reported_time_iso": "2026-12-30T12:24:15.000Z",
-      "ip": "2.193.145.147",
-      "source": "URLhaus",
-      "reason": "URLhaus: malware_download (offline) [tags: arm, elf, hajime, honeypot]",
-      "tags": [
-        "arm",
-        "elf",
-        "hajime",
-        "honeypot"
-      ],
-      "confidence_tier": "MEDIUM"
-    },
-    {
-      "reported_time": "2026-12-30 12:24:15 UTC",
-      "reported_time_iso": "2026-12-30T12:24:15.000Z",
-      "ip": "188.56.33.152",
-      "source": "URLhaus",
-      "reason": "URLhaus: malware_download (online) [tags: arm, elf, hajime, honeypot]",
-      "tags": [
-        "arm",
-        "elf",
-        "hajime",
-        "honeypot"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-30 12:24:15 UTC",
-      "reported_time_iso": "2026-12-30T12:24:15.000Z",
-      "ip": "109.63.118.187",
-      "source": "URLhaus",
-      "reason": "URLhaus: malware_download (online) [tags: arm, elf, hajime, honeypot]",
-      "tags": [
-        "arm",
-        "elf",
-        "hajime",
-        "honeypot"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-30 12:24:14 UTC",
-      "reported_time_iso": "2026-12-30T12:24:14.000Z",
-      "ip": "97.184.43.112",
-      "source": "URLhaus",
-      "reason": "URLhaus: malware_download (online) [tags: arm, elf, hajime, honeypot]",
-      "tags": [
-        "arm",
-        "elf",
-        "hajime",
-        "honeypot"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-30 12:24:14 UTC",
-      "reported_time_iso": "2026-12-30T12:24:14.000Z",
-      "ip": "41.74.122.146",
-      "source": "URLhaus",
-      "reason": "URLhaus: malware_download (offline) [tags: arm, elf, hajime, honeypot]",
-      "tags": [
-        "arm",
-        "elf",
-        "hajime",
-        "honeypot"
-      ],
-      "confidence_tier": "MEDIUM"
-    },
-    {
-      "reported_time": "2026-12-30 12:24:14 UTC",
-      "reported_time_iso": "2026-12-30T12:24:14.000Z",
-      "ip": "109.63.118.152",
-      "source": "URLhaus",
-      "reason": "URLhaus: malware_download (offline) [tags: arm, elf, hajime, honeypot]",
-      "tags": [
-        "arm",
-        "elf",
-        "hajime",
-        "honeypot"
-      ],
-      "confidence_tier": "MEDIUM"
-    },
-    {
-      "reported_time": "2026-12-30 12:24:13 UTC",
-      "reported_time_iso": "2026-12-30T12:24:13.000Z",
-      "ip": "154.23.57.41",
-      "source": "URLhaus",
-      "reason": "URLhaus: malware_download (online) [tags: arm, elf, hajime, honeypot]",
-      "tags": [
-        "arm",
-        "elf",
-        "hajime",
-        "honeypot"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-30 12:24:07 UTC",
-      "reported_time_iso": "2026-12-30T12:24:07.000Z",
-      "ip": "115.230.115.160",
-      "source": "URLhaus",
-      "reason": "URLhaus: malware_download (online) [tags: Mozi]",
-      "tags": [
-        "Mozi"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-30 12:24:07 UTC",
-      "reported_time_iso": "2026-12-30T12:24:07.000Z",
-      "ip": "105.225.127.165",
-      "source": "URLhaus",
-      "reason": "URLhaus: malware_download (online) [tags: Mozi]",
-      "tags": [
-        "Mozi"
       ],
       "confidence_tier": "HIGH"
     },
@@ -1535,6 +1308,17 @@
       "tags": [
         "elf",
         "IoT"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-30 12:14:33 UTC",
+      "reported_time_iso": "2026-12-30T12:14:33.000Z",
+      "ip": "115.230.115.160",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Mozi - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: telnet]",
+      "tags": [
+        "telnet"
       ],
       "confidence_tier": "HIGH"
     },
@@ -2873,18 +2657,6 @@
       "confidence_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-30 12:09:19 UTC",
-      "reported_time_iso": "2026-12-30T12:09:19.000Z",
-      "ip": "64.89.163.224",
-      "source": "URLhaus",
-      "reason": "URLhaus: malware_download (offline) [tags: elf, mirai]",
-      "tags": [
-        "elf",
-        "mirai"
-      ],
-      "confidence_tier": "MEDIUM"
-    },
-    {
       "reported_time": "2026-12-30 12:09:17 UTC",
       "reported_time_iso": "2026-12-30T12:09:17.000Z",
       "ip": "108.181.169.239",
@@ -3011,17 +2783,6 @@
         "DDoS",
         "Mirai",
         "potassium"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-30 12:02:09 UTC",
-      "reported_time_iso": "2026-12-30T12:02:09.000Z",
-      "ip": "123.14.41.112",
-      "source": "URLhaus",
-      "reason": "URLhaus: malware_download (online) [tags: Mozi]",
-      "tags": [
-        "Mozi"
       ],
       "confidence_tier": "HIGH"
     },
@@ -19752,6 +19513,15 @@
       "confidence_tier": "HIGH"
     },
     {
+      "reported_time": "2026-12-28 13:53:55 UTC",
+      "reported_time_iso": "2026-12-28T13:53:55.000Z",
+      "ip": "64.89.163.224",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown Loader - Indicator that identifies a malware distribution server (payload delivery), conf 75%",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
       "reported_time": "2026-12-28 13:53:54 UTC",
       "reported_time_iso": "2026-12-28T13:53:54.000Z",
       "ip": "45.198.224.34",
@@ -27169,6 +26939,18 @@
       "source": "ThreatFox",
       "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 50%",
       "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-27 08:50:14 UTC",
+      "reported_time_iso": "2026-12-27T08:50:14.000Z",
+      "ip": "200.115.102.246",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Mirai - Indicator that identifies a malware distribution server (payload delivery), conf 50% [tags: Dropper, Mirai]",
+      "tags": [
+        "Dropper",
+        "Mirai"
+      ],
       "confidence_tier": "HIGH"
     },
     {
@@ -68595,192 +68377,6 @@
         "Android",
         "PrivaraUnmask",
         "TAJAPPS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 14:46:25 UTC",
-      "reported_time_iso": "2026-12-23T14:46:25.000Z",
-      "ip": "93.77.161.25",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: AdaptixC2 - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: AdaptixC2, drb-ra]",
-      "tags": [
-        "AdaptixC2",
-        "drb-ra"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 14:45:29 UTC",
-      "reported_time_iso": "2026-12-23T14:45:29.000Z",
-      "ip": "43.110.150.219",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 80% [tags: AntiFox, antifox-console-gzip-teamserver]",
-      "tags": [
-        "AntiFox",
-        "antifox-console-gzip-teamserver"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 14:44:35 UTC",
-      "reported_time_iso": "2026-12-23T14:44:35.000Z",
-      "ip": "193.161.193.99",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: AsyncRAT - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: asyncrat, drb-ra, RAT]",
-      "tags": [
-        "asyncrat",
-        "drb-ra",
-        "RAT"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 14:44:25 UTC",
-      "reported_time_iso": "2026-12-23T14:44:25.000Z",
-      "ip": "18.223.54.176",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: drb-ra, Mythic]",
-      "tags": [
-        "drb-ra",
-        "Mythic"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 14:43:31 UTC",
-      "reported_time_iso": "2026-12-23T14:43:31.000Z",
-      "ip": "134.122.170.216",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: drb-ra, Mythic]",
-      "tags": [
-        "drb-ra",
-        "Mythic"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 14:43:28 UTC",
-      "reported_time_iso": "2026-12-23T14:43:28.000Z",
-      "ip": "13.197.65.241",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Brute Ratel C4 - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: BruteRatel, drb-ra]",
-      "tags": [
-        "BruteRatel",
-        "drb-ra"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 14:43:26 UTC",
-      "reported_time_iso": "2026-12-23T14:43:26.000Z",
-      "ip": "128.90.63.178",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: AsyncRAT - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: asyncrat, drb-ra, RAT]",
-      "tags": [
-        "asyncrat",
-        "drb-ra",
-        "RAT"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 14:43:25 UTC",
-      "reported_time_iso": "2026-12-23T14:43:25.000Z",
-      "ip": "128.90.102.226",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: DCRat - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: dcrat, drb-ra, RAT]",
-      "tags": [
-        "dcrat",
-        "drb-ra",
-        "RAT"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 14:40:31 UTC",
-      "reported_time_iso": "2026-12-23T14:40:31.000Z",
-      "ip": "153.117.66.26",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 50%",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 14:40:30 UTC",
-      "reported_time_iso": "2026-12-23T14:40:30.000Z",
-      "ip": "212.64.216.96",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 50%",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 14:40:30 UTC",
-      "reported_time_iso": "2026-12-23T14:40:30.000Z",
-      "ip": "100.10.7.33",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 50%",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 14:40:29 UTC",
-      "reported_time_iso": "2026-12-23T14:40:29.000Z",
-      "ip": "175.107.0.240",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 50%",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 14:40:28 UTC",
-      "reported_time_iso": "2026-12-23T14:40:28.000Z",
-      "ip": "196.251.121.104",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown RAT - Indicator that identifies a malware distribution server (payload delivery), conf 95% [tags: BlackfishSecurity, ligolo-ng, shrike, tunneling]",
-      "tags": [
-        "BlackfishSecurity",
-        "ligolo-ng",
-        "shrike",
-        "tunneling"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 14:40:27 UTC",
-      "reported_time_iso": "2026-12-23T14:40:27.000Z",
-      "ip": "177.202.94.80",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Mirai - Indicator that identifies a malware distribution server (payload delivery), conf 95% [tags: BlackfishSecurity, elf, Mirai, multiarch]",
-      "tags": [
-        "BlackfishSecurity",
-        "elf",
-        "Mirai",
-        "multiarch"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 14:40:26 UTC",
-      "reported_time_iso": "2026-12-23T14:40:26.000Z",
-      "ip": "36.88.136.194",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Mirai - Indicator that identifies a malware distribution server (payload delivery), conf 50% [tags: Dropper, Mirai]",
-      "tags": [
-        "Dropper",
-        "Mirai"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 14:40:23 UTC",
-      "reported_time_iso": "2026-12-23T14:40:23.000Z",
-      "ip": "16.216.65.169",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: script]",
-      "tags": [
-        "script"
       ],
       "confidence_tier": "HIGH"
     },
