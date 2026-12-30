@@ -1,7 +1,113 @@
 {
-  "updated_utc": "2026-12-30T01:00:45.000Z",
-  "count": 6088,
+  "updated_utc": "2026-12-30T01:30:40.000Z",
+  "count": 6095,
   "items": [
+    {
+      "reported_time": "2026-12-30 01:27:49 UTC",
+      "reported_time_iso": "2026-12-30T01:27:49.000Z",
+      "domain": "crt.clodfcodes.beer",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: IClickFix - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClickFix]",
+      "tags": [
+        "ClickFix"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-30 01:27:28 UTC",
+      "reported_time_iso": "2026-12-30T01:27:28.000Z",
+      "domain": "clodfcodes.beer",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: IClickFix - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClickFix]",
+      "tags": [
+        "ClickFix"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-30 01:26:59 UTC",
+      "reported_time_iso": "2026-12-30T01:26:59.000Z",
+      "domain": "dl.buberkuber.com",
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (online) [tags: 32-bit, elf, mipsel]",
+      "tags": [
+        "32-bit",
+        "elf",
+        "mipsel"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-30 01:26:57 UTC",
+      "reported_time_iso": "2026-12-30T01:26:57.000Z",
+      "domain": "r1.buberkuber.com",
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (offline) [tags: 64-bit, elf, x86, x86-64]",
+      "tags": [
+        "64-bit",
+        "elf",
+        "x86",
+        "x86-64"
+      ],
+      "confidence_tier": "MEDIUM"
+    },
+    {
+      "reported_time": "2026-12-30 01:26:45 UTC",
+      "reported_time_iso": "2026-12-30T01:26:45.000Z",
+      "domain": "buberkuber.com",
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (online) [tags: 64-bit, elf, x86, x86-64]",
+      "tags": [
+        "64-bit",
+        "elf",
+        "x86",
+        "x86-64"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-30 01:21:32 UTC",
+      "reported_time_iso": "2026-12-30T01:21:32.000Z",
+      "domain": "pyats.top",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75%",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-30 01:19:34 UTC",
+      "reported_time_iso": "2026-12-30T01:19:34.000Z",
+      "domain": "svc-2d7ad153.cf-7t2zdfg5.workers.dev",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",
+      "tags": [
+        "drainer",
+        "WalletDrainer"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-30 01:05:35 UTC",
+      "reported_time_iso": "2026-12-30T01:05:35.000Z",
+      "domain": "bulan1001.com",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
+      "tags": [
+        "Vidar"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-30 01:05:34 UTC",
+      "reported_time_iso": "2026-12-30T01:05:34.000Z",
+      "domain": "s.bulan1001.com",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
+      "tags": [
+        "Vidar"
+      ],
+      "confidence_tier": "HIGH"
+    },
     {
       "reported_time": "2026-12-30 01:00:32 UTC",
       "reported_time_iso": "2026-12-30T01:00:32.000Z",
@@ -5251,20 +5357,6 @@
         "c2",
         "elf",
         "SNOWLIGHT"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-29 20:29:24 UTC",
-      "reported_time_iso": "2026-12-29T20:29:24.000Z",
-      "domain": "r1.buberkuber.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Mirai - Indicator that identifies a botnet command&control server (C&C), conf 90% [tags: c2, elf, Mirai, upx]",
-      "tags": [
-        "c2",
-        "elf",
-        "Mirai",
-        "upx"
       ],
       "confidence_tier": "HIGH"
     },
@@ -28147,7 +28239,7 @@
       "reported_time_iso": "2026-12-29T08:26:26.000Z",
       "domain": "push.shortad.net",
       "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: Downloader, Node.js, persistence]",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: Downloader, Node.js, persistence]",
       "tags": [
         "Downloader",
         "Node.js",
@@ -66706,17 +66798,6 @@
         "Android",
         "PrivaraUnmask",
         "TAJAPPS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 01:05:34 UTC",
-      "reported_time_iso": "2026-12-23T01:05:34.000Z",
-      "domain": "kk0.bonsay33.org",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
-      "tags": [
-        "Vidar"
       ],
       "confidence_tier": "HIGH"
     },
