@@ -1,8 +1,6 @@
 reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,cisa_kev,known_ransomware,affected_systems,title,source
 2026-12-30T18:19:24.000Z,CVE-2026-162192,40,HIGH,9.1,,,False,False,A weakness has been identified in Tenda AC6,[NVD CVSS 9.1] A weakness has been identified in Tenda AC6 15.03.05.19/15.03.05.20,NVD
 2026-12-30T17:18:20.000Z,CVE-2026-71999,45,HIGH,9.8,,,False,False,Robustel M1200 firmware,[NVD CVSS 9.8] Robustel M1200 firmware before 5.3.7 contains an OS command injection vulnerability in the /weblogin endpoint that allows unauthenticated remote attackers to exec...,NVD
-2026-12-30T16:19:26.000Z,CVE-2026-162585,45,HIGH,9.8,,,False,False,Ycode,[NVD CVSS 9.8] Ycode before 1.45.11 contains a missing authorization vulnerability that allows unauthenticated attackers to gain designer access because resolveRole() in lib/rol...,NVD
-2026-12-30T16:19:24.000Z,CVE-2026-162579,40,HIGH,9.4,,,False,False,Dograh,"[NVD CVSS 9.4] Dograh before 1.56.0 contains an incorrect permission assignment vulnerability in its MinIO storage backend that grants anonymous users write, delete and list acc...",NVD
 2026-12-30T16:19:24.000Z,CVE-2026-162577,45,HIGH,9.8,,,False,False,Youtube-dl-REST,[NVD CVSS 9.8] Youtube-dl-REST through commit 77078080f2f8cfdcc046f172b6c5e40329b6d773 contains an OS command injection vulnerability in the POST /y2b/subtitle handler because l...,NVD
 2026-12-30T16:19:23.000Z,CVE-2026-162574,45,HIGH,9.8,,,False,False,Craftplan,[NVD CVSS 9.8] Craftplan before 0.6.2 contains an incorrect privilege assignment vulnerability that allows unauthenticated attackers to create administrator accounts by supplyin...,NVD
 2026-12-30T16:19:22.000Z,CVE-2026-162566,45,HIGH,9.8,,,False,False,openDCIM,[NVD CVSS 9.8] openDCIM 20.01 before 26.02 contains an authentication bypass vulnerability in login_ldap.php that accepts the default LDAP_Debug_Password emergency credential re...,NVD
@@ -499,8 +497,8 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-02-03T00:00:00.000Z,CVE-2025-64328,85,CRITICAL,,0.95941,0.9987,True,False,Sangoma - FreePBX,[CISA KEV] Sangoma FreePBX OS Command Injection Vulnerability,CISA KEV
 2026-02-03T00:00:00.000Z,CVE-2025-40551,85,CRITICAL,,0.85449,0.9973,True,False,SolarWinds - Web Help Desk,[CISA KEV] SolarWinds Web Help Desk Deserialization of Untrusted Data Vulnerability,CISA KEV
 2026-02-03T00:00:00.000Z,CVE-2021-39935,70,CRITICAL,,0.3614,0.9857,True,False,GitLab - Community and Enterprise Editions,[CISA KEV] GitLab Community and Enterprise Editions Server-Side Request Forgery (SSRF) Vulnerability,CISA KEV
-2026-02-03T00:00:00.000Z,CVE-2019-19006,55,HIGH,,,,True,False,Sangoma - FreePBX,[CISA KEV] Sangoma FreePBX Improper Authentication Vulnerability,CISA KEV
-2026-01-29T00:00:00.000Z,CVE-2026-1281,65,CRITICAL,,,,True,False,Ivanti - Endpoint Manager Mobile (EPMM),[CISA KEV] Ivanti Endpoint Manager Mobile (EPMM) Code Injection Vulnerability,CISA KEV
+2026-02-03T00:00:00.000Z,CVE-2019-19006,75,CRITICAL,,0.92374,0.9983,True,False,Sangoma - FreePBX,[CISA KEV] Sangoma FreePBX Improper Authentication Vulnerability,CISA KEV
+2026-01-29T00:00:00.000Z,CVE-2026-1281,85,CRITICAL,,0.98659,0.9992,True,False,Ivanti - Endpoint Manager Mobile (EPMM),[CISA KEV] Ivanti Endpoint Manager Mobile (EPMM) Code Injection Vulnerability,CISA KEV
 2026-01-27T00:00:00.000Z,CVE-2026-24858,65,CRITICAL,,,,True,False,Fortinet - Multiple Products,[CISA KEV] Fortinet Multiple Products Authentication Bypass Using an Alternate Path or Channel Vulnerability,CISA KEV
 2026-01-26T00:00:00.000Z,CVE-2026-24061,55,HIGH,,,,True,False,GNU - InetUtils,[CISA KEV] GNU InetUtils Argument Injection Vulnerability,CISA KEV
 2026-01-26T00:00:00.000Z,CVE-2026-23760,80,CRITICAL,,,,True,True,SmarterTools - SmarterMail,[CISA KEV / Ransomware] SmarterTools SmarterMail Authentication Bypass Using an Alternate Path or Channel Vulnerability,CISA KEV

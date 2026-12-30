@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-30T22:00:46.000Z",
+  "updated_utc": "2026-12-30T22:30:33.000Z",
   "count": 100,
   "items": [
     {
@@ -1395,6 +1395,22 @@
       "priority_tier": "CRITICAL"
     },
     {
+      "reported_time": "2026-01-29 00:00:00 UTC",
+      "reported_time_iso": "2026-01-29T00:00:00.000Z",
+      "cve_id": "CVE-2026-1281",
+      "affected_systems": "Ivanti - Endpoint Manager Mobile (EPMM)",
+      "title": "[CISA KEV] Ivanti Endpoint Manager Mobile (EPMM) Code Injection Vulnerability",
+      "source": "CISA KEV",
+      "cisa_kev": true,
+      "known_ransomware": false,
+      "cvss": null,
+      "epss": 0.98659,
+      "epss_percentile": 0.9992,
+      "kev": true,
+      "priority_score": 85,
+      "priority_tier": "CRITICAL"
+    },
+    {
       "reported_time": "2026-12-30 00:00:00 UTC",
       "reported_time_iso": "2026-12-30T00:00:00.000Z",
       "cve_id": "CVE-2026-160619",
@@ -1582,22 +1598,6 @@
       "cvss": null,
       "epss": 0.15465,
       "epss_percentile": 0.97,
-      "kev": true,
-      "priority_score": 80,
-      "priority_tier": "CRITICAL"
-    },
-    {
-      "reported_time": "2026-12-16 00:00:00 UTC",
-      "reported_time_iso": "2026-12-16T00:00:00.000Z",
-      "cve_id": "CVE-2025-4123",
-      "affected_systems": "Grafana - Grafana",
-      "title": "[CISA KEV] Grafana Cross-Site Scripting and Open Redirect Vulnerability",
-      "source": "CISA KEV",
-      "cisa_kev": true,
-      "known_ransomware": false,
-      "cvss": null,
-      "epss": 0.9881,
-      "epss_percentile": 0.9993,
       "kev": true,
       "priority_score": 80,
       "priority_tier": "CRITICAL"
