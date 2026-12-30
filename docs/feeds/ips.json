@@ -1,7 +1,121 @@
 {
-  "updated_utc": "2026-12-30T19:00:38.000Z",
-  "count": 5607,
+  "updated_utc": "2026-12-30T19:30:47.000Z",
+  "count": 5604,
   "items": [
+    {
+      "reported_time": "2026-12-30 19:23:45 UTC",
+      "reported_time_iso": "2026-12-30T19:23:45.000Z",
+      "ip": "115.159.156.85",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 80% [tags: ARTEX, artex-console-teamserver]",
+      "tags": [
+        "ARTEX",
+        "artex-console-teamserver"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-30 19:23:33 UTC",
+      "reported_time_iso": "2026-12-30T19:23:33.000Z",
+      "ip": "149.245.193.90",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: XMRIG - Indicator that identifies a malware distribution server (payload delivery), conf 95% [tags: BlackfishSecurity, elf, RandomX, RUST]",
+      "tags": [
+        "BlackfishSecurity",
+        "elf",
+        "RandomX",
+        "RUST"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-30 19:17:06 UTC",
+      "reported_time_iso": "2026-12-30T19:17:06.000Z",
+      "ip": "117.131.92.150",
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (online) [tags: Mozi]",
+      "tags": [
+        "Mozi"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-30 19:10:10 UTC",
+      "reported_time_iso": "2026-12-30T19:10:10.000Z",
+      "ip": "84.243.185.194",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: honeypot]",
+      "tags": [
+        "honeypot"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-30 19:05:10 UTC",
+      "reported_time_iso": "2026-12-30T19:05:10.000Z",
+      "ip": "203.252.149.98",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: VShell - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vshell]",
+      "tags": [
+        "Vshell"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-30 19:05:08 UTC",
+      "reported_time_iso": "2026-12-30T19:05:08.000Z",
+      "ip": "183.60.226.2",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Supershell]",
+      "tags": [
+        "Supershell"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-30 19:05:08 UTC",
+      "reported_time_iso": "2026-12-30T19:05:08.000Z",
+      "ip": "172.141.72.19",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Quasar RAT - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: QuasarRAT]",
+      "tags": [
+        "QuasarRAT"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-30 19:05:06 UTC",
+      "reported_time_iso": "2026-12-30T19:05:06.000Z",
+      "ip": "204.194.54.68",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: DCRat - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: dcrat]",
+      "tags": [
+        "dcrat"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-30 19:02:05 UTC",
+      "reported_time_iso": "2026-12-30T19:02:05.000Z",
+      "ip": "222.137.107.171",
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (online) [tags: Mozi]",
+      "tags": [
+        "Mozi"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-30 19:02:05 UTC",
+      "reported_time_iso": "2026-12-30T19:02:05.000Z",
+      "ip": "182.117.48.78",
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (online) [tags: Mozi]",
+      "tags": [
+        "Mozi"
+      ],
+      "confidence_tier": "HIGH"
+    },
     {
       "reported_time": "2026-12-30 18:52:15 UTC",
       "reported_time_iso": "2026-12-30T18:52:15.000Z",
@@ -44,17 +158,6 @@
         "32-bit",
         "arm",
         "elf",
-        "Mozi"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-30 18:49:13 UTC",
-      "reported_time_iso": "2026-12-30T18:49:13.000Z",
-      "ip": "182.117.48.78",
-      "source": "URLhaus",
-      "reason": "URLhaus: malware_download (online) [tags: Mozi]",
-      "tags": [
         "Mozi"
       ],
       "confidence_tier": "HIGH"
@@ -4162,20 +4265,6 @@
       "tags": [
         "docker",
         "dockerfix"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-30 12:10:54 UTC",
-      "reported_time_iso": "2026-12-30T12:10:54.000Z",
-      "ip": "149.245.193.90",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 85% [tags: CoinMiner, docker, mutant-v4, ssh]",
-      "tags": [
-        "CoinMiner",
-        "docker",
-        "mutant-v4",
-        "ssh"
       ],
       "confidence_tier": "HIGH"
     },
@@ -12043,17 +12132,6 @@
       "reported_time": "2026-12-30 04:05:09 UTC",
       "reported_time_iso": "2026-12-30T04:05:09.000Z",
       "ip": "47.239.76.207",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: VShell - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vshell]",
-      "tags": [
-        "Vshell"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-30 04:05:08 UTC",
-      "reported_time_iso": "2026-12-30T04:05:08.000Z",
-      "ip": "203.252.149.98",
       "source": "ThreatFox",
       "reason": "ThreatFox: VShell - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vshell]",
       "tags": [
@@ -52863,6 +52941,15 @@
     {
       "reported_time": "2026-12-25 14:32:48 UTC",
       "reported_time_iso": "2026-12-25T14:32:48.000Z",
+      "ip": "149.104.111.71",
+      "source": "AlienVault OTX",
+      "reason": "AlienVault OTX: One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS",
+      "tags": [],
+      "confidence_tier": "MEDIUM"
+    },
+    {
+      "reported_time": "2026-12-25 14:32:48 UTC",
+      "reported_time_iso": "2026-12-25T14:32:48.000Z",
       "ip": "130.94.67.238",
       "source": "AlienVault OTX",
       "reason": "AlienVault OTX: One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS",
@@ -69738,141 +69825,6 @@
         "PrivaraUnmask",
         "Spynote",
         "TAJAPPS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 19:21:34 UTC",
-      "reported_time_iso": "2026-12-23T19:21:34.000Z",
-      "ip": "83.228.109.209",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 50% [tags: telnet]",
-      "tags": [
-        "telnet"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 19:21:33 UTC",
-      "reported_time_iso": "2026-12-23T19:21:33.000Z",
-      "ip": "203.204.93.86",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Mozi - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: telnet]",
-      "tags": [
-        "telnet"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 19:21:32 UTC",
-      "reported_time_iso": "2026-12-23T19:21:32.000Z",
-      "ip": "210.208.110.172",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Mirai - Indicator that identifies a malware distribution server (payload delivery), conf 50% [tags: Dropper, Mirai]",
-      "tags": [
-        "Dropper",
-        "Mirai"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 19:21:29 UTC",
-      "reported_time_iso": "2026-12-23T19:21:29.000Z",
-      "ip": "149.104.111.71",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: cve-2026-142748, iis, nemesiis, TDGATE.]",
-      "tags": [
-        "cve-2026-142748",
-        "iis",
-        "nemesiis",
-        "TDGATE."
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 19:21:27 UTC",
-      "reported_time_iso": "2026-12-23T19:21:27.000Z",
-      "ip": "160.30.136.196",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: cve-2026-142748, iis, nemesiis, TDGATE.]",
-      "tags": [
-        "cve-2026-142748",
-        "iis",
-        "nemesiis",
-        "TDGATE."
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 19:21:21 UTC",
-      "reported_time_iso": "2026-12-23T19:21:21.000Z",
-      "ip": "68.183.65.150",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Quasar RAT - Indicator that identifies a botnet command&control server (C&C), conf 95% [tags: BlackfishSecurity, QuasarRAT, shrike, SystemServiceClient]",
-      "tags": [
-        "BlackfishSecurity",
-        "QuasarRAT",
-        "shrike",
-        "SystemServiceClient"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 19:21:21 UTC",
-      "reported_time_iso": "2026-12-23T19:21:21.000Z",
-      "ip": "199.91.220.213",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown Stealer - Indicator that identifies a botnet command&control server (C&C), conf 95% [tags: app_bound_encryption, BlackfishSecurity, chromium_abe, infostealer]",
-      "tags": [
-        "app_bound_encryption",
-        "BlackfishSecurity",
-        "chromium_abe",
-        "infostealer"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 19:21:18 UTC",
-      "reported_time_iso": "2026-12-23T19:21:18.000Z",
-      "ip": "156.251.11.123",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: ValleyRAT - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: analplug, RustRAT, SilverFox, ValleyRAT]",
-      "tags": [
-        "analplug",
-        "RustRAT",
-        "SilverFox",
-        "ValleyRAT"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 19:21:18 UTC",
-      "reported_time_iso": "2026-12-23T19:21:18.000Z",
-      "ip": "100.30.3.102",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 50%",
-      "tags": [],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 19:05:08 UTC",
-      "reported_time_iso": "2026-12-23T19:05:08.000Z",
-      "ip": "150.158.86.86",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: VShell - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vshell]",
-      "tags": [
-        "Vshell"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 19:05:07 UTC",
-      "reported_time_iso": "2026-12-23T19:05:07.000Z",
-      "ip": "114.215.202.179",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: VShell - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vshell]",
-      "tags": [
-        "Vshell"
       ],
       "confidence_tier": "HIGH"
     },

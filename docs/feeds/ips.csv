@@ -1,9 +1,18 @@
 reported_time_iso,ip,confidence_tier,source,reason,tags
+2026-12-30T19:23:45.000Z,115.159.156.85,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 80% [tags: ARTEX, artex-console-teamserver]",ARTEX;artex-console-teamserver
+2026-12-30T19:23:33.000Z,149.245.193.90,HIGH,ThreatFox,"ThreatFox: XMRIG - Indicator that identifies a malware distribution server (payload delivery), conf 95% [tags: BlackfishSecurity, elf, RandomX, RUST]",BlackfishSecurity;elf;RandomX;RUST
+2026-12-30T19:17:06.000Z,117.131.92.150,HIGH,URLhaus,URLhaus: malware_download (online) [tags: Mozi],Mozi
+2026-12-30T19:10:10.000Z,84.243.185.194,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: honeypot]",honeypot
+2026-12-30T19:05:10.000Z,203.252.149.98,HIGH,ThreatFox,"ThreatFox: VShell - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vshell]",Vshell
+2026-12-30T19:05:08.000Z,183.60.226.2,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Supershell]",Supershell
+2026-12-30T19:05:08.000Z,172.141.72.19,HIGH,ThreatFox,"ThreatFox: Quasar RAT - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: QuasarRAT]",QuasarRAT
+2026-12-30T19:05:06.000Z,204.194.54.68,HIGH,ThreatFox,"ThreatFox: DCRat - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: dcrat]",dcrat
+2026-12-30T19:02:05.000Z,222.137.107.171,HIGH,URLhaus,URLhaus: malware_download (online) [tags: Mozi],Mozi
+2026-12-30T19:02:05.000Z,182.117.48.78,HIGH,URLhaus,URLhaus: malware_download (online) [tags: Mozi],Mozi
 2026-12-30T18:52:15.000Z,124.71.166.175,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 80% [tags: ARTEX, artex-console-gzip-teamserver]",ARTEX;artex-console-gzip-teamserver
 2026-12-30T18:51:08.000Z,210.208.110.130,HIGH,URLhaus,URLhaus: malware_download (online) [tags: Mozi],Mozi
 2026-12-30T18:49:25.000Z,91.92.40.12,MEDIUM,URLhaus,URLhaus: malware_download (offline),
 2026-12-30T18:49:13.000Z,218.16.164.92,HIGH,URLhaus,"URLhaus: malware_download (online) [tags: 32-bit, arm, elf, Mozi]",32-bit;arm;elf;Mozi
-2026-12-30T18:49:13.000Z,182.117.48.78,HIGH,URLhaus,URLhaus: malware_download (online) [tags: Mozi],Mozi
 2026-12-30T18:49:13.000Z,115.55.228.189,HIGH,URLhaus,"URLhaus: malware_download (online) [tags: 32-bit, elf, mips, Mozi]",32-bit;elf;mips;Mozi
 2026-12-30T18:49:09.000Z,221.13.217.35,HIGH,URLhaus,URLhaus: malware_download (online) [tags: Mozi],Mozi
 2026-12-30T18:49:09.000Z,123.14.41.112,HIGH,URLhaus,URLhaus: malware_download (online) [tags: Mozi],Mozi
@@ -328,7 +337,6 @@ reported_time_iso,ip,confidence_tier,source,reason,tags
 2026-12-30T12:10:57.000Z,91.219.236.113,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 95% [tags: bot, docker, redis, Shell]",bot;docker;redis;Shell
 2026-12-30T12:10:56.000Z,194.140.199.249,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 80% [tags: docker, dockerfix]",docker;dockerfix
 2026-12-30T12:10:54.000Z,167.86.113.129,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 80% [tags: docker, dockerfix]",docker;dockerfix
-2026-12-30T12:10:54.000Z,149.245.193.90,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 85% [tags: CoinMiner, docker, mutant-v4, ssh]",CoinMiner;docker;mutant-v4;ssh
 2026-12-30T12:10:53.000Z,77.239.124.185,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: akataru, DDoS, router]",akataru;DDoS;router
 2026-12-30T12:10:53.000Z,176.65.132.79,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: akataru, DDoS, router]",akataru;DDoS;router
 2026-12-30T12:10:25.000Z,47.76.78.166,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: AOF, RedAmon, validin]",AOF;RedAmon;validin
@@ -943,7 +951,6 @@ reported_time_iso,ip,confidence_tier,source,reason,tags
 2026-12-30T04:11:53.000Z,139.180.218.235,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 80% [tags: ARTEX, artex-console-gzip-teamserver]",ARTEX;artex-console-gzip-teamserver
 2026-12-30T04:05:48.000Z,27.223.207.68,HIGH,ThreatFox,"ThreatFox: Mozi - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: telnet]",telnet
 2026-12-30T04:05:09.000Z,47.239.76.207,HIGH,ThreatFox,"ThreatFox: VShell - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vshell]",Vshell
-2026-12-30T04:05:08.000Z,203.252.149.98,HIGH,ThreatFox,"ThreatFox: VShell - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vshell]",Vshell
 2026-12-30T04:05:07.000Z,103.236.70.188,HIGH,ThreatFox,"ThreatFox: VShell - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vshell]",Vshell
 2026-12-30T04:01:43.000Z,103.67.252.57,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: AOF, ARTEX]",AOF;ARTEX
 2026-12-30T04:01:31.000Z,221.128.252.242,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: AOF, ARTEX]",AOF;ARTEX
@@ -4233,6 +4240,7 @@ reported_time_iso,ip,confidence_tier,source,reason,tags
 2026-12-25T14:32:48.000Z,198.200.58.21,MEDIUM,AlienVault OTX,"AlienVault OTX: One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS",
 2026-12-25T14:32:48.000Z,180.71.194.241,MEDIUM,AlienVault OTX,"AlienVault OTX: One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS",
 2026-12-25T14:32:48.000Z,177.231.251.14,MEDIUM,AlienVault OTX,"AlienVault OTX: One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS",
+2026-12-25T14:32:48.000Z,149.104.111.71,MEDIUM,AlienVault OTX,"AlienVault OTX: One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS",
 2026-12-25T14:32:48.000Z,130.94.67.238,MEDIUM,AlienVault OTX,"AlienVault OTX: One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS",
 2026-12-25T14:32:48.000Z,130.94.109.54,MEDIUM,AlienVault OTX,"AlienVault OTX: One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS",
 2026-12-25T14:27:40.000Z,43.114.186.247,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 80% [tags: AntiFox, antifox-console-gzip-teamserver]",AntiFox;antifox-console-gzip-teamserver
@@ -5590,17 +5598,6 @@ reported_time_iso,ip,confidence_tier,source,reason,tags
 2026-12-23T20:13:06.000Z,104.105.201.89,HIGH,ThreatFox,"ThreatFox: Mirai - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Mirai]",Mirai
 2026-12-23T20:04:45.000Z,160.202.114.76,HIGH,ThreatFox,"ThreatFox: Mirai - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Mirai]",Mirai
 2026-12-23T19:44:24.000Z,31.77.168.141,HIGH,ThreatFox,"ThreatFox: SpyNote - Indicator that identifies a botnet command&control server (C&C), conf 50% [tags: Android, PrivaraUnmask, Spynote, TAJAPPS]",Android;PrivaraUnmask;Spynote;TAJAPPS
-2026-12-23T19:21:34.000Z,83.228.109.209,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 50% [tags: telnet]",telnet
-2026-12-23T19:21:33.000Z,203.204.93.86,HIGH,ThreatFox,"ThreatFox: Mozi - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: telnet]",telnet
-2026-12-23T19:21:32.000Z,210.208.110.172,HIGH,ThreatFox,"ThreatFox: Mirai - Indicator that identifies a malware distribution server (payload delivery), conf 50% [tags: Dropper, Mirai]",Dropper;Mirai
-2026-12-23T19:21:29.000Z,149.104.111.71,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: cve-2026-142748, iis, nemesiis, TDGATE.]",cve-2026-142748;iis;nemesiis;TDGATE.
-2026-12-23T19:21:27.000Z,160.30.136.196,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: cve-2026-142748, iis, nemesiis, TDGATE.]",cve-2026-142748;iis;nemesiis;TDGATE.
-2026-12-23T19:21:21.000Z,68.183.65.150,HIGH,ThreatFox,"ThreatFox: Quasar RAT - Indicator that identifies a botnet command&control server (C&C), conf 95% [tags: BlackfishSecurity, QuasarRAT, shrike, SystemServiceClient]",BlackfishSecurity;QuasarRAT;shrike;SystemServiceClient
-2026-12-23T19:21:21.000Z,199.91.220.213,HIGH,ThreatFox,"ThreatFox: Unknown Stealer - Indicator that identifies a botnet command&control server (C&C), conf 95% [tags: app_bound_encryption, BlackfishSecurity, chromium_abe, infostealer]",app_bound_encryption;BlackfishSecurity;chromium_abe;infostealer
-2026-12-23T19:21:18.000Z,156.251.11.123,HIGH,ThreatFox,"ThreatFox: ValleyRAT - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: analplug, RustRAT, SilverFox, ValleyRAT]",analplug;RustRAT;SilverFox;ValleyRAT
-2026-12-23T19:21:18.000Z,100.30.3.102,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 50%",
-2026-12-23T19:05:08.000Z,150.158.86.86,HIGH,ThreatFox,"ThreatFox: VShell - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vshell]",Vshell
-2026-12-23T19:05:07.000Z,114.215.202.179,HIGH,ThreatFox,"ThreatFox: VShell - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vshell]",Vshell
 2026-03-12T00:00:00.000Z,50.16.16.211,HIGH,Feodo Tracker,"Feodo Tracker: QakBot botnet C2 (port 443, status: online)",
 2026-03-07T00:00:00.000Z,162.243.103.246,HIGH,Feodo Tracker,"Feodo Tracker: Emotet botnet C2 (port 8080, status: offline)",
 2026-03-05T00:00:00.000Z,27.133.154.218,HIGH,Feodo Tracker,"Feodo Tracker: QakBot botnet C2 (port 443, status: offline)",
