@@ -1,12 +1,80 @@
 reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,cisa_kev,known_ransomware,affected_systems,title,source
+2026-12-30T21:44:40.000Z,CVE-2026-15978,40,HIGH,9.1,0.0053,0.4611,False,False,pip: sglang,[GHSA CVSS 9.1] SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978),GHSA
+2026-12-30T21:32:27.000Z,CVE-2026-68774,30,MEDIUM,7.4,,,False,False,RUGGEDCOM,"[GHSA CVSS 7.4] A vulnerability has been identified in RUGGEDCOM RMC8388 V5.X (All versions < V5.10.0), RUGGEDCOM...",GHSA
+2026-12-30T21:32:18.000Z,CVE-2026-162663,40,HIGH,9.1,,,False,False,ForwardAuth,[GHSA CVSS 9.1] Aralez before 0.96.2 contains an incorrect authorization vulnerability in ForwardAuth::validate()...,GHSA
+2026-12-30T21:23:36.000Z,CVE-2026-162279,40,HIGH,,0.00516,0.4521,False,False,rubygems: debug,[GHSA CRITICAL] debug: Remote debugger cookie is not checked for some kinds of clients,GHSA
+2026-12-30T21:22:44.000Z,CVE-2026-162280,40,HIGH,,0.00516,0.4521,False,False,rubygems: debug,[GHSA CRITICAL] debug: Remote rdbg cookie can be bypassed by sending the unauthenticated '-' sentinel,GHSA
+2026-12-30T19:18:29.000Z,CVE-2026-64625,45,HIGH,9.8,0.00351,0.3014,False,False,composer: wwbn/avideo,"[GHSA CVSS 9.8] AVideo has an incomplete fix for CVE-2026-45578: `execAsync()` re-wrapping in `sh -c ""...""`",GHSA
+2026-12-30T18:31:40.000Z,CVE-2026-82030,30,MEDIUM,7.4,,,False,False,the,[GHSA CVSS 7.4] Invoice Ninja through 5.14.3 contains a two-factor authentication bypass vulnerability in the...,GHSA
+2026-12-30T18:31:30.000Z,CVE-2026-162585,45,HIGH,9.8,,,False,False,Ycode,[GHSA CVSS 9.8] Ycode before 1.45.11 contains a missing authorization vulnerability that allows unauthenticated...,GHSA
+2026-12-30T18:31:20.000Z,CVE-2026-160789,30,MEDIUM,8.1,,,False,False,dibi from 2.3.0,[GHSA CVSS 8.1] dibi from 2.3.0 before 4.2.9 and 5.x before 5.1.3 contains an SQL injection vulnerability in...,GHSA
+2026-12-30T18:31:19.000Z,CVE-2026-103161,40,HIGH,9.1,,,False,False,See GHSA advisory,[GHSA CVSS 9.1] HCL BigFix Server Automation is affected by a Cleartext Transmission of Sensitive Information...,GHSA
 2026-12-30T18:19:24.000Z,CVE-2026-162192,40,HIGH,9.1,,,False,False,A weakness has been identified in Tenda AC6,[NVD CVSS 9.1] A weakness has been identified in Tenda AC6 15.03.05.19/15.03.05.20,NVD
 2026-12-30T17:18:20.000Z,CVE-2026-71999,45,HIGH,9.8,,,False,False,Robustel M1200 firmware,[NVD CVSS 9.8] Robustel M1200 firmware before 5.3.7 contains an OS command injection vulnerability in the /weblogin endpoint that allows unauthenticated remote attackers to exec...,NVD
 2026-12-30T16:19:24.000Z,CVE-2026-162577,45,HIGH,9.8,,,False,False,Youtube-dl-REST,[NVD CVSS 9.8] Youtube-dl-REST through commit 77078080f2f8cfdcc046f172b6c5e40329b6d773 contains an OS command injection vulnerability in the POST /y2b/subtitle handler because l...,NVD
 2026-12-30T16:19:23.000Z,CVE-2026-162574,45,HIGH,9.8,,,False,False,Craftplan,[NVD CVSS 9.8] Craftplan before 0.6.2 contains an incorrect privilege assignment vulnerability that allows unauthenticated attackers to create administrator accounts by supplyin...,NVD
 2026-12-30T16:19:22.000Z,CVE-2026-162566,45,HIGH,9.8,,,False,False,openDCIM,[NVD CVSS 9.8] openDCIM 20.01 before 26.02 contains an authentication bypass vulnerability in login_ldap.php that accepts the default LDAP_Debug_Password emergency credential re...,NVD
 2026-12-30T16:19:16.000Z,CVE-2026-162178,45,HIGH,9.9,,,False,False,TOTOLINK A3700R,[NVD CVSS 9.9] A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609,NVD
+2026-12-30T15:31:04.000Z,CVE-2026-160019,45,HIGH,9.8,,,False,False,Bas,[GHSA CVSS 9.8] Deserialization of Untrusted Data vulnerability in Bas Elbers Invoices for WooCommerce...,GHSA
+2026-12-30T15:31:04.000Z,CVE-2026-159755,45,HIGH,9.8,,,False,False,Dimitri,[GHSA CVSS 9.8] Incorrect Privilege Assignment vulnerability in Dimitri Grassi Salon booking system salon-booking...,GHSA
+2026-12-30T15:31:04.000Z,CVE-2026-159746,40,HIGH,9.3,,,False,False,an,[GHSA CVSS 9.3] Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')...,GHSA
+2026-12-30T15:31:04.000Z,CVE-2026-159730,45,HIGH,9.8,,,False,False,Ruben,[GHSA CVSS 9.8] Deserialization of Untrusted Data vulnerability in Ruben Garcia AutomatorWP automatorwp allows...,GHSA
+2026-12-30T15:31:00.000Z,CVE-2026-147485,45,HIGH,9.8,,,False,False,Alchemy,[GHSA CVSS 9.8] Path traversal in Alchemy Phraseanet 4.1.20 and lower allowing an authenticated remote attacker...,GHSA
+2026-12-30T12:30:43.000Z,CVE-2026-162487,45,HIGH,9.8,,,False,False,zenOnSrv,[GHSA CVSS 9.8] COPA-DATA zenon uses default credentials for the built-in zenOnSrv account of the ZENON_2022 SQL...,GHSA
+2026-12-30T12:30:43.000Z,CVE-2026-162484,45,HIGH,9.8,,,False,False,COPA-DATA,"[GHSA CVSS 9.8] In COPA-DATA zenon, STRATONRT.EXE, which listens on TCP port 1200, does not properly validate...",GHSA
+2026-12-30T12:30:37.000Z,CVE-2026-162435,30,MEDIUM,8.6,,,False,False,isPathAllowed(),[GHSA CVSS 8.6] Pangolin before 1.29.0 contains an authentication bypass vulnerability in isPathAllowed() path...,GHSA
+2026-12-30T12:30:37.000Z,CVE-2026-162432,40,HIGH,9.1,,,False,False,NessieAuthMechanism,[GHSA CVSS 9.1] Nessie before 0.110.2 contains an authentication bypass vulnerability in NessieAuthMechanism...,GHSA
+2026-12-30T12:30:33.000Z,CVE-2026-162129,45,HIGH,10.0,,,False,False,Vantiva,[GHSA CVSS 10.0] A security flaw has been discovered in Vantiva SBG10 9.1.103AA72. This issue affects the function...,GHSA
+2026-12-30T12:30:33.000Z,CVE-2026-162124,45,HIGH,10.0,,,False,False,Universidad,[GHSA CVSS 10.0] A flaw has been found in Universidad de Chile SUCHAI Flight Software up to 3.0.0.rc-2. Affected...,GHSA
+2026-12-30T12:30:31.000Z,CVE-2026-162121,50,HIGH,10.0,0.02824,0.8744,False,False,Mercury,[GHSA CVSS 10.0] A weakness has been identified in Mercury MAC1200R 2.0_150228/2.0_161124. The impacted element is...,GHSA
+2026-12-30T12:30:31.000Z,CVE-2026-159748,40,HIGH,9.3,0.00674,0.5377,False,False,an,[GHSA CVSS 9.3] Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')...,GHSA
+2026-12-30T12:30:31.000Z,CVE-2026-156502,40,HIGH,,,,False,False,file-read,[GHSA CRITICAL] ZKTeco DL-852Q28B-LP camera is vulnerable to Path Traversal in the file-read function. An...,GHSA
+2026-12-30T12:30:30.000Z,CVE-2026-159725,40,HIGH,9.3,0.00674,0.5377,False,False,an,[GHSA CVSS 9.3] Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')...,GHSA
+2026-12-30T12:30:29.000Z,CVE-2026-159678,40,HIGH,9.3,0.00674,0.5377,False,False,an,[GHSA CVSS 9.3] Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')...,GHSA
+2026-12-30T12:30:29.000Z,CVE-2026-159389,45,HIGH,9.9,0.00849,0.6008,False,False,ShortPixel,[GHSA CVSS 9.9] Improper Control of Generation of Code ('Code Injection') vulnerability in ShortPixel ShortPixel...,GHSA
+2026-12-30T12:30:29.000Z,CVE-2026-159305,40,HIGH,9.3,0.00674,0.5377,False,False,an,[GHSA CVSS 9.3] Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')...,GHSA
+2026-12-30T12:30:29.000Z,CVE-2026-158972,45,HIGH,9.8,0.00582,0.4918,False,False,WordLift,[GHSA CVSS 9.8] Incorrect Privilege Assignment vulnerability in WordLift Srl WordLift wordlift allows Privilege...,GHSA
+2026-12-30T12:30:28.000Z,CVE-2026-158502,45,HIGH,9.8,0.0068,0.5404,False,False,Pepro,[GHSA CVSS 9.8] Deserialization of Untrusted Data vulnerability in Pepro Dev. Group PeproDev Ultimate Invoice...,GHSA
+2026-12-30T12:30:28.000Z,CVE-2026-157155,45,HIGH,9.8,0.00564,0.4812,False,False,KaizenCoders,[GHSA CVSS 9.8] Deserialization of Untrusted Data vulnerability in KaizenCoders Update URLs & Quick and Easy way...,GHSA
 2026-12-30T10:18:10.000Z,CVE-2026-162399,50,HIGH,9.8,0.01626,0.7769,False,False,Pacemaker clusters,"[NVD CVSS 9.8] A flaw was found in the redis resource agent in resource-agents, which is used to manage Redis or Valkey servers in Pacemaker clusters",NVD
 2026-12-30T10:18:09.000Z,CVE-2026-162122,50,HIGH,10.0,0.02824,0.8744,False,False,See NVD advisory,[NVD CVSS 10.0] A security vulnerability has been detected in Universidad de Chile SUCHAI Flight Software up to 3.0.0.rc-2,NVD
+2026-12-30T09:30:33.000Z,CVE-2026-162357,40,HIGH,9.0,0.00663,0.5328,False,False,See GHSA advisory,"[GHSA CVSS 9.0] A malicious actor with access to the network could, under certain conditions, exploit a Session...",GHSA
+2026-12-30T09:30:33.000Z,CVE-2026-162356,40,HIGH,9.6,0.00517,0.4526,False,False,See GHSA advisory,[GHSA CVSS 9.6] A malicious actor with access to the network and low privileges could exploit a Missing...,GHSA
+2026-12-30T09:30:33.000Z,CVE-2026-162355,40,HIGH,9.6,0.00524,0.4574,False,False,See GHSA advisory,[GHSA CVSS 9.6] A malicious actor with access to the network and low privileges could exploit an External Control...,GHSA
+2026-12-30T09:30:28.000Z,CVE-2026-159752,40,HIGH,9.3,0.00425,0.3823,False,False,an,[GHSA CVSS 9.3] Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')...,GHSA
+2026-12-30T09:30:28.000Z,CVE-2026-159735,40,HIGH,9.3,0.00425,0.3823,False,False,an,[GHSA CVSS 9.3] Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')...,GHSA
+2026-12-30T09:30:28.000Z,CVE-2026-159722,45,HIGH,9.8,0.00426,0.3836,False,False,Viszt,[GHSA CVSS 9.8] Deserialization of Untrusted Data vulnerability in Viszt Peter Csomagpontok es szallitasi cimkek...,GHSA
+2026-12-30T09:30:28.000Z,CVE-2026-159673,40,HIGH,9.3,0.00365,0.3179,False,False,an,[GHSA CVSS 9.3] Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')...,GHSA
+2026-12-30T09:30:27.000Z,CVE-2026-159675,40,HIGH,9.3,0.00365,0.3179,False,False,an,[GHSA CVSS 9.3] Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')...,GHSA
+2026-12-30T09:30:23.000Z,CVE-2026-157129,40,HIGH,9.3,0.00416,0.3739,False,False,an,[GHSA CVSS 9.3] Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')...,GHSA
+2026-12-30T09:30:21.000Z,CVE-2026-160458,45,HIGH,9.8,0.00991,0.6449,False,False,Cinc Server,"[GHSA CVSS 9.8] oc-id, the account-management web service in Cinc Server 14.14.1 through 15.x before 15.10.136,...",GHSA
+2026-12-30T03:33:22.000Z,CVE-2026-160443,45,HIGH,9.8,0.00312,0.2526,False,False,DefaultHelpers versions from 8.18,[GHSA CVSS 9.8] Mojolicious::Plugin::DefaultHelpers versions from 8.18 before 9.56 for Perl buffer whole backend...,GHSA
+2026-12-30T03:33:21.000Z,CVE-2026-160437,40,HIGH,9.1,0.00312,0.2526,False,False,UserAgent,[GHSA CVSS 9.1] Mojo::UserAgent versions before 9.56 for Perl send cookies to the wrong host for URLs with a null...,GHSA
+2026-12-30T03:33:20.000Z,CVE-2026-160435,40,HIGH,9.1,0.00327,0.2708,False,False,Date,"[GHSA CVSS 9.1] Mojo::Date versions before 9.56 for Perl accept years with more than four digits, causing later...",GHSA
+2026-12-30T03:33:20.000Z,CVE-2026-160434,45,HIGH,9.8,0.00327,0.2708,False,False,Pattern,[GHSA CVSS 9.8] Mojolicious::Routes::Pattern versions before 9.56 for Perl do not escape placeholder values in...,GHSA
+2026-12-30T03:33:20.000Z,CVE-2026-160433,40,HIGH,9.1,0.00347,0.2956,False,False,Request versions from 9.51,[GHSA CVSS 9.1] Mojo::Message::Request versions from 9.51 before 9.56 for Perl remove the SCRIPT_NAME prefix...,GHSA
+2026-12-30T03:33:20.000Z,CVE-2026-160432,40,HIGH,9.1,0.00347,0.2956,False,False,Request,[GHSA CVSS 9.1] Mojo::Message::Request versions before 9.56 for Perl decode the request path twice under CGI and...,GHSA
+2026-12-30T03:33:20.000Z,CVE-2026-160431,40,HIGH,9.1,0.00347,0.2956,False,False,Request,"[GHSA CVSS 9.1] Mojo::Message::Request versions before 9.56 for Perl keep the request path percent-encoded,...",GHSA
+2026-12-30T03:33:19.000Z,CVE-2026-160427,40,HIGH,9.1,0.00327,0.2708,False,False,CookieJar,"[GHSA CVSS 9.1] Mojo::UserAgent::CookieJar versions before 9.56 for Perl store an unlimited number of cookies,...",GHSA
+2026-12-30T03:33:17.000Z,CVE-2026-160338,40,HIGH,9.1,0.00274,0.2036,False,False,dockerfile versions from 8.65,[GHSA CVSS 9.1] Mojolicious::Command::Author::generate::dockerfile versions from 8.65 before 9.56 for Perl...,GHSA
+2026-12-30T03:33:17.000Z,CVE-2026-160334,40,HIGH,9.1,0.00274,0.2035,False,False,UserAgent,[GHSA CVSS 9.1] Mojo::UserAgent versions before 9.56 for Perl allow memory exhaustion via WebSocket servers that...,GHSA
+2026-12-30T03:33:17.000Z,CVE-2026-160322,45,HIGH,9.8,0.00274,0.2036,False,False,Server,[GHSA CVSS 9.8] Mojo::IOLoop::Server versions before 9.56 for Perl keep connections with an unfinished TLS...,GHSA
+2026-12-30T03:33:17.000Z,CVE-2026-160305,45,HIGH,9.8,0.00274,0.2036,False,False,DefaultHelpers versions from 8.18,[GHSA CVSS 9.8] Mojolicious::Plugin::DefaultHelpers versions from 8.18 before 9.56 for Perl relay truncated...,GHSA
+2026-12-30T03:33:15.000Z,CVE-2026-160302,40,HIGH,9.1,0.00199,0.0961,False,False,Server versions from 8.72,[GHSA CVSS 9.1] Mojo::Server versions from 8.72 before 9.56 for Perl accept the X-Forwarded-Proto header from...,GHSA
+2026-12-30T03:33:14.000Z,CVE-2026-160289,40,HIGH,9.1,0.00198,0.0946,False,False,UserAgent versions from 9.31,[GHSA CVSS 9.1] Mojo::UserAgent versions from 9.31 before 9.56 for Perl keep TLS certificate verification...,GHSA
+2026-12-30T03:33:14.000Z,CVE-2026-160288,40,HIGH,9.1,0.00274,0.2036,False,False,UserAgent,[GHSA CVSS 9.1] Mojo::UserAgent versions before 9.56 for Perl allow memory exhaustion via many 1xx informational...,GHSA
+2026-12-30T03:33:14.000Z,CVE-2026-160283,40,HIGH,9.1,0.00274,0.2036,False,False,Content,[GHSA CVSS 9.1] Mojo::Content versions before 9.56 for Perl allow HTTP request smuggling via repeated or...,GHSA
+2026-12-30T03:33:11.000Z,CVE-2026-160261,45,HIGH,9.8,0.00274,0.2036,False,False,UserAgent,[GHSA CVSS 9.8] Mojo::UserAgent versions before 9.56 for Perl send proxy credentials to the target server when a...,GHSA
+2026-12-30T03:33:11.000Z,CVE-2026-160258,40,HIGH,9.3,0.00274,0.2036,False,False,UserAgent,[GHSA CVSS 9.3] Mojo::UserAgent versions before 9.56 for Perl send proxy credentials to the target of a redirect....,GHSA
+2026-12-30T03:33:11.000Z,CVE-2026-160256,40,HIGH,9.1,0.0026,0.1811,False,False,URL,[GHSA CVSS 9.1] Mojo::URL versions before 9.56 for Perl render a path that starts with two slashes as a link to...,GHSA
+2026-12-30T03:33:11.000Z,CVE-2026-160253,40,HIGH,9.1,0.00593,0.4973,False,False,Mojolicious,[GHSA CVSS 9.1] Mojolicious versions before 9.56 for Perl route paths that only share a prefix with a mounted...,GHSA
+2026-12-30T00:31:01.000Z,CVE-2023-54432,45,HIGH,9.8,0.00735,0.5623,False,False,PGYER CodeFever,[GHSA CVSS 9.8] PGYER CodeFever before commit 21078db contains an authentication bypass vulnerability that allows...,GHSA
+2026-12-30T00:31:00.000Z,CVE-2026-146561,40,HIGH,9.1,0.00312,0.2526,False,False,MultiPart,[GHSA CVSS 9.1] Mojo::Content::MultiPart versions before 9.56 for Perl allow memory exhaustion via deeply nested...,GHSA
+2026-12-30T00:31:00.000Z,CVE-2026-110272,45,HIGH,9.8,0.00331,0.2762,False,False,Request,[GHSA CVSS 9.8] Mojo::Message::Request versions before 9.51 for Perl remove a SCRIPT_NAME prefix from PATH_INFO...,GHSA
+2026-12-30T00:30:53.000Z,CVE-2026-162164,40,HIGH,9.1,0.00885,0.6119,False,False,accounts,[GHSA CVSS 9.1] Meteor before 3.4.4 and 3.5 before 3.5.5 contains a NoSQL injection vulnerability in the accounts...,GHSA
+2026-12-30T00:30:53.000Z,CVE-2026-162163,40,HIGH,9.1,0.0083,0.5947,False,False,Meteor,"[GHSA CVSS 9.1] Meteor before 3.3.4, 3.4 before 3.4.3, and 3.5 before 3.5.4 contains a prototype pollution...",GHSA
+2026-12-30T00:30:49.000Z,CVE-2026-162152,30,MEDIUM,7.4,0.00868,0.6067,False,False,HasteHealth,[GHSA CVSS 7.4] HasteHealth before 0.135.1 contains an improper restriction of excessive authentication attempts...,GHSA
+2026-12-30T00:30:47.000Z,CVE-2026-162148,30,MEDIUM,7.4,0.00359,0.3113,False,False,Needle 3.1.0,[GHSA CVSS 7.4] Needle 3.1.0 before 3.5.3 and 4.0.0 before 4.0.1 contains an improper certificate validation...,GHSA
 2026-12-30T00:19:15.000Z,CVE-2026-161581,45,HIGH,10.0,0.00957,0.6342,False,False,Mercury B360G,[NVD CVSS 10.0] A vulnerability was identified in Mercury B360G 1.0.5 Build 20241220 Rel.16619,NVD
 2026-12-30T00:19:14.000Z,CVE-2026-161538,45,HIGH,10.0,0.00859,0.6041,False,False,Star Micronics TSP100,[NVD CVSS 10.0] A flaw has been found in Star Micronics TSP100 up to 20261202,NVD
 2026-12-30T00:00:00.000Z,CVE-2026-94182,65,CRITICAL,,0.0076,0.5711,True,False,PaperCut - PaperCut NG/MF,[CISA KEV] PaperCut NG/MF Weak Authentication Vulnerability,CISA KEV
@@ -18,20 +86,46 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-12-30T00:00:00.000Z,CVE-2026-107105,75,CRITICAL,,0.00798,0.5841,True,False,Trellix - Trellix HX Console,[CISA KEV] Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability,CISA KEV
 2026-12-30T00:00:00.000Z,CVE-2026-107101,75,CRITICAL,,0.00808,0.5872,True,False,Trellix - Trellix HX Console,[CISA KEV] Trellix HX Console Authentication Bypass by Spoofing Vulnerability,CISA KEV
 2026-12-29T23:18:09.000Z,CVE-2026-161531,45,HIGH,10.0,0.00893,0.614,False,False,TRENDnet TEW-673GRU 1,[NVD CVSS 10.0] A vulnerability was determined in TRENDnet TEW-673GRU 1.00B40,NVD
+2026-12-29T21:32:45.000Z,CVE-2026-89014,50,HIGH,9.8,0.03084,0.885,False,False,and 962C running DrayOS5 firmware,"[GHSA CVSS 9.8] DrayTek VigorAP 805, 905, and 962C running DrayOS5 firmware before 5.1.2 contain an...",GHSA
+2026-12-29T21:32:44.000Z,CVE-2026-89015,50,HIGH,9.8,0.0114,0.6851,False,False,and 962C running DrayOS5 firmware,"[GHSA CVSS 9.8] DrayTek VigorAP 805, 905, and 962C running DrayOS5 firmware before 5.1.2 contain an...",GHSA
+2026-12-29T21:32:42.000Z,CVE-2026-65691,45,HIGH,9.8,0.00983,0.6424,False,False,the,[GHSA CVSS 9.8] Microweber CMS before 2.0.21 contains an unsafe reflection vulnerability in the /api/{all} route...,GHSA
+2026-12-29T21:32:42.000Z,CVE-2026-61522,45,HIGH,9.8,0.00739,0.5633,False,False,its,[GHSA CVSS 9.8] cohere-terrarium through 1.0.1 contains a sandbox escape vulnerability in its Pyodide-based...,GHSA
+2026-12-29T21:32:32.000Z,CVE-2026-161295,30,MEDIUM,8.1,0.00466,0.4163,False,False,See GHSA advisory,[GHSA CVSS 8.1] Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) store a...,GHSA
+2026-12-29T21:32:31.000Z,CVE-2026-126502,45,HIGH,,0.01284,0.7187,False,False,its,[GHSA CRITICAL] The Omada Controller contains an arbitrary code execution vulnerability in its internal cluster...,GHSA
+2026-12-29T21:32:26.000Z,CVE-2026-162081,30,MEDIUM,7.4,0.00282,0.2139,False,False,newClient(),[GHSA CVSS 7.4] CoAI through 4.0.0 contains an improper certificate validation vulnerability in newClient() in...,GHSA
+2026-12-29T21:32:25.000Z,CVE-2026-162078,50,HIGH,9.8,0.01306,0.7229,False,False,TicketService,[GHSA CVSS 9.8] UVdesk core-framework through 1.1.7 contains a path traversal vulnerability in TicketService:...,GHSA
+2026-12-29T21:32:25.000Z,CVE-2026-162076,30,MEDIUM,8.1,0.00946,0.6308,False,False,Rasa,[GHSA CVSS 8.1] Rasa through 3.6.21 contains a path traversal vulnerability in _pull_model_and_fingerprint() in...,GHSA
+2026-12-29T21:32:20.000Z,CVE-2026-162058,30,MEDIUM,7.4,0.00708,0.5516,False,False,backend,[GHSA CVSS 7.4] Nebulynk before 0.8.6 contains an authentication bypass vulnerability in backend/src...,GHSA
+2026-12-29T21:32:20.000Z,CVE-2026-162051,45,HIGH,9.8,0.00628,0.5157,False,False,plugin-ai 2.1.0,[GHSA CVSS 9.8] NocoBase @nocobase/plugin-ai 2.1.0 before 2.2.66 contains a missing authorization vulnerability...,GHSA
+2026-12-29T21:32:19.000Z,CVE-2026-162050,30,MEDIUM,7.4,0.00708,0.5516,False,False,dj-rest-auth 7.2.0,[GHSA CVSS 7.4] dj-rest-auth 7.2.0 before 7.3.2 contains an authentication bypass by capture-replay vulnerability...,GHSA
 2026-12-29T19:25:53.000Z,CVE-2026-162065,50,HIGH,9.8,0.01064,0.6661,False,False,jiuwenswarm,"[NVD CVSS 9.8] jiuwenswarm through 0.2.11 contains a missing authentication vulnerability in the JiuwenBox sandbox server, which listens on all interfaces and skips token checks...",NVD
+2026-12-29T18:32:45.000Z,CVE-2026-162003,40,HIGH,9.1,0.00644,0.5242,False,False,Web,[GHSA CVSS 9.1] HentaiPark 0.14.5 before 0.17.3 contains an authentication bypass vulnerability in the Web build...,GHSA
+2026-12-29T18:32:44.000Z,CVE-2026-162000,50,HIGH,9.8,0.01181,0.6957,False,False,backend,[GHSA CVSS 9.8] upload-server-1 through 3.0.0 contains a missing authentication vulnerability in backend...,GHSA
+2026-12-29T18:32:41.000Z,CVE-2026-155580,40,HIGH,,0.00568,0.4834,False,False,list,[GHSA CRITICAL] Joomla Extension - fabrikar.com - Unauthenticated SQL injection in list filters in Fabrik 1.0.0-4...,GHSA
+2026-12-29T18:32:40.000Z,CVE-2026-155583,40,HIGH,,0.00568,0.4834,False,False,list,[GHSA CRITICAL] Joomla Extension - fabrikar.com - Unauthenticated SQL injection in list filter conditions in and...,GHSA
+2026-12-29T18:32:22.000Z,CVE-2026-161950,35,MEDIUM,7.4,0.01031,0.6562,False,False,AuthService,[GHSA CVSS 7.4] Twenty before 2.36.0 contains an improper authentication vulnerability in AuthService...,GHSA
+2026-12-29T15:31:06.000Z,CVE-2026-82515,50,HIGH,9.8,0.01743,0.7918,False,False,See GHSA advisory,[GHSA CVSS 9.8] Pulumi MCP Server (@pulumi/mcp-server) from 0.1.6 and prior to 0.3.0 contains a missing...,GHSA
+2026-12-29T15:31:06.000Z,CVE-2026-160370,40,HIGH,,0.00604,0.5032,False,False,uploads,[GHSA CRITICAL] Joomla Extension - joomboost.com - Unrestricted file upload in uploads and imports in JoomVideos...,GHSA
+2026-12-29T15:31:06.000Z,CVE-2026-160368,40,HIGH,,0.00827,0.5938,False,False,list,[GHSA CRITICAL] Joomla Extension - joomboost.com - SQL injection in list sorting in JoomVideos extension 1.0.0-6...,GHSA
 2026-12-29T12:19:22.000Z,CVE-2026-157840,45,HIGH,9.8,0.00883,0.6112,False,False,See NVD advisory,"[NVD CVSS 9.8] In the Linux kernel, the following vulnerability has been resolved: ipv4: ignore ICMP errors for IPv6 sockets that never send IPv4 tcp_v4_err() and udp_err() look...",NVD
 2026-12-29T12:19:10.000Z,CVE-2026-157741,45,HIGH,9.8,0.00174,0.0655,False,False,See NVD advisory,"[NVD CVSS 9.8] In the Linux kernel, the following vulnerability has been resolved: xdp: Size zero-copy skbs from the data, not the frame size xdp_build_skb_from_zc() gives the s...",NVD
+2026-12-29T00:00:00.000Z,CVE-2026-68524,85,CRITICAL,,0.06664,0.9426,True,False,Apache - OFBiz,[VulnCheck KEV] Apache OFBiz Improper Control of Generation of Code (1 exploits),VulnCheck KEV
+2026-12-29T00:00:00.000Z,CVE-2026-6460,75,CRITICAL,,0.00635,0.5192,True,False,postgresql - postgresql,[VulnCheck KEV] postgresql postgresql Access of Resource Using Incompatible Type (4 exploits),VulnCheck KEV
 2026-12-29T00:00:00.000Z,CVE-2026-52728,70,CRITICAL,,0.02113,0.8295,True,False,pluginsGLPI - GenericObject,[CISA KEV] pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability,CISA KEV
 2026-12-29T00:00:00.000Z,CVE-2026-161211,75,CRITICAL,,0.06258,0.9396,True,False,Validator - Nu.Validator,[CISA KEV] Validator Nu.Validator Improper Control of Generation of Code Vulnerability,CISA KEV
 2026-12-29T00:00:00.000Z,CVE-2026-149358,65,CRITICAL,,,,True,False,CAREL - boss Supervisors,[CISA KEV] CAREL boss Supervisors Use of Weak Credentials Vulnerability,CISA KEV
 2026-12-29T00:00:00.000Z,CVE-2020-15175,85,CRITICAL,,0.69753,0.994,True,False,GLPI Project / Teclib - GLPI,[CISA KEV] Teclib GLPI Files or Directories Accessible to External Parties Vulnerability,CISA KEV
 2026-12-28T22:19:27.000Z,CVE-2026-160777,50,HIGH,9.8,0.01446,0.7493,False,False,HaloPSA,"[NVD CVSS 9.8] HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slac...",NVD
+2026-12-28T00:00:00.000Z,CVE-2026-6072,65,CRITICAL,,0.00493,0.4365,True,False,oliverpos - Oliver POS - A WooCommerce Point of Sale (POS),[VulnCheck KEV] oliverpos oliver_pos Authorization Bypass Through User-Controlled Key,VulnCheck KEV
 2026-12-28T00:00:00.000Z,CVE-2026-155261,70,CRITICAL,,0.01601,0.7734,True,False,Rocket Software - Rocket Terminal Emulator,[CISA KEV] Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability,CISA KEV
 2026-12-28T00:00:00.000Z,CVE-2026-152654,80,CRITICAL,,0.02702,0.8685,True,False,SonicWall - SMA1000 Appliances,[CISA KEV] SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability,CISA KEV
 2026-12-28T00:00:00.000Z,CVE-2026-139968,85,CRITICAL,,0.09362,0.9568,True,False,Six Apart - Movable Type,[CISA KEV] Six Apart Movable Type Code Injection Vulnerability,CISA KEV
+2026-12-26T00:00:00.000Z,CVE-2026-81735,65,CRITICAL,,0.00558,0.478,True,False,bytedance - UI-TARS-desktop,[VulnCheck KEV] Missing Authentication for Critical Functionality,VulnCheck KEV
+2026-12-26T00:00:00.000Z,CVE-2026-80428,90,CRITICAL,,0.04637,0.9223,True,False,ilias - ilias,[VulnCheck KEV] ilias ilias Deserialization of Untrusted Data (2 exploits),VulnCheck KEV
 2026-12-23T17:18:15.000Z,CVE-2026-158539,50,HIGH,10.0,0.02438,0.853,False,False,D-Link DIR-823X 250416,[NVD CVSS 10.0] A vulnerability has been found in D-Link DIR-823X 250416,NVD
 2026-12-23T16:19:45.000Z,CVE-2026-13261,40,HIGH,9.1,0.00792,0.5819,False,False,IBM Security Verify Access,[NVD CVSS 9.1] IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 in certain configurations ma...,NVD
 2026-12-23T13:18:23.000Z,CVE-2026-158533,45,HIGH,9.9,0.00859,0.6039,False,False,TOTOLINK N350RT,[NVD CVSS 9.9] A vulnerability was identified in TOTOLINK N350RT 9.3.5u.6466_B20250825,NVD
+2026-12-23T00:00:00.000Z,CVE-2026-95606,75,CRITICAL,,0.00322,0.2644,True,False,Liquid Web / StellarWP - The Events Calendar,[VulnCheck KEV] StellarWP the_events_calendar Deserialization of Untrusted Data,VulnCheck KEV
 2026-12-23T00:00:00.000Z,CVE-2026-156442,70,CRITICAL,,0.02174,0.8344,True,False,Quantum - CatDV,[CISA KEV] Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability,CISA KEV
 2026-12-23T00:00:00.000Z,CVE-2026-156441,70,CRITICAL,,0.03033,0.8831,True,False,Quantum - CatDV,[CISA KEV] Quantum CatDV Server Missing Authentication for Critical Function Vulnerability,CISA KEV
 2026-12-23T00:00:00.000Z,CVE-2026-144980,70,CRITICAL,,0.01298,0.7217,True,False,Six Apart - Movable Type,[CISA KEV] Six Apart Movable Type Observable Discrepancy Vulnerability,CISA KEV
@@ -45,6 +139,9 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-12-22T14:20:02.000Z,CVE-2026-156254,45,HIGH,9.1,0.04567,0.9213,False,False,A weakness has been identified in Linksys Velop LN1100,[NVD CVSS 9.1] A weakness has been identified in Linksys Velop LN1100 1.0.9.216616,NVD
 2026-12-22T13:19:22.000Z,CVE-2026-156354,50,HIGH,10.0,0.03138,0.8869,False,False,D-Link DCS-933L,[NVD CVSS 10.0] A flaw has been found in D-Link DCS-933L 1.14.11,NVD
 2026-12-22T13:19:21.000Z,CVE-2026-156339,45,HIGH,9.1,0.01078,0.6699,False,False,TOTOLINK A950RG,[NVD CVSS 9.1] A vulnerability was found in TOTOLINK A950RG 4.1.2cu.5268_B20221104,NVD
+2026-12-22T00:00:00.000Z,CVE-2026-81291,65,CRITICAL,,0.00175,0.0668,True,False,Uncode - Uncode,[VulnCheck KEV] uncode uncode Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
+2026-12-22T00:00:00.000Z,CVE-2026-76570,75,CRITICAL,,0.0046,0.4123,True,False,joomcode - jc_tables,[VulnCheck KEV] joomcode jc_tables Improper Neutralization of Special Elements used in an SQL Command (1 exploits),VulnCheck KEV
+2026-12-22T00:00:00.000Z,CVE-2026-62007,65,CRITICAL,,0.00202,0.1008,True,False,"Unlimited Elements - Unlimited Elements For Elementor (Free Widgets, Addons, T...",[VulnCheck KEV] unlimited-elements unlimited_elements_for_elementor Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
 2026-12-22T00:00:00.000Z,CVE-2026-145459,80,CRITICAL,,0.01835,0.8026,True,False,Apple - iOS and iPadOS,[CISA KEV] Apple iOS and iPadOS SQL Injection Vulnerability,CISA KEV
 2026-12-22T00:00:00.000Z,CVE-2026-138442,70,CRITICAL,,0.03327,0.8934,True,False,ServiceNow - ServiceNow AI Platform,[CISA KEV] ServiceNow AI Platform Unsafe Reflection Vulnerability,CISA KEV
 2026-12-21T15:38:29.000Z,CVE-2026-156530,45,HIGH,9.9,0.00703,0.5498,False,False,OpenPanel,[NVD CVSS 9.9] OpenPanel before 3.38.0 contains a sandbox escape vulnerability in the webhook JavaScript template validator that allows project members with write access to exec...,NVD
@@ -52,10 +149,17 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-12-21T15:38:15.000Z,CVE-2026-156338,45,HIGH,9.1,0.01078,0.6699,False,False,TOTOLINK A950RG,[NVD CVSS 9.1] A vulnerability has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104,NVD
 2026-12-21T15:38:02.000Z,CVE-2026-156281,50,HIGH,10.0,0.01221,0.705,False,False,A weakness has been identified in TOTOLINK CA3000X-PoE,[NVD CVSS 10.0] A weakness has been identified in TOTOLINK CA3000X-PoE 9.4.0cu.905,NVD
 2026-12-21T15:38:01.000Z,CVE-2026-156256,50,HIGH,10.0,0.03204,0.8892,False,False,Linksys Velop LN1100,[NVD CVSS 10.0] A vulnerability was detected in Linksys Velop LN1100 1.0.9.216616/1.0.1.213146/1.0.8.216033,NVD
+2026-12-21T00:00:00.000Z,CVE-2026-97253,65,CRITICAL,,0.00142,0.0336,True,False,Kreatura - LayerSlider,[VulnCheck KEV] kreaturamedia layerslider Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
+2026-12-21T00:00:00.000Z,CVE-2026-92174,65,CRITICAL,,0.00548,0.4722,True,False,gpriday - SiteOrigin Widgets Bundle,[VulnCheck KEV] siteorigin siteorigin_widgets_bundle Improper Control of Filename for Include/Require Statement in PHP Program,VulnCheck KEV
+2026-12-21T00:00:00.000Z,CVE-2026-89301,65,CRITICAL,,0.00429,0.3859,True,False,"rtCamp - rtMedia for WordPress, BuddyPress and bbPress",[VulnCheck KEV] rtCamp buddypress_media Missing Authorization,VulnCheck KEV
+2026-12-21T00:00:00.000Z,CVE-2026-84773,65,CRITICAL,,0.00189,0.0827,True,False,Exactly WWW LLC - EWWW Image Optimizer,[VulnCheck KEV] ewww image_optimizer Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
+2026-12-21T00:00:00.000Z,CVE-2026-78289,65,CRITICAL,,0.00142,0.0336,True,False,LoftOcean - CozyStay,[VulnCheck KEV] loftocean cozystay Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
 2026-12-18T21:18:27.000Z,CVE-2026-155911,45,HIGH,9.8,0.00718,0.5555,False,False,LinkPi ENC1 builds 20231130,[NVD CVSS 9.8] LinkPi ENC1 builds 20231130 through 20260930 contain a missing authentication vulnerability in /link/relay.php that allows unauthenticated attackers to invoke arb...,NVD
 2026-12-18T14:18:14.000Z,CVE-2026-155680,45,HIGH,9.1,0.01057,0.664,False,False,GuruxDLMS.c,[NVD CVSS 9.1] GuruxDLMS.c before 9.0.2608.1701 contains an out-of-bounds write vulnerability in apdu_parsePDU() that allows remote unauthenticated attackers to overflow the 8-b...,NVD
 2026-12-18T13:18:00.000Z,CVE-2026-155597,40,HIGH,9.6,0.00464,0.4151,False,False,ZITADEL from,[NVD CVSS 9.6] ZITADEL from 4.15.2 before 4.20.8 contains a privilege escalation vulnerability that allows organization administrators to impersonate users in other organization...,NVD
 2026-12-18T11:17:57.000Z,CVE-2026-155295,50,HIGH,10.0,0.01047,0.6612,False,False,A security vulnerability has been detected in TOTOLINK X6000R,[NVD CVSS 10.0] A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1640_B20260528,NVD
+2026-12-18T00:00:00.000Z,CVE-2026-81775,65,CRITICAL,,0.00228,0.1381,True,False,Estatik - Estatik,[VulnCheck KEV] estatik estatik Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
+2026-12-18T00:00:00.000Z,CVE-2026-76790,65,CRITICAL,,0.00142,0.0336,True,False,Estatik - Estatik Real Estate Plugin,[VulnCheck KEV] estatik estatik Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
 2026-12-18T00:00:00.000Z,CVE-2026-155117,65,CRITICAL,,0.0057,0.4845,True,False,Mitel - MiCollab,[CISA KEV] Mitel MiCollab Untrusted Search Path Vulnerability,CISA KEV
 2026-12-18T00:00:00.000Z,CVE-2026-155112,80,CRITICAL,,0.03128,0.8865,True,False,Mitel - MiCollab,[CISA KEV] Mitel MiCollab OS Command Injection Vulnerability,CISA KEV
 2026-12-18T00:00:00.000Z,CVE-2026-155111,70,CRITICAL,,0.01739,0.7914,True,False,Mitel - MiCollab,[CISA KEV] Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability,CISA KEV
@@ -67,6 +171,11 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-12-18T00:00:00.000Z,CVE-2026-146859,85,CRITICAL,,0.0556,0.933,True,False,Mitel - MiCollab,[CISA KEV] Mitel MiCollab OS Command Injection Vulnerability,CISA KEV
 2026-12-18T00:00:00.000Z,CVE-2026-146857,80,CRITICAL,,0.01634,0.7782,True,False,Mitel - MiCollab,[CISA KEV] Mitel MiCollab SQL Injection Vulnerability,CISA KEV
 2026-12-17T23:18:24.000Z,CVE-2026-122186,45,HIGH,9.3,0.01167,0.6921,False,False,microsoft dataverse,[NVD CVSS 9.3] Improper neutralization of special elements used in an sql command ('sql injection') in Microsoft Dataverse allows an unauthorized attacker to elevate privileges...,NVD
+2026-12-17T00:00:00.000Z,CVE-2026-98432,95,CRITICAL,,0.84795,0.9971,True,False,Linux - Kernel,[VulnCheck KEV] Linux Kernel Use After Free (18 exploits),VulnCheck KEV
+2026-12-17T00:00:00.000Z,CVE-2026-73691,70,CRITICAL,,0.03275,0.8918,True,False,ICT Innovations - ICTBroadcast,[VulnCheck KEV] Improper Neutralization of Special Elements used in an OS Command,VulnCheck KEV
+2026-12-17T00:00:00.000Z,CVE-2026-73690,70,CRITICAL,,0.01187,0.6971,True,False,ICT Innovations - ICTBroadcast,[VulnCheck KEV] Improper Control of Generation of Code,VulnCheck KEV
+2026-12-17T00:00:00.000Z,CVE-2026-73689,70,CRITICAL,,0.0105,0.6617,True,False,ICT Innovations - ICTBroadcast,[VulnCheck KEV] Improper Neutralization of Special Elements used in an SQL Command,VulnCheck KEV
+2026-12-17T00:00:00.000Z,CVE-2026-66710,65,CRITICAL,,0.00351,0.3008,True,False,E2Pdf.com - e2pdf,[VulnCheck KEV] e2pdf e2pdf Improper Control of Filename for Include/Require Statement in PHP Program,VulnCheck KEV
 2026-12-17T00:00:00.000Z,CVE-2026-154269,80,CRITICAL,,0.23955,0.9796,True,False,Drupal - Core,[CISA KEV] Drupal Core Missing Authorization Vulnerability,CISA KEV
 2026-12-17T00:00:00.000Z,CVE-2026-151754,85,CRITICAL,,0.07256,0.9468,True,False,Barracuda Networks - Email Security Gateway (ESG),[CISA KEV] Barracuda Email Security Gateway OS Command Injection Vulnerability,CISA KEV
 2026-12-17T00:00:00.000Z,CVE-2026-133146,70,CRITICAL,,0.02874,0.8767,True,False,Ping Identity - PingAM,[CISA KEV] Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability,CISA KEV
@@ -105,13 +214,20 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-12-15T16:19:01.000Z,CVE-2026-152638,40,HIGH,9.1,0.01038,0.6583,False,False,EDM115 unzip-bot,[NVD CVSS 9.1] EDM115 unzip-bot before 7.4.1 contains a path traversal vulnerability in the thumbrename rename callback that lets Telegram users move files outside their downloa...,NVD
 2026-12-15T16:18:57.000Z,CVE-2026-152163,45,HIGH,10.0,0.03029,0.8829,False,False,D-Link DIR-629,[NVD CVSS 10.0] A vulnerability was identified in D-Link DIR-629 1.03.B01,NVD
 2026-12-15T12:20:19.000Z,CVE-2026-151623,45,HIGH,10.0,0.01052,0.6623,False,False,Linksys E2500,[NVD CVSS 10.0] A vulnerability was detected in Linksys E2500 2.0.00.001,NVD
+2026-12-15T00:00:00.000Z,CVE-2026-83542,75,CRITICAL,,0.02161,0.8334,True,False,Apache - OFBiz,[VulnCheck KEV] Apache OFBiz Improper Control of Generation of Code (1 exploits),VulnCheck KEV
+2026-12-15T00:00:00.000Z,CVE-2026-77244,65,CRITICAL,,0.0129,0.72,True,False,mcp-atlassian - mcp_atlassian,[VulnCheck KEV] mcp-atlassian mcp_atlassian Improper Authentication,VulnCheck KEV
+2026-12-15T00:00:00.000Z,CVE-2026-63645,65,CRITICAL,,0.0139,0.7403,True,False,openobserve - openobserve,[VulnCheck KEV] openobserve openobserve Exposure of Sensitive Information to an Unauthorized Actor,VulnCheck KEV
+2026-12-15T00:00:00.000Z,CVE-2026-59526,60,HIGH,,0.00229,0.1396,True,False,PT Norther Lights Production - MapSVG,[VulnCheck KEV] romancode mapsvg Improper Neutralization of Special Elements used in an SQL Command,VulnCheck KEV
 2026-12-15T00:00:00.000Z,CVE-2026-142119,75,CRITICAL,,0.34091,0.9849,True,False,ONLYOFFICE - Workspace,[CISA KEV] ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability,CISA KEV
 2026-12-15T00:00:00.000Z,CVE-2026-123903,80,CRITICAL,,0.83139,0.9969,True,False,Broadcom - VMware vCenter Server,[CISA KEV] Broadcom VMware vCenter Server Improper Authentication Vulnerability,CISA KEV
 2026-12-14T22:19:23.000Z,CVE-2026-151898,35,MEDIUM,9.1,0.00867,0.6064,False,False,BaaRai ARTEX,[NVD CVSS 9.1] BaaRai ARTEX before 0.7.2 contains a sandbox escape vulnerability that allows remote attackers to run shell commands in the panel container by steering worker mod...,NVD
 2026-12-14T22:19:19.000Z,CVE-2026-151302,45,HIGH,10.0,0.02802,0.8733,False,False,Tenda W18E,[NVD CVSS 10.0] A vulnerability was identified in Tenda W18E 16.01.0.23(5258),NVD
+2026-12-14T00:00:00.000Z,CVE-2026-93680,80,CRITICAL,,0.11427,0.9625,True,False,Langflow - Langflow,[VulnCheck KEV] Langflow Langflow Improper Authentication (1 exploits),VulnCheck KEV
+2026-12-11T00:00:00.000Z,CVE-2026-9148,60,HIGH,,0.00292,0.2273,True,False,advancedcoding - Comments - wpDiscuz,[VulnCheck KEV] gvectors wpdiscuz Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
 2026-12-11T00:00:00.000Z,CVE-2026-140097,80,CRITICAL,,0.59478,0.9917,True,False,Vite - Vite,[CISA KEV] Vite Improper Encoding or Escaping of Output Vulnerability,CISA KEV
 2026-12-10T22:20:31.000Z,CVE-2026-139933,35,MEDIUM,9.1,0.00972,0.6393,False,False,microsoft teams software development kit,[NVD CVSS 9.1] Improper verification of cryptographic signature in Microsoft Teams SDK allows an unauthorized attacker to perform spoofing over a network,NVD
 2026-12-10T13:17:57.000Z,CVE-2026-80468,40,HIGH,9.8,0.00726,0.5588,False,False,See NVD advisory,[NVD CVSS 9.8] Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Talentsoft Yazilim e-BAP allows SQL Injection. This issue af...,NVD
+2026-12-10T00:00:00.000Z,CVE-2026-88960,60,HIGH,,0.00526,0.4585,True,False,Grafana Labs - Grafana,[VulnCheck KEV] Grafana Labs Grafana Exposure of Sensitive Information to an Unauthorized Actor,VulnCheck KEV
 2026-12-10T00:00:00.000Z,CVE-2026-147577,70,CRITICAL,,0.12421,0.9646,True,False,Fortinet - FortiAnalyzer and FortiManager,[CISA KEV] Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability,CISA KEV
 2026-12-10T00:00:00.000Z,CVE-2026-136858,80,CRITICAL,,0.69528,0.9939,True,False,JetBrains - TeamCity,[CISA KEV] JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability,CISA KEV
 2026-12-10T00:00:00.000Z,CVE-2026-105519,80,CRITICAL,,0.98558,0.9992,True,False,Microsoft - Windows,[CISA KEV] Microsoft Windows Improper Resolution of Path Equivalence Vulnerability,CISA KEV
@@ -138,31 +254,51 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-12-08T18:20:05.000Z,CVE-2026-124096,25,MEDIUM,8.1,0.0077,0.5746,False,False,microsoft sharepoint server,[NVD CVSS 8.1] Heap-based buffer overflow in Microsoft Windows Search Component allows an unauthorized attacker to execute code over a network,NVD
 2026-12-08T12:18:57.000Z,CVE-2026-143944,40,HIGH,9.8,0.00637,0.5204,False,False,See NVD advisory,[NVD CVSS 9.8] HEOS (AIOS-6) firmware before 3.139.175 does not verify the authenticity of the root filesystem contained in firmware update packages,NVD
 2026-12-08T12:18:55.000Z,CVE-2026-137830,40,HIGH,9.8,0.00925,0.6236,False,False,See NVD advisory,[NVD CVSS 9.8] HEOS (AIOS-6) firmware before 3.139.175 exposes a firmware update interface that does not require authentication,NVD
+2026-12-08T00:00:00.000Z,CVE-2026-8322,60,HIGH,,0.00631,0.5174,True,False,Melograno - wpDataTables,[VulnCheck KEV] tms-outsource wpdatatables Improper Neutralization of Special Elements used in an SQL Command,VulnCheck KEV
 2026-12-07T16:18:20.000Z,CVE-2026-146677,25,MEDIUM,8.5,0.0049,0.4342,False,False,jetbrains youtrack,"[NVD CVSS 8.5] In JetBrains YouTrack before 2026.3.21046, improper authorization in user merging allowed privilege escalation to system administrator",NVD
 2026-12-07T15:22:52.000Z,CVE-2026-146636,25,MEDIUM,8.1,0.00644,0.5236,False,False,supertokens supertokens,[NVD CVSS 8.1] supertokens-golang before 0.26.1 contains an open redirect vulnerability in appleRedirectHandlerPOST that allows unauthenticated attackers to steal OAuth credenti...,NVD
 2026-12-07T15:22:52.000Z,CVE-2026-146635,25,MEDIUM,8.1,0.00663,0.5327,False,False,supertokens supertokens,"[NVD CVSS 8.1] supertokens-python before 0.29.3, 0.30.4, and 0.31.4 contains an open redirect vulnerability in apple_redirect_handler_post that leaks OAuth codes via unsigned state",NVD
 2026-12-07T15:22:52.000Z,CVE-2026-146634,25,MEDIUM,8.1,0.00674,0.5375,False,False,supertokens supertokens,"[NVD CVSS 8.1] supertokens-node before 22.1.2, 23.1.1, and 24.0.4 contains an open redirect vulnerability in appleRedirectHandlerPOST that allows unauthenticated attackers to st...",NVD
 2026-12-07T15:22:41.000Z,CVE-2026-145892,45,HIGH,10.0,0.01271,0.716,False,False,A security vulnerability has been detected in D-Link DCS-6501LH,[NVD CVSS 10.0] A security vulnerability has been detected in D-Link DCS-6501LH 3.03.02,NVD
+2026-12-07T00:00:00.000Z,CVE-2026-93878,60,HIGH,,0.00209,0.1098,True,False,Divigear - DiviGear Carousel,[VulnCheck KEV] divigear divigear_carousel Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
+2026-12-07T00:00:00.000Z,CVE-2026-93352,60,HIGH,,0.00622,0.5127,True,False,plank - Laravel-Mediable,[VulnCheck KEV] Unrestricted Upload of File with Dangerous Type,VulnCheck KEV
+2026-12-07T00:00:00.000Z,CVE-2026-72772,60,HIGH,,0.00339,0.2862,True,False,n8n - n8n,[VulnCheck KEV] n8n n8n Weak Password Recovery Mechanism for Forgotten Password,VulnCheck KEV
 2026-12-07T00:00:00.000Z,CVE-2026-145693,75,CRITICAL,,0.37377,0.9861,True,False,Microsoft - Exchange Server,[CISA KEV] Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability,CISA KEV
+2026-12-06T00:00:00.000Z,CVE-2026-59105,65,CRITICAL,,0.01438,0.7482,True,False,Jumis Pro SIA - Jumis,"[VulnCheck KEV] Use of Hard-coded, Security-relevant Constants",VulnCheck KEV
+2026-12-05T00:00:00.000Z,CVE-2026-77610,60,HIGH,,0.00416,0.3737,True,False,semantic-mediawiki - semantic_mediawiki,[VulnCheck KEV] semantic-mediawiki semantic_mediawiki Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
+2026-12-05T00:00:00.000Z,CVE-2026-71320,60,HIGH,,0.00549,0.4724,True,False,Nuxt - nuxt,[VulnCheck KEV] Nuxt nuxt Improper Neutralization of Special Elements in Output Used by a Downstream Component,VulnCheck KEV
+2026-12-05T00:00:00.000Z,CVE-2026-59726,75,CRITICAL,,0.39228,0.9868,True,False,ruvnet - Ruflo,[VulnCheck KEV] Improper Neutralization of Special Elements used in an OS Command,VulnCheck KEV
 2026-12-04T00:19:11.000Z,CVE-2026-133300,45,HIGH,10.0,0.04145,0.9143,False,False,microsoft azure center for sap solutions,[NVD CVSS 10.0] Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network,NVD
+2026-12-04T00:00:00.000Z,CVE-2026-80326,65,CRITICAL,,0.01195,0.699,True,False,pingidentity - pingidm,[VulnCheck KEV] pingidentity pingidm Improper Preservation of Permissions,VulnCheck KEV
+2026-12-04T00:00:00.000Z,CVE-2026-80325,70,CRITICAL,,0.07677,0.9493,True,False,pingidentity - pingidm,[VulnCheck KEV] pingidentity pingidm Incorrect Permission Assignment for Critical Resource,VulnCheck KEV
 2026-12-04T00:00:00.000Z,CVE-2026-139934,70,CRITICAL,,0.11676,0.963,True,False,Microsoft - Azure API Management (APIM),[CISA KEV] Microsoft Azure API Management Incorrect Authorization Vulnerability,CISA KEV
 2026-12-03T21:18:04.000Z,CVE-2026-143935,40,HIGH,9.1,0.0382,0.907,False,False,Edimax BR-6208AC,[NVD CVSS 9.1] A vulnerability has been found in Edimax BR-6208AC 1.03,NVD
 2026-12-03T20:17:49.000Z,CVE-2026-18160,35,MEDIUM,9.6,0.00696,0.5469,False,False,See NVD advisory,"[NVD CVSS 9.6] IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 through 4.0.11.1 could allow a remote att...",NVD
 2026-12-03T00:00:00.000Z,CVE-2026-87887,65,CRITICAL,,0.04853,0.9253,True,False,Acronis - Acronis Backup,[CISA KEV] Acronis Acronis Backup Incorrect Authorization Vulnerability,CISA KEV
-2026-12-02T21:18:17.000Z,CVE-2026-80325,50,HIGH,9.9,0.07677,0.9493,False,False,pingidentity pingidm,[NVD CVSS 9.9] Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary s...,NVD
+2026-12-03T00:00:00.000Z,CVE-2026-84645,70,CRITICAL,,0.00821,0.5919,True,False,Jenkins - Jenkins,[VulnCheck KEV] Jenkins Jenkins Improper Control of Generation of Code (1 exploits),VulnCheck KEV
+2026-12-02T00:00:00.000Z,CVE-2026-95602,60,HIGH,,0.00268,0.1942,True,False,YITH - YITH WooCommerce Request A Quote,[VulnCheck KEV] yithemes yith_woocommerce_request_a_quote Authorization Bypass Through User-Controlled Key,VulnCheck KEV
 2026-12-01T20:18:52.000Z,CVE-2026-137300,25,MEDIUM,7.3,0.00825,0.5931,False,False,hpe central,[NVD CVSS 7.3] An authentication bypass vulnerability exists in the session handling mechanism of HPE Networking Central On-Premises (COP),NVD
 2026-12-01T20:18:51.000Z,CVE-2026-137297,30,MEDIUM,8.3,0.01813,0.8003,False,False,hpe central,[NVD CVSS 8.3] Command injection vulnerabilities in the API endpoint of HPE Networking Central On-Premises (COP) could allow a remote low-privilege authenticated attacker to per...,NVD
 2026-12-01T20:18:51.000Z,CVE-2026-137296,40,HIGH,9.0,0.01025,0.6549,False,False,hpe central,[NVD CVSS 9.0] An authentication bypass vulnerability exists in the API of HPE Networking Central On-Premises (COP),NVD
 2026-12-01T07:17:19.000Z,CVE-2026-95792,25,MEDIUM,8.1,0.0068,0.5403,False,False,"hp icewall mfa, microsoft windows, redhat enterprise linux",[NVD CVSS 8.1] A potential security vulnerability identified with HPE IceWall MFA products could be exploited allow improper authentication,NVD
+2026-11-30T00:00:00.000Z,CVE-2026-78361,60,HIGH,,0.0026,0.1819,True,False,zipmoney_payments_woocommerce_project - zipmoney_payments_woocommerce,[VulnCheck KEV] zipmoney_payments_woocommerce_project zipmoney_payments_woocommerce Missing Authorization,VulnCheck KEV
+2026-11-30T00:00:00.000Z,CVE-2026-7049,60,HIGH,,0.00575,0.4876,True,False,pixelyoursite - PixelYourSite Pro - Your smart PIXEL (TAG) Manager,[VulnCheck KEV] pixelyoursite pixelyoursite_pro Server-Side Request Forgery,VulnCheck KEV
 2026-11-30T00:00:00.000Z,CVE-2026-61500,80,CRITICAL,,0.64275,0.9927,True,False,Rejetto - HTTP File Server (HFS),[CISA KEV] Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability,CISA KEV
 2026-11-30T00:00:00.000Z,CVE-2026-125160,60,HIGH,,0.00912,0.6198,True,False,TYPO3 - TYPO3 CMS,[CISA KEV] TYPO3 CMS Information Disclosure Vulnerability,CISA KEV
+2026-11-28T00:00:00.000Z,CVE-2026-65544,60,HIGH,,0.00175,0.0669,True,False,Rajat Varlani - Super Socializer,[VulnCheck KEV] heateor super_socializer Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
 2026-11-27T16:18:08.000Z,CVE-2026-137963,25,MEDIUM,7.5,0.00954,0.6332,False,False,tooljet tooljet,[NVD CVSS 7.5] ToolJet before 3.21.96-LTS contains a hard-coded credentials vulnerability where the Helm chart values.yaml sets secret_key_base and lockbox_key to a static publi...,NVD
 2026-11-27T00:00:00.000Z,CVE-2026-136716,80,CRITICAL,,0.65115,0.9929,True,False,Drupal - Core,[CISA KEV] Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability,CISA KEV
 2026-11-27T00:00:00.000Z,CVE-2026-129243,75,CRITICAL,,0.39579,0.9869,True,False,OSGeo - GeoServer,[CISA KEV] OSGeo GeoServer Incorrect Authorization Vulnerability,CISA KEV
 2026-11-27T00:00:00.000Z,CVE-2026-120705,80,CRITICAL,,0.71814,0.9945,True,False,OSGeo - GeoServer,[CISA KEV] OSGeo GeoServer XML Injection Vulnerability,CISA KEV
 2026-11-26T16:17:53.000Z,CVE-2026-137459,25,MEDIUM,7.5,0.00947,0.631,False,False,freerdp freerdp,[NVD CVSS 7.5] FreeRDP 2.11.2 before 3.33.0 contains unbounded resource consumption in the Progressive codec because progressive_decompress() resets the tile update batch only w...,NVD
 2026-11-26T16:17:53.000Z,CVE-2026-137456,25,MEDIUM,8.2,0.00892,0.6138,False,False,freerdp freerdp,[NVD CVSS 8.2] FreeRDP before 3.33.0 contains an integer overflow in the client GDI handling of accumulated drawing-order bounds: wrapped INT32 coordinates yield a zero-width cl...,NVD
+2026-11-26T00:00:00.000Z,CVE-2026-94589,60,HIGH,,0.00656,0.5294,True,False,"htplugins - Extensions For CF7 (Contact form 7 Database, Conditional...",[VulnCheck KEV] HasThemes extensions_for_cf7 Unrestricted Upload of File with Dangerous Type,VulnCheck KEV
+2026-11-26T00:00:00.000Z,CVE-2026-8505,65,CRITICAL,,0.03725,0.9047,True,False,Langflow - Langflow,[VulnCheck KEV] Langflow Langflow Missing Authentication for Critical Functionality,VulnCheck KEV
+2026-11-26T00:00:00.000Z,CVE-2026-77770,75,CRITICAL,,0.01248,0.7113,True,False,MiniOrange - miniOrange 2FA,[VulnCheck KEV] MiniOrange google_authenticator Missing Authorization (2 exploits),VulnCheck KEV
+2026-11-26T00:00:00.000Z,CVE-2026-73695,60,HIGH,,0.00916,0.621,True,False,control-webpanel - webpanel,[VulnCheck KEV] control-webpanel webpanel Improper Control of Filename for Include/Require Statement in PHP Program,VulnCheck KEV
 2026-11-25T20:18:44.000Z,CVE-2026-137077,25,MEDIUM,7.4,0.00903,0.617,False,False,freerdp freerdp,"[NVD CVSS 7.4] FreeRDP before 3.33.0 contains a heap out-of-bounds write in h264_context_reset() in libfreerdp/codec/h264.c, which stores new dimensions before the YUV planes ar...",NVD
+2026-11-25T00:00:00.000Z,CVE-2026-84939,60,HIGH,,0.00732,0.5612,True,False,Apache - freemarker,[VulnCheck KEV] Apache freemarker Relative Path Traversal,VulnCheck KEV
+2026-11-25T00:00:00.000Z,CVE-2026-63471,60,HIGH,,0.00506,0.4453,True,False,koxudaxi - fastapi-code-generator,[VulnCheck KEV] Improper Control of Generation of Code,VulnCheck KEV
 2026-11-25T00:00:00.000Z,CVE-2026-133469,80,CRITICAL,,0.52269,0.9902,True,False,Vates - Xen Orchestra,[CISA KEV] Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability,CISA KEV
 2026-11-25T00:00:00.000Z,CVE-2026-133324,65,CRITICAL,,0.01101,0.676,True,False,Mitel - MiCollab,[CISA KEV] Mitel MiCollab Not Failing Securely Vulnerability,CISA KEV
 2026-11-25T00:00:00.000Z,CVE-2026-133323,80,CRITICAL,,0.14033,0.9677,True,False,Mitel - MiCollab,[CISA KEV] Mitel MiCollab OS Command Injection Vulnerability,CISA KEV
@@ -177,14 +313,20 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-11-24T04:17:32.000Z,CVE-2026-135736,30,MEDIUM,8.1,0.01015,0.6518,False,False,ffmpeg ffmpeg,[NVD CVSS 8.1] FFmpeg 4.4 before 9.1 contains a heap out-of-bounds read and write vulnerability in libavfilter/vf_deband.c that allows attackers to corrupt heap memory by sendin...,NVD
 2026-11-24T03:17:07.000Z,CVE-2026-124283,50,HIGH,9.8,0.05322,0.9307,False,False,ash-hq ash framework,[NVD CVSS 9.8] Deserialization of Untrusted Data vulnerability in ash-project ash allows an unauthenticated attacker to execute arbitrary code or inject SQL through a forged key...,NVD
 2026-11-24T02:17:46.000Z,CVE-2026-114203,45,HIGH,9.8,0.01495,0.7578,False,False,asus gpu tweak iii,[NVD CVSS 9.8] An Improper Neutralization of Special Elements used in an OS Command('OS Command Injection') in the ASUS GPU Tweak III allows a remote user to execute arbitrary O...,NVD
+2026-11-24T00:00:00.000Z,CVE-2026-75604,85,CRITICAL,,0.34826,0.9852,True,False,Vercel - Next.js,[VulnCheck KEV] Vercel Next.js Improper Limitation of a Pathname to a Restricted Directory (4 exploits),VulnCheck KEV
+2026-11-24T00:00:00.000Z,CVE-2026-62253,75,CRITICAL,,0.02254,0.8403,True,False,sipcapture - Homer,[VulnCheck KEV] Missing Authentication for Critical Functionality (1 exploits),VulnCheck KEV
 2026-11-24T00:00:00.000Z,CVE-2026-132224,65,CRITICAL,,0.01216,0.7038,True,False,Optimizely - Web Experimentation,[CISA KEV] Optimizely Web Experimentation External Control of Critical State Data Vulnerability,CISA KEV
 2026-11-24T00:00:00.000Z,CVE-2026-132165,90,CRITICAL,,0.94233,0.9985,True,False,Drupal - Core,[CISA KEV] Drupal Core Remote Code Execution Vulnerability,CISA KEV
 2026-11-24T00:00:00.000Z,CVE-2026-131914,85,CRITICAL,,0.25743,0.9808,True,False,Idunno - AntiCsrf,[CISA KEV] Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability,CISA KEV
 2026-11-23T22:20:52.000Z,CVE-2026-65817,25,MEDIUM,8.3,0.00891,0.6132,False,False,microsoft azure managed instance for apache cassandra,[NVD CVSS 8.3] Improper neutralization of special elements used in an os command ('os command injection') in Azure Managed Instance for Apache Cassandra allows an unauthorized a...,NVD
 2026-11-23T22:19:04.000Z,CVE-2026-113824,40,HIGH,9.1,0.01265,0.7148,False,False,microsoft clarity,[NVD CVSS 9.1] Authorization bypass through user-controlled key in Microsoft Clarity allows an unauthorized attacker to elevate privileges over a network,NVD
+2026-11-23T00:00:00.000Z,CVE-2026-74253,60,HIGH,,0.00323,0.2663,True,False,regularlabs.com - Sourcerer extension for Joomla,[VulnCheck KEV] Improper Control of Generation of Code,VulnCheck KEV
 2026-11-23T00:00:00.000Z,CVE-2026-134624,70,CRITICAL,,0.09105,0.9559,True,False,N-able - MailAssure,[CISA KEV] N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability,CISA KEV
 2026-11-23T00:00:00.000Z,CVE-2026-133968,80,CRITICAL,,0.7798,0.9959,True,False,Project MONAI - MONAI Label,[CISA KEV] Project MONAI MONAI Label Path Traversal Vulnerability,CISA KEV
 2026-11-20T20:17:35.000Z,CVE-2026-133680,50,HIGH,9.9,0.13987,0.9677,False,False,D-Link DCS-935L,[NVD CVSS 9.9] A vulnerability was found in D-Link DCS-935L 1.10.01,NVD
+2026-11-20T00:00:00.000Z,CVE-2026-87741,60,HIGH,,0.00388,0.3448,True,False,Brainstorm Force - ConvertPlus,[VulnCheck KEV] convertplug convertplus Improper Neutralization of Special Elements used in an OS Command,VulnCheck KEV
+2026-11-20T00:00:00.000Z,CVE-2026-86793,60,HIGH,,0.00795,0.5829,True,False,SGLang - SGLang,[VulnCheck KEV] lmsys sglang Improper Control of Generation of Code,VulnCheck KEV
+2026-11-20T00:00:00.000Z,CVE-2026-79748,60,HIGH,,0.00421,0.3792,True,False,mcphubx - mcphub,[VulnCheck KEV] mcphubx mcphub Missing Authorization,VulnCheck KEV
 2026-11-20T00:00:00.000Z,CVE-2026-76466,70,CRITICAL,,0.18933,0.9746,True,False,Cisco - Expressway Series,[CISA KEV] Cisco Expressway Series Use of Hard-coded Credentials Vulnerability,CISA KEV
 2026-11-20T00:00:00.000Z,CVE-2026-129448,90,CRITICAL,,0.62182,0.9923,True,False,Apache - Roller,[CISA KEV] Apache Roller Deserialization of Untrusted Data Vulnerability,CISA KEV
 2026-11-20T00:00:00.000Z,CVE-2026-123890,90,CRITICAL,,0.74637,0.9952,True,False,Broadcom - VMware vCenter,[CISA KEV] VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability,CISA KEV
@@ -194,10 +336,27 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-11-18T00:00:00.000Z,CVE-2026-90436,80,CRITICAL,,0.99685,0.9995,True,False,Apache - Axis,[CISA KEV] Apache Axis Unsafe Reflection Vulnerability,CISA KEV
 2026-11-18T00:00:00.000Z,CVE-2026-40217,80,CRITICAL,,0.96992,0.9989,True,False,BerriAI - LiteLLM,[CISA KEV] BerriAI LiteLLM Unprotected Alternate Channel Vulnerability,CISA KEV
 2026-11-18T00:00:00.000Z,CVE-2024-10441,80,CRITICAL,,0.0327,0.8916,True,True,Synology - DiskStation Manager (DSM),[CISA KEV / Ransomware] Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability,CISA KEV
+2026-11-17T00:00:00.000Z,CVE-2026-97881,60,HIGH,,0.00607,0.5049,True,False,Apache - tomee,[VulnCheck KEV] Apache tomee Improper Limitation of a Pathname to a Restricted Directory,VulnCheck KEV
+2026-11-17T00:00:00.000Z,CVE-2026-82384,85,CRITICAL,,0.03554,0.9001,True,False,Apache Software Foundation - Apache Roller,[VulnCheck KEV] Apache roller Deserialization of Untrusted Data (2 exploits),VulnCheck KEV
 2026-11-17T00:00:00.000Z,CVE-2026-115731,80,CRITICAL,,0.12274,0.9642,True,False,Perforce - Puppet Enterprise,[CISA KEV] Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability,CISA KEV
+2026-11-16T00:00:00.000Z,CVE-2026-96822,60,HIGH,,0.00283,0.2155,True,False,Hossni Mubarak - Books Gallery,[VulnCheck KEV] hmplugin wordpress_books_gallery Improper Neutralization of Special Elements used in an SQL Command,VulnCheck KEV
+2026-11-16T00:00:00.000Z,CVE-2026-85705,60,HIGH,,0.00337,0.2831,True,False,AyeCode Ltd - Location Manager,[VulnCheck KEV] AyeCode location_manager Improper Neutralization of Special Elements used in an SQL Command,VulnCheck KEV
+2026-11-16T00:00:00.000Z,CVE-2026-73186,70,CRITICAL,,0.00434,0.3897,True,False,ShortPixel - Enable Media Replace,[VulnCheck KEV] ShortPixel enable_media_replace Deserialization of Untrusted Data,VulnCheck KEV
+2026-11-14T00:00:00.000Z,CVE-2026-84761,55,HIGH,,0.00182,0.0752,True,False,LiteSpeed Technologies - LiteSpeed Cache,[VulnCheck KEV] LiteSpeed Technologies LiteSpeed Cache Server-Side Request Forgery,VulnCheck KEV
+2026-11-14T00:00:00.000Z,CVE-2026-62031,55,HIGH,,0.00283,0.2155,True,False,Stylemix - uListing,[VulnCheck KEV] StylemixThemes ulisting Improper Neutralization of Special Elements used in an SQL Command,VulnCheck KEV
+2026-11-14T00:00:00.000Z,CVE-2026-61991,55,HIGH,,0.00726,0.5586,True,False,Ajax Load More - AjaxLoadMore Cache,[VulnCheck KEV] ajaxloadmore ajaxloadmore_cache Improper Control of Generation of Code,VulnCheck KEV
+2026-11-14T00:00:00.000Z,CVE-2026-59514,55,HIGH,,0.00243,0.158,True,False,MightyNetworks vs BuddyBoss - BuddyBoss Platform,[VulnCheck KEV] buddyboss buddyboss_platform Improper Neutralization of Special Elements used in an SQL Command,VulnCheck KEV
 2026-11-13T19:20:03.000Z,CVE-2026-97692,20,MEDIUM,7.7,0.00396,0.3537,False,False,bacnetstack bacnet stack,[NVD CVSS 7.7] BACnet Stack is a BACnet open source protocol stack C library for embedded systems,NVD
+2026-11-13T00:00:00.000Z,CVE-2026-95870,55,HIGH,,0.00424,0.3819,True,False,Tomdever - wpForo Forum,[VulnCheck KEV] gvectors wpforo_forum Improper Neutralization of Special Elements used in an SQL Command,VulnCheck KEV
+2026-11-13T00:00:00.000Z,CVE-2026-6514,55,HIGH,,0.00281,0.2135,True,False,Infused Addons - InfusedWoo Pro,[VulnCheck KEV] infusedaddons infusedwoo_pro Server-Side Request Forgery,VulnCheck KEV
+2026-11-13T00:00:00.000Z,CVE-2026-6510,55,HIGH,,0.00456,0.4093,True,False,Infused Addons - InfusedWoo Pro,[VulnCheck KEV] infusedaddons infusedwoo_pro Missing Authorization,VulnCheck KEV
 2026-11-13T00:00:00.000Z,CVE-2026-123039,60,HIGH,,0.03269,0.8915,True,False,Check Point - Multiple Products,[CISA KEV] Check Point Multiple Products Incorrect Permission Assignment for Critical Resource Vulnerability,CISA KEV
 2026-11-13T00:00:00.000Z,CVE-2026-114713,65,CRITICAL,,0.10645,0.9607,True,False,UnrealIRCd - UnrealIRCd,[CISA KEV] UnrealIRCd Improper Neutralization of Delimiters Vulnerability,CISA KEV
+2026-11-12T00:00:00.000Z,CVE-2026-96834,55,HIGH,,0.00348,0.2974,True,False,Nexcess - GiveWP,[VulnCheck KEV] GiveWP GiveWP Missing Authorization,VulnCheck KEV
+2026-11-12T00:00:00.000Z,CVE-2026-82845,65,CRITICAL,,0.00357,0.3085,True,False,TechMasteriyo - Masteriyo LMS,[VulnCheck KEV] Masteriyo masteriyo Deserialization of Untrusted Data,VulnCheck KEV
+2026-11-12T00:00:00.000Z,CVE-2026-62107,65,CRITICAL,,0.0029,0.2242,True,False,Masteriyo - masteriyo,[VulnCheck KEV] Masteriyo masteriyo Deserialization of Untrusted Data,VulnCheck KEV
+2026-11-11T00:00:00.000Z,CVE-2026-77807,55,HIGH,,0.00706,0.5511,True,False,acyba - AcyMailing,[VulnCheck KEV] acymailing acymailing Improper Limitation of a Pathname to a Restricted Directory,VulnCheck KEV
+2026-11-11T00:00:00.000Z,CVE-2026-66609,55,HIGH,,0.00283,0.2155,True,False,CodexThemes - TheGem (Elementor),[VulnCheck KEV] codexthemes thegem_elementor Improper Neutralization of Special Elements used in an SQL Command,VulnCheck KEV
 2026-11-10T22:18:25.000Z,CVE-2026-121352,35,MEDIUM,10.0,0.00892,0.6138,False,False,"adobe connect, microsoft windows",[NVD CVSS 10.0] Adobe Connect is affected by an Incorrect Authorization vulnerability that could result in privilege escalation,NVD
 2026-11-10T21:18:58.000Z,CVE-2026-118383,30,MEDIUM,9.0,0.00928,0.6246,False,False,mongodb mongodb,[NVD CVSS 9.0] A use-after-free in the replication component of MongoDB Server can occur when a newly elected replica set primary completes catch-up,NVD
 2026-11-10T19:20:27.000Z,CVE-2026-120779,30,MEDIUM,9.6,0.00882,0.6111,False,False,microsoft visual studio code,[NVD CVSS 9.6] Improper control of generation of code ('code injection') in Visual Studio Code allows an unauthorized attacker to execute code over a network,NVD
@@ -207,6 +366,8 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-11-10T01:17:12.000Z,CVE-2026-107243,30,MEDIUM,9.1,0.00379,0.334,False,False,versa-networks versa operating system,[NVD CVSS 9.1] The Node.js web service on VOS (previously Versa FlexVNF) is used for URL-based Zero Touch Provisioning (ZTP) of the VOS appliance and is not required after provi...,NVD
 2026-11-10T01:17:12.000Z,CVE-2026-107241,30,MEDIUM,9.1,0.00378,0.3328,False,False,versa-networks versa operating system,[NVD CVSS 9.1] The Node.js web service on VOS (previously Versa FlexVNF) is used for URL-based Zero Touch Provisioning (ZTP) of the VOS appliance and is not required after provi...,NVD
 2026-11-10T01:17:10.000Z,CVE-2026-107240,30,MEDIUM,9.6,0.00465,0.4158,False,False,versa-networks versa operating system,[NVD CVSS 9.6] The Node.js web service on VOS (previously Versa FlexVNF) is used for URL-based Zero Touch Provisioning (ZTP) of the VOS appliance and is not required after provi...,NVD
+2026-11-10T00:00:00.000Z,CVE-2026-89324,70,CRITICAL,,0.03246,0.8908,True,False,XTemos - Basel Post Types,[VulnCheck KEV] XTemos basel_post_types Improper Authentication (1 exploits),VulnCheck KEV
+2026-11-10T00:00:00.000Z,CVE-2026-61949,55,HIGH,,0.00289,0.223,True,False,Bookly - Bookly,[VulnCheck KEV] booking-wp-plugin bookly Improper Neutralization of Special Elements used in an SQL Command,VulnCheck KEV
 2026-11-10T00:00:00.000Z,CVE-2026-20320,60,HIGH,,0.02067,0.8256,True,False,Cisco - BroadWorks,[CISA KEV] Cisco BroadWorks Improper Restriction of XML External Entity Reference Vulnerability,CISA KEV
 2026-11-10T00:00:00.000Z,CVE-2026-125350,75,CRITICAL,,0.06206,0.9392,True,False,Google - Chromium,[CISA KEV] Google Chromium Use-After-Free Vulnerability,CISA KEV
 2026-11-10T00:00:00.000Z,CVE-2026-124194,70,CRITICAL,,0.27802,0.982,True,False,Microsoft - Office,[CISA KEV] Microsoft Office Outlook Missing User Interaction for Potentially Unsafe Action Vulnerability,CISA KEV
@@ -215,6 +376,10 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-11-10T00:00:00.000Z,CVE-2026-111560,85,CRITICAL,,0.6632,0.9932,True,False,Barracuda Networks - Multiple Products,[CISA KEV] Barracuda Networks Multiple Products OS Command Injection Vulnerability,CISA KEV
 2026-11-09T22:18:52.000Z,CVE-2026-56712,30,MEDIUM,9.3,0.00442,0.3974,False,False,Replicate Cog,[NVD CVSS 9.3] Replicate Cog through 0.23.1 contains a server-side request forgery vulnerability that allows attackers to cause the Cog process to make server-side HTTP requests...,NVD
 2026-11-09T17:17:11.000Z,CVE-2026-115338,20,MEDIUM,8.1,0.00166,0.0562,False,False,"progress ws ftp server, microsoft windows",[NVD CVSS 8.1] Insufficient protection of communications in Progress WS_FTP Server versions prior to 2025.0.5 could allow a network attacker to intercept sensitive information o...,NVD
+2026-11-09T00:00:00.000Z,CVE-2026-77932,60,HIGH,,0.0109,0.6731,True,False,dbgpt - db-gpt,[VulnCheck KEV] dbgpt db-gpt Missing Authentication for Critical Functionality,VulnCheck KEV
+2026-11-09T00:00:00.000Z,CVE-2026-7649,55,HIGH,,0.00381,0.3369,True,False,reputeinfosystems - ARMember,[VulnCheck KEV] reputeinfosystems armember Improper Neutralization of Special Elements used in an SQL Command,VulnCheck KEV
+2026-11-09T00:00:00.000Z,CVE-2026-76124,55,HIGH,,0.00532,0.4623,True,False,BuddyBoss - BuddyBoss App,[VulnCheck KEV] buddyboss buddyboss_app Unrestricted Upload of File with Dangerous Type,VulnCheck KEV
+2026-11-09T00:00:00.000Z,CVE-2026-62856,55,HIGH,,0.00337,0.2842,True,False,freescout - freescout,[VulnCheck KEV] freescout freescout Improper Neutralization of Special Elements used in an SQL Command,VulnCheck KEV
 2026-11-09T00:00:00.000Z,CVE-2026-123218,60,HIGH,,0.0106,0.6648,True,False,IBM - Aspera Faspex,[CISA KEV] IBM Aspera Faspex Incorrect Authorization Vulnerability,CISA KEV
 2026-11-09T00:00:00.000Z,CVE-2026-123158,75,CRITICAL,,0.91529,0.9982,True,False,OpenBSD - OpenSSH,[CISA KEV] OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability,CISA KEV
 2026-11-09T00:00:00.000Z,CVE-2026-116779,80,CRITICAL,,0.45142,0.9885,True,False,SignalWire - FreeSwitch,[CISA KEV] SignalWire FreeSwitch Code Injection Vulnerability,CISA KEV
@@ -225,280 +390,431 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-11-07T05:18:36.000Z,CVE-2026-17291,20,MEDIUM,8.7,0.00414,0.3726,False,False,ibm api connect,[NVD CVSS 8.7] IBM API Connect 10.0.8.0 through 10.0.8.12 and 12.1.0.0 through 12.1.1.2 could allow a remote authenticated attacker to perform account takeover due to an open re...,NVD
 2026-11-07T05:18:33.000Z,CVE-2026-17280,20,MEDIUM,8.9,0.00508,0.4467,False,False,ibm api connect,[NVD CVSS 8.9] IBM API Connect 10.0.8.0 through 10.0.8.12 and 12.1.0.0 through 12.1.1.2 could allow a remote attacker to perform unauthenticated brute-force attacks to obtain va...,NVD
 2026-11-07T05:18:26.000Z,CVE-2026-17131,30,MEDIUM,9.3,0.00404,0.3626,False,False,ibm api connect,[NVD CVSS 9.3] IBM API Connect 12.1.0.0 through 12.1.1.2 could allow a remote attacker to obtain sensitive information due to server-side request forgery,NVD
+2026-11-07T00:00:00.000Z,CVE-2026-62032,60,HIGH,,0.02139,0.8317,True,False,designinvento - directorypress,[VulnCheck KEV] designinvento directorypress Improper Control of Filename for Include/Require Statement in PHP Program,VulnCheck KEV
 2026-11-06T15:17:08.000Z,CVE-2026-112340,20,MEDIUM,8.2,0.00321,0.264,False,False,wazuh wazuh,[NVD CVSS 8.2] Wazuh dashboard plugins from 4.9.0 before 4.14.9 contain an authorization bypass vulnerability that allows authenticated dashboard users to override the Manager A...,NVD
 2026-11-06T11:17:06.000Z,CVE-2026-123282,20,MEDIUM,7.4,0.00354,0.3053,False,False,jetbrains datalore,[NVD CVSS 7.4] In JetBrains Datalore before 2026.4 missing expiration validation of account tokens allowed a new authenticated session,NVD
 2026-11-06T11:17:06.000Z,CVE-2026-123280,20,MEDIUM,8.1,0.00525,0.458,False,False,jetbrains datalore,[NVD CVSS 8.1] In JetBrains Datalore before 2026.2.4 unauthenticated users could execute code via published interactive reports,NVD
 2026-11-06T00:00:00.000Z,CVE-2026-19868,65,CRITICAL,,0.0862,0.9539,True,False,SonicWall - SonicOS SSLVPN,[CISA KEV] SonicWall SonicOS SSLVPN Use of Single-factor Authentication Vulnerability,CISA KEV
 2026-11-05T21:18:36.000Z,CVE-2026-112902,30,MEDIUM,9.1,0.00638,0.5207,False,False,python pillow,[NVD CVSS 9.1] Pillow is a Python imaging library,NVD
 2026-11-05T19:16:55.000Z,CVE-2026-100358,30,MEDIUM,9.1,0.00554,0.4753,False,False,suitecrm suitecrm,"[NVD CVSS 9.1] SuiteCRM is an open-source, enterprise-ready Customer Relationship Management (CRM) software application",NVD
+2026-11-05T00:00:00.000Z,CVE-2026-8857,60,HIGH,,0.03179,0.8884,True,False,mediawiki - mediawiki,[VulnCheck KEV] mediawiki mediawiki Improper Control of Generation of Code,VulnCheck KEV
+2026-11-05T00:00:00.000Z,CVE-2026-73996,55,HIGH,,0.00347,0.2965,True,False,ThemeGrill - Masteriyo - LMS,[VulnCheck KEV] Masteriyo masteriyo Unrestricted Upload of File with Dangerous Type,VulnCheck KEV
+2026-11-04T00:00:00.000Z,CVE-2026-85200,60,HIGH,,0.02415,0.8516,True,False,ninjew - GEO my WP,[VulnCheck KEV] geomywp geo_my_wordpress Improper Control of Filename for Include/Require Statement in PHP Program,VulnCheck KEV
+2026-11-04T00:00:00.000Z,CVE-2026-75807,55,HIGH,,0.003,0.2369,True,False,cyberlord92 - SAML Single Sign On - SSO Login,[VulnCheck KEV] MiniOrange saml_sp_single_sign_on Improper Authentication,VulnCheck KEV
 2026-11-04T00:00:00.000Z,CVE-2024-27834,60,HIGH,,0.01225,0.7061,True,False,Apple - Multiple Products,[CISA KEV] Apple Multiple Products Improper Authentication Vulnerability,CISA KEV
 2026-11-03T00:00:00.000Z,CVE-2026-119977,75,CRITICAL,,0.58236,0.9914,True,False,WordPress - WordPress Core,[CISA KEV] WordPress WordPress Core Time-of-check Time-of-use (TOCTOU) Race Condition Vulnerability,CISA KEV
+2026-11-02T00:00:00.000Z,CVE-2026-86596,70,CRITICAL,,0.01444,0.749,True,False,CLavaque - s2Member,[VulnCheck KEV] CLavaque s2Member Improper Control of Generation of Code (2 exploits),VulnCheck KEV
+2026-11-02T00:00:00.000Z,CVE-2026-82244,55,HIGH,,0.0062,0.5117,True,False,budibase - budibase,[VulnCheck KEV] budibase budibase Improper Control of Generation of Code,VulnCheck KEV
+2026-11-02T00:00:00.000Z,CVE-2026-81799,55,HIGH,,0.0021,0.1117,True,False,WP Swings - Return Refund and Exchange For WooCommerce,[VulnCheck KEV] wpswings return_refund_and_exchange_for_woocommerce Missing Authorization,VulnCheck KEV
+2026-11-02T00:00:00.000Z,CVE-2026-81648,70,CRITICAL,,0.02748,0.8708,True,False,CryptoPayment Gateway - CryptoPayment Gateway,[VulnCheck KEV] cryptopayment_gateway_project cryptopayment_gateway Missing Authorization (1 exploits),VulnCheck KEV
 2026-10-30T00:00:00.000Z,CVE-2026-118527,65,CRITICAL,,0.10031,0.9589,True,False,Ivanti - Connect Secure,[CISA KEV] Ivanti Connect Secure Generation of Predictable Numbers or Identifiers Vulnerability,CISA KEV
 2026-10-30T00:00:00.000Z,CVE-2026-111357,55,HIGH,,0.00997,0.6465,True,False,Ivanti - Connect Secure,[CISA KEV] Ivanti Connect Secure Missing Authentication for Critical Function Vulnerability,CISA KEV
 2026-10-29T00:00:00.000Z,CVE-2026-97229,75,CRITICAL,,0.76447,0.9956,True,False,GitLab - Community Edition and Enterprise Edition,[CISA KEV] GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability,CISA KEV
+2026-10-29T00:00:00.000Z,CVE-2026-96662,60,HIGH,,0.01519,0.7616,True,False,LatePoint - LatePoint,[VulnCheck KEV] LatePoint LatePoint Improper Neutralization of Special Elements used in an SQL Command,VulnCheck KEV
 2026-10-29T00:00:00.000Z,CVE-2026-76418,65,CRITICAL,,0.08981,0.9555,True,False,Cisco - Secure Firewall ASA Software and Cisco Secure FTD Software,[CISA KEV] Cisco Secure Firewall ASA Software and Cisco Secure FTD Software Unchecked Return Value to NULL Pointer Dereference Vulnerability,CISA KEV
+2026-10-29T00:00:00.000Z,CVE-2026-7542,55,HIGH,,0.00252,0.1706,True,False,Revolution Slider - Slider Revolution,[VulnCheck KEV] themepunch slider_revolution Exposure of Sensitive Information to an Unauthorized Actor,VulnCheck KEV
+2026-10-28T00:00:00.000Z,CVE-2026-86426,70,CRITICAL,,0.03615,0.9018,True,False,librenms - librenms,[VulnCheck KEV] librenms librenms Improper Authentication (1 exploits),VulnCheck KEV
+2026-10-28T00:00:00.000Z,CVE-2026-85688,60,HIGH,,0.02196,0.8361,True,False,TEN-framework - TEN Framework,[VulnCheck KEV] Missing Authentication for Critical Functionality,VulnCheck KEV
+2026-10-28T00:00:00.000Z,CVE-2026-73181,55,HIGH,,0.00467,0.4179,True,False,ThemeComplete - Extra Product Options & Add-Ons for WooCommerce,[VulnCheck KEV] themecomplete woocommerce_tm_extra_product_options Improper Limitation of a Pathname to a Restricted Directory,VulnCheck KEV
 2026-10-28T00:00:00.000Z,CVE-2026-46300,70,CRITICAL,,0.23941,0.9796,True,False,Linux - Kernel,[CISA KEV] Linux Kernel Missing Initialization of a Variable Vulnerability,CISA KEV
 2026-10-28T00:00:00.000Z,CVE-2026-41709,55,HIGH,,0.00901,0.6162,True,False,Broadcom - VMware ESX,[CISA KEV] Broadcom VMWare ESX Insufficient Logging Vulnerability,CISA KEV
+2026-10-27T00:00:00.000Z,CVE-2026-95610,55,HIGH,,0.00205,0.1038,True,False,UpSolution - UpSolution Core,[VulnCheck KEV] upsolution impreza Improper Neutralization of Special Elements used in an SQL Command,VulnCheck KEV
+2026-10-27T00:00:00.000Z,CVE-2026-84999,55,HIGH,,0.00628,0.5158,True,False,Pie Register - Pie Register Premium,[VulnCheck KEV] genetech pie_register_premium Unrestricted Upload of File with Dangerous Type,VulnCheck KEV
+2026-10-27T00:00:00.000Z,CVE-2026-7467,60,HIGH,,0.01313,0.7245,True,False,edmonparker - Read More & Accordion,[VulnCheck KEV] edmonsoft read_more_\&_accordion Improper Privilege Management,VulnCheck KEV
 2026-10-27T00:00:00.000Z,CVE-2026-48356,75,CRITICAL,,0.76999,0.9957,True,False,Adobe - Commerce and Magento,[CISA KEV] Adobe Commerce and Magento Unrestricted Upload of File with Dangerous Type Vulnerability,CISA KEV
 2026-10-27T00:00:00.000Z,CVE-2026-111497,75,CRITICAL,,0.99999,0.9999,True,False,Google - Brotli,[CISA KEV] Google Brotli Unchecked Return Value Vulnerability,CISA KEV
+2026-10-26T00:00:00.000Z,CVE-2026-94238,55,HIGH,,0.00316,0.258,True,False,loco_translate_project - loco_translate,[VulnCheck KEV] loco_translate_project loco_translate Improper Limitation of a Pathname to a Restricted Directory,VulnCheck KEV
+2026-10-26T00:00:00.000Z,CVE-2026-92975,55,HIGH,,0.00342,0.2898,True,False,groundhogg - groundhogg,[VulnCheck KEV] groundhogg groundhogg Improper Privilege Management,VulnCheck KEV
+2026-10-26T00:00:00.000Z,CVE-2026-82187,55,HIGH,,0.00303,0.2412,True,False,Cmsmart - Web to Print Online Designer,[VulnCheck KEV] web_to_print_online_designer_project web_to_print_online_designer Unrestricted Upload of File with Dangerous Type,VulnCheck KEV
+2026-10-26T00:00:00.000Z,CVE-2026-81543,55,HIGH,,0.00261,0.1822,True,False,Tyche Softwares - Abandoned Cart Pro for WooCommerce,[VulnCheck KEV] tychesoftwares abandoned_cart_pro_for_woocommerce Improper Privilege Management,VulnCheck KEV
+2026-10-26T00:00:00.000Z,CVE-2026-66592,55,HIGH,,0.00283,0.2155,True,False,"rtCamp Inc. - rtMedia for WordPress, BuddyPress and bbPress",[VulnCheck KEV] rtCamp buddypress_media Improper Neutralization of Special Elements used in an SQL Command,VulnCheck KEV
 2026-10-26T00:00:00.000Z,CVE-2026-109619,75,CRITICAL,,0.99999,1.0,True,False,PHP Group - PHP,[CISA KEV] PHP Stale Internal Request-State Vulnerability,CISA KEV
 2026-10-26T00:00:00.000Z,CVE-2026-109618,85,CRITICAL,,0.99999,1.0,True,False,PHP Group - PHP,[CISA KEV] PHP Memory Corruption Vulnerability,CISA KEV
+2026-10-23T00:00:00.000Z,CVE-2026-90898,60,HIGH,,0.0305,0.8837,True,False,maximhq - Bifrost,[VulnCheck KEV] xbifrost bifrost Improper Access Control,VulnCheck KEV
 2026-10-23T00:00:00.000Z,CVE-2026-114625,75,CRITICAL,,0.09014,0.9556,True,False,Arista - VeloCloud Orchestrator,[CISA KEV] Arista VeloCloud Orchestrator SQL Injection Vulnerability,CISA KEV
 2026-10-23T00:00:00.000Z,CVE-2026-110447,85,CRITICAL,,0.76827,0.9957,True,False,Collabora - Collabora Online - Built-in CODE Server,[CISA KEV] Collabora Online - Built-in CODE Server OS Command Injection Vulnerability,CISA KEV
+2026-10-22T00:00:00.000Z,CVE-2026-97237,55,HIGH,,0.00175,0.0668,True,False,Crocoblock - JetEngine,[VulnCheck KEV] Crocoblock JetEngine Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
+2026-10-22T00:00:00.000Z,CVE-2026-87855,55,HIGH,,0.0079,0.5812,True,False,ntbyk - JTL-Connector for WooCommerce,[VulnCheck KEV] ntbyk jtl_connector_for_woocommerce Unrestricted Upload of File with Dangerous Type,VulnCheck KEV
+2026-10-22T00:00:00.000Z,CVE-2026-85113,55,HIGH,,0.00221,0.1277,True,False,GiveWP - GiveWP,[VulnCheck KEV] GiveWP GiveWP Improper Neutralization of Special Elements in Output Used by a Downstream Component,VulnCheck KEV
+2026-10-22T00:00:00.000Z,CVE-2026-84740,55,HIGH,,0.00223,0.1299,True,False,StellarWP - the_events_calendar,[VulnCheck KEV] StellarWP the_events_calendar Improper Neutralization of Special Elements in Output Used by a Downstream Component,VulnCheck KEV
+2026-10-21T00:00:00.000Z,CVE-2026-7873,75,CRITICAL,,0.06917,0.9445,True,False,Langflow - Langflow,[VulnCheck KEV] Langflow Langflow Improper Control of Generation of Code (1 exploits),VulnCheck KEV
+2026-10-21T00:00:00.000Z,CVE-2026-65600,60,HIGH,,0.01366,0.7356,True,False,traefik - traefik,[VulnCheck KEV] traefik traefik Improper Limitation of a Pathname to a Restricted Directory,VulnCheck KEV
 2026-10-20T00:00:00.000Z,CVE-2026-96656,70,CRITICAL,,0.35508,0.9854,True,False,Plex - Media Server,[CISA KEV] Plex Media Server External Control of File Name or Path Vulnerability,CISA KEV
 2026-10-20T00:00:00.000Z,CVE-2026-96655,65,CRITICAL,,0.17936,0.9736,True,False,Plex - Media Server,[CISA KEV] Plex Media Server Server-Side Request Forgery (SSRF) Vulnerability,CISA KEV
 2026-10-20T00:00:00.000Z,CVE-2026-96654,70,CRITICAL,,0.21748,0.9777,True,False,Plex - Media Server,[CISA KEV] Plex Media Server Improper Neutralization of Encoded URI Schemes in a Web Page Vulnerability,CISA KEV
 2026-10-20T00:00:00.000Z,CVE-2026-96652,70,CRITICAL,,0.30753,0.9834,True,False,Plex - Media Server,[CISA KEV] Plex Media Server Server-Side Request Forgery (SSRF) Vulnerability,CISA KEV
 2026-10-20T00:00:00.000Z,CVE-2026-110936,55,HIGH,,0.00459,0.4112,True,False,Siemens - Software Center,[CISA KEV] Siemens Software Center Uncontrolled Search Path Element Vulnerability,CISA KEV
 2026-10-20T00:00:00.000Z,CVE-2026-106931,70,CRITICAL,,0.02528,0.8586,True,False,EG Secure Solutions - SiteGuard Server Edition,[CISA KEV] EG Secure Solutions SiteGuard Server Edition OS Command Injection Vulnerability,CISA KEV
+2026-10-19T00:00:00.000Z,CVE-2026-99999,65,CRITICAL,,0.00788,0.5805,True,False,Linux - Kernel,[VulnCheck KEV] Linux Kernel Improper Input Validation (3 exploits),VulnCheck KEV
+2026-10-19T00:00:00.000Z,CVE-2026-94177,55,HIGH,,0.00262,0.1848,True,False,Ruben Garcia - GamiPress,[VulnCheck KEV] gamipress gamipress Improper Neutralization of Special Elements used in an SQL Command,VulnCheck KEV
+2026-10-16T00:00:00.000Z,CVE-2026-97668,55,HIGH,,0.00445,0.3996,True,False,Tyche Softwares - Abandoned Cart Pro for WooCommerce,[VulnCheck KEV] tychesoftwares abandoned_cart_pro_for_woocommerce Improper Neutralization of Special Elements used in an SQL Command,VulnCheck KEV
+2026-10-16T00:00:00.000Z,CVE-2026-94169,75,CRITICAL,,0.07241,0.9467,True,False,code-projects - Employee Management System,[VulnCheck KEV] themeone the_grid Improper Control of Generation of Code (1 exploits),VulnCheck KEV
 2026-10-16T00:00:00.000Z,CVE-2026-102764,85,CRITICAL,,0.59409,0.9917,True,False,BeyondTrust - Remote Support,[CISA KEV] BeyondTrust Remote Support Authentication Bypass by Spoofing Vulnerability,CISA KEV
 2026-10-16T00:00:00.000Z,CVE-2025-61624,60,HIGH,,0.01365,0.7355,True,False,Fortinet - Multiple Products,[CISA KEV] Fortinet Multiple Products Path Traversal Vulnerability,CISA KEV
+2026-10-15T00:00:00.000Z,CVE-2026-92438,55,HIGH,,0.00394,0.3514,True,False,ninjaforms - ninja_forms,[VulnCheck KEV] ninjaforms ninja_forms Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
+2026-10-15T00:00:00.000Z,CVE-2026-89079,70,CRITICAL,,0.01631,0.7776,True,False,jfarthing84 - Theme My Login,[VulnCheck KEV] thememylogin theme_my_login Improper Privilege Management (1 exploits),VulnCheck KEV
+2026-10-15T00:00:00.000Z,CVE-2026-74920,55,HIGH,,0.00142,0.0335,True,False,Dan Rossiter - Document Gallery,[VulnCheck KEV] danrossiter document_gallery Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
+2026-10-15T00:00:00.000Z,CVE-2026-59774,80,CRITICAL,,0.29246,0.9828,True,False,Gitea - Gitea,[VulnCheck KEV] Gitea Gitea Improper Limitation of a Pathname to a Restricted Directory (2 exploits),VulnCheck KEV
 2026-10-15T00:00:00.000Z,CVE-2026-21589,75,CRITICAL,,0.90952,0.9981,True,False,Atlassian - Multiple Products,[CISA KEV] Atlassian Multiple Products Files or Directories Accessible to External Parties Vulnerability,CISA KEV
 2026-10-14T00:00:00.000Z,CVE-2026-76519,65,CRITICAL,,0.06512,0.9416,True,False,Cisco - Secure Email Gateway,[CISA KEV] Cisco Secure Email Gateway Relative Path Traversal Vulnerability,CISA KEV
 2026-10-14T00:00:00.000Z,CVE-2026-105134,85,CRITICAL,,0.88124,0.9977,True,False,Ahsay - AhsayCBS,[CISA KEV] Ahsay AhsayCBS Command Injection Vulnerability,CISA KEV
 2026-10-14T00:00:00.000Z,CVE-2026-105133,75,CRITICAL,,0.84478,0.9971,True,False,Ahsay - AhsayCBS,[CISA KEV] Ahsay AhsayCBS Improper Authentication Vulnerability,CISA KEV
 2026-10-14T00:00:00.000Z,CVE-2026-0322,70,CRITICAL,,0.02937,0.8793,True,False,Palo Alto Networks - PAN-OS,[CISA KEV] Palo Alto Networks PAN-OS Code Injection Vulnerability,CISA KEV
 2026-10-13T00:00:00.000Z,CVE-2026-96951,75,CRITICAL,,0.14472,0.9684,True,False,Microsoft - Windows,[CISA KEV] Microsoft Windows Command Injection Vulnerability,CISA KEV
+2026-10-13T00:00:00.000Z,CVE-2026-9290,60,HIGH,,0.02502,0.8571,True,False,wpusermanager - wp_user_manager,[VulnCheck KEV] wpusermanager wp_user_manager Improper Limitation of a Pathname to a Restricted Directory,VulnCheck KEV
+2026-10-13T00:00:00.000Z,CVE-2026-8809,65,CRITICAL,,0.00831,0.5948,True,False,acfextended - advanced_custom_fields_extended,[VulnCheck KEV] acfextended advanced_custom_fields_extended Improper Privilege Management (1 exploits),VulnCheck KEV
+2026-10-13T00:00:00.000Z,CVE-2026-86444,55,HIGH,,0.00268,0.1941,True,False,ThimPress - learnpress,[VulnCheck KEV] ThimPress learnpress Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
+2026-10-13T00:00:00.000Z,CVE-2026-8441,55,HIGH,,0.00273,0.2014,True,False,LJ Apps - WP Review Slider Pro,[VulnCheck KEV] httpswpreviewslider.com wp_review_slider_pro Improper Neutralization of Special Elements used in an SQL Command,VulnCheck KEV
+2026-10-13T00:00:00.000Z,CVE-2026-78175,65,CRITICAL,,0.00828,0.5941,True,False,Themeum - tutor_lms,[VulnCheck KEV] Themeum tutor_lms Deserialization of Untrusted Data,VulnCheck KEV
+2026-10-13T00:00:00.000Z,CVE-2026-75927,55,HIGH,,0.00391,0.3486,True,False,publishpress - User Role Editor - PublishPress Capabilities: Access Cont...,[VulnCheck KEV] publishpress publishpress_capabilities Improper Privilege Management,VulnCheck KEV
+2026-10-13T00:00:00.000Z,CVE-2026-6895,55,HIGH,,0.00252,0.1712,True,False,Wishlist Member - Wishlist Member,[VulnCheck KEV] wishlistmember wishlist_member Improper Privilege Management,VulnCheck KEV
+2026-10-13T00:00:00.000Z,CVE-2026-66439,55,HIGH,,0.00245,0.1604,True,False,BeRocket - advanced_ajax_product_filters,[VulnCheck KEV] BeRocket advanced_ajax_product_filters Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
+2026-10-13T00:00:00.000Z,CVE-2026-6279,75,CRITICAL,,0.09885,0.9584,True,False,theme-fusion - avada_builder,[VulnCheck KEV] theme-fusion avada_builder Improper Neutralization of Special Elements in Output Used by a Downstream Component (5 exploits),VulnCheck KEV
+2026-10-13T00:00:00.000Z,CVE-2026-6228,55,HIGH,,0.0046,0.4123,True,False,dynamiapps - frontend_admin,[VulnCheck KEV] dynamiapps frontend_admin Improper Privilege Management,VulnCheck KEV
 2026-10-13T00:00:00.000Z,CVE-2026-104935,85,CRITICAL,,0.93096,0.9984,True,False,Ivanti - Connect Secure,[CISA KEV] Ivanti Connect Secure Authentication Bypass by Spoofing Vulnerability,CISA KEV
+2026-10-09T00:00:00.000Z,CVE-2026-97670,55,HIGH,,0.00455,0.4082,True,False,theme-fusion - avada_builder,[VulnCheck KEV] theme-fusion avada_builder Improper Control of Generation of Code,VulnCheck KEV
+2026-10-09T00:00:00.000Z,CVE-2026-91136,70,CRITICAL,,0.02859,0.876,True,False,Divi Essential - Divi Plus,[VulnCheck KEV] diviessential divi_plus Improper Limitation of a Pathname to a Restricted Directory (1 exploits),VulnCheck KEV
 2026-10-08T00:00:00.000Z,CVE-2023-22894,60,HIGH,,0.03753,0.9054,True,False,Strapi - Strapi,[CISA KEV] Strapi Cleartext Storage of Sensitive Information Vulnerability,CISA KEV
 2026-10-08T00:00:00.000Z,CVE-2021-3199,75,CRITICAL,,0.88539,0.9978,True,False,ONLYOFFICE - Docs,[CISA KEV] ONLYOFFICE Docs Server Path Traversal Vulnerability,CISA KEV
 2026-10-08T00:00:00.000Z,CVE-2016-3081,85,CRITICAL,,0.96916,0.9989,True,False,Apache - Struts,[CISA KEV] Apache Struts Command Injection Vulnerability,CISA KEV
 2026-10-08T00:00:00.000Z,CVE-2015-5477,75,CRITICAL,,0.99584,0.9995,True,False,ISC - BIND,[CISA KEV] ISC BIND Data Processing Errors Vulnerability,CISA KEV
 2026-10-08T00:00:00.000Z,CVE-2015-3306,75,CRITICAL,,0.99497,0.9994,True,False,ProFTPD - ProFTPD,[CISA KEV] ProFTPD Improper Access Control Vulnerability,CISA KEV
+2026-10-07T00:00:00.000Z,CVE-2026-85097,70,CRITICAL,,0.0365,0.9027,True,False,bricksforge - bricksforge,[VulnCheck KEV] bricksforge bricksforge Unrestricted Upload of File with Dangerous Type (5 exploits),VulnCheck KEV
+2026-10-06T00:00:00.000Z,CVE-2026-94504,65,CRITICAL,,0.00619,0.5109,True,False,"kstover - Ninja Forms - Contact Form Builder with Calculators, Quiz...",[VulnCheck KEV] ninjaforms ninja_forms Improper Neutralization of Input During Web Page Generation (1 exploits),VulnCheck KEV
+2026-10-06T00:00:00.000Z,CVE-2026-93836,55,HIGH,,0.00387,0.3438,True,False,WPClever - wpc_product_bundles_for_woocommerce,[VulnCheck KEV] WPClever wpc_product_bundles_for_woocommerce Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
+2026-10-05T00:00:00.000Z,CVE-2026-95675,70,CRITICAL,,0.02057,0.8247,True,False,D-Link - dap-1360_firmware,[VulnCheck KEV] D-Link dap-1360_firmware Improper Neutralization of Special Elements used in an OS Command (3 exploits),VulnCheck KEV
+2026-10-04T00:00:00.000Z,CVE-2026-94503,70,CRITICAL,,0.01658,0.7812,True,False,PX-lab - Zombify,[VulnCheck KEV] px-lab zombify Unrestricted Upload of File with Dangerous Type (1 exploits),VulnCheck KEV
 2026-10-04T00:00:00.000Z,CVE-2026-88779,65,CRITICAL,,0.11406,0.9625,True,False,Citrix - NetScaler,[CISA KEV] Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability,CISA KEV
+2026-10-03T00:00:00.000Z,CVE-2026-97359,65,CRITICAL,,0.06604,0.9422,True,False,Rejetto - hfs2,[VulnCheck KEV] Rejetto hfs2 Improper Neutralization of Special Elements Used in a Template Engine,VulnCheck KEV
+2026-10-03T00:00:00.000Z,CVE-2026-96331,55,HIGH,,0.00275,0.2053,True,False,wpdreams - Ajax Search Pro,[VulnCheck KEV] wpdreams ajax_search_pro Improper Neutralization of Special Elements used in an SQL Command,VulnCheck KEV
+2026-10-02T00:00:00.000Z,CVE-2026-94541,65,CRITICAL,,0.00513,0.4503,True,False,amauric - WPMobile.App - Android and iOS App Builder,[VulnCheck KEV] amauri wpmobile.app Missing Authorization (1 exploits),VulnCheck KEV
+2026-10-02T00:00:00.000Z,CVE-2026-73382,55,HIGH,,0.00257,0.1775,True,False,geminilabs - site_reviews,[VulnCheck KEV] geminilabs site_reviews Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
+2026-10-02T00:00:00.000Z,CVE-2026-65761,70,CRITICAL,,0.01004,0.6488,True,False,joomshaper.com - Easy Store extension for Joomla,[VulnCheck KEV] Improper Neutralization of Special Elements used in an SQL Command (2 exploits),VulnCheck KEV
 2026-10-02T00:00:00.000Z,CVE-2026-102490,65,CRITICAL,,0.12304,0.9643,True,False,Zammad GmbH - Zammad,[CISA KEV] Zammad GmbH Zammad Improper Privilege Management Vulnerability,CISA KEV
 2026-10-02T00:00:00.000Z,CVE-2026-102489,75,CRITICAL,,0.55697,0.9909,True,False,Zammad GmbH - Zammad,[CISA KEV] Zammad GmbH Zammad Session Fixation Vulnerability,CISA KEV
 2026-10-01T00:00:00.000Z,CVE-2026-104286,70,CRITICAL,,0.48443,0.9893,True,False,Fortinet - FortiMail,[CISA KEV] Fortinet FortiMail Path Traversal Vulnerability,CISA KEV
 2026-09-30T00:00:00.000Z,CVE-2026-76504,75,CRITICAL,,0.63987,0.9927,True,False,Cisco - Catalyst SD-WAN Manager,[CISA KEV] Cisco Catalyst SD-WAN Manager Hex Encoding Vulnerability,CISA KEV
 2026-09-29T00:00:00.000Z,CVE-2026-86950,70,CRITICAL,,0.27372,0.9817,True,False,Apple - Multiple Products,[CISA KEV] Apple Multiple Products Out-of-Bounds Write Vulnerability,CISA KEV
+2026-09-29T00:00:00.000Z,CVE-2026-85520,65,CRITICAL,,0.00991,0.6447,True,False,MyPresta - Google Merchant Center Feed,[VulnCheck KEV] External Control of File Name or Path (1 exploits),VulnCheck KEV
 2026-09-27T00:00:00.000Z,CVE-2026-88772,75,CRITICAL,,0.80799,0.9964,True,False,Citrix - NetScaler,[CISA KEV] Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability,CISA KEV
 2026-09-27T00:00:00.000Z,CVE-2026-88771,75,CRITICAL,,0.83116,0.9969,True,False,Citrix - NetScaler,[CISA KEV] Citrix NetScaler Improper Input Validation Vulnerability,CISA KEV
-2026-09-25T00:00:00.000Z,CVE-2026-87902,75,CRITICAL,,0.95769,0.9987,True,False,WordPress - Core,[CISA KEV] WordPress Core Remote File Inclusion Vulnerability,CISA KEV
-2026-09-25T00:00:00.000Z,CVE-2026-67279,70,CRITICAL,,0.36657,0.9859,True,False,MikroTik - RouterOS,[CISA KEV] Mikrotik RouterOS Improper Enforcement of Behavioral Workflow Vulnerability,CISA KEV
-2026-09-25T00:00:00.000Z,CVE-2026-65660,75,CRITICAL,,0.09852,0.9583,True,False,Microsoft - SharePoint,[CISA KEV] Microsoft SharePoint Code Injection Vulnerability,CISA KEV
-2026-09-24T00:00:00.000Z,CVE-2026-71362,75,CRITICAL,,0.91677,0.9982,True,False,Adobe - Commerce and Magento,[CISA KEV] Adobe Commerce and Magento Incorrect Authorization Vulnerability,CISA KEV
-2026-09-24T00:00:00.000Z,CVE-2026-5430,75,CRITICAL,,0.76934,0.9957,True,False,WSO2 - Multiple Products,[CISA KEV] WSO2 Multiple Products Path Traversal Vulnerability,CISA KEV
-2026-09-22T00:00:00.000Z,CVE-2026-94127,85,CRITICAL,,0.64642,0.9928,True,False,F5 - BIG-IP APM,[CISA KEV] F5 BIG-IP APM Heap-based Buffer Overflow Vulnerability,CISA KEV
-2026-09-22T00:00:00.000Z,CVE-2026-93952,60,HIGH,,0.01384,0.739,True,False,Arista - VeloCloud Orchestrator,[CISA KEV] Arista VeloCloud Orchestrator Improper Input Validation Vulnerability,CISA KEV
-2026-09-22T00:00:00.000Z,CVE-2026-93616,75,CRITICAL,,0.91605,0.9982,True,False,Check Point - Multiple Products,[CISA KEV] Check Point Multiple Products Path Traversal Vulnerability,CISA KEV
-2026-09-22T00:00:00.000Z,CVE-2026-85102,70,CRITICAL,,0.43286,0.988,True,False,Check Point - Multiple Products,[CISA KEV] Check Point Multiple Products Improper Certificate Validation Vulnerability,CISA KEV
-2026-09-21T00:00:00.000Z,CVE-2026-7273,70,CRITICAL,,0.0148,0.7553,True,False,Zyxel - GS1900 Series Switches,[CISA KEV] Zyxel GS1900 Series Switches Stack-Based Buffer Overflow Vulnerability,CISA KEV
-2026-09-18T00:00:00.000Z,CVE-2026-53266,55,HIGH,,0.00934,0.6271,True,False,Linux - Kernel,[CISA KEV] Linux Kernel Out-of-Bounds Write Vulnerability,CISA KEV
-2026-09-18T00:00:00.000Z,CVE-2025-39964,60,HIGH,,0.01597,0.7729,True,False,Linux - Kernel,[CISA KEV] Linux Kernel Race Condition Vulnerability,CISA KEV
-2026-09-18T00:00:00.000Z,CVE-2025-39682,60,HIGH,,0.03234,0.8904,True,False,Linux - Kernel,[CISA KEV] Linux Kernel Improper Check for Unusual or Exceptional Conditions Vulnerability,CISA KEV
-2026-09-16T00:00:00.000Z,CVE-2026-87886,55,HIGH,,0.00329,0.2737,True,False,Acronis - Backup,[CISA KEV] Acronis Backup Incorrect Default Permissions Vulnerability,CISA KEV
-2026-09-16T00:00:00.000Z,CVE-2026-76460,75,CRITICAL,,0.78691,0.996,True,False,Cisco - Identity Services Engine,[CISA KEV] Cisco Identity Services Engine Incorrect Use of Privileged APIs Vulnerability,CISA KEV
-2026-09-16T00:00:00.000Z,CVE-2026-58704,55,HIGH,,0.00625,0.5144,True,False,Google - Pixel,[CISA KEV] Google Pixel Improper Authorization Vulnerability,CISA KEV
-2026-09-14T00:00:00.000Z,CVE-2026-76461,80,CRITICAL,,0.4016,0.9872,True,False,Cisco - Secure Email Gateway,[CISA KEV] Cisco Secure Email Gateway SQL Injection Vulnerability,CISA KEV
-2026-09-11T00:00:00.000Z,CVE-2026-85706,75,CRITICAL,,0.97355,0.999,True,False,GitLab - Community Edition and Enterprise Edition,[CISA KEV] GitLab Community Edition and Enterprise Edition Path Traversal Vulnerability,CISA KEV
-2026-09-11T00:00:00.000Z,CVE-2026-84869,60,HIGH,,0.01317,0.7254,True,False,ConnectWise - ScreenConnect,[CISA KEV] ConnectWise ScreenConnect Improper Privilege Management and Missing Authorization Vulnerability,CISA KEV
-2026-09-11T00:00:00.000Z,CVE-2026-42018,75,CRITICAL,,0.63079,0.9925,True,False,JFrog - Artifactory,[CISA KEV] JFrog Artifactory Improper Authentication Vulnerability,CISA KEV
-2026-09-11T00:00:00.000Z,CVE-2026-42016,70,CRITICAL,,0.20041,0.976,True,False,JFrog - Artifactory,[CISA KEV] JFrog Artifactory Incorrect Authorization Vulnerability,CISA KEV
-2026-09-10T00:00:00.000Z,CVE-2026-86060,75,CRITICAL,,0.88696,0.9978,True,False,MikroTik - RouterOS,[CISA KEV] MikroTik RouterOS Improper Neutralization of Argument Delimiters in a Command Vulnerability,CISA KEV
-2026-09-10T00:00:00.000Z,CVE-2026-67277,60,HIGH,,0.02455,0.8541,True,False,MikroTik - RouterOS,[CISA KEV] MikroTik RouterOS Missing Authentication for Critical Function Vulnerability,CISA KEV
-2026-09-09T00:00:00.000Z,CVE-2026-87491,60,HIGH,,0.03849,0.9077,True,False,Google - Chromium V8,[CISA KEV] Google Chromium V8 Out of Bounds Write Vulnerability,CISA KEV
-2026-09-09T00:00:00.000Z,CVE-2026-20079,85,CRITICAL,,0.88658,0.9978,True,False,Cisco - Secure Firewall Management Center (FMC) and Security Cloud Control (SCC) Firewall Management,[CISA KEV] Cisco Firewall Management Center Authentication Bypass Using an Alternate Path or Channel Vulnerability,CISA KEV
-2026-09-09T00:00:00.000Z,CVE-2026-19490,85,CRITICAL,,0.74238,0.9951,True,False,Citrix - NetScaler,[CISA KEV] Citrix NetScaler Authentication Bypass Using an Alternate Path or Channel Vulnerability,CISA KEV
-2026-09-09T00:00:00.000Z,CVE-2025-25249,70,CRITICAL,,0.0408,0.913,True,False,Fortinet - Multiple Products,[CISA KEV] Fortinet Multiple Products Heap-based Buffer Overflow Vulnerability,CISA KEV
-2026-09-08T00:00:00.000Z,CVE-2026-86218,75,CRITICAL,,0.14855,0.969,True,False,N-able - N-central,[CISA KEV] N-able N-central Static Code Injection Vulnerability,CISA KEV
-2026-09-08T00:00:00.000Z,CVE-2026-85880,75,CRITICAL,,0.05798,0.9355,True,False,Microsoft - Windows,[CISA KEV] Microsoft Windows Heap-Based Buffer Overflow Vulnerability,CISA KEV
-2026-09-08T00:00:00.000Z,CVE-2026-81963,65,CRITICAL,,0.09709,0.9579,True,False,Microsoft - Windows,[CISA KEV] Microsoft Windows Link Following Vulnerability,CISA KEV
-2026-09-08T00:00:00.000Z,CVE-2026-75650,75,CRITICAL,,0.99633,0.9995,True,False,Adobe - Commerce and Magento,[CISA KEV] Adobe Commerce and Magento Improper Neutralization of Special Elements Used in a Template Engine Vulnerability,CISA KEV
-2026-09-04T00:00:00.000Z,CVE-2026-85046,75,CRITICAL,,0.65394,0.993,True,False,Google - Chromium V8,[CISA KEV] Google Chromium V8 Type Confusion Vulnerability,CISA KEV
-2026-09-02T00:00:00.000Z,CVE-2026-9586,80,CRITICAL,,0.43607,0.9882,True,False,Sangoma - Switchvox,[CISA KEV] Sangoma Switchvox SQL Injection Vulnerability,CISA KEV
-2026-09-02T00:00:00.000Z,CVE-2026-83549,85,CRITICAL,,0.70344,0.9941,True,False,SonicWall - SMA1000 Appliances,[CISA KEV] SonicWall SMA1000 Appliances OS Command Injection Vulnerability,CISA KEV
-2026-09-02T00:00:00.000Z,CVE-2026-83548,75,CRITICAL,,0.81101,0.9965,True,False,SonicWall - SMA1000 Appliances,[CISA KEV] SonicWall SMA1000 Appliances Server-Side Request Forgery Vulnerability,CISA KEV
-2026-09-02T00:00:00.000Z,CVE-2026-82329,75,CRITICAL,,0.91959,0.9982,True,False,JFrog - Artifactory,[CISA KEV] JFrog Artifactory Improper Authentication Vulnerability,CISA KEV
-2026-09-02T00:00:00.000Z,CVE-2026-59822,65,CRITICAL,,0.13541,0.9668,True,False,BerriAI - LiteLLM,[CISA KEV] BerriAI LiteLLM Improper Authentication Vulnerability,CISA KEV
-2026-09-02T00:00:00.000Z,CVE-2026-49869,85,CRITICAL,,0.50346,0.9897,True,False,Kestra - Kestra OSS,[CISA KEV] Kestra OSS OS Command Injection Vulnerability,CISA KEV
-2026-09-02T00:00:00.000Z,CVE-2026-48710,75,CRITICAL,,0.74037,0.995,True,False,Kludex - Starlette,[CISA KEV] Kludex Starlette HTTP Request/Response Smuggling Vulnerability,CISA KEV
-2026-08-31T00:00:00.000Z,CVE-2026-82078,75,CRITICAL,,0.61019,0.992,True,False,PaperCut - NG/MF,[CISA KEV] PaperCut NG/MF Unsafe Reflection Vulnerability,CISA KEV
-2026-08-31T00:00:00.000Z,CVE-2026-81578,75,CRITICAL,,0.8442,0.9971,True,False,PaperCut - NG/MF,[CISA KEV] PaperCut NG/MF Missing Authentication for Critical Function Vulnerability,CISA KEV
-2026-08-27T00:00:00.000Z,CVE-2026-66384,60,HIGH,,0.01052,0.6624,True,False,JFrog - Artifactory,[CISA KEV] JFrog Artifactory Improper Limitation of a Pathname to a Restricted Directory Vulnerability,CISA KEV
-2026-08-27T00:00:00.000Z,CVE-2026-53362,60,HIGH,,0.0134,0.7304,True,False,Linux - Kernel,[CISA KEV] Linux Kernel Unspecified Vulnerability,CISA KEV
-2026-08-27T00:00:00.000Z,CVE-2023-49105,70,CRITICAL,,0.46827,0.989,True,False,ownCloud - ownCloud,[CISA KEV] ownCloud Improper Authentication Vulnerability,CISA KEV
-2026-08-26T00:00:00.000Z,CVE-2026-8452,60,HIGH,,0.03579,0.9009,True,False,Citrix - NetScaler ADC and NetScaler Gateway,[CISA KEV] Citrix NetScaler ADC and NetScaler Gateway Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability,CISA KEV
-2026-08-26T00:00:00.000Z,CVE-2022-0995,65,CRITICAL,,0.08859,0.955,True,False,Linux - Kernel,[CISA KEV] Linux Kernel Out-of-Bounds Write Vulnerability,CISA KEV
-2026-08-26T00:00:00.000Z,CVE-2021-23758,85,CRITICAL,,0.82578,0.9968,True,False,Ajax.NET Professional - Ajax.NET Professional,[CISA KEV] Ajax.NET Professional Deserialization of Untrusted Data Vulnerability,CISA KEV
-2026-08-26T00:00:00.000Z,CVE-2019-1068,85,CRITICAL,,0.57273,0.9912,True,False,Microsoft - SQL Server,[CISA KEV] Microsoft SQL Server Remote Code Execution Vulnerability,CISA KEV
-2026-08-26T00:00:00.000Z,CVE-2015-5287,75,CRITICAL,,0.05003,0.9272,True,False,Red Hat - Automatic Bug Reporting Tool,[CISA KEV] Red Hat Automatic Bug Reporting Tool Privilege Escalation Vulnerability,CISA KEV
-2026-08-26T00:00:00.000Z,CVE-2015-3246,65,CRITICAL,,0.14434,0.9684,True,False,Red Hat - Libuser,[CISA KEV] Red Hat Libuser Race Condition Vulnerability,CISA KEV
-2026-08-25T00:00:00.000Z,CVE-2026-60004,85,CRITICAL,,0.96679,0.9988,True,False,Gitea - Gitea,[CISA KEV] Gitea Code Injection Vulnerability,CISA KEV
-2026-08-24T00:00:00.000Z,CVE-2026-21962,75,CRITICAL,,0.7504,0.9952,True,False,Oracle - HTTP Server and Oracle Weblogic Server Proxy Plug-in,[CISA KEV] Oracle HTTP Server and Oracle Weblogic Server Proxy Plug-in Improper Access Control Vulnerability,CISA KEV
-2026-08-21T00:00:00.000Z,CVE-2026-73570,85,CRITICAL,,0.76697,0.9956,True,False,Synacor - Zimbra Collaboration Suite (ZCS),[CISA KEV] Zimbra Collaboration Suite (ZCS) OS Command Injection Vulnerability,CISA KEV
-2026-08-20T00:00:00.000Z,CVE-2026-72530,80,CRITICAL,,0.30989,0.9835,True,False,TrueConf - Server,[CISA KEV] TrueConf Server Code Injection Vulnerability,CISA KEV
-2026-08-20T00:00:00.000Z,CVE-2026-72529,70,CRITICAL,,0.20712,0.9768,True,False,TrueConf - Server,[CISA KEV] TrueConf Server Missing Authentication for Critical Function Vulnerability,CISA KEV
-2026-08-19T00:00:00.000Z,CVE-2026-64849,70,CRITICAL,,0.47371,0.9891,True,False,MLflow - MLflow,[CISA KEV] MLflow Server-Side Request Forgery Vulnerability,CISA KEV
-2026-08-18T00:00:00.000Z,CVE-2026-65400,65,CRITICAL,,0.18057,0.9737,True,False,Apple - macOS,[CISA KEV] Apple macOS Improper Authentication Vulnerability,CISA KEV
-2026-08-18T00:00:00.000Z,CVE-2026-59310,90,CRITICAL,,0.91779,0.9982,True,True,Broadcom - VMware vCenter,[CISA KEV / Ransomware] Broadcom VMware vCenter Path Traversal Vulnerability,CISA KEV
-2026-08-18T00:00:00.000Z,CVE-2026-55040,75,CRITICAL,,0.69536,0.9939,True,False,Microsoft - SharePoint,[CISA KEV] Microsoft SharePoint Weak Authentication Vulnerability,CISA KEV
-2026-08-18T00:00:00.000Z,CVE-2026-33824,75,CRITICAL,,0.7825,0.996,True,False,Microsoft - Internet Key Exchange (IKE) Service Extensions,[CISA KEV] Microsoft Internet Key Exchange (IKE) Service Extensions Double Free Vulnerability,CISA KEV
-2026-08-17T00:00:00.000Z,CVE-2025-62593,85,CRITICAL,,0.58462,0.9915,True,False,Ray-Project - Ray,[CISA KEV] Ray-Project Ray Code Injection Vulnerability,CISA KEV
-2026-08-11T00:00:00.000Z,CVE-2026-72898,100,CRITICAL,,0.99594,0.9995,True,True,Metabase - Metabase,[CISA KEV / Ransomware] Metabase SQL Injection Vulnerability,CISA KEV
-2026-08-11T00:00:00.000Z,CVE-2026-68820,75,CRITICAL,,0.08567,0.9537,True,False,Microsoft - Windows Ancillary Function Driver for WinSock,[CISA KEV] Microsoft Windows Ancillary Function Driver for WinSock Use-After-Free Vulnerability,CISA KEV
-2026-08-11T00:00:00.000Z,CVE-2026-20349,60,HIGH,,0.0218,0.8349,True,False,Cisco - Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD),[CISA KEV] Cisco Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD) Heap Inspection Vulnerability,CISA KEV
-2026-08-07T00:00:00.000Z,CVE-2026-8037,85,CRITICAL,,0.99794,0.9996,True,False,Progress - LoadMaster,[CISA KEV] Progress LoadMaster Command Injection Vulnerability,CISA KEV
-2026-08-05T00:00:00.000Z,CVE-2026-63077,100,CRITICAL,,0.97018,0.9989,True,True,JetBrains - TeamCity,[CISA KEV / Ransomware] JetBrains TeamCity Deserialization of Untrusted Data Vulnerability,CISA KEV
-2026-08-04T00:00:00.000Z,CVE-2026-9198,85,CRITICAL,,0.70879,0.9943,True,False,IBM - Langflow,[CISA KEV] IBM Langflow Code Injection Vulnerability,CISA KEV
-2026-08-04T00:00:00.000Z,CVE-2026-34486,75,CRITICAL,,0.98393,0.9992,True,False,Apache - Tomcat,[CISA KEV] Apache Tomcat Missing Encryption of Sensitive Data Vulnerability,CISA KEV
-2026-08-04T00:00:00.000Z,CVE-2026-18556,80,CRITICAL,,0.43884,0.9882,True,False,N-able - N-central,[CISA KEV] N-able N-central Authentication Bypass Using an Alternate Path or Channel Vulnerability,CISA KEV
-2026-08-03T00:00:00.000Z,CVE-2026-18577,85,CRITICAL,,0.54068,0.9906,True,False,N-able - N-central,[CISA KEV] N-able N-central Authentication Bypass Using an Alternate Path or Channel Vulnerability,CISA KEV
-2026-07-29T00:00:00.000Z,CVE-2026-20316,85,CRITICAL,,0.4253,0.9878,True,True,Cisco - Secure Firewall Management Center (FMC),[CISA KEV / Ransomware] Cisco Secure Firewall Management Center Use of Hard-coded Password Vulnerability,CISA KEV
-2026-07-27T00:00:00.000Z,CVE-2026-16812,70,CRITICAL,,0.01762,0.7943,True,False,Arista - VeloCloud Orchestrator,[CISA KEV] Arista VeloCloud Orchestrator On-Prem OS Command Injection Vulnerability,CISA KEV
-2026-07-27T00:00:00.000Z,CVE-2025-68686,70,CRITICAL,,0.29499,0.9829,True,False,Fortinet - FortiOS,[CISA KEV] Fortinet FortiOS Exposure of Sensitive Information to an Unauthorized Actor Vulnerability,CISA KEV
-2026-07-22T00:00:00.000Z,CVE-2026-50522,85,CRITICAL,,0.994,0.9994,True,False,Microsoft - SharePoint,[CISA KEV] Microsoft SharePoint Deserialization of Untrusted Data Vulnerability,CISA KEV
-2026-07-22T00:00:00.000Z,CVE-2026-16232,75,CRITICAL,,0.78504,0.996,True,False,Check Point - SmartConsole,[CISA KEV] Check Point SmartConsole Improper Authentication Vulnerability,CISA KEV
-2026-07-21T00:00:00.000Z,CVE-2026-63030,75,CRITICAL,,0.97489,0.999,True,False,WordPress - Core,[CISA KEV] WordPress Core Interpretation Conflict Vulnerability,CISA KEV
-2026-07-21T00:00:00.000Z,CVE-2026-60137,85,CRITICAL,,0.89557,0.9979,True,False,WordPress - Core,[CISA KEV] WordPress Core SQL Injection Vulnerability,CISA KEV
-2026-07-21T00:00:00.000Z,CVE-2026-0770,75,CRITICAL,,0.56775,0.9911,True,False,Langflow - Langflow,[CISA KEV] Langflow Inclusion of Functionality from Untrusted Control Sphere Vulnerability,CISA KEV
-2026-07-21T00:00:00.000Z,CVE-2021-27137,75,CRITICAL,,0.15707,0.9705,True,False,DD-WRT - DD-WRT,[CISA KEV] DD-WRT Stack-Based Buffer Overflow Vulnerability,CISA KEV
-2026-07-16T00:00:00.000Z,CVE-2026-58644,85,CRITICAL,,0.59698,0.9918,True,False,Microsoft - SharePoint,[CISA KEV] Microsoft SharePoint Deserialization of Untrusted Data Vulnerability,CISA KEV
-2026-07-16T00:00:00.000Z,CVE-2026-39808,85,CRITICAL,,0.93725,0.9984,True,False,Fortinet - FortiSandbox,[CISA KEV] Fortinet FortiSandbox OS Command Injection Vulnerability,CISA KEV
-2026-07-16T00:00:00.000Z,CVE-2026-25089,85,CRITICAL,,0.7667,0.9956,True,False,Fortinet - FortiSandbox,[CISA KEV] Fortinet FortiSandbox OS Command Injection Vulnerability,CISA KEV
-2026-07-15T00:00:00.000Z,CVE-2026-46817,65,CRITICAL,,0.14437,0.9684,True,False,Oracle - E-Business Suite,[CISA KEV] Oracle E-Business Suite Improper Privilege Management Vulnerability,CISA KEV
-2026-07-15T00:00:00.000Z,CVE-2023-4346,60,HIGH,,0.01363,0.7351,True,False,KNX Association - KNX Protocol Connection Authorization Option 1,[CISA KEV] KNX Association KNX Protocol Connection Authorization Option 1 Overly Restrictive Account Lockout Mechanism Vulnerability,CISA KEV
-2026-07-14T00:00:00.000Z,CVE-2026-56164,75,CRITICAL,,0.82005,0.9967,True,False,Microsoft - SharePoint Server,[CISA KEV] Microsoft SharePoint Server Missing Authentication for Critical Function Vulnerability,CISA KEV
-2026-07-14T00:00:00.000Z,CVE-2026-56155,60,HIGH,,0.02467,0.8548,True,False,Microsoft - Active Directory Federation Services,[CISA KEV] Microsoft Active Directory Federation Services Insufficient Granularity of Access Control Vulnerability,CISA KEV
-2026-07-14T00:00:00.000Z,CVE-2026-15410,100,CRITICAL,,0.87024,0.9975,True,True,SonicWall - SMA1000 Appliances,[CISA KEV / Ransomware] SonicWall SMA1000 Appliances Code Injection Vulnerability,CISA KEV
-2026-07-14T00:00:00.000Z,CVE-2026-15409,90,CRITICAL,,0.91476,0.9981,True,True,SonicWall - SMA1000 Appliances,[CISA KEV / Ransomware] SonicWall SMA1000 Appliances Server-Side Request Forgery Vulnerability,CISA KEV
-2026-07-13T00:00:00.000Z,CVE-2008-4128,70,CRITICAL,,0.35238,0.9853,True,False,Cisco - IOS,[CISA KEV] Cisco IOS Cross-Site Request Forgery Vulnerability,CISA KEV
-2026-07-10T00:00:00.000Z,CVE-2026-56291,75,CRITICAL,,0.93205,0.9984,True,False,Balbooa - Forms,[CISA KEV] Balbooa Forms Unrestricted Upload of File with Dangerous Type Vulnerability,CISA KEV
-2026-07-10T00:00:00.000Z,CVE-2026-48939,75,CRITICAL,,0.91809,0.9982,True,False,iCagenda - iCagenda,[CISA KEV] iCagenda Unrestricted Upload of File with Dangerous Type Vulnerability,CISA KEV
-2026-07-07T00:00:00.000Z,CVE-2026-56290,75,CRITICAL,,0.85179,0.9972,True,False,Joomlack - Page Builder,[CISA KEV] Joomlack Page Builder Improper Access Control Vulnerability,CISA KEV
-2026-07-07T00:00:00.000Z,CVE-2026-55255,75,CRITICAL,,0.73795,0.995,True,False,Langflow - Langflow,[CISA KEV] Langflow Authorization Bypass Through User-Controlled Key Vulnerability,CISA KEV
-2026-07-07T00:00:00.000Z,CVE-2026-48908,75,CRITICAL,,0.88412,0.9978,True,False,JoomShaper - SP Page Builder,[CISA KEV] JoomShaper SP Page Builder Unrestricted Upload of File with Dangerous Type Vulnerability,CISA KEV
-2026-07-07T00:00:00.000Z,CVE-2026-48282,75,CRITICAL,,0.99818,0.9996,True,False,Adobe - ColdFusion,[CISA KEV] Adobe ColdFusion Path Traversal Vulnerability,CISA KEV
-2026-07-01T00:00:00.000Z,CVE-2026-45659,100,CRITICAL,,0.78913,0.9961,True,True,Microsoft - SharePoint Server,[CISA KEV / Ransomware] Microsoft SharePoint Server Deserialization of Untrusted Data Vulnerability,CISA KEV
-2026-06-29T00:00:00.000Z,CVE-2026-48558,85,CRITICAL,,0.80251,0.9963,True,False,SimpleHelp - SimpleHelp,[CISA KEV] SimpleHelp Authentication Bypass Vulnerability,CISA KEV
-2026-06-25T00:00:00.000Z,CVE-2026-20230,75,CRITICAL,,0.88528,0.9978,True,False,Cisco - Unified Communications Manager,[CISA KEV] Cisco Unified Communications Manager Server-Side Request Forgery (SSRF) Vulnerability,CISA KEV
-2026-06-25T00:00:00.000Z,CVE-2026-12569,85,CRITICAL,,0.46049,0.9888,True,True,PTC - Windchill and FlexPLM,[CISA KEV / Ransomware] PTC Windchill and FlexPLM Improper Input Validation Vulnerability,CISA KEV
-2026-06-23T00:00:00.000Z,CVE-2026-34910,75,CRITICAL,,0.90727,0.9981,True,False,Ubiquiti - UniFi OS,[CISA KEV] Ubiquiti UniFi OS Improper Input Validation Vulnerability,CISA KEV
-2026-06-23T00:00:00.000Z,CVE-2026-34909,75,CRITICAL,,0.8987,0.998,True,False,Ubiquiti - UniFi OS,[CISA KEV] Ubiquiti UniFi OS Path Traversal Vulnerability,CISA KEV
-2026-06-23T00:00:00.000Z,CVE-2026-34908,75,CRITICAL,,0.88899,0.9978,True,False,Ubiquiti - UniFi OS,[CISA KEV] Ubiquiti UniFi OS Improper Access Control Vulnerability,CISA KEV
-2026-06-23T00:00:00.000Z,CVE-2025-67038,80,CRITICAL,,0.20659,0.9767,True,False,Lantronix - EDS5000,[CISA KEV] Lantronix EDS5000 Code Injection Vulnerability,CISA KEV
-2026-06-18T00:00:00.000Z,CVE-2026-20253,75,CRITICAL,,0.96939,0.9989,True,False,Splunk - Enterprise,[CISA KEV] Splunk Enterprise Missing Authentication for Critical Function Vulnerability,CISA KEV
-2026-06-16T00:00:00.000Z,CVE-2026-48907,75,CRITICAL,,0.85439,0.9973,True,False,Widget Factory - Joomla Content Editor,[CISA KEV] Widget Factory Joomla Content Editor Improper Access Control Vulnerability,CISA KEV
-2026-06-15T00:00:00.000Z,CVE-2026-54420,60,HIGH,,0.01439,0.7482,True,False,LiteSpeed - cPanel Plugin,[CISA KEV] LiteSpeed cPanel Plugin UNIX Symbolic Link (Symlink) Following Vulnerability,CISA KEV
-2026-06-15T00:00:00.000Z,CVE-2026-20262,70,CRITICAL,,0.29159,0.9827,True,False,Cisco - Catalyst SD-WAN Manager,[CISA KEV] Cisco Catalyst SD-WAN Manager Directory or Path Traversal Vulnerability,CISA KEV
-2026-06-12T00:00:00.000Z,CVE-2026-35273,90,CRITICAL,,0.98441,0.9992,True,True,Oracle - PeopleSoft Enterprise PeopleTools,[CISA KEV / Ransomware] Oracle PeopleSoft Enterprise PeopleTools Missing Authentication for Critical Function Vulnerability,CISA KEV
-2026-06-11T00:00:00.000Z,CVE-2026-10520,85,CRITICAL,,0.99916,0.9997,True,False,Ivanti - Sentry,[CISA KEV] Ivanti Sentry OS Command Injection Vulnerability,CISA KEV
-2026-06-09T00:00:00.000Z,CVE-2026-7473,55,HIGH,,0.00943,0.6298,True,False,Arista - Extensible Operating System,[CISA KEV] Arista Extensible Operating System Incomplete Comparison with Missing Factors Vulnerability,CISA KEV
-2026-06-09T00:00:00.000Z,CVE-2026-20245,70,CRITICAL,,0.25323,0.9806,True,False,Cisco - Catalyst SD-WAN Manager,[CISA KEV] Cisco Catalyst SD-WAN Manager Improper Encoding or Escaping of Output Vulnerability,CISA KEV
-2026-06-09T00:00:00.000Z,CVE-2026-11645,60,HIGH,,0.02433,0.8527,True,False,Google - Chromium V8,[CISA KEV] Google Chromium V8 Out-of-Bounds Read and Write Vulnerability,CISA KEV
-2026-06-08T00:00:00.000Z,CVE-2026-50751,90,CRITICAL,,0.85348,0.9972,True,True,Check Point - Security Gateway,[CISA KEV / Ransomware] Check Point Security Gateway Improper Authentication Vulnerability,CISA KEV
-2026-06-08T00:00:00.000Z,CVE-2026-42271,85,CRITICAL,,0.9519,0.9987,True,False,BerriAI - LiteLLM,[CISA KEV] BerriAI LiteLLM Command Injection Vulnerability,CISA KEV
-2026-06-05T00:00:00.000Z,CVE-2026-28318,75,CRITICAL,,0.87267,0.9976,True,False,SolarWinds - Serv-U,[CISA KEV] SolarWinds Serv-U Uncontrolled Resource Consumption Vulnerability,CISA KEV
-2026-06-03T00:00:00.000Z,CVE-2026-45247,85,CRITICAL,,0.8471,0.9971,True,False,Mirasvit - Mirasvit Full Page Cache Warmer,[CISA KEV] Mirasvit Full Page Cache Warmer Deserialization of Untrusted Data Vulnerability,CISA KEV
-2026-06-02T00:00:00.000Z,CVE-2025-48595,60,HIGH,,0.02243,0.8395,True,False,Android - Framework,[CISA KEV] Android Framework Integer Overflow Vulnerability,CISA KEV
-2026-06-02T00:00:00.000Z,CVE-2022-0492,65,CRITICAL,,0.05727,0.9348,True,False,Linux - Kernel,[CISA KEV] Linux Kernel Improper Authentication Vulnerability,CISA KEV
-2026-06-01T00:00:00.000Z,CVE-2024-21182,75,CRITICAL,,0.74162,0.9951,True,False,Oracle - WebLogic Server,[CISA KEV] Oracle WebLogic Server Unspecified Vulnerability,CISA KEV
-2026-05-29T00:00:00.000Z,CVE-2026-0257,100,CRITICAL,,0.96449,0.9988,True,True,Palo Alto Networks - PAN-OS,[CISA KEV / Ransomware] Palo Alto Networks PAN-OS Authentication Bypass Vulnerability,CISA KEV
-2026-05-27T00:00:00.000Z,CVE-2026-8398,60,HIGH,,0.01482,0.7556,True,False,Daemon - Daemon Tools Lite,[CISA KEV] Daemon Tools Lite Embedded Malicious Code Vulnerability,CISA KEV
-2026-05-27T00:00:00.000Z,CVE-2026-48027,75,CRITICAL,,0.02183,0.8351,True,True,Nx - Nx Console,[CISA KEV / Ransomware] Nx Console Embedded Malicious Code Vulnerability,CISA KEV
-2026-05-27T00:00:00.000Z,CVE-2026-45321,75,CRITICAL,,0.03408,0.8959,True,True,TanStack - TanStack,[CISA KEV / Ransomware] TanStack Unspecified Vulnerability,CISA KEV
-2026-05-26T00:00:00.000Z,CVE-2026-48172,75,CRITICAL,,0.18827,0.9745,True,False,LiteSpeed - cPanel Plugin,[CISA KEV] LiteSpeed cPanel Plugin Privilege Escalation Vulnerability,CISA KEV
-2026-05-22T00:00:00.000Z,CVE-2026-9082,85,CRITICAL,,0.90766,0.9981,True,False,Drupal - Core,[CISA KEV] Drupal Core SQL Injection Vulnerability,CISA KEV
-2026-05-21T00:00:00.000Z,CVE-2026-34926,65,CRITICAL,,0.08936,0.9553,True,False,Trend Micro - Apex One,[CISA KEV] Trend Micro Apex One (On-Premise) Directory Traversal Vulnerability,CISA KEV
-2026-05-21T00:00:00.000Z,CVE-2025-34291,75,CRITICAL,,0.944,0.9985,True,False,Langflow - Langflow,[CISA KEV] Langflow Origin Validation Error Vulnerability,CISA KEV
-2026-05-20T00:00:00.000Z,CVE-2026-45498,65,CRITICAL,,0.11121,0.9619,True,False,Microsoft - Defender,[CISA KEV] Microsoft Defender Denial of Service Vulnerability,CISA KEV
-2026-05-20T00:00:00.000Z,CVE-2026-41091,65,CRITICAL,,0.08343,0.9526,True,False,Microsoft - Defender,[CISA KEV] Microsoft Defender Link Following Vulnerability,CISA KEV
-2026-05-20T00:00:00.000Z,CVE-2010-0806,85,CRITICAL,,0.82241,0.9967,True,False,Microsoft - Internet Explorer,[CISA KEV] Microsoft Internet Explorer Use-After-Free Vulnerability,CISA KEV
-2026-05-20T00:00:00.000Z,CVE-2010-0249,85,CRITICAL,,0.91939,0.9982,True,False,Microsoft - Internet Explorer,[CISA KEV] Microsoft Internet Explorer Use-After-Free Vulnerability,CISA KEV
-2026-05-20T00:00:00.000Z,CVE-2009-3459,85,CRITICAL,,0.86531,0.9974,True,False,Adobe - Acrobat and Reader,[CISA KEV] Adobe Acrobat and Reader Heap-Based Buffer Overflow Vulnerability,CISA KEV
-2026-05-20T00:00:00.000Z,CVE-2009-1537,75,CRITICAL,,0.51362,0.99,True,False,Microsoft - DirectX,[CISA KEV] Microsoft DirectX NULL Byte Overwrite Vulnerability,CISA KEV
-2026-05-20T00:00:00.000Z,CVE-2008-4250,85,CRITICAL,,0.98751,0.9993,True,False,Microsoft - Windows,[CISA KEV] Microsoft Windows Buffer Overflow Vulnerability,CISA KEV
-2026-05-15T00:00:00.000Z,CVE-2026-42897,75,CRITICAL,,0.8154,0.9965,True,False,Microsoft - Microsoft,[CISA KEV] Microsoft Exchange Server Cross-Site Scripting Vulnerability,CISA KEV
-2026-05-14T00:00:00.000Z,CVE-2026-20182,85,CRITICAL,,0.92337,0.9982,True,False,Cisco - Catalyst SD-WAN,[CISA KEV] Cisco Catalyst SD-WAN Controller Authentication Bypass Vulnerability,CISA KEV
-2026-05-08T00:00:00.000Z,CVE-2026-42208,85,CRITICAL,,0.91269,0.9981,True,False,BerriAI - LiteLLM,[CISA KEV] BerriAI LiteLLM SQL Injection Vulnerability,CISA KEV
-2026-05-07T00:00:00.000Z,CVE-2026-6973,70,CRITICAL,,0.35606,0.9855,True,False,Ivanti - Endpoint Manager Mobile (EPMM),[CISA KEV] Ivanti Endpoint Manager Mobile (EPMM) Improper Input Validation Vulnerability,CISA KEV
-2026-05-06T00:00:00.000Z,CVE-2026-0300,70,CRITICAL,,0.41528,0.9876,True,False,Palo Alto Networks - PAN-OS,[CISA KEV] Palo Alto Networks PAN-OS Out-of-bounds Write Vulnerability,CISA KEV
-2026-05-01T00:00:00.000Z,CVE-2026-31431,75,CRITICAL,,0.99999,1.0,True,False,Linux - Kernel,[CISA KEV] Linux Kernel Incorrect Resource Transfer Between Spheres Vulnerability,CISA KEV
-2026-04-30T00:00:00.000Z,CVE-2026-41940,90,CRITICAL,,0.98907,0.9993,True,True,WebPros - cPanel & WHM and WP2 (WordPress Squared),[CISA KEV / Ransomware] WebPros cPanel & WHM and WP2 (WordPress Squared) Missing Authentication for Critical Function Vulnerability,CISA KEV
-2026-04-28T00:00:00.000Z,CVE-2026-32202,75,CRITICAL,,0.76973,0.9957,True,False,Microsoft - Windows,[CISA KEV] Microsoft Windows Protection Mechanism Failure Vulnerability,CISA KEV
-2026-04-28T00:00:00.000Z,CVE-2024-1708,90,CRITICAL,,0.95436,0.9987,True,True,ConnectWise - ScreenConnect,[CISA KEV / Ransomware] ConnectWise ScreenConnect Path Traversal Vulnerability,CISA KEV
-2026-04-24T00:00:00.000Z,CVE-2025-29635,85,CRITICAL,,0.88326,0.9978,True,False,D-Link - DIR-823X,[CISA KEV] D-Link DIR-823X Command Injection Vulnerability,CISA KEV
-2026-04-24T00:00:00.000Z,CVE-2024-7399,75,CRITICAL,,0.98328,0.9992,True,False,Samsung - MagicINFO 9 Server,[CISA KEV] Samsung MagicINFO 9 Server Path Traversal Vulnerability,CISA KEV
-2026-04-24T00:00:00.000Z,CVE-2024-57728,90,CRITICAL,,0.64468,0.9928,True,True,SimpleHelp - SimpleHelp,[CISA KEV / Ransomware] SimpleHelp Path Traversal Vulnerability,CISA KEV
-2026-04-24T00:00:00.000Z,CVE-2024-57726,90,CRITICAL,,0.66414,0.9932,True,True,SimpleHelp - SimpleHelp,[CISA KEV / Ransomware] SimpleHelp Missing Authorization Vulnerability,CISA KEV
-2026-04-23T00:00:00.000Z,CVE-2026-39987,85,CRITICAL,,0.99796,0.9996,True,False,Marimo - Marimo,[CISA KEV] Marimo Remote Code Execution Vulnerability,CISA KEV
-2026-04-22T00:00:00.000Z,CVE-2026-33825,80,CRITICAL,,0.06962,0.9448,True,True,Microsoft - Defender,[CISA KEV / Ransomware] Microsoft Defender Insufficient Granularity of Access Control Vulnerability,CISA KEV
-2026-04-20T00:00:00.000Z,CVE-2026-20133,70,CRITICAL,,0.34857,0.9852,True,False,Cisco - Catalyst SD-WAN Manager,[CISA KEV] Cisco Catalyst SD-WAN Manager Exposure of Sensitive Information to an Unauthorized Actor Vulnerability,CISA KEV
-2026-04-20T00:00:00.000Z,CVE-2026-20128,65,CRITICAL,,0.08349,0.9526,True,False,Cisco - Catalyst SD-WAN Manager,[CISA KEV] Cisco Catalyst SD-WAN Manager Storing Passwords in a Recoverable Format Vulnerability,CISA KEV
-2026-04-20T00:00:00.000Z,CVE-2026-20122,70,CRITICAL,,0.25459,0.9806,True,False,Cisco - Catalyst SD-WAN Manager,[CISA KEV] Cisco Catalyst SD-WAN Manager Incorrect Use of Privileged APIs Vulnerability,CISA KEV
-2026-04-20T00:00:00.000Z,CVE-2025-48700,60,HIGH,,0.0159,0.7719,True,False,Synacor - Zimbra Collaboration Suite (ZCS),[CISA KEV] Synacor Zimbra Collaboration Suite (ZCS) Cross-site Scripting Vulnerability,CISA KEV
-2026-04-20T00:00:00.000Z,CVE-2025-32975,60,HIGH,,0.02378,0.8491,True,False,Quest - KACE Systems Management Appliance (SMA),[CISA KEV] Quest KACE Systems Management Appliance (SMA) Improper Authentication Vulnerability,CISA KEV
-2026-04-20T00:00:00.000Z,CVE-2025-2749,60,HIGH,,0.04136,0.9141,True,False,Kentico - Kentico Xperience,[CISA KEV] Kentico Xperience Path Traversal Vulnerability,CISA KEV
-2026-04-20T00:00:00.000Z,CVE-2024-27199,90,CRITICAL,,0.99991,0.9998,True,True,JetBrains - TeamCity,[CISA KEV / Ransomware] JetBrains TeamCity Relative Path Traversal Vulnerability,CISA KEV
-2026-04-20T00:00:00.000Z,CVE-2023-27351,90,CRITICAL,,0.78052,0.9959,True,True,PaperCut - NG/MF,[CISA KEV / Ransomware] PaperCut NG/MF Improper Authentication Vulnerability,CISA KEV
-2026-04-16T00:00:00.000Z,CVE-2026-34197,75,CRITICAL,,0.98559,0.9992,True,False,Apache - ActiveMQ,[CISA KEV] Apache ActiveMQ Improper Input Validation Vulnerability,CISA KEV
-2026-04-14T00:00:00.000Z,CVE-2026-32201,75,CRITICAL,,0.78766,0.9961,True,False,Microsoft - SharePoint Server,[CISA KEV] Microsoft SharePoint Server Improper Input Validation Vulnerability,CISA KEV
-2026-04-14T00:00:00.000Z,CVE-2009-0238,80,CRITICAL,,0.43212,0.988,True,False,Microsoft - Office,[CISA KEV] Microsoft Office Remote Code Execution,CISA KEV
-2026-04-13T00:00:00.000Z,CVE-2026-34621,65,CRITICAL,,0.07319,0.9472,True,False,Adobe - Acrobat and Reader,[CISA KEV] Adobe Acrobat and Reader Prototype Pollution Vulnerability,CISA KEV
-2026-04-13T00:00:00.000Z,CVE-2026-21643,85,CRITICAL,,0.97735,0.999,True,False,Fortinet - FortiClient EMS,[CISA KEV] Fortinet FortiClient EMS SQL Injection Vulnerability,CISA KEV
-2026-04-13T00:00:00.000Z,CVE-2025-60710,80,CRITICAL,,0.09475,0.9571,True,True,Microsoft - Windows,[CISA KEV / Ransomware] Microsoft Windows Link Following Vulnerability,CISA KEV
-2026-04-13T00:00:00.000Z,CVE-2023-36424,65,CRITICAL,,0.15589,0.9703,True,False,Microsoft - Windows,[CISA KEV] Microsoft Windows Out-of-Bounds Read Vulnerability,CISA KEV
-2026-04-13T00:00:00.000Z,CVE-2023-21529,100,CRITICAL,,0.61563,0.9921,True,True,Microsoft - Exchange Server,[CISA KEV / Ransomware] Microsoft Exchange Server Deserialization of Untrusted Data Vulnerability,CISA KEV
-2026-04-13T00:00:00.000Z,CVE-2020-9715,80,CRITICAL,,0.33256,0.9846,True,False,Adobe - Acrobat,[CISA KEV] Adobe Acrobat Use-After-Free Vulnerability,CISA KEV
-2026-04-13T00:00:00.000Z,CVE-2012-1854,70,CRITICAL,,0.21028,0.9771,True,False,Microsoft - Visual Basic for Applications (VBA),[CISA KEV] Microsoft Visual Basic for Applications Insecure Library Loading Vulnerability,CISA KEV
-2026-04-08T00:00:00.000Z,CVE-2026-1340,85,CRITICAL,,0.99038,0.9993,True,False,Ivanti - Endpoint Manager Mobile (EPMM),[CISA KEV] Ivanti Endpoint Manager Mobile (EPMM) Code Injection Vulnerability,CISA KEV
-2026-04-06T00:00:00.000Z,CVE-2026-35616,75,CRITICAL,,0.94843,0.9986,True,False,Fortinet - FortiClient EMS,[CISA KEV] Fortinet FortiClient EMS Improper Access Control Vulnerability,CISA KEV
-2026-04-02T00:00:00.000Z,CVE-2026-3502,65,CRITICAL,,0.06123,0.9385,True,False,TrueConf - Client,[CISA KEV] TrueConf Client Download of Code Without Integrity Check Vulnerability,CISA KEV
-2026-04-01T00:00:00.000Z,CVE-2026-5281,75,CRITICAL,,0.18094,0.9737,True,False,Google - Dawn,[CISA KEV] Google Dawn Use-After-Free Vulnerability,CISA KEV
-2026-03-30T00:00:00.000Z,CVE-2026-3055,75,CRITICAL,,0.87002,0.9975,True,False,Citrix - NetScaler,[CISA KEV] Citrix NetScaler Out-of-Bounds Read Vulnerability,CISA KEV
-2026-03-27T00:00:00.000Z,CVE-2025-53521,70,CRITICAL,,0.0231,0.8443,True,False,F5 - BIG-IP,[CISA KEV] F5 BIG-IP Stack-Based Buffer Overflow Vulnerability,CISA KEV
-2026-03-26T00:00:00.000Z,CVE-2026-33634,75,CRITICAL,,0.61492,0.9921,True,False,Aquasecurity - Trivy,[CISA KEV] Aquasecurity Trivy Embedded Malicious Code Vulnerability,CISA KEV
-2026-03-25T00:00:00.000Z,CVE-2026-33017,85,CRITICAL,,0.97059,0.9989,True,False,Langflow - Langflow,[CISA KEV] Langflow Code Injection Vulnerability,CISA KEV
-2026-03-20T00:00:00.000Z,CVE-2025-54068,85,CRITICAL,,0.97496,0.999,True,False,Laravel - Livewire,[CISA KEV] Laravel Livewire Code Injection Vulnerability,CISA KEV
-2026-03-20T00:00:00.000Z,CVE-2025-43520,65,CRITICAL,,0.00469,0.4191,True,False,Apple - Multiple Products,[CISA KEV] Apple Multiple Products Classic Buffer Overflow Vulnerability,CISA KEV
-2026-03-20T00:00:00.000Z,CVE-2025-43510,55,HIGH,,0.00369,0.3219,True,False,Apple - Multiple Products,[CISA KEV] Apple Multiple Products Improper Locking Vulnerability,CISA KEV
-2026-03-20T00:00:00.000Z,CVE-2025-32432,85,CRITICAL,,0.99792,0.9996,True,False,Craft CMS - Craft CMS,[CISA KEV] Craft CMS Code Injection Vulnerability,CISA KEV
-2026-03-20T00:00:00.000Z,CVE-2025-31277,70,CRITICAL,,0.01738,0.7913,True,False,Apple - Multiple Products,[CISA KEV] Apple Multiple Products Buffer Overflow Vulnerability,CISA KEV
-2026-03-19T00:00:00.000Z,CVE-2026-20131,100,CRITICAL,,0.94813,0.9986,True,True,Cisco - Secure Firewall Management Center (FMC),[CISA KEV / Ransomware] Cisco Secure Firewall Management Center (FMC) Software and Cisco Security Cloud Control (SCC) Firewall Management Deserialization of Untrusted Data Vulne...,CISA KEV
-2026-03-18T00:00:00.000Z,CVE-2026-20963,85,CRITICAL,,0.80974,0.9964,True,False,Microsoft - SharePoint,[CISA KEV] Microsoft SharePoint Deserialization of Untrusted Data Vulnerability,CISA KEV
-2026-03-18T00:00:00.000Z,CVE-2025-66376,70,CRITICAL,,0.20296,0.9763,True,False,Synacor - Zimbra Collaboration Suite (ZCS),[CISA KEV] Synacor Zimbra Collaboration Suite (ZCS) Cross-Site Scripting Vulnerability,CISA KEV
-2026-03-16T00:00:00.000Z,CVE-2025-47813,75,CRITICAL,,0.65401,0.993,True,False,Wing FTP Server - Wing FTP Server,[CISA KEV] Wing FTP Server Information Disclosure Vulnerability,CISA KEV
-2026-03-13T00:00:00.000Z,CVE-2026-3910,60,HIGH,,0.02953,0.88,True,False,Google - Chromium V8,[CISA KEV] Google Chromium V8 Improper Restriction of Operations Within the Bounds of a Memory Buffer Vulnerability,CISA KEV
-2026-03-13T00:00:00.000Z,CVE-2026-3909,60,HIGH,,0.02521,0.8583,True,False,Google - Skia,[CISA KEV] Google Skia Out-of-Bounds Write Vulnerability,CISA KEV
-2026-03-11T00:00:00.000Z,CVE-2025-68613,75,CRITICAL,,0.97976,0.9991,True,False,n8n - n8n,[CISA KEV] n8n Improper Control of Dynamically-Managed Code Resources Vulnerability,CISA KEV
-2026-03-09T00:00:00.000Z,CVE-2026-1603,85,CRITICAL,,0.87307,0.9976,True,False,Ivanti - Endpoint Manager (EPM),[CISA KEV] Ivanti Endpoint Manager (EPM) Authentication Bypass Vulnerability,CISA KEV
-2026-03-09T00:00:00.000Z,CVE-2025-26399,100,CRITICAL,,0.9527,0.9987,True,True,SolarWinds - Web Help Desk,[CISA KEV / Ransomware] SolarWinds Web Help Desk Deserialization of Untrusted Data Vulnerability,CISA KEV
-2026-03-09T00:00:00.000Z,CVE-2021-22054,75,CRITICAL,,0.99677,0.9995,True,False,Omnissa - Workspace One UEM,[CISA KEV] Omnissa Workspace ONE Server-Side Request Forgery,CISA KEV
-2026-03-05T00:00:00.000Z,CVE-2023-43000,70,CRITICAL,,0.04359,0.9179,True,False,Apple - Multiple Products,[CISA KEV] Apple Multiple products Use-After-Free Vulnerability,CISA KEV
-2026-03-05T00:00:00.000Z,CVE-2023-41974,70,CRITICAL,,0.01972,0.8171,True,False,Apple - iOS and iPadOS,[CISA KEV] Apple iOS and iPadOS Use-After-Free Vulnerability,CISA KEV
-2026-03-05T00:00:00.000Z,CVE-2021-30952,65,CRITICAL,,0.06964,0.9448,True,False,Apple - Multiple Products,[CISA KEV] Apple Multiple Products Integer Overflow or Wraparound Vulnerability,CISA KEV
-2026-03-05T00:00:00.000Z,CVE-2021-22681,75,CRITICAL,,0.68764,0.9938,True,False,Rockwell - Multiple Products,[CISA KEV] Rockwell Multiple Products Insufficient Protected Credentials Vulnerability,CISA KEV
-2026-03-05T00:00:00.000Z,CVE-2017-7921,75,CRITICAL,,0.99998,0.9999,True,False,Hikvision - Multiple Products,[CISA KEV] Hikvision Multiple Products Improper Authentication Vulnerability,CISA KEV
-2026-03-03T00:00:00.000Z,CVE-2026-22719,75,CRITICAL,,0.18069,0.9737,True,False,Broadcom - VMware Aria Operations,[CISA KEV] Broadcom VMware Aria Operations Command Injection Vulnerability,CISA KEV
-2026-03-03T00:00:00.000Z,CVE-2026-21385,70,CRITICAL,,0.01795,0.798,True,False,Qualcomm - Multiple Chipsets,[CISA KEV] Qualcomm Multiple Chipsets Memory Corruption Vulnerability,CISA KEV
-2026-02-25T00:00:00.000Z,CVE-2026-20127,85,CRITICAL,,0.92613,0.9983,True,False,Cisco - Catalyst SD-WAN Controller and Manager,[CISA KEV] Cisco Catalyst SD-WAN Controller and Manager Authentication Bypass Vulnerability,CISA KEV
-2026-02-25T00:00:00.000Z,CVE-2022-20775,65,CRITICAL,,0.11984,0.9637,True,False,Cisco - SD-WAN,[CISA KEV] Cisco SD-WAN Path Traversal Vulnerability,CISA KEV
-2026-02-24T00:00:00.000Z,CVE-2026-25108,75,CRITICAL,,0.05207,0.9296,True,False,Soliton Systems K.K - FileZen,[CISA KEV] Soliton Systems K.K FileZen OS Command Injection Vulnerability,CISA KEV
-2026-02-20T00:00:00.000Z,CVE-2025-68461,75,CRITICAL,,0.84929,0.9972,True,False,Roundcube - Webmail,[CISA KEV] RoundCube Webmail Cross-site Scripting Vulnerability,CISA KEV
-2026-02-20T00:00:00.000Z,CVE-2025-49113,85,CRITICAL,,0.99604,0.9995,True,False,Roundcube - Webmail,[CISA KEV] RoundCube Webmail Deserialization of Untrusted Data Vulnerability,CISA KEV
-2026-02-18T00:00:00.000Z,CVE-2026-22769,65,CRITICAL,,0.13692,0.9671,True,False,Dell - RecoverPoint for Virtual Machines (RP4VMs),[CISA KEV] Dell RecoverPoint for Virtual Machines (RP4VMs) Use of Hard-coded Credentials Vulnerability,CISA KEV
-2026-02-18T00:00:00.000Z,CVE-2021-22175,75,CRITICAL,,0.53372,0.9904,True,False,GitLab - GitLab,[CISA KEV] GitLab Server-Side Request Forgery (SSRF) Vulnerability,CISA KEV
-2026-02-17T00:00:00.000Z,CVE-2026-2441,85,CRITICAL,,0.59194,0.9916,True,False,Google - Chromium,[CISA KEV] Google Chromium CSS Use-After-Free Vulnerability,CISA KEV
-2026-02-17T00:00:00.000Z,CVE-2024-7694,75,CRITICAL,,0.01792,0.7977,True,True,TeamT5 - ThreatSonar Anti-Ransomware,[CISA KEV] TeamT5 ThreatSonar Anti-Ransomware Unrestricted Upload of File with Dangerous Type Vulnerability,CISA KEV
-2026-02-17T00:00:00.000Z,CVE-2020-7796,75,CRITICAL,,0.93592,0.9984,True,False,Synacor - Zimbra Collaboration Suite,[CISA KEV] Synacor Zimbra Collaboration Suite (ZCS) Server-Side Request Forgery Vulnerability,CISA KEV
-2026-02-17T00:00:00.000Z,CVE-2008-0015,85,CRITICAL,,0.76733,0.9956,True,False,Microsoft - Windows,[CISA KEV] Microsoft Windows Video ActiveX Control Remote Code Execution Vulnerability,CISA KEV
-2026-02-13T00:00:00.000Z,CVE-2026-1731,100,CRITICAL,,0.94057,0.9985,True,True,BeyondTrust - Remote Support (RS) and Privileged Remote Access (PRA),[CISA KEV / Ransomware] BeyondTrust Remote Support (RS) and Privileged Remote Access (PRA) OS Command Injection Vulnerability,CISA KEV
-2026-02-12T00:00:00.000Z,CVE-2026-20700,70,CRITICAL,,0.01654,0.7808,True,False,Apple - Multiple Products,[CISA KEV] Apple Multiple Buffer Overflow Vulnerability,CISA KEV
-2026-02-12T00:00:00.000Z,CVE-2025-40536,75,CRITICAL,,0.7542,0.9953,True,False,SolarWinds - Web Help Desk,[CISA KEV] SolarWinds Web Help Desk Security Control Bypass Vulnerability,CISA KEV
-2026-02-12T00:00:00.000Z,CVE-2025-15556,60,HIGH,,0.01746,0.7922,True,False,Notepad++ - Notepad++,[CISA KEV] Notepad++ Download of Code Without Integrity Check Vulnerability,CISA KEV
-2026-02-12T00:00:00.000Z,CVE-2024-43468,85,CRITICAL,,0.80534,0.9964,True,False,Microsoft - Configuration Manager,[CISA KEV] Microsoft Configuration Manager SQL Injection Vulnerability,CISA KEV
-2026-02-10T00:00:00.000Z,CVE-2026-21533,60,HIGH,,0.04621,0.9221,True,False,Microsoft - Windows,[CISA KEV] Microsoft Windows Improper Privilege Management Vulnerability,CISA KEV
-2026-02-10T00:00:00.000Z,CVE-2026-21525,65,CRITICAL,,0.05373,0.9312,True,False,Microsoft - Windows,[CISA KEV] Microsoft Windows NULL Pointer Dereference Vulnerability,CISA KEV
-2026-02-10T00:00:00.000Z,CVE-2026-21519,60,HIGH,,0.02761,0.8714,True,False,Microsoft - Windows,[CISA KEV] Microsoft Windows Type Confusion Vulnerability,CISA KEV
-2026-02-10T00:00:00.000Z,CVE-2026-21514,60,HIGH,,0.01977,0.8176,True,False,Microsoft - Office,[CISA KEV] Microsoft Office Word Reliance on Untrusted Inputs in a Security Decision Vulnerability,CISA KEV
-2026-02-10T00:00:00.000Z,CVE-2026-21513,65,CRITICAL,,0.15852,0.9707,True,False,Microsoft - Windows,[CISA KEV] Microsoft MSHTML Framework Protection Mechanism Failure Vulnerability,CISA KEV
-2026-02-10T00:00:00.000Z,CVE-2026-21510,75,CRITICAL,,0.60568,0.9919,True,False,Microsoft - Windows,[CISA KEV] Microsoft Windows Shell Protection Mechanism Failure Vulnerability,CISA KEV
-2026-02-05T00:00:00.000Z,CVE-2026-24423,90,CRITICAL,,0.90023,0.998,True,True,SmarterTools - SmarterMail,[CISA KEV / Ransomware] SmarterTools SmarterMail Missing Authentication for Critical Function Vulnerability,CISA KEV
-2026-02-05T00:00:00.000Z,CVE-2025-11953,85,CRITICAL,,0.95433,0.9987,True,False,React Native Community - CLI,[CISA KEV] React Native Community CLI OS Command Injection Vulnerability,CISA KEV
-2026-02-03T00:00:00.000Z,CVE-2025-64328,85,CRITICAL,,0.95941,0.9987,True,False,Sangoma - FreePBX,[CISA KEV] Sangoma FreePBX OS Command Injection Vulnerability,CISA KEV
-2026-02-03T00:00:00.000Z,CVE-2025-40551,85,CRITICAL,,0.85449,0.9973,True,False,SolarWinds - Web Help Desk,[CISA KEV] SolarWinds Web Help Desk Deserialization of Untrusted Data Vulnerability,CISA KEV
-2026-02-03T00:00:00.000Z,CVE-2021-39935,70,CRITICAL,,0.3614,0.9857,True,False,GitLab - Community and Enterprise Editions,[CISA KEV] GitLab Community and Enterprise Editions Server-Side Request Forgery (SSRF) Vulnerability,CISA KEV
-2026-02-03T00:00:00.000Z,CVE-2019-19006,75,CRITICAL,,0.92374,0.9983,True,False,Sangoma - FreePBX,[CISA KEV] Sangoma FreePBX Improper Authentication Vulnerability,CISA KEV
-2026-01-29T00:00:00.000Z,CVE-2026-1281,85,CRITICAL,,0.98659,0.9992,True,False,Ivanti - Endpoint Manager Mobile (EPMM),[CISA KEV] Ivanti Endpoint Manager Mobile (EPMM) Code Injection Vulnerability,CISA KEV
+2026-09-25T00:00:00.000Z,CVE-2026-93622,55,HIGH,,0.00195,0.0904,True,False,NicolasKulka - WPS Limit Login,[VulnCheck KEV] nicolaskulka wps_limit_login Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
+2026-09-25T00:00:00.000Z,CVE-2026-93399,65,CRITICAL,,,,True,False,ladela - Online Scheduling and Appointment Booking System - Bookly,[VulnCheck KEV] booking-wp-plugin bookly Authorization Bypass Through User-Controlled Key (2 exploits),VulnCheck KEV
+2026-09-25T00:00:00.000Z,CVE-2026-88996,65,CRITICAL,,,,True,False,"smub - WPForms - AI Form Builder for WordPress - Contact Forms,...",[VulnCheck KEV] wpforms wpforms Improper Neutralization of Input During Web Page Generation (1 exploits),VulnCheck KEV
+2026-09-25T00:00:00.000Z,CVE-2026-87902,55,HIGH,,,,True,False,WordPress - Core,[CISA KEV] WordPress Core Remote File Inclusion Vulnerability,CISA KEV
+2026-09-25T00:00:00.000Z,CVE-2026-85103,65,CRITICAL,,,,True,False,Check Point - Quantum Security Gateway,[VulnCheck KEV] checkpoint quantum_security_management Heap-based Buffer Overflow,VulnCheck KEV
+2026-09-25T00:00:00.000Z,CVE-2026-67279,55,HIGH,,,,True,False,MikroTik - RouterOS,[CISA KEV] Mikrotik RouterOS Improper Enforcement of Behavioral Workflow Vulnerability,CISA KEV
+2026-09-25T00:00:00.000Z,CVE-2026-65660,65,CRITICAL,,,,True,False,Microsoft - SharePoint,[CISA KEV] Microsoft SharePoint Code Injection Vulnerability,CISA KEV
+2026-09-25T00:00:00.000Z,CVE-2026-62062,65,CRITICAL,,,,True,False,Elementor - Website Builder,[VulnCheck KEV] Elementor Website Builder Cross-Site Request Forgery (1 exploits),VulnCheck KEV
+2026-09-24T00:00:00.000Z,CVE-2026-97246,65,CRITICAL,,,,True,False,ShortPixel - image_optimizer,[VulnCheck KEV] ShortPixel image_optimizer Deserialization of Untrusted Data,VulnCheck KEV
+2026-09-24T00:00:00.000Z,CVE-2026-71362,55,HIGH,,,,True,False,Adobe - Commerce and Magento,[CISA KEV] Adobe Commerce and Magento Incorrect Authorization Vulnerability,CISA KEV
+2026-09-24T00:00:00.000Z,CVE-2026-5430,55,HIGH,,,,True,False,WSO2 - Multiple Products,[CISA KEV] WSO2 Multiple Products Path Traversal Vulnerability,CISA KEV
+2026-09-22T00:00:00.000Z,CVE-2026-94127,65,CRITICAL,,,,True,False,F5 - BIG-IP APM,[CISA KEV] F5 BIG-IP APM Heap-based Buffer Overflow Vulnerability,CISA KEV
+2026-09-22T00:00:00.000Z,CVE-2026-93952,55,HIGH,,,,True,False,Arista - VeloCloud Orchestrator,[CISA KEV] Arista VeloCloud Orchestrator Improper Input Validation Vulnerability,CISA KEV
+2026-09-22T00:00:00.000Z,CVE-2026-93616,55,HIGH,,,,True,False,Check Point - Multiple Products,[CISA KEV] Check Point Multiple Products Path Traversal Vulnerability,CISA KEV
+2026-09-22T00:00:00.000Z,CVE-2026-85102,55,HIGH,,,,True,False,Check Point - Multiple Products,[CISA KEV] Check Point Multiple Products Improper Certificate Validation Vulnerability,CISA KEV
+2026-09-22T00:00:00.000Z,CVE-2026-75949,55,HIGH,,,,True,False,cmsjunkie.com - J-BusinessDirectory extension for Joomla,[VulnCheck KEV] Unrestricted Upload of File with Dangerous Type,VulnCheck KEV
+2026-09-22T00:00:00.000Z,CVE-2026-66457,55,HIGH,,,,True,False,pixelite - events_manager,[VulnCheck KEV] pixelite events_manager Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
+2026-09-21T00:00:00.000Z,CVE-2026-92229,65,CRITICAL,,,,True,False,"wpmudev - Forminator Forms - Contact Form, Payment Form & Custom Fo...",[VulnCheck KEV] incsub forminator Improper Control of Generation of Code (1 exploits),VulnCheck KEV
+2026-09-21T00:00:00.000Z,CVE-2026-88062,55,HIGH,,,,True,False,diegosouzapw - OmniRoute,[VulnCheck KEV] Improper Control of Generation of Code,VulnCheck KEV
+2026-09-21T00:00:00.000Z,CVE-2026-84750,55,HIGH,,,,True,False,Themefic - Ultra Addons for Contact Form 7,[VulnCheck KEV] Themefic ultimate_addons_for_contact_form_7 Unrestricted Upload of File with Dangerous Type,VulnCheck KEV
+2026-09-21T00:00:00.000Z,CVE-2026-82901,65,CRITICAL,,,,True,False,Themefic - ultimate_addons_for_contact_form_7,[VulnCheck KEV] Themefic ultimate_addons_for_contact_form_7 Unrestricted Upload of File with Dangerous Type (2 exploits),VulnCheck KEV
+2026-09-21T00:00:00.000Z,CVE-2026-79756,55,HIGH,,,,True,False,iguazio - nuclio,[VulnCheck KEV] iguazio nuclio Improper Neutralization of Special Elements used in an OS Command,VulnCheck KEV
+2026-09-21T00:00:00.000Z,CVE-2026-7273,65,CRITICAL,,,,True,False,Zyxel - GS1900 Series Switches,[CISA KEV] Zyxel GS1900 Series Switches Stack-Based Buffer Overflow Vulnerability,CISA KEV
+2026-09-18T00:00:00.000Z,CVE-2026-93485,65,CRITICAL,,,,True,False,wordpress.org - WordPress,[VulnCheck KEV] wordpress.org WordPress Improper Neutralization of Input During Web Page Generation (2 exploits),VulnCheck KEV
+2026-09-18T00:00:00.000Z,CVE-2026-86124,55,HIGH,,,,True,False,HKUDS - AutoAgent,[VulnCheck KEV] Missing Authentication for Critical Functionality,VulnCheck KEV
+2026-09-18T00:00:00.000Z,CVE-2026-84434,65,CRITICAL,,,,True,False,Gravity Forms - Gravity Forms,[VulnCheck KEV] gravityforms gravity_forms Unrestricted Upload of File with Dangerous Type (1 exploits),VulnCheck KEV
+2026-09-18T00:00:00.000Z,CVE-2026-53266,55,HIGH,,,,True,False,Linux - Kernel,[CISA KEV] Linux Kernel Out-of-Bounds Write Vulnerability,CISA KEV
+2026-09-18T00:00:00.000Z,CVE-2025-39964,55,HIGH,,,,True,False,Linux - Kernel,[CISA KEV] Linux Kernel Race Condition Vulnerability,CISA KEV
+2026-09-18T00:00:00.000Z,CVE-2025-39682,55,HIGH,,,,True,False,Linux - Kernel,[CISA KEV] Linux Kernel Improper Check for Unusual or Exceptional Conditions Vulnerability,CISA KEV
+2026-09-17T00:00:00.000Z,CVE-2026-89013,65,CRITICAL,,,,True,False,dolibarr - dolibarr_erp\/crm,[VulnCheck KEV] dolibarr dolibarr_erp\/crm Incorrect Authorization (1 exploits),VulnCheck KEV
+2026-09-17T00:00:00.000Z,CVE-2026-86538,55,HIGH,,,,True,False,knowns-dev - knowns,[VulnCheck KEV] Improper Limitation of a Pathname to a Restricted Directory,VulnCheck KEV
+2026-09-16T00:00:00.000Z,CVE-2026-87886,55,HIGH,,,,True,False,Acronis - Backup,[CISA KEV] Acronis Backup Incorrect Default Permissions Vulnerability,CISA KEV
+2026-09-16T00:00:00.000Z,CVE-2026-76460,55,HIGH,,,,True,False,Cisco - Identity Services Engine,[CISA KEV] Cisco Identity Services Engine Incorrect Use of Privileged APIs Vulnerability,CISA KEV
+2026-09-16T00:00:00.000Z,CVE-2026-66047,55,HIGH,,,,True,False,Proper Fraction - ProfilePress,[VulnCheck KEV] properfraction profilepress Missing Authentication for Critical Functionality,VulnCheck KEV
+2026-09-16T00:00:00.000Z,CVE-2026-58704,55,HIGH,,,,True,False,Google - Pixel,[CISA KEV] Google Pixel Improper Authorization Vulnerability,CISA KEV
+2026-09-15T00:00:00.000Z,CVE-2026-89026,65,CRITICAL,,,,True,False,Issabel Foundation - Issabel Framework,[VulnCheck KEV] Use of Hard-coded Cryptographic Key (3 exploits),VulnCheck KEV
+2026-09-15T00:00:00.000Z,CVE-2026-69255,55,HIGH,,,,True,False,FlowiseAI - Flowise,[VulnCheck KEV] FlowiseAI Flowise Improper Control of Generation of Code,VulnCheck KEV
+2026-09-14T00:00:00.000Z,CVE-2026-78159,65,CRITICAL,,,,True,False,StellarWP - the_events_calendar,[VulnCheck KEV] StellarWP the_events_calendar Improper Control of Generation of Code (2 exploits),VulnCheck KEV
+2026-09-14T00:00:00.000Z,CVE-2026-76461,65,CRITICAL,,,,True,False,Cisco - Secure Email Gateway,[CISA KEV] Cisco Secure Email Gateway SQL Injection Vulnerability,CISA KEV
+2026-09-12T00:00:00.000Z,CVE-2026-78006,75,CRITICAL,,,,True,False,StellarWP - the_events_calendar,[VulnCheck KEV] StellarWP the_events_calendar Deserialization of Untrusted Data (3 exploits),VulnCheck KEV
+2026-09-11T00:00:00.000Z,CVE-2026-85706,55,HIGH,,,,True,False,GitLab - Community Edition and Enterprise Edition,[CISA KEV] GitLab Community Edition and Enterprise Edition Path Traversal Vulnerability,CISA KEV
+2026-09-11T00:00:00.000Z,CVE-2026-84869,55,HIGH,,,,True,False,ConnectWise - ScreenConnect,[CISA KEV] ConnectWise ScreenConnect Improper Privilege Management and Missing Authorization Vulnerability,CISA KEV
+2026-09-11T00:00:00.000Z,CVE-2026-42018,55,HIGH,,,,True,False,JFrog - Artifactory,[CISA KEV] JFrog Artifactory Improper Authentication Vulnerability,CISA KEV
+2026-09-11T00:00:00.000Z,CVE-2026-42016,55,HIGH,,,,True,False,JFrog - Artifactory,[CISA KEV] JFrog Artifactory Incorrect Authorization Vulnerability,CISA KEV
+2026-09-10T00:00:00.000Z,CVE-2026-86206,65,CRITICAL,,,,True,False,N-able - N-central,[VulnCheck KEV] N-able N-central Incomplete Filtering of Special Elements (1 exploits),VulnCheck KEV
+2026-09-10T00:00:00.000Z,CVE-2026-86060,55,HIGH,,,,True,False,MikroTik - RouterOS,[CISA KEV] MikroTik RouterOS Improper Neutralization of Argument Delimiters in a Command Vulnerability,CISA KEV
+2026-09-10T00:00:00.000Z,CVE-2026-75981,55,HIGH,,,,True,False,Cozmoslabs - TranslatePress - Translate Multilingual sites with AI Tra...,[VulnCheck KEV] Cozmoslabs translatepress Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
+2026-09-10T00:00:00.000Z,CVE-2026-67277,55,HIGH,,,,True,False,MikroTik - RouterOS,[CISA KEV] MikroTik RouterOS Missing Authentication for Critical Function Vulnerability,CISA KEV
+2026-09-09T00:00:00.000Z,CVE-2026-87827,55,HIGH,,,,True,False,KGUARD - KGUARD_firmware,[VulnCheck KEV] Initialization of a Resource with an Insecure Default,VulnCheck KEV
+2026-09-09T00:00:00.000Z,CVE-2026-87491,55,HIGH,,,,True,False,Google - Chromium V8,[CISA KEV] Google Chromium V8 Out of Bounds Write Vulnerability,CISA KEV
+2026-09-09T00:00:00.000Z,CVE-2026-86207,75,CRITICAL,,,,True,False,N-able - N-central,[VulnCheck KEV] N-able N-central Authentication Bypass by Primary Weakness (1 exploits),VulnCheck KEV
+2026-09-09T00:00:00.000Z,CVE-2026-85978,55,HIGH,,,,True,False,Perforce - Akana,[VulnCheck KEV] Improper Resolution of Path Equivalence,VulnCheck KEV
+2026-09-09T00:00:00.000Z,CVE-2026-80099,65,CRITICAL,,,,True,False,Newfold - WP Plugin Web,[VulnCheck KEV] newfold wp_plugin_web Improper Authentication (1 exploits),VulnCheck KEV
+2026-09-09T00:00:00.000Z,CVE-2026-20079,65,CRITICAL,,,,True,False,Cisco - Secure Firewall Management Center (FMC) and Security Cloud Control (SCC) Firewall Management,[CISA KEV] Cisco Firewall Management Center Authentication Bypass Using an Alternate Path or Channel Vulnerability,CISA KEV
+2026-09-09T00:00:00.000Z,CVE-2026-19490,65,CRITICAL,,,,True,False,Citrix - NetScaler,[CISA KEV] Citrix NetScaler Authentication Bypass Using an Alternate Path or Channel Vulnerability,CISA KEV
+2026-09-09T00:00:00.000Z,CVE-2025-25249,65,CRITICAL,,,,True,False,Fortinet - Multiple Products,[CISA KEV] Fortinet Multiple Products Heap-based Buffer Overflow Vulnerability,CISA KEV
+2026-09-08T00:00:00.000Z,CVE-2026-86218,65,CRITICAL,,,,True,False,N-able - N-central,[CISA KEV] N-able N-central Static Code Injection Vulnerability,CISA KEV
+2026-09-08T00:00:00.000Z,CVE-2026-85880,65,CRITICAL,,,,True,False,Microsoft - Windows,[CISA KEV] Microsoft Windows Heap-Based Buffer Overflow Vulnerability,CISA KEV
+2026-09-08T00:00:00.000Z,CVE-2026-81963,55,HIGH,,,,True,False,Microsoft - Windows,[CISA KEV] Microsoft Windows Link Following Vulnerability,CISA KEV
+2026-09-08T00:00:00.000Z,CVE-2026-75650,55,HIGH,,,,True,False,Adobe - Commerce and Magento,[CISA KEV] Adobe Commerce and Magento Improper Neutralization of Special Elements Used in a Template Engine Vulnerability,CISA KEV
+2026-09-07T00:00:00.000Z,CVE-2026-60105,55,HIGH,,,,True,False,monstaftp - monsta_ftp,[VulnCheck KEV] monstaftp monsta_ftp Server-Side Request Forgery,VulnCheck KEV
+2026-09-05T00:00:00.000Z,CVE-2026-67276,65,CRITICAL,,,,True,False,MikroTik - RouterOS,[VulnCheck KEV] MikroTik RouterOS Improper Verification of Cryptographic Signature (5 exploits),VulnCheck KEV
+2026-09-04T00:00:00.000Z,CVE-2026-85046,55,HIGH,,,,True,False,Google - Chromium V8,[CISA KEV] Google Chromium V8 Type Confusion Vulnerability,CISA KEV
+2026-09-04T00:00:00.000Z,CVE-2026-58457,65,CRITICAL,,,,True,False,Shenzhen Aitemi E Commerce Co. Ltd. - M300 Wi-Fi Repeater,[VulnCheck KEV] Improper Neutralization of Special Elements used in an OS Command (1 exploits),VulnCheck KEV
+2026-09-03T00:00:00.000Z,CVE-2026-84755,55,HIGH,,,,True,False,WPFunnels - Mail Mint,[VulnCheck KEV] wpfunnelsteam mail_mint Missing Authorization,VulnCheck KEV
+2026-09-02T00:00:00.000Z,CVE-2026-9586,65,CRITICAL,,,,True,False,Sangoma - Switchvox,[CISA KEV] Sangoma Switchvox SQL Injection Vulnerability,CISA KEV
+2026-09-02T00:00:00.000Z,CVE-2026-84813,55,HIGH,,,,True,False,AyeCode - GeoDirectory,[VulnCheck KEV] AyeCode GeoDirectory Improper Neutralization of Special Elements used in an SQL Command,VulnCheck KEV
+2026-09-02T00:00:00.000Z,CVE-2026-83549,65,CRITICAL,,,,True,False,SonicWall - SMA1000 Appliances,[CISA KEV] SonicWall SMA1000 Appliances OS Command Injection Vulnerability,CISA KEV
+2026-09-02T00:00:00.000Z,CVE-2026-83548,55,HIGH,,,,True,False,SonicWall - SMA1000 Appliances,[CISA KEV] SonicWall SMA1000 Appliances Server-Side Request Forgery Vulnerability,CISA KEV
+2026-09-02T00:00:00.000Z,CVE-2026-82329,55,HIGH,,,,True,False,JFrog - Artifactory,[CISA KEV] JFrog Artifactory Improper Authentication Vulnerability,CISA KEV
+2026-09-02T00:00:00.000Z,CVE-2026-63219,65,CRITICAL,,,,True,False,Geonetwork - Core-Geonetwork,[VulnCheck KEV] OSGeo geonetwork Missing Authorization (5 exploits),VulnCheck KEV
+2026-09-02T00:00:00.000Z,CVE-2026-59822,55,HIGH,,,,True,False,BerriAI - LiteLLM,[CISA KEV] BerriAI LiteLLM Improper Authentication Vulnerability,CISA KEV
+2026-09-02T00:00:00.000Z,CVE-2026-58400,65,CRITICAL,,,,True,False,Geonetwork - Core-Geonetwork,[VulnCheck KEV] OSGeo geonetwork Improper Control of Generation of Code (5 exploits),VulnCheck KEV
+2026-09-02T00:00:00.000Z,CVE-2026-49869,65,CRITICAL,,,,True,False,Kestra - Kestra OSS,[CISA KEV] Kestra OSS OS Command Injection Vulnerability,CISA KEV
+2026-09-02T00:00:00.000Z,CVE-2026-48710,55,HIGH,,,,True,False,Kludex - Starlette,[CISA KEV] Kludex Starlette HTTP Request/Response Smuggling Vulnerability,CISA KEV
+2026-09-01T00:00:00.000Z,CVE-2026-9055,55,HIGH,,,,True,False,Melograno - Booking for Appointments and Events Calendar - Amelia,[VulnCheck KEV] tms-outsource amelia Improper Privilege Management,VulnCheck KEV
+2026-09-01T00:00:00.000Z,CVE-2026-78141,55,HIGH,,,,True,False,Tenda - ch22_firmware,[VulnCheck KEV] Tenda ch22_firmware Improper Neutralization of Special Elements in Output Used by a Downstream Component,VulnCheck KEV
+2026-08-31T00:00:00.000Z,CVE-2026-82970,55,HIGH,,,,True,False,"WP Legal Pages - WP Cookie Notice for GDPR, CCPA & ePrivacy Consent",[VulnCheck KEV] wpeka wp_cookie_consent Unrestricted Upload of File with Dangerous Type,VulnCheck KEV
+2026-08-31T00:00:00.000Z,CVE-2026-82222,75,CRITICAL,,,,True,False,GiveWP - GiveWP,[VulnCheck KEV] GiveWP GiveWP Deserialization of Untrusted Data (5 exploits),VulnCheck KEV
+2026-08-31T00:00:00.000Z,CVE-2026-82078,55,HIGH,,,,True,False,PaperCut - NG/MF,[CISA KEV] PaperCut NG/MF Unsafe Reflection Vulnerability,CISA KEV
+2026-08-31T00:00:00.000Z,CVE-2026-81578,55,HIGH,,,,True,False,PaperCut - NG/MF,[CISA KEV] PaperCut NG/MF Missing Authentication for Critical Function Vulnerability,CISA KEV
+2026-08-28T00:00:00.000Z,CVE-2026-78003,55,HIGH,,,,True,False,mailgun - Mailgun for WordPress,[VulnCheck KEV] mailgun mailgun_for_wordpress Server-Side Request Forgery,VulnCheck KEV
+2026-08-27T00:00:00.000Z,CVE-2026-76581,55,HIGH,,,,True,False,wpmudev - WPMU DEV Dashboard,[VulnCheck KEV] wpmudev wpmu_dev_dashboard Improper Verification of Cryptographic Signature,VulnCheck KEV
+2026-08-27T00:00:00.000Z,CVE-2026-74233,55,HIGH,,,,True,False,Zbtlink - WE1326,[VulnCheck KEV] Improper Neutralization of Special Elements used in an OS Command,VulnCheck KEV
+2026-08-27T00:00:00.000Z,CVE-2026-74232,55,HIGH,,,,True,False,Zbtlink - L3_V2_8,[VulnCheck KEV] Channel Accessible by Non-Endpoint,VulnCheck KEV
+2026-08-27T00:00:00.000Z,CVE-2026-66384,55,HIGH,,,,True,False,JFrog - Artifactory,[CISA KEV] JFrog Artifactory Improper Limitation of a Pathname to a Restricted Directory Vulnerability,CISA KEV
+2026-08-27T00:00:00.000Z,CVE-2026-61511,65,CRITICAL,,,,True,False,vBulletin - vBulletin,[VulnCheck KEV] vBulletin vBulletin Improper Neutralization of Directives in Dynamically Evaluated Code (2 exploits),VulnCheck KEV
+2026-08-27T00:00:00.000Z,CVE-2026-53362,55,HIGH,,,,True,False,Linux - Kernel,[CISA KEV] Linux Kernel Unspecified Vulnerability,CISA KEV
+2026-08-27T00:00:00.000Z,CVE-2023-49105,55,HIGH,,,,True,False,ownCloud - ownCloud,[CISA KEV] ownCloud Improper Authentication Vulnerability,CISA KEV
+2026-08-26T00:00:00.000Z,CVE-2026-8452,55,HIGH,,,,True,False,Citrix - NetScaler ADC and NetScaler Gateway,[CISA KEV] Citrix NetScaler ADC and NetScaler Gateway Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability,CISA KEV
+2026-08-26T00:00:00.000Z,CVE-2022-0995,55,HIGH,,,,True,False,Linux - Kernel,[CISA KEV] Linux Kernel Out-of-Bounds Write Vulnerability,CISA KEV
+2026-08-26T00:00:00.000Z,CVE-2021-23758,65,CRITICAL,,,,True,False,Ajax.NET Professional - Ajax.NET Professional,[CISA KEV] Ajax.NET Professional Deserialization of Untrusted Data Vulnerability,CISA KEV
+2026-08-26T00:00:00.000Z,CVE-2019-1068,65,CRITICAL,,,,True,False,Microsoft - SQL Server,[CISA KEV] Microsoft SQL Server Remote Code Execution Vulnerability,CISA KEV
+2026-08-26T00:00:00.000Z,CVE-2015-5287,65,CRITICAL,,,,True,False,Red Hat - Automatic Bug Reporting Tool,[CISA KEV] Red Hat Automatic Bug Reporting Tool Privilege Escalation Vulnerability,CISA KEV
+2026-08-26T00:00:00.000Z,CVE-2015-3246,55,HIGH,,,,True,False,Red Hat - Libuser,[CISA KEV] Red Hat Libuser Race Condition Vulnerability,CISA KEV
+2026-08-25T00:00:00.000Z,CVE-2026-77136,55,HIGH,,,,True,False,"TYPO3 - Extension ""powermail""",[VulnCheck KEV] in2code powermail Improper Neutralization of Special Elements Used in a Template Engine,VulnCheck KEV
+2026-08-25T00:00:00.000Z,CVE-2026-66066,65,CRITICAL,,,,True,False,rubyonrails - rails,[VulnCheck KEV] rubyonrails rails Initialization of a Resource with an Insecure Default (5 exploits),VulnCheck KEV
+2026-08-25T00:00:00.000Z,CVE-2026-63520,65,CRITICAL,,,,True,False,Microsoft - SharePoint,[VulnCheck KEV] Microsoft SharePoint Improper Input Validation (1 exploits),VulnCheck KEV
+2026-08-25T00:00:00.000Z,CVE-2026-60004,65,CRITICAL,,,,True,False,Gitea - Gitea,[CISA KEV] Gitea Code Injection Vulnerability,CISA KEV
+2026-08-24T00:00:00.000Z,CVE-2026-21962,55,HIGH,,,,True,False,Oracle - HTTP Server and Oracle Weblogic Server Proxy Plug-in,[CISA KEV] Oracle HTTP Server and Oracle Weblogic Server Proxy Plug-in Improper Access Control Vulnerability,CISA KEV
+2026-08-21T00:00:00.000Z,CVE-2026-77806,65,CRITICAL,,,,True,False,SPIP - SPIP,[VulnCheck KEV] SPIP SPIP Improper Control of Generation of Code (2 exploits),VulnCheck KEV
+2026-08-21T00:00:00.000Z,CVE-2026-76904,65,CRITICAL,,,,True,False,geotools - geotools,[VulnCheck KEV] geotools geotools Improper Neutralization of Special Elements used in an SQL Command (4 exploits),VulnCheck KEV
+2026-08-21T00:00:00.000Z,CVE-2026-73570,65,CRITICAL,,,,True,False,Synacor - Zimbra Collaboration Suite (ZCS),[CISA KEV] Zimbra Collaboration Suite (ZCS) OS Command Injection Vulnerability,CISA KEV
+2026-08-21T00:00:00.000Z,CVE-2026-69836,65,CRITICAL,,,,True,False,Microsoft - entra_id,[VulnCheck KEV] Microsoft entra_id Deserialization of Untrusted Data,VulnCheck KEV
+2026-08-21T00:00:00.000Z,CVE-2026-61979,55,HIGH,,,,True,False,MiniOrange - saml_sp_single_sign_on,[VulnCheck KEV] MiniOrange saml_sp_single_sign_on Incorrect Privilege Assignment,VulnCheck KEV
+2026-08-20T00:00:00.000Z,CVE-2026-77647,65,CRITICAL,,,,True,False,SPIP - SPIP,[VulnCheck KEV] SPIP SPIP Improper Control of Generation of Code (2 exploits),VulnCheck KEV
+2026-08-20T00:00:00.000Z,CVE-2026-72530,65,CRITICAL,,,,True,False,TrueConf - Server,[CISA KEV] TrueConf Server Code Injection Vulnerability,CISA KEV
+2026-08-20T00:00:00.000Z,CVE-2026-72529,55,HIGH,,,,True,False,TrueConf - Server,[CISA KEV] TrueConf Server Missing Authentication for Critical Function Vulnerability,CISA KEV
+2026-08-19T00:00:00.000Z,CVE-2026-66613,65,CRITICAL,,,,True,False,Crocoblock. Jetimpex Inc. - JetEngine,[VulnCheck KEV] Crocoblock JetEngine Improper Neutralization of Special Elements Used in a Template Engine (1 exploits),VulnCheck KEV
+2026-08-19T00:00:00.000Z,CVE-2026-66582,55,HIGH,,,,True,False,Cozmoslabs - translatepress,[VulnCheck KEV] Cozmoslabs translatepress Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
+2026-08-19T00:00:00.000Z,CVE-2026-64849,55,HIGH,,,,True,False,MLflow - MLflow,[CISA KEV] MLflow Server-Side Request Forgery Vulnerability,CISA KEV
+2026-08-18T00:00:00.000Z,CVE-2026-73400,55,HIGH,,,,True,False,Jetmonsters - Restaurant Menu by MotoPress,[VulnCheck KEV] motopress restaurant_menu Improper Control of Filename for Include/Require Statement in PHP Program,VulnCheck KEV
+2026-08-18T00:00:00.000Z,CVE-2026-73343,55,HIGH,,,,True,False,wpcompress - wp_compress,[VulnCheck KEV] wpcompress wp_compress Improper Control of Generation of Code,VulnCheck KEV
+2026-08-18T00:00:00.000Z,CVE-2026-66629,55,HIGH,,,,True,False,Themeum - Kirki,[VulnCheck KEV] Themeum kirki Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
+2026-08-18T00:00:00.000Z,CVE-2026-65400,55,HIGH,,,,True,False,Apple - macOS,[CISA KEV] Apple macOS Improper Authentication Vulnerability,CISA KEV
+2026-08-18T00:00:00.000Z,CVE-2026-59310,70,CRITICAL,,,,True,True,Broadcom - VMware vCenter,[CISA KEV / Ransomware] Broadcom VMware vCenter Path Traversal Vulnerability,CISA KEV
+2026-08-18T00:00:00.000Z,CVE-2026-55040,55,HIGH,,,,True,False,Microsoft - SharePoint,[CISA KEV] Microsoft SharePoint Weak Authentication Vulnerability,CISA KEV
+2026-08-18T00:00:00.000Z,CVE-2026-33824,55,HIGH,,,,True,False,Microsoft - Internet Key Exchange (IKE) Service Extensions,[CISA KEV] Microsoft Internet Key Exchange (IKE) Service Extensions Double Free Vulnerability,CISA KEV
+2026-08-17T00:00:00.000Z,CVE-2025-62593,65,CRITICAL,,,,True,False,Ray-Project - Ray,[CISA KEV] Ray-Project Ray Code Injection Vulnerability,CISA KEV
+2026-08-14T00:00:00.000Z,CVE-2026-59309,65,CRITICAL,,,,True,False,VMware - vcenter_server,[VulnCheck KEV] VMware vcenter_server Incorrect Implementation of Authentication Algorithm (3 exploits),VulnCheck KEV
+2026-08-14T00:00:00.000Z,CVE-2026-58231,55,HIGH,,,,True,False,SAP_SE - SAP Commerce Cloud (Data Hub Adapter),[VulnCheck KEV] Improper Control of Generation of Code,VulnCheck KEV
+2026-08-11T00:00:00.000Z,CVE-2026-72898,80,CRITICAL,,,,True,True,Metabase - Metabase,[CISA KEV / Ransomware] Metabase SQL Injection Vulnerability,CISA KEV
+2026-08-11T00:00:00.000Z,CVE-2026-68820,65,CRITICAL,,,,True,False,Microsoft - Windows Ancillary Function Driver for WinSock,[CISA KEV] Microsoft Windows Ancillary Function Driver for WinSock Use-After-Free Vulnerability,CISA KEV
+2026-08-11T00:00:00.000Z,CVE-2026-20349,55,HIGH,,,,True,False,Cisco - Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD),[CISA KEV] Cisco Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD) Heap Inspection Vulnerability,CISA KEV
+2026-08-10T00:00:00.000Z,CVE-2026-66464,55,HIGH,,,,True,False,Toast Plugins - Internal Link Optimiser,[VulnCheck KEV] toastplugins internal_link_optimiser Missing Authorization,VulnCheck KEV
+2026-08-10T00:00:00.000Z,CVE-2026-66443,55,HIGH,,,,True,False,Pete Nelson - REST API Log,[VulnCheck KEV] WordPress REST API Log Plugin Sensitive Data Exposure,VulnCheck KEV
+2026-08-10T00:00:00.000Z,CVE-2026-66441,55,HIGH,,,,True,False,MultiVendorX - MultiVendorX,[VulnCheck KEV] WordPress MultiVendorX Plugin Broken Access Control,VulnCheck KEV
+2026-08-08T00:00:00.000Z,CVE-2026-64638,65,CRITICAL,,,,True,False,WordPress - WordPress,[VulnCheck KEV] WordPress WordPress Improper Neutralization of Input During Web Page Generation (22 exploits),VulnCheck KEV
+2026-08-07T00:00:00.000Z,CVE-2026-8037,65,CRITICAL,,,,True,False,Progress - LoadMaster,[CISA KEV] Progress LoadMaster Command Injection Vulnerability,CISA KEV
+2026-08-05T00:00:00.000Z,CVE-2026-66665,55,HIGH,,,,True,False,BrandExponents - Type Hub,[VulnCheck KEV] BrandExponents type_hub Unrestricted Upload of File with Dangerous Type,VulnCheck KEV
+2026-08-05T00:00:00.000Z,CVE-2026-63077,80,CRITICAL,,,,True,True,JetBrains - TeamCity,[CISA KEV / Ransomware] JetBrains TeamCity Deserialization of Untrusted Data Vulnerability,CISA KEV
+2026-08-04T00:00:00.000Z,CVE-2026-9198,65,CRITICAL,,,,True,False,IBM - Langflow,[CISA KEV] IBM Langflow Code Injection Vulnerability,CISA KEV
+2026-08-04T00:00:00.000Z,CVE-2026-34486,55,HIGH,,,,True,False,Apache - Tomcat,[CISA KEV] Apache Tomcat Missing Encryption of Sensitive Data Vulnerability,CISA KEV
+2026-08-04T00:00:00.000Z,CVE-2026-18556,65,CRITICAL,,,,True,False,N-able - N-central,[CISA KEV] N-able N-central Authentication Bypass Using an Alternate Path or Channel Vulnerability,CISA KEV
+2026-08-03T00:00:00.000Z,CVE-2026-65442,55,HIGH,,,,True,False,Subtle Web Inc - FormCraft,[VulnCheck KEV] subtlewebinc formcraft Server-Side Request Forgery,VulnCheck KEV
+2026-08-03T00:00:00.000Z,CVE-2026-18577,65,CRITICAL,,,,True,False,N-able - N-central,[CISA KEV] N-able N-central Authentication Bypass Using an Alternate Path or Channel Vulnerability,CISA KEV
+2026-08-01T00:00:00.000Z,CVE-2026-73533,55,HIGH,,,,True,False,WPManageNinja - Ninja Tables Pro,[VulnCheck KEV] WPManageNinja ninja_tables Embedded Malicious Code,VulnCheck KEV
+2026-08-01T00:00:00.000Z,CVE-2026-73532,55,HIGH,,,,True,False,WPManageNinja - Fluent Forms Pro,[VulnCheck KEV] fluentforms contact_form Embedded Malicious Code,VulnCheck KEV
+2026-07-29T00:00:00.000Z,CVE-2026-67595,55,HIGH,,,,True,False,webreinvent - vaahcms,[VulnCheck KEV] webreinvent vaahcms Embedded Malicious Code,VulnCheck KEV
+2026-07-29T00:00:00.000Z,CVE-2026-65885,55,HIGH,,,,True,False,balbooa.com - Gridbox extension for Joomla,[VulnCheck KEV] balbooa gridbox Unrestricted Upload of File with Dangerous Type,VulnCheck KEV
+2026-07-29T00:00:00.000Z,CVE-2026-65884,55,HIGH,,,,True,False,balbooa.com - Gridbox extension for Joomla,[VulnCheck KEV] balbooa gridbox Improper Access Control,VulnCheck KEV
+2026-07-29T00:00:00.000Z,CVE-2026-20316,70,CRITICAL,,,,True,True,Cisco - Secure Firewall Management Center (FMC),[CISA KEV / Ransomware] Cisco Secure Firewall Management Center Use of Hard-coded Password Vulnerability,CISA KEV
+2026-07-27T00:00:00.000Z,CVE-2026-16812,65,CRITICAL,,,,True,False,Arista - VeloCloud Orchestrator,[CISA KEV] Arista VeloCloud Orchestrator On-Prem OS Command Injection Vulnerability,CISA KEV
+2026-07-27T00:00:00.000Z,CVE-2025-68686,55,HIGH,,,,True,False,Fortinet - FortiOS,[CISA KEV] Fortinet FortiOS Exposure of Sensitive Information to an Unauthorized Actor Vulnerability,CISA KEV
+2026-07-26T00:00:00.000Z,CVE-2026-59821,55,HIGH,,,,True,False,LiteLLM - LiteLLM,[VulnCheck KEV] LiteLLM LiteLLM Improper Control of Generation of Code,VulnCheck KEV
+2026-07-24T00:00:00.000Z,CVE-2026-59553,55,HIGH,,,,True,False,RexTheme - Product Feed Manager,[VulnCheck KEV] rextheme product_feed_manager Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
+2026-07-23T00:00:00.000Z,CVE-2026-8496,55,HIGH,,,,True,False,Alinto SOGo - SOGo,[VulnCheck KEV] Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
+2026-07-22T00:00:00.000Z,CVE-2026-50522,65,CRITICAL,,,,True,False,Microsoft - SharePoint,[CISA KEV] Microsoft SharePoint Deserialization of Untrusted Data Vulnerability,CISA KEV
+2026-07-22T00:00:00.000Z,CVE-2026-16232,55,HIGH,,,,True,False,Check Point - SmartConsole,[CISA KEV] Check Point SmartConsole Improper Authentication Vulnerability,CISA KEV
+2026-07-21T00:00:00.000Z,CVE-2026-63030,55,HIGH,,,,True,False,WordPress - Core,[CISA KEV] WordPress Core Interpretation Conflict Vulnerability,CISA KEV
+2026-07-21T00:00:00.000Z,CVE-2026-60137,65,CRITICAL,,,,True,False,WordPress - Core,[CISA KEV] WordPress Core SQL Injection Vulnerability,CISA KEV
+2026-07-21T00:00:00.000Z,CVE-2026-58455,65,CRITICAL,,,,True,False,Notifiarr - dockwatch,[VulnCheck KEV] Improper Neutralization of Special Elements used in an OS Command (1 exploits),VulnCheck KEV
+2026-07-21T00:00:00.000Z,CVE-2026-0770,55,HIGH,,,,True,False,Langflow - Langflow,[CISA KEV] Langflow Inclusion of Functionality from Untrusted Control Sphere Vulnerability,CISA KEV
+2026-07-21T00:00:00.000Z,CVE-2021-27137,65,CRITICAL,,,,True,False,DD-WRT - DD-WRT,[CISA KEV] DD-WRT Stack-Based Buffer Overflow Vulnerability,CISA KEV
+2026-07-18T00:00:00.000Z,CVE-2026-6875,55,HIGH,,,,True,False,ServiceNow - ServiceNow AI Platform,[VulnCheck KEV] Improper Control of Generation of Code,VulnCheck KEV
+2026-07-16T00:00:00.000Z,CVE-2026-58644,65,CRITICAL,,,,True,False,Microsoft - SharePoint,[CISA KEV] Microsoft SharePoint Deserialization of Untrusted Data Vulnerability,CISA KEV
+2026-07-16T00:00:00.000Z,CVE-2026-39808,65,CRITICAL,,,,True,False,Fortinet - FortiSandbox,[CISA KEV] Fortinet FortiSandbox OS Command Injection Vulnerability,CISA KEV
+2026-07-16T00:00:00.000Z,CVE-2026-25089,65,CRITICAL,,,,True,False,Fortinet - FortiSandbox,[CISA KEV] Fortinet FortiSandbox OS Command Injection Vulnerability,CISA KEV
+2026-07-15T00:00:00.000Z,CVE-2026-46817,55,HIGH,,,,True,False,Oracle - E-Business Suite,[CISA KEV] Oracle E-Business Suite Improper Privilege Management Vulnerability,CISA KEV
+2026-07-15T00:00:00.000Z,CVE-2023-4346,55,HIGH,,,,True,False,KNX Association - KNX Protocol Connection Authorization Option 1,[CISA KEV] KNX Association KNX Protocol Connection Authorization Option 1 Overly Restrictive Account Lockout Mechanism Vulnerability,CISA KEV
+2026-07-14T00:00:00.000Z,CVE-2026-9282,55,HIGH,,,,True,False,BoldGrid - w3_total_cache,[VulnCheck KEV] BoldGrid w3_total_cache Improper Limitation of a Pathname to a Restricted Directory,VulnCheck KEV
+2026-07-14T00:00:00.000Z,CVE-2026-56164,55,HIGH,,,,True,False,Microsoft - SharePoint Server,[CISA KEV] Microsoft SharePoint Server Missing Authentication for Critical Function Vulnerability,CISA KEV
+2026-07-14T00:00:00.000Z,CVE-2026-56155,55,HIGH,,,,True,False,Microsoft - Active Directory Federation Services,[CISA KEV] Microsoft Active Directory Federation Services Insufficient Granularity of Access Control Vulnerability,CISA KEV
+2026-07-14T00:00:00.000Z,CVE-2026-15410,80,CRITICAL,,,,True,True,SonicWall - SMA1000 Appliances,[CISA KEV / Ransomware] SonicWall SMA1000 Appliances Code Injection Vulnerability,CISA KEV
+2026-07-14T00:00:00.000Z,CVE-2026-15409,70,CRITICAL,,,,True,True,SonicWall - SMA1000 Appliances,[CISA KEV / Ransomware] SonicWall SMA1000 Appliances Server-Side Request Forgery Vulnerability,CISA KEV
+2026-07-13T00:00:00.000Z,CVE-2008-4128,55,HIGH,,,,True,False,Cisco - IOS,[CISA KEV] Cisco IOS Cross-Site Request Forgery Vulnerability,CISA KEV
+2026-07-10T00:00:00.000Z,CVE-2026-56291,55,HIGH,,,,True,False,Balbooa - Forms,[CISA KEV] Balbooa Forms Unrestricted Upload of File with Dangerous Type Vulnerability,CISA KEV
+2026-07-10T00:00:00.000Z,CVE-2026-48939,55,HIGH,,,,True,False,iCagenda - iCagenda,[CISA KEV] iCagenda Unrestricted Upload of File with Dangerous Type Vulnerability,CISA KEV
+2026-07-07T00:00:00.000Z,CVE-2026-59800,55,HIGH,,,,True,False,decolua - 9Router,[VulnCheck KEV] Improper Neutralization of Special Elements used in an OS Command,VulnCheck KEV
+2026-07-07T00:00:00.000Z,CVE-2026-56290,55,HIGH,,,,True,False,Joomlack - Page Builder,[CISA KEV] Joomlack Page Builder Improper Access Control Vulnerability,CISA KEV
+2026-07-07T00:00:00.000Z,CVE-2026-55255,55,HIGH,,,,True,False,Langflow - Langflow,[CISA KEV] Langflow Authorization Bypass Through User-Controlled Key Vulnerability,CISA KEV
+2026-07-07T00:00:00.000Z,CVE-2026-48908,55,HIGH,,,,True,False,JoomShaper - SP Page Builder,[CISA KEV] JoomShaper SP Page Builder Unrestricted Upload of File with Dangerous Type Vulnerability,CISA KEV
+2026-07-07T00:00:00.000Z,CVE-2026-48282,55,HIGH,,,,True,False,Adobe - ColdFusion,[CISA KEV] Adobe ColdFusion Path Traversal Vulnerability,CISA KEV
+2026-07-02T00:00:00.000Z,CVE-2026-58480,55,HIGH,,,,True,False,Creative Themes - Blocksy Companion,[VulnCheck KEV] creativethemes blocksy_companion Unrestricted Upload of File with Dangerous Type,VulnCheck KEV
+2026-07-01T00:00:00.000Z,CVE-2026-8451,65,CRITICAL,,,,True,False,Citrix - NetScaler ADC and NetScaler Gateway,[VulnCheck KEV] Citrix NetScaler ADC and NetScaler Gateway Out-of-bounds Read (3 exploits),VulnCheck KEV
+2026-07-01T00:00:00.000Z,CVE-2026-45659,80,CRITICAL,,,,True,True,Microsoft - SharePoint Server,[CISA KEV / Ransomware] Microsoft SharePoint Server Deserialization of Untrusted Data Vulnerability,CISA KEV
+2026-06-29T00:00:00.000Z,CVE-2026-48558,65,CRITICAL,,,,True,False,SimpleHelp - SimpleHelp,[CISA KEV] SimpleHelp Authentication Bypass Vulnerability,CISA KEV
+2026-06-27T00:00:00.000Z,CVE-2026-8054,65,CRITICAL,,,,True,False,dotCMS - dotCMS Core,[VulnCheck KEV] Improper Neutralization of Special Elements used in an SQL Command (1 exploits),VulnCheck KEV
+2026-06-25T00:00:00.000Z,CVE-2026-20230,55,HIGH,,,,True,False,Cisco - Unified Communications Manager,[CISA KEV] Cisco Unified Communications Manager Server-Side Request Forgery (SSRF) Vulnerability,CISA KEV
+2026-06-25T00:00:00.000Z,CVE-2026-12569,70,CRITICAL,,,,True,True,PTC - Windchill and FlexPLM,[CISA KEV / Ransomware] PTC Windchill and FlexPLM Improper Input Validation Vulnerability,CISA KEV
+2026-06-23T00:00:00.000Z,CVE-2026-6433,65,CRITICAL,,,,True,False,FlipperCode - Custom css-js-php,"[VulnCheck KEV] wpfactory custom_css\,_js_\&_php Improper Control of Generation of Code (1 exploits)",VulnCheck KEV
+2026-06-23T00:00:00.000Z,CVE-2026-34910,55,HIGH,,,,True,False,Ubiquiti - UniFi OS,[CISA KEV] Ubiquiti UniFi OS Improper Input Validation Vulnerability,CISA KEV
+2026-06-23T00:00:00.000Z,CVE-2026-34909,55,HIGH,,,,True,False,Ubiquiti - UniFi OS,[CISA KEV] Ubiquiti UniFi OS Path Traversal Vulnerability,CISA KEV
+2026-06-23T00:00:00.000Z,CVE-2026-34908,55,HIGH,,,,True,False,Ubiquiti - UniFi OS,[CISA KEV] Ubiquiti UniFi OS Improper Access Control Vulnerability,CISA KEV
+2026-06-23T00:00:00.000Z,CVE-2025-67038,65,CRITICAL,,,,True,False,Lantronix - EDS5000,[CISA KEV] Lantronix EDS5000 Code Injection Vulnerability,CISA KEV
+2026-06-19T00:00:00.000Z,CVE-2026-7515,65,CRITICAL,,,,True,False,betterdocs - BetterDocs Pro,[VulnCheck KEV] betterdocs betterdocs_pro Improper Control of Filename for Include/Require Statement in PHP Program (2 exploits),VulnCheck KEV
+2026-06-18T00:00:00.000Z,CVE-2026-8713,65,CRITICAL,,,,True,False,theme-fusion - avada_builder,[VulnCheck KEV] theme-fusion avada_builder Improper Limitation of a Pathname to a Restricted Directory (1 exploits),VulnCheck KEV
+2026-06-18T00:00:00.000Z,CVE-2026-20253,55,HIGH,,,,True,False,Splunk - Enterprise,[CISA KEV] Splunk Enterprise Missing Authentication for Critical Function Vulnerability,CISA KEV
+2026-06-16T00:00:00.000Z,CVE-2026-48907,55,HIGH,,,,True,False,Widget Factory - Joomla Content Editor,[CISA KEV] Widget Factory Joomla Content Editor Improper Access Control Vulnerability,CISA KEV
+2026-06-15T00:00:00.000Z,CVE-2026-54420,55,HIGH,,,,True,False,LiteSpeed - cPanel Plugin,[CISA KEV] LiteSpeed cPanel Plugin UNIX Symbolic Link (Symlink) Following Vulnerability,CISA KEV
+2026-06-15T00:00:00.000Z,CVE-2026-20262,55,HIGH,,,,True,False,Cisco - Catalyst SD-WAN Manager,[CISA KEV] Cisco Catalyst SD-WAN Manager Directory or Path Traversal Vulnerability,CISA KEV
+2026-06-12T00:00:00.000Z,CVE-2026-35273,70,CRITICAL,,,,True,True,Oracle - PeopleSoft Enterprise PeopleTools,[CISA KEV / Ransomware] Oracle PeopleSoft Enterprise PeopleTools Missing Authentication for Critical Function Vulnerability,CISA KEV
+2026-06-11T00:00:00.000Z,CVE-2026-10520,65,CRITICAL,,,,True,False,Ivanti - Sentry,[CISA KEV] Ivanti Sentry OS Command Injection Vulnerability,CISA KEV
+2026-06-09T00:00:00.000Z,CVE-2026-7473,55,HIGH,,,,True,False,Arista - Extensible Operating System,[CISA KEV] Arista Extensible Operating System Incomplete Comparison with Missing Factors Vulnerability,CISA KEV
+2026-06-09T00:00:00.000Z,CVE-2026-20245,55,HIGH,,,,True,False,Cisco - Catalyst SD-WAN Manager,[CISA KEV] Cisco Catalyst SD-WAN Manager Improper Encoding or Escaping of Output Vulnerability,CISA KEV
+2026-06-09T00:00:00.000Z,CVE-2026-11645,55,HIGH,,,,True,False,Google - Chromium V8,[CISA KEV] Google Chromium V8 Out-of-Bounds Read and Write Vulnerability,CISA KEV
+2026-06-08T00:00:00.000Z,CVE-2026-7482,65,CRITICAL,,,,True,False,Ollama - Ollama,[VulnCheck KEV] Ollama Ollama Out-of-bounds Read (2 exploits),VulnCheck KEV
+2026-06-08T00:00:00.000Z,CVE-2026-50751,70,CRITICAL,,,,True,True,Check Point - Security Gateway,[CISA KEV / Ransomware] Check Point Security Gateway Improper Authentication Vulnerability,CISA KEV
+2026-06-08T00:00:00.000Z,CVE-2026-42271,65,CRITICAL,,,,True,False,BerriAI - LiteLLM,[CISA KEV] BerriAI LiteLLM Command Injection Vulnerability,CISA KEV
+2026-06-05T00:00:00.000Z,CVE-2026-28318,55,HIGH,,,,True,False,SolarWinds - Serv-U,[CISA KEV] SolarWinds Serv-U Uncontrolled Resource Consumption Vulnerability,CISA KEV
+2026-06-03T00:00:00.000Z,CVE-2026-45247,65,CRITICAL,,,,True,False,Mirasvit - Mirasvit Full Page Cache Warmer,[CISA KEV] Mirasvit Full Page Cache Warmer Deserialization of Untrusted Data Vulnerability,CISA KEV
+2026-06-02T00:00:00.000Z,CVE-2026-8206,65,CRITICAL,,,,True,False,"Themeum - Kirki - Freeform Page Builder, Website Builder & Customizer",[VulnCheck KEV] Themeum kirki Improper Privilege Management (6 exploits),VulnCheck KEV
+2026-06-02T00:00:00.000Z,CVE-2026-7465,65,CRITICAL,,,,True,False,brainstormforce - spectra,[VulnCheck KEV] brainstormforce spectra Improper Privilege Management (3 exploits),VulnCheck KEV
+2026-06-02T00:00:00.000Z,CVE-2025-48595,55,HIGH,,,,True,False,Android - Framework,[CISA KEV] Android Framework Integer Overflow Vulnerability,CISA KEV
+2026-06-02T00:00:00.000Z,CVE-2022-0492,55,HIGH,,,,True,False,Linux - Kernel,[CISA KEV] Linux Kernel Improper Authentication Vulnerability,CISA KEV
+2026-06-01T00:00:00.000Z,CVE-2024-21182,55,HIGH,,,,True,False,Oracle - WebLogic Server,[CISA KEV] Oracle WebLogic Server Unspecified Vulnerability,CISA KEV
+2026-05-29T00:00:00.000Z,CVE-2026-8732,65,CRITICAL,,,,True,False,FlipperCode - WP Maps Pro,[VulnCheck KEV] FlipperCode advanced_google_maps Missing Authentication for Critical Functionality (5 exploits),VulnCheck KEV
+2026-05-29T00:00:00.000Z,CVE-2026-0257,80,CRITICAL,,,,True,True,Palo Alto Networks - PAN-OS,[CISA KEV / Ransomware] Palo Alto Networks PAN-OS Authentication Bypass Vulnerability,CISA KEV
+2026-05-27T00:00:00.000Z,CVE-2026-8398,55,HIGH,,,,True,False,Daemon - Daemon Tools Lite,[CISA KEV] Daemon Tools Lite Embedded Malicious Code Vulnerability,CISA KEV
+2026-05-27T00:00:00.000Z,CVE-2026-48027,70,CRITICAL,,,,True,True,Nx - Nx Console,[CISA KEV / Ransomware] Nx Console Embedded Malicious Code Vulnerability,CISA KEV
+2026-05-27T00:00:00.000Z,CVE-2026-45321,70,CRITICAL,,,,True,True,TanStack - TanStack,[CISA KEV / Ransomware] TanStack Unspecified Vulnerability,CISA KEV
+2026-05-26T00:00:00.000Z,CVE-2026-48172,65,CRITICAL,,,,True,False,LiteSpeed - cPanel Plugin,[CISA KEV] LiteSpeed cPanel Plugin Privilege Escalation Vulnerability,CISA KEV
+2026-05-22T00:00:00.000Z,CVE-2026-9082,65,CRITICAL,,,,True,False,Drupal - Core,[CISA KEV] Drupal Core SQL Injection Vulnerability,CISA KEV
+2026-05-21T00:00:00.000Z,CVE-2026-34926,55,HIGH,,,,True,False,Trend Micro - Apex One,[CISA KEV] Trend Micro Apex One (On-Premise) Directory Traversal Vulnerability,CISA KEV
+2026-05-21T00:00:00.000Z,CVE-2025-34291,55,HIGH,,,,True,False,Langflow - Langflow,[CISA KEV] Langflow Origin Validation Error Vulnerability,CISA KEV
+2026-05-20T00:00:00.000Z,CVE-2026-6664,65,CRITICAL,,,,True,False,PgBouncer - PgBouncer,[VulnCheck KEV] pgbouncer pgbouncer Integer Overflow or Wraparound (1 exploits),VulnCheck KEV
+2026-05-20T00:00:00.000Z,CVE-2026-45498,55,HIGH,,,,True,False,Microsoft - Defender,[CISA KEV] Microsoft Defender Denial of Service Vulnerability,CISA KEV
+2026-05-20T00:00:00.000Z,CVE-2026-41091,55,HIGH,,,,True,False,Microsoft - Defender,[CISA KEV] Microsoft Defender Link Following Vulnerability,CISA KEV
+2026-05-20T00:00:00.000Z,CVE-2010-0806,65,CRITICAL,,,,True,False,Microsoft - Internet Explorer,[CISA KEV] Microsoft Internet Explorer Use-After-Free Vulnerability,CISA KEV
+2026-05-20T00:00:00.000Z,CVE-2010-0249,65,CRITICAL,,,,True,False,Microsoft - Internet Explorer,[CISA KEV] Microsoft Internet Explorer Use-After-Free Vulnerability,CISA KEV
+2026-05-20T00:00:00.000Z,CVE-2009-3459,65,CRITICAL,,,,True,False,Adobe - Acrobat and Reader,[CISA KEV] Adobe Acrobat and Reader Heap-Based Buffer Overflow Vulnerability,CISA KEV
+2026-05-20T00:00:00.000Z,CVE-2009-1537,55,HIGH,,,,True,False,Microsoft - DirectX,[CISA KEV] Microsoft DirectX NULL Byte Overwrite Vulnerability,CISA KEV
+2026-05-20T00:00:00.000Z,CVE-2008-4250,65,CRITICAL,,,,True,False,Microsoft - Windows,[CISA KEV] Microsoft Windows Buffer Overflow Vulnerability,CISA KEV
+2026-05-15T00:00:00.000Z,CVE-2026-42897,55,HIGH,,,,True,False,Microsoft - Microsoft,[CISA KEV] Microsoft Exchange Server Cross-Site Scripting Vulnerability,CISA KEV
+2026-05-14T00:00:00.000Z,CVE-2026-8181,65,CRITICAL,,,,True,False,Burst Statistics B.V. - Burst Statistics,[VulnCheck KEV] burst-statistics burst_statistics Improper Authentication (11 exploits),VulnCheck KEV
+2026-05-14T00:00:00.000Z,CVE-2026-20182,65,CRITICAL,,,,True,False,Cisco - Catalyst SD-WAN,[CISA KEV] Cisco Catalyst SD-WAN Controller Authentication Bypass Vulnerability,CISA KEV
+2026-05-08T00:00:00.000Z,CVE-2026-42208,65,CRITICAL,,,,True,False,BerriAI - LiteLLM,[CISA KEV] BerriAI LiteLLM SQL Injection Vulnerability,CISA KEV
+2026-05-07T00:00:00.000Z,CVE-2026-6973,55,HIGH,,,,True,False,Ivanti - Endpoint Manager Mobile (EPMM),[CISA KEV] Ivanti Endpoint Manager Mobile (EPMM) Improper Input Validation Vulnerability,CISA KEV
+2026-05-07T00:00:00.000Z,CVE-2026-6692,55,HIGH,,,,True,False,themepunch - slider_revolution,[VulnCheck KEV] themepunch slider_revolution Unrestricted Upload of File with Dangerous Type,VulnCheck KEV
+2026-05-06T00:00:00.000Z,CVE-2026-0300,55,HIGH,,,,True,False,Palo Alto Networks - PAN-OS,[CISA KEV] Palo Alto Networks PAN-OS Out-of-bounds Write Vulnerability,CISA KEV
+2026-05-01T00:00:00.000Z,CVE-2026-31431,55,HIGH,,,,True,False,Linux - Kernel,[CISA KEV] Linux Kernel Incorrect Resource Transfer Between Spheres Vulnerability,CISA KEV
+2026-04-30T00:00:00.000Z,CVE-2026-41940,70,CRITICAL,,,,True,True,WebPros - cPanel & WHM and WP2 (WordPress Squared),[CISA KEV / Ransomware] WebPros cPanel & WHM and WP2 (WordPress Squared) Missing Authentication for Critical Function Vulnerability,CISA KEV
+2026-04-28T00:00:00.000Z,CVE-2026-32202,55,HIGH,,,,True,False,Microsoft - Windows,[CISA KEV] Microsoft Windows Protection Mechanism Failure Vulnerability,CISA KEV
+2026-04-28T00:00:00.000Z,CVE-2024-1708,70,CRITICAL,,,,True,True,ConnectWise - ScreenConnect,[CISA KEV / Ransomware] ConnectWise ScreenConnect Path Traversal Vulnerability,CISA KEV
+2026-04-24T00:00:00.000Z,CVE-2025-29635,65,CRITICAL,,,,True,False,D-Link - DIR-823X,[CISA KEV] D-Link DIR-823X Command Injection Vulnerability,CISA KEV
+2026-04-24T00:00:00.000Z,CVE-2024-7399,55,HIGH,,,,True,False,Samsung - MagicINFO 9 Server,[CISA KEV] Samsung MagicINFO 9 Server Path Traversal Vulnerability,CISA KEV
+2026-04-24T00:00:00.000Z,CVE-2024-57728,70,CRITICAL,,,,True,True,SimpleHelp - SimpleHelp,[CISA KEV / Ransomware] SimpleHelp Path Traversal Vulnerability,CISA KEV
+2026-04-24T00:00:00.000Z,CVE-2024-57726,70,CRITICAL,,,,True,True,SimpleHelp - SimpleHelp,[CISA KEV / Ransomware] SimpleHelp Missing Authorization Vulnerability,CISA KEV
+2026-04-23T00:00:00.000Z,CVE-2026-39987,65,CRITICAL,,,,True,False,Marimo - Marimo,[CISA KEV] Marimo Remote Code Execution Vulnerability,CISA KEV
+2026-04-22T00:00:00.000Z,CVE-2026-33825,70,CRITICAL,,,,True,True,Microsoft - Defender,[CISA KEV / Ransomware] Microsoft Defender Insufficient Granularity of Access Control Vulnerability,CISA KEV
+2026-04-20T00:00:00.000Z,CVE-2026-20133,55,HIGH,,,,True,False,Cisco - Catalyst SD-WAN Manager,[CISA KEV] Cisco Catalyst SD-WAN Manager Exposure of Sensitive Information to an Unauthorized Actor Vulnerability,CISA KEV
+2026-04-20T00:00:00.000Z,CVE-2026-20128,55,HIGH,,,,True,False,Cisco - Catalyst SD-WAN Manager,[CISA KEV] Cisco Catalyst SD-WAN Manager Storing Passwords in a Recoverable Format Vulnerability,CISA KEV
+2026-04-20T00:00:00.000Z,CVE-2026-20122,55,HIGH,,,,True,False,Cisco - Catalyst SD-WAN Manager,[CISA KEV] Cisco Catalyst SD-WAN Manager Incorrect Use of Privileged APIs Vulnerability,CISA KEV
+2026-04-20T00:00:00.000Z,CVE-2025-48700,55,HIGH,,,,True,False,Synacor - Zimbra Collaboration Suite (ZCS),[CISA KEV] Synacor Zimbra Collaboration Suite (ZCS) Cross-site Scripting Vulnerability,CISA KEV
+2026-04-20T00:00:00.000Z,CVE-2025-32975,55,HIGH,,,,True,False,Quest - KACE Systems Management Appliance (SMA),[CISA KEV] Quest KACE Systems Management Appliance (SMA) Improper Authentication Vulnerability,CISA KEV
+2026-04-20T00:00:00.000Z,CVE-2025-2749,55,HIGH,,,,True,False,Kentico - Kentico Xperience,[CISA KEV] Kentico Xperience Path Traversal Vulnerability,CISA KEV
+2026-04-20T00:00:00.000Z,CVE-2024-27199,70,CRITICAL,,,,True,True,JetBrains - TeamCity,[CISA KEV / Ransomware] JetBrains TeamCity Relative Path Traversal Vulnerability,CISA KEV
+2026-04-20T00:00:00.000Z,CVE-2023-27351,70,CRITICAL,,,,True,True,PaperCut - NG/MF,[CISA KEV / Ransomware] PaperCut NG/MF Improper Authentication Vulnerability,CISA KEV
+2026-04-16T00:00:00.000Z,CVE-2026-34197,55,HIGH,,,,True,False,Apache - ActiveMQ,[CISA KEV] Apache ActiveMQ Improper Input Validation Vulnerability,CISA KEV
+2026-04-14T00:00:00.000Z,CVE-2026-32201,55,HIGH,,,,True,False,Microsoft - SharePoint Server,[CISA KEV] Microsoft SharePoint Server Improper Input Validation Vulnerability,CISA KEV
+2026-04-14T00:00:00.000Z,CVE-2009-0238,65,CRITICAL,,,,True,False,Microsoft - Office,[CISA KEV] Microsoft Office Remote Code Execution,CISA KEV
+2026-04-13T00:00:00.000Z,CVE-2026-34621,55,HIGH,,,,True,False,Adobe - Acrobat and Reader,[CISA KEV] Adobe Acrobat and Reader Prototype Pollution Vulnerability,CISA KEV
+2026-04-13T00:00:00.000Z,CVE-2026-21643,65,CRITICAL,,,,True,False,Fortinet - FortiClient EMS,[CISA KEV] Fortinet FortiClient EMS SQL Injection Vulnerability,CISA KEV
+2026-04-13T00:00:00.000Z,CVE-2025-60710,70,CRITICAL,,,,True,True,Microsoft - Windows,[CISA KEV / Ransomware] Microsoft Windows Link Following Vulnerability,CISA KEV
+2026-04-13T00:00:00.000Z,CVE-2023-36424,55,HIGH,,,,True,False,Microsoft - Windows,[CISA KEV] Microsoft Windows Out-of-Bounds Read Vulnerability,CISA KEV
+2026-04-13T00:00:00.000Z,CVE-2023-21529,80,CRITICAL,,,,True,True,Microsoft - Exchange Server,[CISA KEV / Ransomware] Microsoft Exchange Server Deserialization of Untrusted Data Vulnerability,CISA KEV
+2026-04-13T00:00:00.000Z,CVE-2020-9715,65,CRITICAL,,,,True,False,Adobe - Acrobat,[CISA KEV] Adobe Acrobat Use-After-Free Vulnerability,CISA KEV
+2026-04-13T00:00:00.000Z,CVE-2012-1854,55,HIGH,,,,True,False,Microsoft - Visual Basic for Applications (VBA),[CISA KEV] Microsoft Visual Basic for Applications Insecure Library Loading Vulnerability,CISA KEV
+2026-04-08T00:00:00.000Z,CVE-2026-1340,65,CRITICAL,,,,True,False,Ivanti - Endpoint Manager Mobile (EPMM),[CISA KEV] Ivanti Endpoint Manager Mobile (EPMM) Code Injection Vulnerability,CISA KEV
+2026-04-06T00:00:00.000Z,CVE-2026-35616,55,HIGH,,,,True,False,Fortinet - FortiClient EMS,[CISA KEV] Fortinet FortiClient EMS Improper Access Control Vulnerability,CISA KEV
+2026-04-02T00:00:00.000Z,CVE-2026-3502,55,HIGH,,,,True,False,TrueConf - Client,[CISA KEV] TrueConf Client Download of Code Without Integrity Check Vulnerability,CISA KEV
+2026-04-01T00:00:00.000Z,CVE-2026-5281,65,CRITICAL,,,,True,False,Google - Dawn,[CISA KEV] Google Dawn Use-After-Free Vulnerability,CISA KEV
+2026-03-30T00:00:00.000Z,CVE-2026-3055,55,HIGH,,,,True,False,Citrix - NetScaler,[CISA KEV] Citrix NetScaler Out-of-Bounds Read Vulnerability,CISA KEV
+2026-03-27T00:00:00.000Z,CVE-2025-53521,65,CRITICAL,,,,True,False,F5 - BIG-IP,[CISA KEV] F5 BIG-IP Stack-Based Buffer Overflow Vulnerability,CISA KEV
+2026-03-26T00:00:00.000Z,CVE-2026-33634,55,HIGH,,,,True,False,Aquasecurity - Trivy,[CISA KEV] Aquasecurity Trivy Embedded Malicious Code Vulnerability,CISA KEV
+2026-03-25T00:00:00.000Z,CVE-2026-33017,65,CRITICAL,,,,True,False,Langflow - Langflow,[CISA KEV] Langflow Code Injection Vulnerability,CISA KEV
+2026-03-20T00:00:00.000Z,CVE-2025-54068,65,CRITICAL,,,,True,False,Laravel - Livewire,[CISA KEV] Laravel Livewire Code Injection Vulnerability,CISA KEV
+2026-03-20T00:00:00.000Z,CVE-2025-43520,65,CRITICAL,,,,True,False,Apple - Multiple Products,[CISA KEV] Apple Multiple Products Classic Buffer Overflow Vulnerability,CISA KEV
+2026-03-20T00:00:00.000Z,CVE-2025-43510,55,HIGH,,,,True,False,Apple - Multiple Products,[CISA KEV] Apple Multiple Products Improper Locking Vulnerability,CISA KEV
+2026-03-20T00:00:00.000Z,CVE-2025-32432,65,CRITICAL,,,,True,False,Craft CMS - Craft CMS,[CISA KEV] Craft CMS Code Injection Vulnerability,CISA KEV
+2026-03-20T00:00:00.000Z,CVE-2025-31277,65,CRITICAL,,,,True,False,Apple - Multiple Products,[CISA KEV] Apple Multiple Products Buffer Overflow Vulnerability,CISA KEV
+2026-03-19T00:00:00.000Z,CVE-2026-20131,80,CRITICAL,,,,True,True,Cisco - Secure Firewall Management Center (FMC),[CISA KEV / Ransomware] Cisco Secure Firewall Management Center (FMC) Software and Cisco Security Cloud Control (SCC) Firewall Management Deserialization of Untrusted Data Vulne...,CISA KEV
+2026-03-18T00:00:00.000Z,CVE-2026-20963,65,CRITICAL,,,,True,False,Microsoft - SharePoint,[CISA KEV] Microsoft SharePoint Deserialization of Untrusted Data Vulnerability,CISA KEV
+2026-03-18T00:00:00.000Z,CVE-2025-66376,55,HIGH,,,,True,False,Synacor - Zimbra Collaboration Suite (ZCS),[CISA KEV] Synacor Zimbra Collaboration Suite (ZCS) Cross-Site Scripting Vulnerability,CISA KEV
+2026-03-16T00:00:00.000Z,CVE-2025-47813,55,HIGH,,,,True,False,Wing FTP Server - Wing FTP Server,[CISA KEV] Wing FTP Server Information Disclosure Vulnerability,CISA KEV
+2026-03-13T00:00:00.000Z,CVE-2026-3910,55,HIGH,,,,True,False,Google - Chromium V8,[CISA KEV] Google Chromium V8 Improper Restriction of Operations Within the Bounds of a Memory Buffer Vulnerability,CISA KEV
+2026-03-13T00:00:00.000Z,CVE-2026-3909,55,HIGH,,,,True,False,Google - Skia,[CISA KEV] Google Skia Out-of-Bounds Write Vulnerability,CISA KEV
+2026-03-11T00:00:00.000Z,CVE-2025-68613,55,HIGH,,,,True,False,n8n - n8n,[CISA KEV] n8n Improper Control of Dynamically-Managed Code Resources Vulnerability,CISA KEV
+2026-03-09T00:00:00.000Z,CVE-2026-1603,65,CRITICAL,,,,True,False,Ivanti - Endpoint Manager (EPM),[CISA KEV] Ivanti Endpoint Manager (EPM) Authentication Bypass Vulnerability,CISA KEV
+2026-03-09T00:00:00.000Z,CVE-2025-26399,80,CRITICAL,,,,True,True,SolarWinds - Web Help Desk,[CISA KEV / Ransomware] SolarWinds Web Help Desk Deserialization of Untrusted Data Vulnerability,CISA KEV
+2026-03-09T00:00:00.000Z,CVE-2021-22054,55,HIGH,,,,True,False,Omnissa - Workspace One UEM,[CISA KEV] Omnissa Workspace ONE Server-Side Request Forgery,CISA KEV
+2026-03-05T00:00:00.000Z,CVE-2023-43000,65,CRITICAL,,,,True,False,Apple - Multiple Products,[CISA KEV] Apple Multiple products Use-After-Free Vulnerability,CISA KEV
+2026-03-05T00:00:00.000Z,CVE-2023-41974,65,CRITICAL,,,,True,False,Apple - iOS and iPadOS,[CISA KEV] Apple iOS and iPadOS Use-After-Free Vulnerability,CISA KEV
+2026-03-05T00:00:00.000Z,CVE-2021-30952,55,HIGH,,,,True,False,Apple - Multiple Products,[CISA KEV] Apple Multiple Products Integer Overflow or Wraparound Vulnerability,CISA KEV
+2026-03-05T00:00:00.000Z,CVE-2021-22681,55,HIGH,,,,True,False,Rockwell - Multiple Products,[CISA KEV] Rockwell Multiple Products Insufficient Protected Credentials Vulnerability,CISA KEV
+2026-03-05T00:00:00.000Z,CVE-2017-7921,55,HIGH,,,,True,False,Hikvision - Multiple Products,[CISA KEV] Hikvision Multiple Products Improper Authentication Vulnerability,CISA KEV
+2026-03-03T00:00:00.000Z,CVE-2026-22719,65,CRITICAL,,,,True,False,Broadcom - VMware Aria Operations,[CISA KEV] Broadcom VMware Aria Operations Command Injection Vulnerability,CISA KEV
+2026-03-03T00:00:00.000Z,CVE-2026-21385,65,CRITICAL,,,,True,False,Qualcomm - Multiple Chipsets,[CISA KEV] Qualcomm Multiple Chipsets Memory Corruption Vulnerability,CISA KEV
+2026-02-25T00:00:00.000Z,CVE-2026-20127,65,CRITICAL,,,,True,False,Cisco - Catalyst SD-WAN Controller and Manager,[CISA KEV] Cisco Catalyst SD-WAN Controller and Manager Authentication Bypass Vulnerability,CISA KEV
+2026-02-25T00:00:00.000Z,CVE-2022-20775,55,HIGH,,,,True,False,Cisco - SD-WAN,[CISA KEV] Cisco SD-WAN Path Traversal Vulnerability,CISA KEV
+2026-02-24T00:00:00.000Z,CVE-2026-25108,65,CRITICAL,,,,True,False,Soliton Systems K.K - FileZen,[CISA KEV] Soliton Systems K.K FileZen OS Command Injection Vulnerability,CISA KEV
+2026-02-20T00:00:00.000Z,CVE-2025-68461,55,HIGH,,,,True,False,Roundcube - Webmail,[CISA KEV] RoundCube Webmail Cross-site Scripting Vulnerability,CISA KEV
+2026-02-20T00:00:00.000Z,CVE-2025-49113,65,CRITICAL,,,,True,False,Roundcube - Webmail,[CISA KEV] RoundCube Webmail Deserialization of Untrusted Data Vulnerability,CISA KEV
+2026-02-18T00:00:00.000Z,CVE-2026-22769,55,HIGH,,,,True,False,Dell - RecoverPoint for Virtual Machines (RP4VMs),[CISA KEV] Dell RecoverPoint for Virtual Machines (RP4VMs) Use of Hard-coded Credentials Vulnerability,CISA KEV
+2026-02-18T00:00:00.000Z,CVE-2021-22175,55,HIGH,,,,True,False,GitLab - GitLab,[CISA KEV] GitLab Server-Side Request Forgery (SSRF) Vulnerability,CISA KEV
+2026-02-17T00:00:00.000Z,CVE-2026-2441,65,CRITICAL,,,,True,False,Google - Chromium,[CISA KEV] Google Chromium CSS Use-After-Free Vulnerability,CISA KEV
+2026-02-17T00:00:00.000Z,CVE-2024-7694,70,CRITICAL,,,,True,True,TeamT5 - ThreatSonar Anti-Ransomware,[CISA KEV] TeamT5 ThreatSonar Anti-Ransomware Unrestricted Upload of File with Dangerous Type Vulnerability,CISA KEV
+2026-02-17T00:00:00.000Z,CVE-2020-7796,55,HIGH,,,,True,False,Synacor - Zimbra Collaboration Suite,[CISA KEV] Synacor Zimbra Collaboration Suite (ZCS) Server-Side Request Forgery Vulnerability,CISA KEV
+2026-02-17T00:00:00.000Z,CVE-2008-0015,65,CRITICAL,,,,True,False,Microsoft - Windows,[CISA KEV] Microsoft Windows Video ActiveX Control Remote Code Execution Vulnerability,CISA KEV
+2026-02-13T00:00:00.000Z,CVE-2026-1731,80,CRITICAL,,,,True,True,BeyondTrust - Remote Support (RS) and Privileged Remote Access (PRA),[CISA KEV / Ransomware] BeyondTrust Remote Support (RS) and Privileged Remote Access (PRA) OS Command Injection Vulnerability,CISA KEV
+2026-02-12T00:00:00.000Z,CVE-2026-20700,65,CRITICAL,,,,True,False,Apple - Multiple Products,[CISA KEV] Apple Multiple Buffer Overflow Vulnerability,CISA KEV
+2026-02-12T00:00:00.000Z,CVE-2025-40536,55,HIGH,,,,True,False,SolarWinds - Web Help Desk,[CISA KEV] SolarWinds Web Help Desk Security Control Bypass Vulnerability,CISA KEV
+2026-02-12T00:00:00.000Z,CVE-2025-15556,55,HIGH,,,,True,False,Notepad++ - Notepad++,[CISA KEV] Notepad++ Download of Code Without Integrity Check Vulnerability,CISA KEV
+2026-02-12T00:00:00.000Z,CVE-2024-43468,65,CRITICAL,,,,True,False,Microsoft - Configuration Manager,[CISA KEV] Microsoft Configuration Manager SQL Injection Vulnerability,CISA KEV
+2026-02-10T00:00:00.000Z,CVE-2026-21533,55,HIGH,,,,True,False,Microsoft - Windows,[CISA KEV] Microsoft Windows Improper Privilege Management Vulnerability,CISA KEV
+2026-02-10T00:00:00.000Z,CVE-2026-21525,55,HIGH,,,,True,False,Microsoft - Windows,[CISA KEV] Microsoft Windows NULL Pointer Dereference Vulnerability,CISA KEV
+2026-02-10T00:00:00.000Z,CVE-2026-21519,55,HIGH,,,,True,False,Microsoft - Windows,[CISA KEV] Microsoft Windows Type Confusion Vulnerability,CISA KEV
+2026-02-10T00:00:00.000Z,CVE-2026-21514,55,HIGH,,,,True,False,Microsoft - Office,[CISA KEV] Microsoft Office Word Reliance on Untrusted Inputs in a Security Decision Vulnerability,CISA KEV
+2026-02-10T00:00:00.000Z,CVE-2026-21513,55,HIGH,,,,True,False,Microsoft - Windows,[CISA KEV] Microsoft MSHTML Framework Protection Mechanism Failure Vulnerability,CISA KEV
+2026-02-10T00:00:00.000Z,CVE-2026-21510,55,HIGH,,,,True,False,Microsoft - Windows,[CISA KEV] Microsoft Windows Shell Protection Mechanism Failure Vulnerability,CISA KEV
+2026-02-05T00:00:00.000Z,CVE-2026-24423,70,CRITICAL,,,,True,True,SmarterTools - SmarterMail,[CISA KEV / Ransomware] SmarterTools SmarterMail Missing Authentication for Critical Function Vulnerability,CISA KEV
+2026-02-05T00:00:00.000Z,CVE-2025-11953,65,CRITICAL,,,,True,False,React Native Community - CLI,[CISA KEV] React Native Community CLI OS Command Injection Vulnerability,CISA KEV
+2026-02-03T00:00:00.000Z,CVE-2025-64328,65,CRITICAL,,,,True,False,Sangoma - FreePBX,[CISA KEV] Sangoma FreePBX OS Command Injection Vulnerability,CISA KEV
+2026-02-03T00:00:00.000Z,CVE-2025-40551,65,CRITICAL,,,,True,False,SolarWinds - Web Help Desk,[CISA KEV] SolarWinds Web Help Desk Deserialization of Untrusted Data Vulnerability,CISA KEV
+2026-02-03T00:00:00.000Z,CVE-2021-39935,55,HIGH,,,,True,False,GitLab - Community and Enterprise Editions,[CISA KEV] GitLab Community and Enterprise Editions Server-Side Request Forgery (SSRF) Vulnerability,CISA KEV
+2026-02-03T00:00:00.000Z,CVE-2019-19006,55,HIGH,,,,True,False,Sangoma - FreePBX,[CISA KEV] Sangoma FreePBX Improper Authentication Vulnerability,CISA KEV
+2026-01-29T00:00:00.000Z,CVE-2026-1281,65,CRITICAL,,,,True,False,Ivanti - Endpoint Manager Mobile (EPMM),[CISA KEV] Ivanti Endpoint Manager Mobile (EPMM) Code Injection Vulnerability,CISA KEV
 2026-01-27T00:00:00.000Z,CVE-2026-24858,65,CRITICAL,,,,True,False,Fortinet - Multiple Products,[CISA KEV] Fortinet Multiple Products Authentication Bypass Using an Alternate Path or Channel Vulnerability,CISA KEV
 2026-01-26T00:00:00.000Z,CVE-2026-24061,55,HIGH,,,,True,False,GNU - InetUtils,[CISA KEV] GNU InetUtils Argument Injection Vulnerability,CISA KEV
 2026-01-26T00:00:00.000Z,CVE-2026-23760,80,CRITICAL,,,,True,True,SmarterTools - SmarterMail,[CISA KEV / Ransomware] SmarterTools SmarterMail Authentication Bypass Using an Alternate Path or Channel Vulnerability,CISA KEV
