@@ -1,5 +1,4 @@
 reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,cisa_kev,known_ransomware,affected_systems,title,source
-2026-12-30T19:18:45.000Z,CVE-2026-162663,40,HIGH,9.1,,,False,False,Aralez,[NVD CVSS 9.1] Aralez before 0.96.2 contains an incorrect authorization vulnerability in ForwardAuth::validate() that sets X-Forwarded-Uri to the auth endpoint path instead of t...,NVD
 2026-12-30T18:19:24.000Z,CVE-2026-162192,40,HIGH,9.1,,,False,False,A weakness has been identified in Tenda AC6,[NVD CVSS 9.1] A weakness has been identified in Tenda AC6 15.03.05.19/15.03.05.20,NVD
 2026-12-30T17:18:20.000Z,CVE-2026-71999,45,HIGH,9.8,,,False,False,Robustel M1200 firmware,[NVD CVSS 9.8] Robustel M1200 firmware before 5.3.7 contains an OS command injection vulnerability in the /weblogin endpoint that allows unauthenticated remote attackers to exec...,NVD
 2026-12-30T16:19:26.000Z,CVE-2026-162585,45,HIGH,9.8,,,False,False,Ycode,[NVD CVSS 9.8] Ycode before 1.45.11 contains a missing authorization vulnerability that allows unauthenticated attackers to gain designer access because resolveRole() in lib/rol...,NVD
@@ -73,7 +72,7 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-12-17T00:00:00.000Z,CVE-2026-154269,80,CRITICAL,,0.23955,0.9796,True,False,Drupal - Core,[CISA KEV] Drupal Core Missing Authorization Vulnerability,CISA KEV
 2026-12-17T00:00:00.000Z,CVE-2026-151754,85,CRITICAL,,0.07256,0.9468,True,False,Barracuda Networks - Email Security Gateway (ESG),[CISA KEV] Barracuda Email Security Gateway OS Command Injection Vulnerability,CISA KEV
 2026-12-17T00:00:00.000Z,CVE-2026-133146,70,CRITICAL,,0.02874,0.8767,True,False,Ping Identity - PingAM,[CISA KEV] Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability,CISA KEV
-2026-12-16T21:22:31.000Z,CVE-2026-28706,40,HIGH,9.1,0.00541,0.4682,False,False,See NVD advisory,[NVD CVSS 9.1] An unsafe default password exists for the Linux root user of Econolite Cobalt 03.02.20,NVD
+2026-12-16T21:22:31.000Z,CVE-2026-28706,35,MEDIUM,9.1,0.00541,0.4682,False,False,See NVD advisory,[NVD CVSS 9.1] An unsafe default password exists for the Linux root user of Econolite Cobalt 03.02.20,NVD
 2026-12-16T00:00:00.000Z,CVE-2026-86934,70,CRITICAL,,0.10487,0.9602,True,False,Claris - FileMaker Server,[CISA KEV] Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability,CISA KEV
 2026-12-16T00:00:00.000Z,CVE-2026-58073,75,CRITICAL,,0.0163,0.7774,True,False,Veeam - Service Provider Console,[CISA KEV] Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability,CISA KEV
 2026-12-16T00:00:00.000Z,CVE-2026-58072,65,CRITICAL,,0.01444,0.749,True,False,Veeam - Service Provider Console,[CISA KEV] Veeam Service Provider Console Path Traversal Vulnerability,CISA KEV
@@ -499,7 +498,7 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-02-05T00:00:00.000Z,CVE-2025-11953,85,CRITICAL,,0.95433,0.9987,True,False,React Native Community - CLI,[CISA KEV] React Native Community CLI OS Command Injection Vulnerability,CISA KEV
 2026-02-03T00:00:00.000Z,CVE-2025-64328,85,CRITICAL,,0.95941,0.9987,True,False,Sangoma - FreePBX,[CISA KEV] Sangoma FreePBX OS Command Injection Vulnerability,CISA KEV
 2026-02-03T00:00:00.000Z,CVE-2025-40551,85,CRITICAL,,0.85449,0.9973,True,False,SolarWinds - Web Help Desk,[CISA KEV] SolarWinds Web Help Desk Deserialization of Untrusted Data Vulnerability,CISA KEV
-2026-02-03T00:00:00.000Z,CVE-2021-39935,55,HIGH,,,,True,False,GitLab - Community and Enterprise Editions,[CISA KEV] GitLab Community and Enterprise Editions Server-Side Request Forgery (SSRF) Vulnerability,CISA KEV
+2026-02-03T00:00:00.000Z,CVE-2021-39935,70,CRITICAL,,0.3614,0.9857,True,False,GitLab - Community and Enterprise Editions,[CISA KEV] GitLab Community and Enterprise Editions Server-Side Request Forgery (SSRF) Vulnerability,CISA KEV
 2026-02-03T00:00:00.000Z,CVE-2019-19006,55,HIGH,,,,True,False,Sangoma - FreePBX,[CISA KEV] Sangoma FreePBX Improper Authentication Vulnerability,CISA KEV
 2026-01-29T00:00:00.000Z,CVE-2026-1281,65,CRITICAL,,,,True,False,Ivanti - Endpoint Manager Mobile (EPMM),[CISA KEV] Ivanti Endpoint Manager Mobile (EPMM) Code Injection Vulnerability,CISA KEV
 2026-01-27T00:00:00.000Z,CVE-2026-24858,65,CRITICAL,,,,True,False,Fortinet - Multiple Products,[CISA KEV] Fortinet Multiple Products Authentication Bypass Using an Alternate Path or Channel Vulnerability,CISA KEV
