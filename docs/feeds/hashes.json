@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-30T23:47:35.000Z",
-  "count": 2950,
+  "updated_utc": "2026-12-30T23:53:04.000Z",
+  "count": 2963,
   "items": [
     {
       "reported_time": "2026-12-30 23:45:41 UTC",
@@ -8,14 +8,14 @@
       "hash_type": "SHA256",
       "hash": "e943f51a5c1c29776a920bfcb21345dafef94cd8e71c449b6d83193537457a7c",
       "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Unclassified malware sample (elf, file: e943f51a5c1c29776a920bfcb21345dafef94cd8e71c449b6d83193537457a7c) [tags: arm, elf, honeypot, telnet]",
+      "reason": "MalwareBazaar: Mirai malware sample (elf, file: e943f51a5c1c29776a920bfcb21345dafef94cd8e71c449b6d83193537457a7c) [tags: arm, elf, honeypot, Mirai]",
       "tags": [
         "arm",
         "elf",
         "honeypot",
-        "telnet"
+        "Mirai"
       ],
-      "confidence_tier": "LOW"
+      "confidence_tier": "HIGH"
     },
     {
       "reported_time": "2026-12-30 23:45:41 UTC",
@@ -23,14 +23,14 @@
       "hash_type": "MD5",
       "hash": "7511cb9e61f75c1d3be97a7db1597349",
       "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Unclassified malware sample (elf, file: e943f51a5c1c29776a920bfcb21345dafef94cd8e71c449b6d83193537457a7c) [tags: arm, elf, honeypot, telnet]",
+      "reason": "MalwareBazaar: Mirai malware sample (elf, file: e943f51a5c1c29776a920bfcb21345dafef94cd8e71c449b6d83193537457a7c) [tags: arm, elf, honeypot, Mirai]",
       "tags": [
         "arm",
         "elf",
         "honeypot",
-        "telnet"
+        "Mirai"
       ],
-      "confidence_tier": "LOW"
+      "confidence_tier": "HIGH"
     },
     {
       "reported_time": "2026-12-30 23:45:13 UTC",
@@ -122,12 +122,13 @@
       "hash_type": "MD5",
       "hash": "f3568862c81cbc1c971119db9d299aa5",
       "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Unclassified malware sample (elf, file: splarm7) [tags: elf, Torii]",
+      "reason": "MalwareBazaar: Mirai malware sample (elf, file: splarm7) [tags: elf, Mirai, Torii]",
       "tags": [
         "elf",
+        "Mirai",
         "Torii"
       ],
-      "confidence_tier": "LOW"
+      "confidence_tier": "HIGH"
     },
     {
       "reported_time": "2026-12-30 23:38:03 UTC",
@@ -135,12 +136,13 @@
       "hash_type": "SHA256",
       "hash": "512d7f03f2ef7fd42ae284c6419a086d61547296ef4fce6ba2bb78473d379293",
       "source": "MalwareBazaar",
-      "reason": "MalwareBazaar: Unclassified malware sample (elf, file: splarm7) [tags: elf, Torii]",
+      "reason": "MalwareBazaar: Mirai malware sample (elf, file: splarm7) [tags: elf, Mirai, Torii]",
       "tags": [
         "elf",
+        "Mirai",
         "Torii"
       ],
-      "confidence_tier": "LOW"
+      "confidence_tier": "HIGH"
     },
     {
       "reported_time": "2026-12-30 23:37:26 UTC",
@@ -465,6 +467,32 @@
       "hash": "6b15e017da70291121c838849d18b6b2895a79cbb0221ee478da6bd7c75d48ca",
       "source": "MalwareBazaar",
       "reason": "MalwareBazaar: Unclassified malware sample (vbs, file: Order_Confirmation_628995.vbs) [tags: Arechclient2, vbs]",
+      "tags": [
+        "Arechclient2",
+        "vbs"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-30 23:15:34 UTC",
+      "reported_time_iso": "2026-12-30T23:15:34.000Z",
+      "hash_type": "SHA1",
+      "hash": "4717c7390d8be83f121a0538f2b513ea4af75ed0",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (vbs, file: Order_Confirmation_628995.vbs) [tags: Arechclient2, vbs]",
+      "tags": [
+        "Arechclient2",
+        "vbs"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-30 23:15:32 UTC",
+      "reported_time_iso": "2026-12-30T23:15:32.000Z",
+      "hash_type": "SHA1",
+      "hash": "ad750c2b3b5132998532d0192f80cf48d0173a49",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (vbs, file: Order_Confirmation_628997.vbs) [tags: Arechclient2, vbs]",
       "tags": [
         "Arechclient2",
         "vbs"
@@ -1033,6 +1061,19 @@
     {
       "reported_time": "2026-12-30 23:14:44 UTC",
       "reported_time_iso": "2026-12-30T23:14:44.000Z",
+      "hash_type": "SHA1",
+      "hash": "631a59149bcdfc2fb4f182561012407d32848b8f",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (vbs, file: Order_Confirmation_628978.vbs) [tags: Arechclient2, vbs]",
+      "tags": [
+        "Arechclient2",
+        "vbs"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-30 23:14:44 UTC",
+      "reported_time_iso": "2026-12-30T23:14:44.000Z",
       "hash_type": "MD5",
       "hash": "23c6873f43f1e33edc5f4198a79f7a6d",
       "source": "MalwareBazaar",
@@ -1096,6 +1137,19 @@
       "confidence_tier": "LOW"
     },
     {
+      "reported_time": "2026-12-30 23:14:42 UTC",
+      "reported_time_iso": "2026-12-30T23:14:42.000Z",
+      "hash_type": "SHA1",
+      "hash": "4e4e9b46fb8240f314535cb428da77c2f367e190",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (vbs, file: Order_Confirmation_628976.vbs) [tags: Arechclient2, vbs]",
+      "tags": [
+        "Arechclient2",
+        "vbs"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
       "reported_time": "2026-12-30 23:14:41 UTC",
       "reported_time_iso": "2026-12-30T23:14:41.000Z",
       "hash_type": "MD5",
@@ -1124,6 +1178,19 @@
     {
       "reported_time": "2026-12-30 23:14:40 UTC",
       "reported_time_iso": "2026-12-30T23:14:40.000Z",
+      "hash_type": "SHA1",
+      "hash": "ff96e217d71f19987d7762441390edc7676393f9",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (vbs, file: Order_Confirmation_628974.vbs) [tags: Arechclient2, vbs]",
+      "tags": [
+        "Arechclient2",
+        "vbs"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-30 23:14:40 UTC",
+      "reported_time_iso": "2026-12-30T23:14:40.000Z",
       "hash_type": "MD5",
       "hash": "97f4e6bf2d420d437e798032a645f134",
       "source": "MalwareBazaar",
@@ -1141,6 +1208,19 @@
       "hash": "6d8a313874e8754dc7210c95bd6798fe7c50eba687dea21bd33a264de2a720d7",
       "source": "MalwareBazaar",
       "reason": "MalwareBazaar: Unclassified malware sample (vbs, file: Order_Confirmation_628974.vbs) [tags: Arechclient2, vbs]",
+      "tags": [
+        "Arechclient2",
+        "vbs"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-30 23:14:39 UTC",
+      "reported_time_iso": "2026-12-30T23:14:39.000Z",
+      "hash_type": "SHA1",
+      "hash": "e7fb2697d7e2b537f99861ede25cd940f5cd36e2",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (vbs, file: Order_Confirmation_628972.vbs) [tags: Arechclient2, vbs]",
       "tags": [
         "Arechclient2",
         "vbs"
@@ -1204,6 +1284,19 @@
       "reported_time_iso": "2026-12-30T23:14:38.000Z",
       "hash_type": "MD5",
       "hash": "e4faef954af8deae19cd134a7a7780d6",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (vbs, file: Order_Confirmation_628971.vbs) [tags: Arechclient2, vbs]",
+      "tags": [
+        "Arechclient2",
+        "vbs"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-30 23:14:38 UTC",
+      "reported_time_iso": "2026-12-30T23:14:38.000Z",
+      "hash_type": "SHA1",
+      "hash": "a516d67f104b3f421eeb6330bb4fce4b6a6e700d",
       "source": "MalwareBazaar",
       "reason": "MalwareBazaar: Unclassified malware sample (vbs, file: Order_Confirmation_628971.vbs) [tags: Arechclient2, vbs]",
       "tags": [
@@ -1284,6 +1377,19 @@
       "hash": "e0e8889d32d8a91bcef48d651b51b8e4",
       "source": "MalwareBazaar",
       "reason": "MalwareBazaar: Unclassified malware sample (vbs, file: Order_Confirmation_628969.vbs) [tags: Arechclient2, vbs]",
+      "tags": [
+        "Arechclient2",
+        "vbs"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-30 23:14:32 UTC",
+      "reported_time_iso": "2026-12-30T23:14:32.000Z",
+      "hash_type": "SHA1",
+      "hash": "bc6f6c0cb1cead1ac3ce7dbc5964fbec88810382",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (vbs, file: Order_Confirmation_628968.vbs) [tags: Arechclient2, vbs]",
       "tags": [
         "Arechclient2",
         "vbs"
@@ -2058,6 +2164,19 @@
       "confidence_tier": "LOW"
     },
     {
+      "reported_time": "2026-12-30 23:13:40 UTC",
+      "reported_time_iso": "2026-12-30T23:13:40.000Z",
+      "hash_type": "SHA1",
+      "hash": "2e1d52837013ccd3fb6be95b9dec94e303f98e38",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (vbs, file: Order_Confirmation_628943.vbs) [tags: Arechclient2, vbs]",
+      "tags": [
+        "Arechclient2",
+        "vbs"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
       "reported_time": "2026-12-30 23:13:39 UTC",
       "reported_time_iso": "2026-12-30T23:13:39.000Z",
       "hash_type": "MD5",
@@ -2320,6 +2439,19 @@
     {
       "reported_time": "2026-12-30 23:12:56 UTC",
       "reported_time_iso": "2026-12-30T23:12:56.000Z",
+      "hash_type": "SHA1",
+      "hash": "b38594e35b1e3930be16c05f3ea1fd487ebc6cc1",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (vbs, file: Order_Confirmation_628903.vbs) [tags: Arechclient2, vbs]",
+      "tags": [
+        "Arechclient2",
+        "vbs"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-30 23:12:56 UTC",
+      "reported_time_iso": "2026-12-30T23:12:56.000Z",
       "hash_type": "SHA256",
       "hash": "63a34395c78f44cff13691661273993a63d1782dd1f0d1936c6015ea93f8fdd1",
       "source": "MalwareBazaar",
@@ -2530,6 +2662,19 @@
       "reported_time_iso": "2026-12-30T23:12:52.000Z",
       "hash_type": "MD5",
       "hash": "c8ad45a2bbc6c884ebb753b0f8862cdc",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (vbs, file: Order_Confirmation_628925.vbs) [tags: Arechclient2, vbs]",
+      "tags": [
+        "Arechclient2",
+        "vbs"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-30 23:12:52 UTC",
+      "reported_time_iso": "2026-12-30T23:12:52.000Z",
+      "hash_type": "SHA1",
+      "hash": "c31290a1a37e61aba75475cbabe84de597d2ea88",
       "source": "MalwareBazaar",
       "reason": "MalwareBazaar: Unclassified malware sample (vbs, file: Order_Confirmation_628925.vbs) [tags: Arechclient2, vbs]",
       "tags": [
@@ -2773,6 +2918,19 @@
       "confidence_tier": "LOW"
     },
     {
+      "reported_time": "2026-12-30 23:12:46 UTC",
+      "reported_time_iso": "2026-12-30T23:12:46.000Z",
+      "hash_type": "SHA1",
+      "hash": "32d8b8c2b8b3750456c0aabb456ade2f9bc028e0",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (vbs, file: Order_Confirmation_628919.vbs) [tags: Arechclient2, vbs]",
+      "tags": [
+        "Arechclient2",
+        "vbs"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
       "reported_time": "2026-12-30 23:12:45 UTC",
       "reported_time_iso": "2026-12-30T23:12:45.000Z",
       "hash_type": "MD5",
@@ -2829,6 +2987,19 @@
       "reported_time_iso": "2026-12-30T23:12:44.000Z",
       "hash_type": "SHA256",
       "hash": "653f8afa22c497d45d8de5e65d78d62f2916fff51d7e2ccae3575474f28b1b00",
+      "source": "MalwareBazaar",
+      "reason": "MalwareBazaar: Unclassified malware sample (vbs, file: Order_Confirmation_628917.vbs) [tags: Arechclient2, vbs]",
+      "tags": [
+        "Arechclient2",
+        "vbs"
+      ],
+      "confidence_tier": "LOW"
+    },
+    {
+      "reported_time": "2026-12-30 23:12:44 UTC",
+      "reported_time_iso": "2026-12-30T23:12:44.000Z",
+      "hash_type": "SHA1",
+      "hash": "3f9ae14f426e29d39287de2a4c3fc689dc8e856a",
       "source": "MalwareBazaar",
       "reason": "MalwareBazaar: Unclassified malware sample (vbs, file: Order_Confirmation_628917.vbs) [tags: Arechclient2, vbs]",
       "tags": [
