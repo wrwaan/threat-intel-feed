@@ -1,4 +1,7 @@
 reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,cisa_kev,known_ransomware,affected_systems,title,source
+2026-12-30T10:18:10.000Z,CVE-2026-162399,45,HIGH,9.8,,,False,False,Pacemaker clusters,"[NVD CVSS 9.8] A flaw was found in the redis resource agent in resource-agents, which is used to manage Redis or Valkey servers in Pacemaker clusters",NVD
+2026-12-30T10:18:09.000Z,CVE-2026-162122,45,HIGH,10.0,,,False,False,See NVD advisory,[NVD CVSS 10.0] A security vulnerability has been detected in Universidad de Chile SUCHAI Flight Software up to 3.0.0.rc-2,NVD
+2026-12-30T10:18:09.000Z,CVE-2026-162121,45,HIGH,10.0,,,False,False,A weakness has been identified in Mercury MAC1200R,[NVD CVSS 10.0] A weakness has been identified in Mercury MAC1200R 2.0_150228/2.0_161124,NVD
 2026-12-30T09:30:33.000Z,CVE-2026-162357,40,HIGH,9.0,,,False,False,See GHSA advisory,"[GHSA CVSS 9.0] A malicious actor with access to the network could, under certain conditions, exploit a Session...",GHSA
 2026-12-30T09:30:33.000Z,CVE-2026-162356,40,HIGH,9.6,,,False,False,See GHSA advisory,[GHSA CVSS 9.6] A malicious actor with access to the network and low privileges could exploit a Missing...,GHSA
 2026-12-30T09:30:33.000Z,CVE-2026-162355,40,HIGH,9.6,,,False,False,See GHSA advisory,[GHSA CVSS 9.6] A malicious actor with access to the network and low privileges could exploit an External Control...,GHSA
@@ -496,9 +499,9 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-09-25T00:00:00.000Z,CVE-2026-85103,70,CRITICAL,,0.04287,0.9166,True,False,Check Point - Quantum Security Gateway,[VulnCheck KEV] checkpoint quantum_security_management Heap-based Buffer Overflow,VulnCheck KEV
 2026-09-25T00:00:00.000Z,CVE-2026-67279,70,CRITICAL,,0.36657,0.9858,True,False,MikroTik - RouterOS,[CISA KEV] Mikrotik RouterOS Improper Enforcement of Behavioral Workflow Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-65660,75,CRITICAL,,0.09852,0.9582,True,False,Microsoft - SharePoint,[CISA KEV] Microsoft SharePoint Code Injection Vulnerability,CISA KEV
-2026-09-25T00:00:00.000Z,CVE-2026-62062,65,CRITICAL,,0.00189,0.0828,True,False,Elementor - Website Builder,[VulnCheck KEV] Elementor Website Builder Cross-Site Request Forgery (1 exploits),VulnCheck KEV
-2026-09-24T00:00:00.000Z,CVE-2026-97246,65,CRITICAL,,0.00208,0.1088,True,False,ShortPixel - image_optimizer,[VulnCheck KEV] ShortPixel image_optimizer Deserialization of Untrusted Data,VulnCheck KEV
-2026-09-24T00:00:00.000Z,CVE-2026-71362,75,CRITICAL,,0.91677,0.9982,True,False,Adobe - Commerce and Magento,[CISA KEV] Adobe Commerce and Magento Incorrect Authorization Vulnerability,CISA KEV
+2026-09-25T00:00:00.000Z,CVE-2026-62062,65,CRITICAL,,,,True,False,Elementor - Website Builder,[VulnCheck KEV] Elementor Website Builder Cross-Site Request Forgery (1 exploits),VulnCheck KEV
+2026-09-24T00:00:00.000Z,CVE-2026-97246,65,CRITICAL,,,,True,False,ShortPixel - image_optimizer,[VulnCheck KEV] ShortPixel image_optimizer Deserialization of Untrusted Data,VulnCheck KEV
+2026-09-24T00:00:00.000Z,CVE-2026-71362,55,HIGH,,,,True,False,Adobe - Commerce and Magento,[CISA KEV] Adobe Commerce and Magento Incorrect Authorization Vulnerability,CISA KEV
 2026-09-24T00:00:00.000Z,CVE-2026-5430,55,HIGH,,,,True,False,WSO2 - Multiple Products,[CISA KEV] WSO2 Multiple Products Path Traversal Vulnerability,CISA KEV
 2026-09-22T00:00:00.000Z,CVE-2026-94127,65,CRITICAL,,,,True,False,F5 - BIG-IP APM,[CISA KEV] F5 BIG-IP APM Heap-based Buffer Overflow Vulnerability,CISA KEV
 2026-09-22T00:00:00.000Z,CVE-2026-93952,55,HIGH,,,,True,False,Arista - VeloCloud Orchestrator,[CISA KEV] Arista VeloCloud Orchestrator Improper Input Validation Vulnerability,CISA KEV
