@@ -1,4 +1,14 @@
 reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,cisa_kev,known_ransomware,affected_systems,title,source
+2026-12-30T09:30:33.000Z,CVE-2026-162357,40,HIGH,9.0,,,False,False,See GHSA advisory,"[GHSA CVSS 9.0] A malicious actor with access to the network could, under certain conditions, exploit a Session...",GHSA
+2026-12-30T09:30:33.000Z,CVE-2026-162356,40,HIGH,9.6,,,False,False,See GHSA advisory,[GHSA CVSS 9.6] A malicious actor with access to the network and low privileges could exploit a Missing...,GHSA
+2026-12-30T09:30:33.000Z,CVE-2026-162355,40,HIGH,9.6,,,False,False,See GHSA advisory,[GHSA CVSS 9.6] A malicious actor with access to the network and low privileges could exploit an External Control...,GHSA
+2026-12-30T09:30:28.000Z,CVE-2026-159752,40,HIGH,9.3,,,False,False,an,[GHSA CVSS 9.3] Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')...,GHSA
+2026-12-30T09:30:28.000Z,CVE-2026-159735,40,HIGH,9.3,,,False,False,an,[GHSA CVSS 9.3] Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')...,GHSA
+2026-12-30T09:30:28.000Z,CVE-2026-159722,45,HIGH,9.8,,,False,False,Viszt,[GHSA CVSS 9.8] Deserialization of Untrusted Data vulnerability in Viszt Peter Csomagpontok es szallitasi cimkek...,GHSA
+2026-12-30T09:30:28.000Z,CVE-2026-159673,40,HIGH,9.3,,,False,False,an,[GHSA CVSS 9.3] Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')...,GHSA
+2026-12-30T09:30:27.000Z,CVE-2026-159675,40,HIGH,9.3,,,False,False,an,[GHSA CVSS 9.3] Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')...,GHSA
+2026-12-30T09:30:23.000Z,CVE-2026-157129,40,HIGH,9.3,,,False,False,an,[GHSA CVSS 9.3] Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')...,GHSA
+2026-12-30T09:30:21.000Z,CVE-2026-160458,45,HIGH,9.8,,,False,False,Cinc Server,"[GHSA CVSS 9.8] oc-id, the account-management web service in Cinc Server 14.14.1 through 15.x before 15.10.136,...",GHSA
 2026-12-30T00:30:53.000Z,CVE-2026-162164,40,HIGH,9.1,,,False,False,accounts,[GHSA CVSS 9.1] Meteor before 3.4.4 and 3.5 before 3.5.5 contains a NoSQL injection vulnerability in the accounts...,GHSA
 2026-12-30T00:30:49.000Z,CVE-2026-162152,30,MEDIUM,7.4,,,False,False,HasteHealth,[GHSA CVSS 7.4] HasteHealth before 0.135.1 contains an improper restriction of excessive authentication attempts...,GHSA
 2026-12-30T00:30:47.000Z,CVE-2026-162148,30,MEDIUM,7.4,,,False,False,Needle 3.1.0,[GHSA CVSS 7.4] Needle 3.1.0 before 3.5.3 and 4.0.0 before 4.0.1 contains an improper certificate validation...,GHSA
@@ -92,17 +102,7 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-12-28T18:32:50.000Z,CVE-2026-160826,35,MEDIUM,7.4,0.0112,0.6801,False,False,WonderCMS,[GHSA CVSS 7.4] WonderCMS before 3.7.2 contains an improper restriction of excessive authentication attempts...,GHSA
 2026-12-28T17:25:11.000Z,CVE-2026-160954,45,HIGH,9.8,0.00775,0.5759,False,False,SOGo,[NVD CVSS 9.8] SOGo 2.0.0 before 5.12.13 contains an sql injection vulnerability in recordForEntryWithID: in GCSSessionsFolder.m that allows unauthenticated attackers to inject...,NVD
 2026-12-28T15:32:02.000Z,CVE-2026-145722,45,HIGH,,0.01549,0.7659,False,False,mediation server,[GHSA CRITICAL] Local file inclusion in the mediation server of Systancia CyberElements Gate (formerly IPdiva)...,GHSA
-2026-12-28T15:32:02.000Z,CVE-2026-140889,40,HIGH,9.3,0.00413,0.3708,False,False,HCL,"[GHSA CVSS 9.3] In HCL Digital Experience and HCL Digital Experience Compose, Web Content Manager presentation...",GHSA
 2026-12-28T15:32:02.000Z,CVE-2026-140888,40,HIGH,9.0,0.00204,0.1023,False,False,HCL,[GHSA CVSS 9.0] Insufficient encryption controls in HCL Digital Experience Compose could enable user...,GHSA
-2026-12-28T15:32:01.000Z,CVE-2026-157948,40,HIGH,,0.00599,0.5005,False,False,Date,[GHSA CRITICAL] Joomla Extension - templaza.com - Unauthenticated SQL injection in the Date view in TZ Portfolio...,GHSA
-2026-12-28T15:31:58.000Z,CVE-2026-157923,40,HIGH,,0.00599,0.5005,False,False,Date,[GHSA CRITICAL] Joomla Extension - templaza.com - Unauthenticated SQL injection in the Date view in TZ Portfolio+...,GHSA
-2026-12-28T15:31:58.000Z,CVE-2026-154397,45,HIGH,9.8,0.0079,0.581,False,False,Apache,[GHSA CVSS 9.8] Arbitrary shell command execution vulnerability in Apache Perl. This issue affects Apache Perl...,GHSA
-2026-12-28T15:31:58.000Z,CVE-2026-151086,45,HIGH,9.8,0.00402,0.3601,False,False,Apache,[GHSA CVSS 9.8] Heap-based buffer overflow vulnerability in Apache Perl. This issue affects Apache Perl: from...,GHSA
-2026-12-28T15:31:58.000Z,CVE-2026-135460,40,HIGH,9.1,0.00228,0.1373,False,False,SpkiPinningClientTlsStrategy,[GHSA CVSS 9.1] Improper Certificate Validation in SpkiPinningClientTlsStrategy in Apache HttpClient 5.6 through...,GHSA
-2026-12-28T12:30:49.000Z,CVE-2026-156475,45,HIGH,9.8,0.00305,0.243,False,False,authentication,[GHSA CVSS 9.8] Missing critical step in authentication vulnerability in Apache Answer. This issue affects...,GHSA
-2026-12-28T12:30:48.000Z,CVE-2026-149663,40,HIGH,,0.00896,0.6146,False,False,Server,[GHSA CRITICAL] Wing FTP Server is vulnerable to Privilege Escalation. The web panel stores its session files in...,GHSA
-2026-12-28T12:30:47.000Z,CVE-2026-135274,40,HIGH,9.1,0.00316,0.2577,False,False,Apache,[GHSA CVSS 9.1] An authorization bypass in the Apache Karaf shell allows an authenticated console user holding...,GHSA
-2026-12-28T12:30:47.000Z,CVE-2026-128840,40,HIGH,9.1,0.00215,0.1195,False,False,Apache,[GHSA CVSS 9.1] Server-Side request forgery (SSRF) vulnerability in Apache Answer. This issue affects Apache...,GHSA
 2026-12-28T00:00:00.000Z,CVE-2026-6072,65,CRITICAL,,0.00493,0.4365,True,False,oliverpos - Oliver POS - A WooCommerce Point of Sale (POS),[VulnCheck KEV] oliverpos oliver_pos Authorization Bypass Through User-Controlled Key,VulnCheck KEV
 2026-12-28T00:00:00.000Z,CVE-2026-155261,70,CRITICAL,,0.01396,0.7406,True,False,Rocket Software - Rocket Terminal Emulator,[CISA KEV] Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability,CISA KEV
 2026-12-28T00:00:00.000Z,CVE-2026-152654,80,CRITICAL,,0.02665,0.8664,True,False,SonicWall - SMA1000 Appliances,[CISA KEV] SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability,CISA KEV
