@@ -1,6 +1,8 @@
 reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,cisa_kev,known_ransomware,affected_systems,title,source
+2026-12-30T00:19:15.000Z,CVE-2026-161581,45,HIGH,10.0,,,False,False,Mercury B360G,[NVD CVSS 10.0] A vulnerability was identified in Mercury B360G 1.0.5 Build 20241220 Rel.16619,NVD
+2026-12-30T00:19:14.000Z,CVE-2026-161538,45,HIGH,10.0,,,False,False,Star Micronics TSP100,[NVD CVSS 10.0] A flaw has been found in Star Micronics TSP100 up to 20261202,NVD
+2026-12-30T00:19:13.000Z,CVE-2023-54432,45,HIGH,9.8,,,False,False,PGYER CodeFever,[NVD CVSS 9.8] PGYER CodeFever before commit 21078db contains an authentication bypass vulnerability that allows unauthenticated attackers to reset account passwords by predicti...,NVD
 2026-12-29T23:18:09.000Z,CVE-2026-161531,45,HIGH,10.0,,,False,False,TRENDnet TEW-673GRU 1,[NVD CVSS 10.0] A vulnerability was determined in TRENDnet TEW-673GRU 1.00B40,NVD
-2026-12-29T22:19:36.000Z,CVE-2026-162164,40,HIGH,9.1,,,False,False,Meteor,[NVD CVSS 9.1] Meteor before 3.4.4 and 3.5 before 3.5.5 contains a NoSQL injection vulnerability in the accounts-passwordless requestLoginTokenForUser DDP method that allows una...,NVD
 2026-12-29T22:19:36.000Z,CVE-2026-162163,40,HIGH,9.1,,,False,False,Meteor,"[NVD CVSS 9.1] Meteor before 3.3.4, 3.4 before 3.4.3, and 3.5 before 3.5.4 contains a prototype pollution vulnerability in the EJSON $escape decoder that bypasses the restricted...",NVD
 2026-12-29T21:32:44.000Z,CVE-2026-89015,45,HIGH,9.8,,,False,False,and 962C running DrayOS5 firmware,"[GHSA CVSS 9.8] DrayTek VigorAP 805, 905, and 962C running DrayOS5 firmware before 5.1.2 contain an...",GHSA
 2026-12-29T21:32:42.000Z,CVE-2026-65691,45,HIGH,9.8,,,False,False,the,[GHSA CVSS 9.8] Microweber CMS before 2.0.21 contains an unsafe reflection vulnerability in the /api/{all} route...,GHSA
@@ -497,8 +499,8 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-09-25T00:00:00.000Z,CVE-2026-87902,75,CRITICAL,,0.95769,0.9987,True,False,WordPress - Core,[CISA KEV] WordPress Core Remote File Inclusion Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-85103,70,CRITICAL,,0.04287,0.9166,True,False,Check Point - Quantum Security Gateway,[VulnCheck KEV] checkpoint quantum_security_management Heap-based Buffer Overflow,VulnCheck KEV
 2026-09-25T00:00:00.000Z,CVE-2026-67279,70,CRITICAL,,0.36657,0.9858,True,False,MikroTik - RouterOS,[CISA KEV] Mikrotik RouterOS Improper Enforcement of Behavioral Workflow Vulnerability,CISA KEV
-2026-09-25T00:00:00.000Z,CVE-2026-65660,75,CRITICAL,,0.09852,0.9582,True,False,Microsoft - SharePoint,[CISA KEV] Microsoft SharePoint Code Injection Vulnerability,CISA KEV
-2026-09-25T00:00:00.000Z,CVE-2026-62062,65,CRITICAL,,0.00189,0.0828,True,False,Elementor - Website Builder,[VulnCheck KEV] Elementor Website Builder Cross-Site Request Forgery (1 exploits),VulnCheck KEV
+2026-09-25T00:00:00.000Z,CVE-2026-65660,65,CRITICAL,,,,True,False,Microsoft - SharePoint,[CISA KEV] Microsoft SharePoint Code Injection Vulnerability,CISA KEV
+2026-09-25T00:00:00.000Z,CVE-2026-62062,65,CRITICAL,,,,True,False,Elementor - Website Builder,[VulnCheck KEV] Elementor Website Builder Cross-Site Request Forgery (1 exploits),VulnCheck KEV
 2026-09-24T00:00:00.000Z,CVE-2026-97246,65,CRITICAL,,,,True,False,ShortPixel - image_optimizer,[VulnCheck KEV] ShortPixel image_optimizer Deserialization of Untrusted Data,VulnCheck KEV
 2026-09-24T00:00:00.000Z,CVE-2026-71362,55,HIGH,,,,True,False,Adobe - Commerce and Magento,[CISA KEV] Adobe Commerce and Magento Incorrect Authorization Vulnerability,CISA KEV
 2026-09-24T00:00:00.000Z,CVE-2026-5430,55,HIGH,,,,True,False,WSO2 - Multiple Products,[CISA KEV] WSO2 Multiple Products Path Traversal Vulnerability,CISA KEV
