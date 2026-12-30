@@ -1,4 +1,5 @@
 reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,cisa_kev,known_ransomware,affected_systems,title,source
+2026-12-30T18:19:24.000Z,CVE-2026-162192,40,HIGH,9.1,,,False,False,A weakness has been identified in Tenda AC6,[NVD CVSS 9.1] A weakness has been identified in Tenda AC6 15.03.05.19/15.03.05.20,NVD
 2026-12-30T17:18:20.000Z,CVE-2026-71999,45,HIGH,9.8,,,False,False,Robustel M1200 firmware,[NVD CVSS 9.8] Robustel M1200 firmware before 5.3.7 contains an OS command injection vulnerability in the /weblogin endpoint that allows unauthenticated remote attackers to exec...,NVD
 2026-12-30T16:19:26.000Z,CVE-2026-162585,45,HIGH,9.8,,,False,False,Ycode,[NVD CVSS 9.8] Ycode before 1.45.11 contains a missing authorization vulnerability that allows unauthenticated attackers to gain designer access because resolveRole() in lib/rol...,NVD
 2026-12-30T16:19:24.000Z,CVE-2026-162579,40,HIGH,9.4,,,False,False,Dograh,"[NVD CVSS 9.4] Dograh before 1.56.0 contains an incorrect permission assignment vulnerability in its MinIO storage backend that grants anonymous users write, delete and list acc...",NVD
@@ -498,7 +499,7 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-02-18T00:00:00.000Z,CVE-2021-22175,75,CRITICAL,,0.53372,0.9904,True,False,GitLab - GitLab,[CISA KEV] GitLab Server-Side Request Forgery (SSRF) Vulnerability,CISA KEV
 2026-02-17T00:00:00.000Z,CVE-2026-2441,85,CRITICAL,,0.59194,0.9916,True,False,Google - Chromium,[CISA KEV] Google Chromium CSS Use-After-Free Vulnerability,CISA KEV
 2026-02-17T00:00:00.000Z,CVE-2024-7694,75,CRITICAL,,0.01792,0.7977,True,True,TeamT5 - ThreatSonar Anti-Ransomware,[CISA KEV] TeamT5 ThreatSonar Anti-Ransomware Unrestricted Upload of File with Dangerous Type Vulnerability,CISA KEV
-2026-02-17T00:00:00.000Z,CVE-2020-7796,75,CRITICAL,,0.93592,0.9984,True,False,Synacor - Zimbra Collaboration Suite,[CISA KEV] Synacor Zimbra Collaboration Suite (ZCS) Server-Side Request Forgery Vulnerability,CISA KEV
+2026-02-17T00:00:00.000Z,CVE-2020-7796,55,HIGH,,,,True,False,Synacor - Zimbra Collaboration Suite,[CISA KEV] Synacor Zimbra Collaboration Suite (ZCS) Server-Side Request Forgery Vulnerability,CISA KEV
 2026-02-17T00:00:00.000Z,CVE-2008-0015,65,CRITICAL,,,,True,False,Microsoft - Windows,[CISA KEV] Microsoft Windows Video ActiveX Control Remote Code Execution Vulnerability,CISA KEV
 2026-02-13T00:00:00.000Z,CVE-2026-1731,80,CRITICAL,,,,True,True,BeyondTrust - Remote Support (RS) and Privileged Remote Access (PRA),[CISA KEV / Ransomware] BeyondTrust Remote Support (RS) and Privileged Remote Access (PRA) OS Command Injection Vulnerability,CISA KEV
 2026-02-12T00:00:00.000Z,CVE-2026-20700,65,CRITICAL,,,,True,False,Apple - Multiple Products,[CISA KEV] Apple Multiple Buffer Overflow Vulnerability,CISA KEV
