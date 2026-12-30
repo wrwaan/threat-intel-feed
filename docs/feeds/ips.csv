@@ -1,9 +1,20 @@
 reported_time_iso,ip,confidence_tier,source,reason,tags
+2026-12-30T18:52:15.000Z,124.71.166.175,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 80% [tags: ARTEX, artex-console-gzip-teamserver]",ARTEX;artex-console-gzip-teamserver
+2026-12-30T18:51:08.000Z,210.208.110.130,HIGH,URLhaus,URLhaus: malware_download (online) [tags: Mozi],Mozi
+2026-12-30T18:49:25.000Z,91.92.40.12,MEDIUM,URLhaus,URLhaus: malware_download (offline),
+2026-12-30T18:49:13.000Z,218.16.164.92,HIGH,URLhaus,"URLhaus: malware_download (online) [tags: 32-bit, arm, elf, Mozi]",32-bit;arm;elf;Mozi
+2026-12-30T18:49:13.000Z,182.117.48.78,HIGH,URLhaus,URLhaus: malware_download (online) [tags: Mozi],Mozi
+2026-12-30T18:49:13.000Z,115.55.228.189,HIGH,URLhaus,"URLhaus: malware_download (online) [tags: 32-bit, elf, mips, Mozi]",32-bit;elf;mips;Mozi
+2026-12-30T18:49:09.000Z,221.13.217.35,HIGH,URLhaus,URLhaus: malware_download (online) [tags: Mozi],Mozi
+2026-12-30T18:49:09.000Z,123.14.41.112,HIGH,URLhaus,URLhaus: malware_download (online) [tags: Mozi],Mozi
+2026-12-30T18:49:09.000Z,120.4.242.52,HIGH,URLhaus,URLhaus: malware_download (online) [tags: Mozi],Mozi
+2026-12-30T18:48:00.000Z,196.217.111.36,HIGH,ThreatFox,"ThreatFox: Unknown RAT - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: gosite-exo-hu, reverse-shell]",gosite-exo-hu;reverse-shell
+2026-12-30T18:48:00.000Z,105.156.201.112,HIGH,ThreatFox,"ThreatFox: Unknown RAT - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: gosite-exo-hu, reverse-shell]",gosite-exo-hu;reverse-shell
 2026-12-30T18:29:05.000Z,40.160.9.75,HIGH,URLhaus,URLhaus: malware_download (online) [tags: script],script
 2026-12-30T18:28:40.000Z,117.50.91.205,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 80% [tags: ARTEX, artex-console-teamserver]",ARTEX;artex-console-teamserver
-2026-12-30T18:28:15.000Z,42.224.7.151,HIGH,URLhaus,URLhaus: malware_download (online) [tags: elf],elf
-2026-12-30T18:28:07.000Z,182.126.84.246,HIGH,URLhaus,URLhaus: malware_download (online),
-2026-12-30T18:28:07.000Z,125.44.33.135,HIGH,URLhaus,URLhaus: malware_download (online),
+2026-12-30T18:28:15.000Z,42.224.7.151,HIGH,URLhaus,"URLhaus: malware_download (online) [tags: elf, Mozi]",elf;Mozi
+2026-12-30T18:28:07.000Z,182.126.84.246,HIGH,URLhaus,URLhaus: malware_download (online) [tags: Mozi],Mozi
+2026-12-30T18:28:07.000Z,125.44.33.135,HIGH,URLhaus,URLhaus: malware_download (online) [tags: Mozi],Mozi
 2026-12-30T18:28:07.000Z,115.58.143.65,HIGH,URLhaus,URLhaus: malware_download (online) [tags: Mozi],Mozi
 2026-12-30T18:24:55.000Z,59.103.100.37,HIGH,ThreatFox,"ThreatFox: Mozi - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: CVE-2018-10561, elf, Mozi]",CVE-2018-10561;elf;Mozi
 2026-12-30T18:24:53.000Z,223.123.35.127,HIGH,ThreatFox,"ThreatFox: Mozi - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: elf, Mozi]",elf;Mozi
@@ -134,7 +145,6 @@ reported_time_iso,ip,confidence_tier,source,reason,tags
 2026-12-30T17:57:23.000Z,150.237.64.15,MEDIUM,URLhaus,"URLhaus: malware_download (offline) [tags: elf, mirai, opendir]",elf;mirai;opendir
 2026-12-30T17:57:20.000Z,46.42.86.116,HIGH,URLhaus,"URLhaus: malware_download (online) [tags: arm, elf, hajime, honeypot]",arm;elf;hajime;honeypot
 2026-12-30T17:57:19.000Z,77.226.177.16,HIGH,URLhaus,"URLhaus: malware_download (online) [tags: arm, elf, hajime, honeypot]",arm;elf;hajime;honeypot
-2026-12-30T17:57:17.000Z,115.55.228.189,HIGH,URLhaus,"URLhaus: malware_download (online) [tags: 32-bit, elf, mips, Mozi]",32-bit;elf;mips;Mozi
 2026-12-30T17:57:11.000Z,2.193.145.147,HIGH,URLhaus,"URLhaus: malware_download (online) [tags: arm, elf, hajime, honeypot]",arm;elf;hajime;honeypot
 2026-12-30T17:57:10.000Z,46.184.160.132,HIGH,URLhaus,"URLhaus: malware_download (online) [tags: arm, elf, hajime, honeypot]",arm;elf;hajime;honeypot
 2026-12-30T17:57:10.000Z,109.63.118.196,HIGH,URLhaus,"URLhaus: malware_download (online) [tags: arm, elf, hajime, honeypot]",arm;elf;hajime;honeypot
@@ -181,7 +191,7 @@ reported_time_iso,ip,confidence_tier,source,reason,tags
 2026-12-30T17:26:12.000Z,103.186.77.176,MEDIUM,URLhaus,URLhaus: malware_download (offline) [tags: elf],elf
 2026-12-30T17:17:55.000Z,46.8.236.24,HIGH,ThreatFox,"ThreatFox: Potassium - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: botnet, DDoS, Mirai, potassium]",botnet;DDoS;Mirai;potassium
 2026-12-30T17:13:32.000Z,46.8.236.175,HIGH,ThreatFox,"ThreatFox: Potassium - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: botnet, DDoS, Mirai, potassium]",botnet;DDoS;Mirai;potassium
-2026-12-30T17:10:50.000Z,45.61.151.28,HIGH,URLhaus,"URLhaus: malware_download (online) [tags: 45-61-151-28, exe, ua-wget]",45-61-151-28;exe;ua-wget
+2026-12-30T17:10:50.000Z,45.61.151.28,MEDIUM,URLhaus,"URLhaus: malware_download (offline) [tags: 45-61-151-28, exe, ua-wget]",45-61-151-28;exe;ua-wget
 2026-12-30T17:10:50.000Z,2.193.69.125,HIGH,URLhaus,"URLhaus: malware_download (online) [tags: arm, elf, hajime, honeypot]",arm;elf;hajime;honeypot
 2026-12-30T17:10:50.000Z,109.63.118.181,HIGH,URLhaus,"URLhaus: malware_download (online) [tags: arm, elf, hajime, honeypot]",arm;elf;hajime;honeypot
 2026-12-30T17:10:49.000Z,41.74.122.153,HIGH,URLhaus,"URLhaus: malware_download (online) [tags: arm, elf, hajime, honeypot]",arm;elf;hajime;honeypot
@@ -191,15 +201,11 @@ reported_time_iso,ip,confidence_tier,source,reason,tags
 2026-12-30T17:10:40.000Z,154.126.218.5,HIGH,URLhaus,"URLhaus: malware_download (online) [tags: arm, elf, hajime, honeypot]",arm;elf;hajime;honeypot
 2026-12-30T17:10:36.000Z,200.115.102.2,MEDIUM,URLhaus,"URLhaus: malware_download (offline) [tags: arm, elf, hajime, honeypot]",arm;elf;hajime;honeypot
 2026-12-30T17:10:26.000Z,45.90.81.2,HIGH,URLhaus,URLhaus: malware_download (online) [tags: Mozi],Mozi
-2026-12-30T17:10:22.000Z,188.56.33.152,HIGH,URLhaus,"URLhaus: malware_download (online) [tags: arm, elf, hajime, honeypot]",arm;elf;hajime;honeypot
-2026-12-30T17:10:21.000Z,213.43.170.114,HIGH,URLhaus,"URLhaus: malware_download (online) [tags: arm, elf, hajime, honeypot]",arm;elf;hajime;honeypot
-2026-12-30T17:10:16.000Z,109.63.118.191,HIGH,URLhaus,"URLhaus: malware_download (online) [tags: arm, elf, hajime, honeypot]",arm;elf;hajime;honeypot
 2026-12-30T17:10:05.000Z,118.25.114.126,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 80% [tags: ARTEX, artex-console-teamserver]",ARTEX;artex-console-teamserver
 2026-12-30T17:10:02.000Z,49.232.160.165,HIGH,ThreatFox,"ThreatFox: VShell - Indicator that identifies a botnet command&control server (C&C), conf 80% [tags: Vshell, vshell-decoy-listener]",Vshell;vshell-decoy-listener
-2026-12-30T16:55:06.000Z,180.157.47.122,HIGH,URLhaus,URLhaus: malware_download (online) [tags: Mozi],Mozi
-2026-12-30T16:47:32.000Z,120.4.242.52,HIGH,ThreatFox,"ThreatFox: Mozi - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: telnet]",telnet
 2026-12-30T16:41:20.000Z,123.172.81.32,HIGH,ThreatFox,"ThreatFox: Mirai - Indicator that identifies a malware distribution server (payload delivery), conf 50% [tags: Dropper, Mirai]",Dropper;Mirai
 2026-12-30T16:39:36.000Z,153.117.68.87,HIGH,ThreatFox,"ThreatFox: Mozi - Indicator that identifies a malware distribution server (payload delivery), conf 50%",
+2026-12-30T16:39:35.000Z,180.157.47.122,HIGH,ThreatFox,"ThreatFox: Mozi - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: telnet]",telnet
 2026-12-30T16:25:05.000Z,107.149.104.96,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: AOF, CyberStrikeAI, offensive-agency]",AOF;CyberStrikeAI;offensive-agency
 2026-12-30T16:24:34.000Z,134.122.136.117,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 50% [tags: AOF, ARTEX, offensive-agency]",AOF;ARTEX;offensive-agency
 2026-12-30T16:24:17.000Z,141.229.127.165,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: AOF, ARTEX, offensive-agency]",AOF;ARTEX;offensive-agency
@@ -1133,6 +1139,7 @@ reported_time_iso,ip,confidence_tier,source,reason,tags
 2026-12-30T00:19:14.000Z,153.117.66.232,HIGH,ThreatFox,"ThreatFox: Mozi - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: elf, IoT, Mozi]",elf;IoT;Mozi
 2026-12-30T00:19:13.000Z,222.127.208.141,HIGH,ThreatFox,"ThreatFox: Mozi - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: elf, IoT, Mozi]",elf;IoT;Mozi
 2026-12-30T00:01:19.000Z,47.236.225.42,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 80% [tags: ARTEX, artex-console-gzip-teamserver]",ARTEX;artex-console-gzip-teamserver
+2026-12-30T00:00:51.000Z,196.251.107.17,MEDIUM,AlienVault OTX,AlienVault OTX: RPG Stealer: Signed macOS stealer and RAT posing as a Chrome updater,
 2026-12-29T23:47:14.000Z,20.124.236.185,HIGH,ThreatFox,"ThreatFox: Cobalt Strike - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: CobaltStrike, drb-ra, modat]",CobaltStrike;drb-ra;modat
 2026-12-29T23:47:12.000Z,176.97.114.71,HIGH,ThreatFox,"ThreatFox: Cobalt Strike - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: CobaltStrike, drb-ra, modat]",CobaltStrike;drb-ra;modat
 2026-12-29T23:47:11.000Z,165.245.143.128,HIGH,ThreatFox,"ThreatFox: Cobalt Strike - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: CobaltStrike, drb-ra, modat]",CobaltStrike;drb-ra;modat
@@ -4369,7 +4376,6 @@ reported_time_iso,ip,confidence_tier,source,reason,tags
 2026-12-25T09:40:09.000Z,41.249.80.87,HIGH,ThreatFox,"ThreatFox: Unknown RAT - Indicator that identifies a botnet command&control server (C&C), conf 90% [tags: CoinMiner, gosite-exo-hu, linux, reverse-shell]",CoinMiner;gosite-exo-hu;linux;reverse-shell
 2026-12-25T09:40:08.000Z,172.86.86.60,HIGH,ThreatFox,"ThreatFox: Unknown RAT - Indicator that identifies a botnet command&control server (C&C), conf 90% [tags: CoinMiner, gosite-exo-hu, linux, reverse-shell]",CoinMiner;gosite-exo-hu;linux;reverse-shell
 2026-12-25T09:39:54.000Z,157.211.140.86,HIGH,ThreatFox,"ThreatFox: Mozi - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: telnet]",telnet
-2026-12-25T09:39:52.000Z,210.208.110.130,HIGH,ThreatFox,"ThreatFox: Mirai - Indicator that identifies a malware distribution server (payload delivery), conf 50% [tags: Dropper, Mirai]",Dropper;Mirai
 2026-12-25T09:39:51.000Z,112.231.107.125,HIGH,ThreatFox,"ThreatFox: Mozi - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: telnet]",telnet
 2026-12-25T09:39:46.000Z,115.195.177.80,HIGH,ThreatFox,"ThreatFox: Mozi - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: telnet]",telnet
 2026-12-25T09:39:43.000Z,159.195.236.115,HIGH,ThreatFox,"ThreatFox: Unknown Loader - Indicator that identifies a botnet command&control server (C&C), conf 95% [tags: BlackfishSecurity, CVE-2026-140097, frost-p, shrike]",BlackfishSecurity;CVE-2026-140097;frost-p;shrike
@@ -5595,7 +5601,6 @@ reported_time_iso,ip,confidence_tier,source,reason,tags
 2026-12-23T19:21:18.000Z,100.30.3.102,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 50%",
 2026-12-23T19:05:08.000Z,150.158.86.86,HIGH,ThreatFox,"ThreatFox: VShell - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vshell]",Vshell
 2026-12-23T19:05:07.000Z,114.215.202.179,HIGH,ThreatFox,"ThreatFox: VShell - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vshell]",Vshell
-2026-12-23T18:48:46.000Z,167.71.230.202,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 80% [tags: ARTEX, artex-console-gzip-teamserver]",ARTEX;artex-console-gzip-teamserver
 2026-03-12T00:00:00.000Z,50.16.16.211,HIGH,Feodo Tracker,"Feodo Tracker: QakBot botnet C2 (port 443, status: online)",
 2026-03-07T00:00:00.000Z,162.243.103.246,HIGH,Feodo Tracker,"Feodo Tracker: Emotet botnet C2 (port 8080, status: offline)",
 2026-03-05T00:00:00.000Z,27.133.154.218,HIGH,Feodo Tracker,"Feodo Tracker: QakBot botnet C2 (port 443, status: offline)",

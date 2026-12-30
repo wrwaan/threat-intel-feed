@@ -1,13 +1,13 @@
 {
   "type": "bundle",
-  "id": "bundle--da6d6629-fed6-5bda-a227-d4f888eee584",
+  "id": "bundle--3ad5a7df-b389-5331-bbfa-5119f198751f",
   "objects": [
     {
       "type": "identity",
       "spec_version": "2.1",
       "id": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
       "created": "2026-01-01T00:00:00.000Z",
-      "modified": "2026-12-30T18:30:34.000Z",
+      "modified": "2026-12-30T19:00:38.000Z",
       "name": "Sandy Automated Threat Intelligence Feed",
       "identity_class": "system"
     },
@@ -10514,6 +10514,224 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--91cea15a-9252-5363-b926-d0d0625d87f2",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-30T18:52:15.000Z",
+      "modified": "2026-12-30T18:52:15.000Z",
+      "name": "Malicious IP 124.71.166.175",
+      "description": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 80% [tags: ARTEX, artex-console-gzip-teamserver]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '124.71.166.175']",
+      "valid_from": "2026-12-30T18:52:15.000Z",
+      "labels": [
+        "ARTEX",
+        "artex-console-gzip-teamserver"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6e94ad73-3da1-5f74-bd1b-aa9b90bf2d5c",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-30T18:51:08.000Z",
+      "modified": "2026-12-30T18:51:08.000Z",
+      "name": "Malicious IP 210.208.110.130",
+      "description": "URLhaus: malware_download (online) [tags: Mozi]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '210.208.110.130']",
+      "valid_from": "2026-12-30T18:51:08.000Z",
+      "labels": [
+        "Mozi"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9a7295c4-6580-5109-8ac2-e69350a04492",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-30T18:49:25.000Z",
+      "modified": "2026-12-30T18:49:25.000Z",
+      "name": "Malicious IP 91.92.40.12",
+      "description": "URLhaus: malware_download (offline)",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '91.92.40.12']",
+      "valid_from": "2026-12-30T18:49:25.000Z",
+      "labels": [
+        "URLhaus"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e005fc96-92b5-5df9-bfcf-417b562f13cd",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-30T18:49:13.000Z",
+      "modified": "2026-12-30T18:49:13.000Z",
+      "name": "Malicious IP 218.16.164.92",
+      "description": "URLhaus: malware_download (online) [tags: 32-bit, arm, elf, Mozi]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '218.16.164.92']",
+      "valid_from": "2026-12-30T18:49:13.000Z",
+      "labels": [
+        "32-bit",
+        "arm",
+        "elf",
+        "Mozi"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2075a992-77ba-5f88-b6b0-c7794ec9238a",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-30T18:49:13.000Z",
+      "modified": "2026-12-30T18:49:13.000Z",
+      "name": "Malicious IP 182.117.48.78",
+      "description": "URLhaus: malware_download (online) [tags: Mozi]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '182.117.48.78']",
+      "valid_from": "2026-12-30T18:49:13.000Z",
+      "labels": [
+        "Mozi"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--90a9e623-a572-5ee0-877e-41427c0381e6",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-30T18:49:13.000Z",
+      "modified": "2026-12-30T18:49:13.000Z",
+      "name": "Malicious IP 115.55.228.189",
+      "description": "URLhaus: malware_download (online) [tags: 32-bit, elf, mips, Mozi]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '115.55.228.189']",
+      "valid_from": "2026-12-30T18:49:13.000Z",
+      "labels": [
+        "32-bit",
+        "elf",
+        "mips",
+        "Mozi"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cb007dbc-39b4-5d28-bb09-266a383e8055",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-30T18:49:09.000Z",
+      "modified": "2026-12-30T18:49:09.000Z",
+      "name": "Malicious IP 221.13.217.35",
+      "description": "URLhaus: malware_download (online) [tags: Mozi]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '221.13.217.35']",
+      "valid_from": "2026-12-30T18:49:09.000Z",
+      "labels": [
+        "Mozi"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e8be06ec-1c17-5b6e-b4c3-24421070ffb6",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-30T18:49:09.000Z",
+      "modified": "2026-12-30T18:49:09.000Z",
+      "name": "Malicious IP 123.14.41.112",
+      "description": "URLhaus: malware_download (online) [tags: Mozi]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '123.14.41.112']",
+      "valid_from": "2026-12-30T18:49:09.000Z",
+      "labels": [
+        "Mozi"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3ba2c4b7-0479-5078-a518-15593bcf3410",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-30T18:49:09.000Z",
+      "modified": "2026-12-30T18:49:09.000Z",
+      "name": "Malicious IP 120.4.242.52",
+      "description": "URLhaus: malware_download (online) [tags: Mozi]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '120.4.242.52']",
+      "valid_from": "2026-12-30T18:49:09.000Z",
+      "labels": [
+        "Mozi"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--53d82032-3b19-5e94-99fc-aac29cc4c67d",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-30T18:48:00.000Z",
+      "modified": "2026-12-30T18:48:00.000Z",
+      "name": "Malicious IP 196.217.111.36",
+      "description": "ThreatFox: Unknown RAT - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: gosite-exo-hu, reverse-shell]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '196.217.111.36']",
+      "valid_from": "2026-12-30T18:48:00.000Z",
+      "labels": [
+        "gosite-exo-hu",
+        "reverse-shell"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7eaba58e-670e-53fe-90db-b098aeb21d68",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-30T18:48:00.000Z",
+      "modified": "2026-12-30T18:48:00.000Z",
+      "name": "Malicious IP 105.156.201.112",
+      "description": "ThreatFox: Unknown RAT - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: gosite-exo-hu, reverse-shell]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '105.156.201.112']",
+      "valid_from": "2026-12-30T18:48:00.000Z",
+      "labels": [
+        "gosite-exo-hu",
+        "reverse-shell"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--605ac4c8-76a8-568c-9870-d77c0678e3bb",
       "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
       "created": "2026-12-30T18:29:05.000Z",
@@ -10558,7 +10776,7 @@
       "created": "2026-12-30T18:28:15.000Z",
       "modified": "2026-12-30T18:28:15.000Z",
       "name": "Malicious IP 42.224.7.151",
-      "description": "URLhaus: malware_download (online) [tags: elf]",
+      "description": "URLhaus: malware_download (online) [tags: elf, Mozi]",
       "indicator_types": [
         "malicious-activity"
       ],
@@ -10566,7 +10784,8 @@
       "pattern": "[ipv4-addr:value = '42.224.7.151']",
       "valid_from": "2026-12-30T18:28:15.000Z",
       "labels": [
-        "elf"
+        "elf",
+        "Mozi"
       ]
     },
     {
@@ -10577,7 +10796,7 @@
       "created": "2026-12-30T18:28:07.000Z",
       "modified": "2026-12-30T18:28:07.000Z",
       "name": "Malicious IP 182.126.84.246",
-      "description": "URLhaus: malware_download (online)",
+      "description": "URLhaus: malware_download (online) [tags: Mozi]",
       "indicator_types": [
         "malicious-activity"
       ],
@@ -10585,7 +10804,7 @@
       "pattern": "[ipv4-addr:value = '182.126.84.246']",
       "valid_from": "2026-12-30T18:28:07.000Z",
       "labels": [
-        "URLhaus"
+        "Mozi"
       ]
     },
     {
@@ -10596,7 +10815,7 @@
       "created": "2026-12-30T18:28:07.000Z",
       "modified": "2026-12-30T18:28:07.000Z",
       "name": "Malicious IP 125.44.33.135",
-      "description": "URLhaus: malware_download (online)",
+      "description": "URLhaus: malware_download (online) [tags: Mozi]",
       "indicator_types": [
         "malicious-activity"
       ],
@@ -10604,7 +10823,7 @@
       "pattern": "[ipv4-addr:value = '125.44.33.135']",
       "valid_from": "2026-12-30T18:28:07.000Z",
       "labels": [
-        "URLhaus"
+        "Mozi"
       ]
     },
     {
@@ -13331,28 +13550,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--90a9e623-a572-5ee0-877e-41427c0381e6",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-30T17:57:17.000Z",
-      "modified": "2026-12-30T17:57:17.000Z",
-      "name": "Malicious IP 115.55.228.189",
-      "description": "URLhaus: malware_download (online) [tags: 32-bit, elf, mips, Mozi]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '115.55.228.189']",
-      "valid_from": "2026-12-30T17:57:17.000Z",
-      "labels": [
-        "32-bit",
-        "elf",
-        "mips",
-        "Mozi"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--134457f5-7902-521d-ab17-77ee1d54cf1d",
       "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
       "created": "2026-12-30T17:57:11.000Z",
@@ -14312,7 +14509,7 @@
       "created": "2026-12-30T17:10:50.000Z",
       "modified": "2026-12-30T17:10:50.000Z",
       "name": "Malicious IP 45.61.151.28",
-      "description": "URLhaus: malware_download (online) [tags: 45-61-151-28, exe, ua-wget]",
+      "description": "URLhaus: malware_download (offline) [tags: 45-61-151-28, exe, ua-wget]",
       "indicator_types": [
         "malicious-activity"
       ],
@@ -14520,72 +14717,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--67a6399a-ceaf-5d0d-9d47-7f2bf08a5374",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-30T17:10:22.000Z",
-      "modified": "2026-12-30T17:10:22.000Z",
-      "name": "Malicious IP 188.56.33.152",
-      "description": "URLhaus: malware_download (online) [tags: arm, elf, hajime, honeypot]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '188.56.33.152']",
-      "valid_from": "2026-12-30T17:10:22.000Z",
-      "labels": [
-        "arm",
-        "elf",
-        "hajime",
-        "honeypot"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--62fb97e2-bb40-5066-aff5-916985ddb8cc",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-30T17:10:21.000Z",
-      "modified": "2026-12-30T17:10:21.000Z",
-      "name": "Malicious IP 213.43.170.114",
-      "description": "URLhaus: malware_download (online) [tags: arm, elf, hajime, honeypot]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '213.43.170.114']",
-      "valid_from": "2026-12-30T17:10:21.000Z",
-      "labels": [
-        "arm",
-        "elf",
-        "hajime",
-        "honeypot"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--7c9393d1-a790-570f-aa2e-24a17807544b",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-30T17:10:16.000Z",
-      "modified": "2026-12-30T17:10:16.000Z",
-      "name": "Malicious IP 109.63.118.191",
-      "description": "URLhaus: malware_download (online) [tags: arm, elf, hajime, honeypot]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '109.63.118.191']",
-      "valid_from": "2026-12-30T17:10:16.000Z",
-      "labels": [
-        "arm",
-        "elf",
-        "hajime",
-        "honeypot"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--ad58408b-79d1-564f-9136-d322d0e52084",
       "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
       "created": "2026-12-30T17:10:05.000Z",
@@ -14626,44 +14757,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--d3360d5d-c5a8-5b38-8b94-b9970e4aeae5",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-30T16:55:06.000Z",
-      "modified": "2026-12-30T16:55:06.000Z",
-      "name": "Malicious IP 180.157.47.122",
-      "description": "URLhaus: malware_download (online) [tags: Mozi]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '180.157.47.122']",
-      "valid_from": "2026-12-30T16:55:06.000Z",
-      "labels": [
-        "Mozi"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--3ba2c4b7-0479-5078-a518-15593bcf3410",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-30T16:47:32.000Z",
-      "modified": "2026-12-30T16:47:32.000Z",
-      "name": "Malicious IP 120.4.242.52",
-      "description": "ThreatFox: Mozi - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: telnet]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '120.4.242.52']",
-      "valid_from": "2026-12-30T16:47:32.000Z",
-      "labels": [
-        "telnet"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--193a55d3-0e23-549f-932d-32779c90f10b",
       "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
       "created": "2026-12-30T16:41:20.000Z",
@@ -14698,6 +14791,25 @@
       "valid_from": "2026-12-30T16:39:36.000Z",
       "labels": [
         "ThreatFox"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d3360d5d-c5a8-5b38-8b94-b9970e4aeae5",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-30T16:39:35.000Z",
+      "modified": "2026-12-30T16:39:35.000Z",
+      "name": "Malicious IP 180.157.47.122",
+      "description": "ThreatFox: Mozi - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: telnet]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '180.157.47.122']",
+      "valid_from": "2026-12-30T16:39:35.000Z",
+      "labels": [
+        "telnet"
       ]
     },
     {
@@ -20774,127 +20886,441 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--f1288739-6329-510a-9083-a431040f2c56",
+      "id": "indicator--7580ae70-adf4-5eab-bdb9-2f9678ceb273",
       "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-30T09:31:30.000Z",
-      "modified": "2026-12-30T09:31:30.000Z",
-      "name": "Malicious IP 139.162.17.54",
-      "description": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: AOF, ARTEX, offensive-agency]",
+      "created": "2026-12-30T18:31:40.000Z",
+      "modified": "2026-12-30T18:31:40.000Z",
+      "name": "Malicious Domain app-a8a3f4f9.cf-pdxqco8p.workers.dev",
+      "description": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",
       "indicator_types": [
         "malicious-activity"
       ],
       "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '139.162.17.54']",
-      "valid_from": "2026-12-30T09:31:30.000Z",
+      "pattern": "[domain-name:value = 'app-a8a3f4f9.cf-pdxqco8p.workers.dev']",
+      "valid_from": "2026-12-30T18:31:40.000Z",
       "labels": [
-        "AOF",
-        "ARTEX",
-        "offensive-agency"
+        "drainer",
+        "WalletDrainer"
       ]
     },
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--a3db0798-95a5-5474-a961-89f63312451b",
+      "id": "indicator--af6f16a1-7d26-519d-81cc-3d1f051436ae",
       "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-30T09:31:29.000Z",
-      "modified": "2026-12-30T09:31:29.000Z",
-      "name": "Malicious IP 139.180.217.170",
-      "description": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: AOF, ARTEX, offensive-agency]",
+      "created": "2026-12-30T18:31:22.000Z",
+      "modified": "2026-12-30T18:31:22.000Z",
+      "name": "Malicious Domain webmail.kryo.io.vn",
+      "description": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: captcha, ClickFix, msi]",
       "indicator_types": [
         "malicious-activity"
       ],
       "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '139.180.217.170']",
-      "valid_from": "2026-12-30T09:31:29.000Z",
+      "pattern": "[domain-name:value = 'webmail.kryo.io.vn']",
+      "valid_from": "2026-12-30T18:31:22.000Z",
       "labels": [
-        "AOF",
-        "ARTEX",
-        "offensive-agency"
+        "captcha",
+        "ClickFix",
+        "msi"
       ]
     },
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--f8a5a8a3-b7d1-520d-8239-369d76aaaf8d",
+      "id": "indicator--24ba42b0-ef5c-500b-be7c-08e4b58f45a7",
       "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-30T09:31:23.000Z",
-      "modified": "2026-12-30T09:31:23.000Z",
-      "name": "Malicious IP 142.0.135.153",
-      "description": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: AOF, CyberStrikeAI, offensive-agency]",
+      "created": "2026-12-30T18:31:22.000Z",
+      "modified": "2026-12-30T18:31:22.000Z",
+      "name": "Malicious Domain turtl3.dev",
+      "description": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: captcha, ClickFix, msi]",
       "indicator_types": [
         "malicious-activity"
       ],
       "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '142.0.135.153']",
-      "valid_from": "2026-12-30T09:31:23.000Z",
+      "pattern": "[domain-name:value = 'turtl3.dev']",
+      "valid_from": "2026-12-30T18:31:22.000Z",
       "labels": [
-        "AOF",
-        "CyberStrikeAI",
-        "offensive-agency"
+        "captcha",
+        "ClickFix",
+        "msi"
       ]
     },
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--042d0f7c-d367-5351-80e1-420ce4894f96",
+      "id": "indicator--ef80f325-6f1d-5481-a093-dd022953d360",
       "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-30T09:31:22.000Z",
-      "modified": "2026-12-30T09:31:22.000Z",
-      "name": "Malicious IP 142.0.135.156",
-      "description": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: AOF, CyberStrikeAI, offensive-agency]",
+      "created": "2026-12-30T18:31:22.000Z",
+      "modified": "2026-12-30T18:31:22.000Z",
+      "name": "Malicious Domain ratewise.es",
+      "description": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: captcha, ClickFix, msi]",
       "indicator_types": [
         "malicious-activity"
       ],
       "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '142.0.135.156']",
-      "valid_from": "2026-12-30T09:31:22.000Z",
+      "pattern": "[domain-name:value = 'ratewise.es']",
+      "valid_from": "2026-12-30T18:31:22.000Z",
       "labels": [
-        "AOF",
-        "CyberStrikeAI",
-        "offensive-agency"
+        "captcha",
+        "ClickFix",
+        "msi"
       ]
     },
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--a093faf4-52ca-5a77-8007-353aad340f84",
+      "id": "indicator--41064230-da8d-5503-8355-62eecefb07b6",
       "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-30T09:31:22.000Z",
-      "modified": "2026-12-30T09:31:22.000Z",
-      "name": "Malicious IP 142.0.135.155",
-      "description": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: AOF, CyberStrikeAI, offensive-agency]",
+      "created": "2026-12-30T18:31:22.000Z",
+      "modified": "2026-12-30T18:31:22.000Z",
+      "name": "Malicious Domain monbeauty.org",
+      "description": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: captcha, ClickFix, msi]",
       "indicator_types": [
         "malicious-activity"
       ],
       "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '142.0.135.155']",
-      "valid_from": "2026-12-30T09:31:22.000Z",
+      "pattern": "[domain-name:value = 'monbeauty.org']",
+      "valid_from": "2026-12-30T18:31:22.000Z",
       "labels": [
-        "AOF",
-        "CyberStrikeAI",
-        "offensive-agency"
+        "captcha",
+        "ClickFix",
+        "msi"
       ]
     },
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--eee24b9f-b5d5-5985-82d1-0a07634157ca",
+      "id": "indicator--f2ed474c-876f-52ea-8cbc-4bce158dd432",
       "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-30T09:31:22.000Z",
-      "modified": "2026-12-30T09:31:22.000Z",
-      "name": "Malicious IP 142.0.135.154",
-      "description": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: AOF, CyberStrikeAI, offensive-agency]",
+      "created": "2026-12-30T18:31:22.000Z",
+      "modified": "2026-12-30T18:31:22.000Z",
+      "name": "Malicious Domain mail.scof.ooguy.com",
+      "description": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: captcha, ClickFix, msi]",
       "indicator_types": [
         "malicious-activity"
       ],
       "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '142.0.135.154']",
-      "valid_from": "2026-12-30T09:31:22.000Z",
+      "pattern": "[domain-name:value = 'mail.scof.ooguy.com']",
+      "valid_from": "2026-12-30T18:31:22.000Z",
       "labels": [
-        "AOF",
-        "CyberStrikeAI",
-        "offensive-agency"
+        "captcha",
+        "ClickFix",
+        "msi"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4d9969ba-c27c-58d3-93de-34a0cf2004c9",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-30T18:31:22.000Z",
+      "modified": "2026-12-30T18:31:22.000Z",
+      "name": "Malicious Domain mail.kryo.io.vn",
+      "description": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: captcha, ClickFix, msi]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[domain-name:value = 'mail.kryo.io.vn']",
+      "valid_from": "2026-12-30T18:31:22.000Z",
+      "labels": [
+        "captcha",
+        "ClickFix",
+        "msi"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--56f1aaa2-4357-56cf-9f48-114d483adb32",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-30T18:31:22.000Z",
+      "modified": "2026-12-30T18:31:22.000Z",
+      "name": "Malicious Domain isnadboy.com",
+      "description": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: captcha, ClickFix, msi]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[domain-name:value = 'isnadboy.com']",
+      "valid_from": "2026-12-30T18:31:22.000Z",
+      "labels": [
+        "captcha",
+        "ClickFix",
+        "msi"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--84f7b5b1-4f7e-5dd9-aa3a-8f22b44696fa",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-30T18:31:22.000Z",
+      "modified": "2026-12-30T18:31:22.000Z",
+      "name": "Malicious Domain illuwa.click",
+      "description": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: captcha, ClickFix, msi]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[domain-name:value = 'illuwa.click']",
+      "valid_from": "2026-12-30T18:31:22.000Z",
+      "labels": [
+        "captcha",
+        "ClickFix",
+        "msi"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1bc3c30d-5c56-5e0b-9bf8-43c5d0f88971",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-30T18:31:22.000Z",
+      "modified": "2026-12-30T18:31:22.000Z",
+      "name": "Malicious Domain ifx-1337.com",
+      "description": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: captcha, ClickFix, msi]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[domain-name:value = 'ifx-1337.com']",
+      "valid_from": "2026-12-30T18:31:22.000Z",
+      "labels": [
+        "captcha",
+        "ClickFix",
+        "msi"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9704625e-78c4-5155-93fc-b25a69e3a6e6",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-30T18:31:22.000Z",
+      "modified": "2026-12-30T18:31:22.000Z",
+      "name": "Malicious Domain ftp.kryo.io.vn",
+      "description": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: captcha, ClickFix, msi]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[domain-name:value = 'ftp.kryo.io.vn']",
+      "valid_from": "2026-12-30T18:31:22.000Z",
+      "labels": [
+        "captcha",
+        "ClickFix",
+        "msi"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1e9d3070-e9d2-535e-8c5b-5dad20160357",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-30T18:31:22.000Z",
+      "modified": "2026-12-30T18:31:22.000Z",
+      "name": "Malicious Domain crowdcoin.co.za",
+      "description": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: captcha, ClickFix, msi]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[domain-name:value = 'crowdcoin.co.za']",
+      "valid_from": "2026-12-30T18:31:22.000Z",
+      "labels": [
+        "captcha",
+        "ClickFix",
+        "msi"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--80d3377f-ccf1-5b4c-9e5b-5b4126c0c529",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-30T18:31:22.000Z",
+      "modified": "2026-12-30T18:31:22.000Z",
+      "name": "Malicious Domain cloudfaster.app",
+      "description": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: captcha, ClickFix, msi]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[domain-name:value = 'cloudfaster.app']",
+      "valid_from": "2026-12-30T18:31:22.000Z",
+      "labels": [
+        "captcha",
+        "ClickFix",
+        "msi"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--38385691-aa78-5a71-8266-6de3ebe224a4",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-30T18:31:22.000Z",
+      "modified": "2026-12-30T18:31:22.000Z",
+      "name": "Malicious Domain aifor.pl",
+      "description": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: captcha, ClickFix, msi]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[domain-name:value = 'aifor.pl']",
+      "valid_from": "2026-12-30T18:31:22.000Z",
+      "labels": [
+        "captcha",
+        "ClickFix",
+        "msi"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ce4f0f03-1b4a-5f94-9754-6c17b82e9f5d",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-30T18:31:22.000Z",
+      "modified": "2026-12-30T18:31:22.000Z",
+      "name": "Malicious Domain 518004.com",
+      "description": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: captcha, ClickFix, msi]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[domain-name:value = '518004.com']",
+      "valid_from": "2026-12-30T18:31:22.000Z",
+      "labels": [
+        "captcha",
+        "ClickFix",
+        "msi"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e37c8dc3-c3f6-527c-afc1-458008efebfb",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-30T18:31:21.000Z",
+      "modified": "2026-12-30T18:31:21.000Z",
+      "name": "Malicious Domain tvscf.giize.com",
+      "description": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: captcha, ClickFix, msi]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[domain-name:value = 'tvscf.giize.com']",
+      "valid_from": "2026-12-30T18:31:21.000Z",
+      "labels": [
+        "captcha",
+        "ClickFix",
+        "msi"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2a86e71d-203b-52e6-9d23-cd58df5628f1",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-30T18:31:21.000Z",
+      "modified": "2026-12-30T18:31:21.000Z",
+      "name": "Malicious Domain scof.ooguy.com",
+      "description": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: captcha, ClickFix, msi]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[domain-name:value = 'scof.ooguy.com']",
+      "valid_from": "2026-12-30T18:31:21.000Z",
+      "labels": [
+        "captcha",
+        "ClickFix",
+        "msi"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--718d1ed6-bfb0-50ff-b5e5-09e638002da3",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-30T18:31:21.000Z",
+      "modified": "2026-12-30T18:31:21.000Z",
+      "name": "Malicious Domain kryo.io.vn",
+      "description": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: captcha, ClickFix, msi]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[domain-name:value = 'kryo.io.vn']",
+      "valid_from": "2026-12-30T18:31:21.000Z",
+      "labels": [
+        "captcha",
+        "ClickFix",
+        "msi"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2cf0890e-ddcf-50ab-a694-08f5f519d9b5",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-30T18:31:21.000Z",
+      "modified": "2026-12-30T18:31:21.000Z",
+      "name": "Malicious Domain app2.holyburgje4.xyz",
+      "description": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: captcha, ClickFix, msi]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[domain-name:value = 'app2.holyburgje4.xyz']",
+      "valid_from": "2026-12-30T18:31:21.000Z",
+      "labels": [
+        "captcha",
+        "ClickFix",
+        "msi"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a11bcebd-9b74-5a72-9098-c32e7878c66e",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-30T18:31:21.000Z",
+      "modified": "2026-12-30T18:31:21.000Z",
+      "name": "Malicious Domain app.holyburgje4.xyz",
+      "description": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: captcha, ClickFix, msi]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[domain-name:value = 'app.holyburgje4.xyz']",
+      "valid_from": "2026-12-30T18:31:21.000Z",
+      "labels": [
+        "captcha",
+        "ClickFix",
+        "msi"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3e009ccd-5dfd-5dec-a95a-1d99ee04d55d",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-30T18:31:21.000Z",
+      "modified": "2026-12-30T18:31:21.000Z",
+      "name": "Malicious Domain 225050.xyz",
+      "description": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: captcha, ClickFix, msi]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[domain-name:value = '225050.xyz']",
+      "valid_from": "2026-12-30T18:31:21.000Z",
+      "labels": [
+        "captcha",
+        "ClickFix",
+        "msi"
       ]
     },
     {
@@ -21564,26 +21990,6 @@
         "ClayRat",
         "PrivaraUnmask",
         "TAJAPPS"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--ce4f0f03-1b4a-5f94-9754-6c17b82e9f5d",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-30T17:55:52.000Z",
-      "modified": "2026-12-30T17:55:52.000Z",
-      "name": "Malicious Domain 518004.com",
-      "description": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: ClickFix, compromised]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[domain-name:value = '518004.com']",
-      "valid_from": "2026-12-30T17:55:52.000Z",
-      "labels": [
-        "ClickFix",
-        "compromised"
       ]
     },
     {
@@ -25424,6 +25830,63 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--12b8dd68-7c3d-5795-abdc-53979d3f5d7c",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-30T13:09:33.000Z",
+      "modified": "2026-12-30T13:09:33.000Z",
+      "name": "Malicious Domain sfcpeo.cc",
+      "description": "AlienVault OTX: iPhone Stealer Hides Its Server List in Nike and Facebook Logos",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[domain-name:value = 'sfcpeo.cc']",
+      "valid_from": "2026-12-30T13:09:33.000Z",
+      "labels": [
+        "AlienVault OTX"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fa86e9d0-9a97-5097-a67b-91e49893367d",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-30T13:09:33.000Z",
+      "modified": "2026-12-30T13:09:33.000Z",
+      "name": "Malicious Domain flnlwx.cc",
+      "description": "AlienVault OTX: iPhone Stealer Hides Its Server List in Nike and Facebook Logos",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[domain-name:value = 'flnlwx.cc']",
+      "valid_from": "2026-12-30T13:09:33.000Z",
+      "labels": [
+        "AlienVault OTX"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c8cb3a25-64d2-5c5c-8e01-dd457627f8dd",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-30T13:09:33.000Z",
+      "modified": "2026-12-30T13:09:33.000Z",
+      "name": "Malicious Domain 2695ce4lgeh-ncrwdrci0.org",
+      "description": "AlienVault OTX: iPhone Stealer Hides Its Server List in Nike and Facebook Logos",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[domain-name:value = '2695ce4lgeh-ncrwdrci0.org']",
+      "valid_from": "2026-12-30T13:09:33.000Z",
+      "labels": [
+        "AlienVault OTX"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--46b02172-8ccf-5b28-baec-4f20c5d1aa2a",
       "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
       "created": "2026-12-30T13:05:35.000Z",
@@ -26636,6 +27099,158 @@
       "valid_from": "2026-12-30T09:05:34.000Z",
       "labels": [
         "Vidar"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--85afd9de-04f6-584a-b760-371896bd63d1",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-30T08:59:11.000Z",
+      "modified": "2026-12-30T08:59:11.000Z",
+      "name": "Malicious Domain usuario.mdfiscal.com",
+      "description": "AlienVault OTX: Portuguese Pop-Up Campaign Uses Browser Extensions to Steal Financial Data",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[domain-name:value = 'usuario.mdfiscal.com']",
+      "valid_from": "2026-12-30T08:59:11.000Z",
+      "labels": [
+        "AlienVault OTX"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--07cff14d-5bd3-55ad-bfe9-e01848756e9f",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-30T08:59:11.000Z",
+      "modified": "2026-12-30T08:59:11.000Z",
+      "name": "Malicious Domain rect.edgefiscal.com",
+      "description": "AlienVault OTX: Portuguese Pop-Up Campaign Uses Browser Extensions to Steal Financial Data",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[domain-name:value = 'rect.edgefiscal.com']",
+      "valid_from": "2026-12-30T08:59:11.000Z",
+      "labels": [
+        "AlienVault OTX"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7df54439-b54b-561a-a0a5-d1f2b5afe379",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-30T08:59:11.000Z",
+      "modified": "2026-12-30T08:59:11.000Z",
+      "name": "Malicious Domain intranet.bupcartorios.com",
+      "description": "AlienVault OTX: Portuguese Pop-Up Campaign Uses Browser Extensions to Steal Financial Data",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[domain-name:value = 'intranet.bupcartorios.com']",
+      "valid_from": "2026-12-30T08:59:11.000Z",
+      "labels": [
+        "AlienVault OTX"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ca63a95d-26fd-5be0-9f39-4c32aad0037c",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-30T08:59:11.000Z",
+      "modified": "2026-12-30T08:59:11.000Z",
+      "name": "Malicious Domain intra.lpcontabil.com",
+      "description": "AlienVault OTX: Portuguese Pop-Up Campaign Uses Browser Extensions to Steal Financial Data",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[domain-name:value = 'intra.lpcontabil.com']",
+      "valid_from": "2026-12-30T08:59:11.000Z",
+      "labels": [
+        "AlienVault OTX"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6a89d96b-f098-593d-8911-dd76e78bd5dd",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-30T08:59:11.000Z",
+      "modified": "2026-12-30T08:59:11.000Z",
+      "name": "Malicious Domain infra.grupoatpv.com",
+      "description": "AlienVault OTX: Portuguese Pop-Up Campaign Uses Browser Extensions to Steal Financial Data",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[domain-name:value = 'infra.grupoatpv.com']",
+      "valid_from": "2026-12-30T08:59:11.000Z",
+      "labels": [
+        "AlienVault OTX"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--05d4c2a9-5a5d-58e1-9f92-151ba50baa06",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-30T08:59:11.000Z",
+      "modified": "2026-12-30T08:59:11.000Z",
+      "name": "Malicious Domain fl.mvfiscal.com",
+      "description": "AlienVault OTX: Portuguese Pop-Up Campaign Uses Browser Extensions to Steal Financial Data",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[domain-name:value = 'fl.mvfiscal.com']",
+      "valid_from": "2026-12-30T08:59:11.000Z",
+      "labels": [
+        "AlienVault OTX"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--704a6177-9ab1-5167-b66c-c546d30a3295",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-30T08:59:11.000Z",
+      "modified": "2026-12-30T08:59:11.000Z",
+      "name": "Malicious Domain estoque.lojalumaia.store",
+      "description": "AlienVault OTX: Portuguese Pop-Up Campaign Uses Browser Extensions to Steal Financial Data",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[domain-name:value = 'estoque.lojalumaia.store']",
+      "valid_from": "2026-12-30T08:59:11.000Z",
+      "labels": [
+        "AlienVault OTX"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d95ab29a-d97e-5b8c-8742-2ffa1fff8d2a",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-30T08:59:11.000Z",
+      "modified": "2026-12-30T08:59:11.000Z",
+      "name": "Malicious Domain edata.psmassessoria.com",
+      "description": "AlienVault OTX: Portuguese Pop-Up Campaign Uses Browser Extensions to Steal Financial Data",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[domain-name:value = 'edata.psmassessoria.com']",
+      "valid_from": "2026-12-30T08:59:11.000Z",
+      "labels": [
+        "AlienVault OTX"
       ]
     },
     {
@@ -30701,637 +31316,247 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--ee37e1d2-d0b7-51c9-874e-cebc509a740a",
+      "id": "indicator--54358f7b-a47c-51da-a243-4ce741c8a1f7",
       "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-29T23:05:34.000Z",
-      "modified": "2026-12-29T23:05:34.000Z",
-      "name": "Malicious Domain j.rt-99.org",
-      "description": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
+      "created": "2026-12-30T18:55:53.000Z",
+      "modified": "2026-12-30T18:55:53.000Z",
+      "name": "Malicious SHA256 b464c315b67a64ab",
+      "description": "MalwareBazaar: Unclassified malware sample (elf, file: b464c315b67a64ab1a5ffb8a814c8fb5555b931ab4f5ca85ecfd4034895d8c49) [tags: cowrie, elf, honeypot, ssh]",
       "indicator_types": [
         "malicious-activity"
       ],
       "pattern_type": "stix",
-      "pattern": "[domain-name:value = 'j.rt-99.org']",
-      "valid_from": "2026-12-29T23:05:34.000Z",
+      "pattern": "[file:hashes.'SHA-256' = 'b464c315b67a64ab1a5ffb8a814c8fb5555b931ab4f5ca85ecfd4034895d8c49']",
+      "valid_from": "2026-12-30T18:55:53.000Z",
       "labels": [
-        "Vidar"
+        "cowrie",
+        "elf",
+        "honeypot",
+        "ssh"
       ]
     },
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--79b1e5ef-e39a-59cc-bed3-a3eb188dee4a",
+      "id": "indicator--608b0315-2f44-5a56-af37-4d66e1fd6783",
       "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-29T23:02:36.000Z",
-      "modified": "2026-12-29T23:02:36.000Z",
-      "name": "Malicious Domain echallan-gov.online",
-      "description": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 95% [tags: Android, PrivaraUnmask, TAJAPPS]",
+      "created": "2026-12-30T18:55:53.000Z",
+      "modified": "2026-12-30T18:55:53.000Z",
+      "name": "Malicious MD5 696d859a84ab1427",
+      "description": "MalwareBazaar: Unclassified malware sample (elf, file: b464c315b67a64ab1a5ffb8a814c8fb5555b931ab4f5ca85ecfd4034895d8c49) [tags: cowrie, elf, honeypot, ssh]",
       "indicator_types": [
         "malicious-activity"
       ],
       "pattern_type": "stix",
-      "pattern": "[domain-name:value = 'echallan-gov.online']",
-      "valid_from": "2026-12-29T23:02:36.000Z",
+      "pattern": "[file:hashes.MD5 = '696d859a84ab1427ff1c8d352466edc3']",
+      "valid_from": "2026-12-30T18:55:53.000Z",
       "labels": [
-        "Android",
-        "PrivaraUnmask",
-        "TAJAPPS"
+        "cowrie",
+        "elf",
+        "honeypot",
+        "ssh"
       ]
     },
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--caf0d4a7-6f0f-5c31-bf75-8432a27b9fbc",
+      "id": "indicator--02a90abf-6c6b-54c5-8d45-6af02fb4fb2d",
       "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-29T22:05:34.000Z",
-      "modified": "2026-12-29T22:05:34.000Z",
-      "name": "Malicious Domain ay.bukumimpi128.com",
-      "description": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
+      "created": "2026-12-30T18:55:53.000Z",
+      "modified": "2026-12-30T18:55:53.000Z",
+      "name": "Malicious SHA1 02888ffeef416b11",
+      "description": "MalwareBazaar: Unclassified malware sample (elf, file: b464c315b67a64ab1a5ffb8a814c8fb5555b931ab4f5ca85ecfd4034895d8c49) [tags: cowrie, elf, honeypot, ssh]",
       "indicator_types": [
         "malicious-activity"
       ],
       "pattern_type": "stix",
-      "pattern": "[domain-name:value = 'ay.bukumimpi128.com']",
-      "valid_from": "2026-12-29T22:05:34.000Z",
+      "pattern": "[file:hashes.'SHA-1' = '02888ffeef416b11c7664968be6f94a5a57dcfcd']",
+      "valid_from": "2026-12-30T18:55:53.000Z",
       "labels": [
-        "Vidar"
+        "cowrie",
+        "elf",
+        "honeypot",
+        "ssh"
       ]
     },
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--3a2d7734-6771-5284-b26a-7a58e8564b32",
+      "id": "indicator--9a6b6614-aa3f-558a-80b2-63c761a7ae68",
       "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-29T21:49:44.000Z",
-      "modified": "2026-12-29T21:49:44.000Z",
-      "name": "Malicious Domain hrekuv.tronim.vip",
-      "description": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: Android, PrivaraUnmask, TAJAPPS]",
+      "created": "2026-12-30T18:55:26.000Z",
+      "modified": "2026-12-30T18:55:26.000Z",
+      "name": "Malicious SHA1 b88ec18b62e8ecbc",
+      "description": "MalwareBazaar: Dakkatoni malware sample (elf, file: a93b81e719e989a6b9837ed164dc1ce090a60f6e802ec1d668b63dc9634b2643) [tags: cowrie, Dakkatoni, elf, honeypot]",
       "indicator_types": [
         "malicious-activity"
       ],
       "pattern_type": "stix",
-      "pattern": "[domain-name:value = 'hrekuv.tronim.vip']",
-      "valid_from": "2026-12-29T21:49:44.000Z",
+      "pattern": "[file:hashes.'SHA-1' = 'b88ec18b62e8ecbcf2fc216d7930e82c8bd2cb90']",
+      "valid_from": "2026-12-30T18:55:26.000Z",
       "labels": [
-        "Android",
-        "PrivaraUnmask",
-        "TAJAPPS"
+        "cowrie",
+        "Dakkatoni",
+        "elf",
+        "honeypot"
       ]
     },
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--7b98431e-56ec-54b0-99f9-f359770afe7b",
+      "id": "indicator--af649442-6265-5912-b49d-50bc34813eeb",
       "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-29T21:49:41.000Z",
-      "modified": "2026-12-29T21:49:41.000Z",
-      "name": "Malicious Domain zjkn.token-vn.shop",
-      "description": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 95% [tags: Android, PrivaraUnmask, TAJAPPS]",
+      "created": "2026-12-30T18:55:26.000Z",
+      "modified": "2026-12-30T18:55:26.000Z",
+      "name": "Malicious SHA256 a93b81e719e989a6",
+      "description": "MalwareBazaar: Dakkatoni malware sample (elf, file: a93b81e719e989a6b9837ed164dc1ce090a60f6e802ec1d668b63dc9634b2643) [tags: cowrie, Dakkatoni, elf, honeypot]",
       "indicator_types": [
         "malicious-activity"
       ],
       "pattern_type": "stix",
-      "pattern": "[domain-name:value = 'zjkn.token-vn.shop']",
-      "valid_from": "2026-12-29T21:49:41.000Z",
+      "pattern": "[file:hashes.'SHA-256' = 'a93b81e719e989a6b9837ed164dc1ce090a60f6e802ec1d668b63dc9634b2643']",
+      "valid_from": "2026-12-30T18:55:26.000Z",
       "labels": [
-        "Android",
-        "PrivaraUnmask",
-        "TAJAPPS"
+        "cowrie",
+        "Dakkatoni",
+        "elf",
+        "honeypot"
       ]
     },
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--d2170c90-1c49-5c6b-bec1-5bfbc6243106",
+      "id": "indicator--5e50d671-5386-52b9-948a-5601f418f46f",
       "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-29T21:47:00.000Z",
-      "modified": "2026-12-29T21:47:00.000Z",
-      "name": "Malicious Domain 2015wuyun.cc",
-      "description": "ThreatFox: Cobalt Strike - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: CobaltStrike, drb-ra, modat]",
+      "created": "2026-12-30T18:55:26.000Z",
+      "modified": "2026-12-30T18:55:26.000Z",
+      "name": "Malicious MD5 2b76b2af4654f977",
+      "description": "MalwareBazaar: Dakkatoni malware sample (elf, file: a93b81e719e989a6b9837ed164dc1ce090a60f6e802ec1d668b63dc9634b2643) [tags: cowrie, Dakkatoni, elf, honeypot]",
       "indicator_types": [
         "malicious-activity"
       ],
       "pattern_type": "stix",
-      "pattern": "[domain-name:value = '2015wuyun.cc']",
-      "valid_from": "2026-12-29T21:47:00.000Z",
+      "pattern": "[file:hashes.MD5 = '2b76b2af4654f97729aec52137339470']",
+      "valid_from": "2026-12-30T18:55:26.000Z",
       "labels": [
-        "CobaltStrike",
-        "drb-ra",
-        "modat"
+        "cowrie",
+        "Dakkatoni",
+        "elf",
+        "honeypot"
       ]
     },
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--e5f4702b-0441-5ea3-9cde-9c71363a0421",
+      "id": "indicator--8e204e76-3267-5d50-b27c-fae46f39f0d3",
       "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-29T21:46:59.000Z",
-      "modified": "2026-12-29T21:46:59.000Z",
-      "name": "Malicious Domain connect.racetrac-online.com",
-      "description": "ThreatFox: Cobalt Strike - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: CobaltStrike, drb-ra, modat]",
+      "created": "2026-12-30T18:34:30.000Z",
+      "modified": "2026-12-30T18:34:30.000Z",
+      "name": "Malicious SHA1 b05000a3cc39c5f1",
+      "description": "MalwareBazaar: Unclassified malware sample (elf, file: polkit3) [tags: elf]",
       "indicator_types": [
         "malicious-activity"
       ],
       "pattern_type": "stix",
-      "pattern": "[domain-name:value = 'connect.racetrac-online.com']",
-      "valid_from": "2026-12-29T21:46:59.000Z",
+      "pattern": "[file:hashes.'SHA-1' = 'b05000a3cc39c5f189e055e56d38227e6ed144ea']",
+      "valid_from": "2026-12-30T18:34:30.000Z",
       "labels": [
-        "CobaltStrike",
-        "drb-ra",
-        "modat"
+        "elf"
       ]
     },
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--7ac67774-76e4-5f69-841d-115c7035b274",
+      "id": "indicator--a6239240-eff5-59e5-8d92-02c5be67b60b",
       "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-29T21:46:59.000Z",
-      "modified": "2026-12-29T21:46:59.000Z",
-      "name": "Malicious Domain connect.internalcareer.com",
-      "description": "ThreatFox: Cobalt Strike - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: CobaltStrike, drb-ra, modat]",
+      "created": "2026-12-30T18:34:30.000Z",
+      "modified": "2026-12-30T18:34:30.000Z",
+      "name": "Malicious SHA256 4e78fa96de33513f",
+      "description": "MalwareBazaar: Unclassified malware sample (elf, file: polkit3) [tags: elf]",
       "indicator_types": [
         "malicious-activity"
       ],
       "pattern_type": "stix",
-      "pattern": "[domain-name:value = 'connect.internalcareer.com']",
-      "valid_from": "2026-12-29T21:46:59.000Z",
+      "pattern": "[file:hashes.'SHA-256' = '4e78fa96de33513f6482e464a4f827c6b71565c1db124f5c9e5781749cd3acfe']",
+      "valid_from": "2026-12-30T18:34:30.000Z",
       "labels": [
-        "CobaltStrike",
-        "drb-ra",
-        "modat"
+        "elf"
       ]
     },
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--82ab3a51-01b8-5458-b074-c5053e699950",
+      "id": "indicator--67a85851-beb6-52fa-89c5-7f9d2a89ed4b",
       "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-29T21:46:59.000Z",
-      "modified": "2026-12-29T21:46:59.000Z",
-      "name": "Malicious Domain connect.helpdesk-tech.net",
-      "description": "ThreatFox: Cobalt Strike - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: CobaltStrike, drb-ra, modat]",
+      "created": "2026-12-30T18:34:30.000Z",
+      "modified": "2026-12-30T18:34:30.000Z",
+      "name": "Malicious MD5 0faae8f2b93a4b7a",
+      "description": "MalwareBazaar: Unclassified malware sample (elf, file: polkit3) [tags: elf]",
       "indicator_types": [
         "malicious-activity"
       ],
       "pattern_type": "stix",
-      "pattern": "[domain-name:value = 'connect.helpdesk-tech.net']",
-      "valid_from": "2026-12-29T21:46:59.000Z",
+      "pattern": "[file:hashes.MD5 = '0faae8f2b93a4b7a1f8e5f9a4e6239b4']",
+      "valid_from": "2026-12-30T18:34:30.000Z",
       "labels": [
-        "CobaltStrike",
-        "drb-ra",
-        "modat"
+        "elf"
       ]
     },
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--a3b53628-9cd6-5102-8d5c-4833916856b1",
+      "id": "indicator--043412fe-861f-5d81-8000-0ddd66781f05",
       "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-29T21:46:58.000Z",
-      "modified": "2026-12-29T21:46:58.000Z",
-      "name": "Malicious Domain connect.fortissystems.org",
-      "description": "ThreatFox: Cobalt Strike - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: CobaltStrike, drb-ra, modat]",
+      "created": "2026-12-30T18:33:09.000Z",
+      "modified": "2026-12-30T18:33:09.000Z",
+      "name": "Malicious MD5 9ff1f50a82e143f9",
+      "description": "MalwareBazaar: Unclassified malware sample (exe, file: 84ce015ba2d78d6ca2dcf8961d211d9e386b1c3957b4d50c8fa3824c0a13af6b) [tags: exe]",
       "indicator_types": [
         "malicious-activity"
       ],
       "pattern_type": "stix",
-      "pattern": "[domain-name:value = 'connect.fortissystems.org']",
-      "valid_from": "2026-12-29T21:46:58.000Z",
+      "pattern": "[file:hashes.MD5 = '9ff1f50a82e143f9cfd6e48a8f8f4851']",
+      "valid_from": "2026-12-30T18:33:09.000Z",
       "labels": [
-        "CobaltStrike",
-        "drb-ra",
-        "modat"
+        "exe"
       ]
     },
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--ce807b9b-4c18-5067-97aa-f3a223e274c6",
+      "id": "indicator--f03bce42-0542-53c2-bb58-a4a39148503f",
       "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-29T21:46:58.000Z",
-      "modified": "2026-12-29T21:46:58.000Z",
-      "name": "Malicious Domain connect.fasttrac.app",
-      "description": "ThreatFox: Cobalt Strike - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: CobaltStrike, drb-ra, modat]",
+      "created": "2026-12-30T18:33:09.000Z",
+      "modified": "2026-12-30T18:33:09.000Z",
+      "name": "Malicious SHA256 84ce015ba2d78d6c",
+      "description": "MalwareBazaar: Unclassified malware sample (exe, file: 84ce015ba2d78d6ca2dcf8961d211d9e386b1c3957b4d50c8fa3824c0a13af6b) [tags: exe]",
       "indicator_types": [
         "malicious-activity"
       ],
       "pattern_type": "stix",
-      "pattern": "[domain-name:value = 'connect.fasttrac.app']",
-      "valid_from": "2026-12-29T21:46:58.000Z",
+      "pattern": "[file:hashes.'SHA-256' = '84ce015ba2d78d6ca2dcf8961d211d9e386b1c3957b4d50c8fa3824c0a13af6b']",
+      "valid_from": "2026-12-30T18:33:09.000Z",
       "labels": [
-        "CobaltStrike",
-        "drb-ra",
-        "modat"
+        "exe"
       ]
     },
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--82d51a29-bff3-5911-9fa4-ce8508eb8c5c",
+      "id": "indicator--2f7f77e9-8e81-5f46-a84e-25ee932c9bc6",
       "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-29T21:46:58.000Z",
-      "modified": "2026-12-29T21:46:58.000Z",
-      "name": "Malicious Domain connect.daily-surveys.com",
-      "description": "ThreatFox: Cobalt Strike - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: CobaltStrike, drb-ra, modat]",
+      "created": "2026-12-30T18:33:09.000Z",
+      "modified": "2026-12-30T18:33:09.000Z",
+      "name": "Malicious SHA1 24a9169755962b5d",
+      "description": "MalwareBazaar: Unclassified malware sample (exe, file: 84ce015ba2d78d6ca2dcf8961d211d9e386b1c3957b4d50c8fa3824c0a13af6b) [tags: exe]",
       "indicator_types": [
         "malicious-activity"
       ],
       "pattern_type": "stix",
-      "pattern": "[domain-name:value = 'connect.daily-surveys.com']",
-      "valid_from": "2026-12-29T21:46:58.000Z",
+      "pattern": "[file:hashes.'SHA-1' = '24a9169755962b5d462cf3f8f5cf9cfa7a5a0e24']",
+      "valid_from": "2026-12-30T18:33:09.000Z",
       "labels": [
-        "CobaltStrike",
-        "drb-ra",
-        "modat"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--9ccf0889-77e8-5b2c-bb50-6cc58664a304",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-29T21:46:58.000Z",
-      "modified": "2026-12-29T21:46:58.000Z",
-      "name": "Malicious Domain connect.contractis.org",
-      "description": "ThreatFox: Cobalt Strike - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: CobaltStrike, drb-ra, modat]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[domain-name:value = 'connect.contractis.org']",
-      "valid_from": "2026-12-29T21:46:58.000Z",
-      "labels": [
-        "CobaltStrike",
-        "drb-ra",
-        "modat"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--e335b9c4-f2ca-5edd-9fb3-820440cd8598",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-29T21:46:58.000Z",
-      "modified": "2026-12-29T21:46:58.000Z",
-      "name": "Malicious Domain connect.cipherlock.us",
-      "description": "ThreatFox: Cobalt Strike - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: CobaltStrike, drb-ra, modat]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[domain-name:value = 'connect.cipherlock.us']",
-      "valid_from": "2026-12-29T21:46:58.000Z",
-      "labels": [
-        "CobaltStrike",
-        "drb-ra",
-        "modat"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--6b759ac7-c239-5b79-8f66-e64f179ef4cd",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-29T21:46:58.000Z",
-      "modified": "2026-12-29T21:46:58.000Z",
-      "name": "Malicious Domain connect.app-monitoring.com",
-      "description": "ThreatFox: Cobalt Strike - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: CobaltStrike, drb-ra, modat]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[domain-name:value = 'connect.app-monitoring.com']",
-      "valid_from": "2026-12-29T21:46:58.000Z",
-      "labels": [
-        "CobaltStrike",
-        "drb-ra",
-        "modat"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--c733e347-eaa0-5794-85af-dd6e8dc164fd",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-29T21:46:58.000Z",
-      "modified": "2026-12-29T21:46:58.000Z",
-      "name": "Malicious Domain cancashcache-ceadakfhbgcze3fy.a02.azurefd.net",
-      "description": "ThreatFox: Cobalt Strike - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: CobaltStrike, drb-ra, modat]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[domain-name:value = 'cancashcache-ceadakfhbgcze3fy.a02.azurefd.net']",
-      "valid_from": "2026-12-29T21:46:58.000Z",
-      "labels": [
-        "CobaltStrike",
-        "drb-ra",
-        "modat"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--4b259dd4-5315-5d50-858b-41992a14752f",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-29T21:19:11.000Z",
-      "modified": "2026-12-29T21:19:11.000Z",
-      "name": "Malicious Domain 8tsua87v.cliporio.info",
-      "description": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake, mac-0xdcf2, macOS]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[domain-name:value = '8tsua87v.cliporio.info']",
-      "valid_from": "2026-12-29T21:19:11.000Z",
-      "labels": [
-        "ClearFake",
-        "mac-0xdcf2",
-        "macOS"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--97e9a732-e44e-5287-822e-e2feddbf856f",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-29T21:19:06.000Z",
-      "modified": "2026-12-29T21:19:06.000Z",
-      "name": "Malicious Domain u5hdq5lm.libreoffice-pro2026.com",
-      "description": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake, mac-0x68dc, macOS]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[domain-name:value = 'u5hdq5lm.libreoffice-pro2026.com']",
-      "valid_from": "2026-12-29T21:19:06.000Z",
-      "labels": [
-        "ClearFake",
-        "mac-0x68dc",
-        "macOS"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--6d6d6173-311c-52df-acc5-b9a752b4d39a",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-29T21:16:24.000Z",
-      "modified": "2026-12-29T21:16:24.000Z",
-      "name": "Malicious Domain libreoffice-pro2026.com",
-      "description": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[domain-name:value = 'libreoffice-pro2026.com']",
-      "valid_from": "2026-12-29T21:16:24.000Z",
-      "labels": [
-        "ClearFake"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--3dd5fa04-11c3-5a2c-8c19-98f4e71fabc9",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-29T21:05:34.000Z",
-      "modified": "2026-12-29T21:05:34.000Z",
-      "name": "Malicious Domain qz.bukumimpi128.com",
-      "description": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[domain-name:value = 'qz.bukumimpi128.com']",
-      "valid_from": "2026-12-29T21:05:34.000Z",
-      "labels": [
-        "Vidar"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--61bb7048-225b-5303-bf42-8c14b268573f",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-29T20:05:35.000Z",
-      "modified": "2026-12-29T20:05:35.000Z",
-      "name": "Malicious Domain s0.bukumimpi128.com",
-      "description": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[domain-name:value = 's0.bukumimpi128.com']",
-      "valid_from": "2026-12-29T20:05:35.000Z",
-      "labels": [
-        "Vidar"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--03623786-a997-5f0d-9377-69349b9c8aea",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-29T20:05:34.000Z",
-      "modified": "2026-12-29T20:05:34.000Z",
-      "name": "Malicious Domain p.rks55.org",
-      "description": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[domain-name:value = 'p.rks55.org']",
-      "valid_from": "2026-12-29T20:05:34.000Z",
-      "labels": [
-        "Vidar"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--d8b13e72-4de9-50b2-bdfa-bc8fb9b9e0fb",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-29T19:56:18.000Z",
-      "modified": "2026-12-29T19:56:18.000Z",
-      "name": "Malicious Domain nyquantum.org",
-      "description": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: compromised, etherhide]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[domain-name:value = 'nyquantum.org']",
-      "valid_from": "2026-12-29T19:56:18.000Z",
-      "labels": [
-        "compromised",
-        "etherhide"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--aad280b8-200b-5467-bfbc-3e1cdcf77fb3",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-29T19:56:18.000Z",
-      "modified": "2026-12-29T19:56:18.000Z",
-      "name": "Malicious Domain kavisammelankavi.com",
-      "description": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: compromised, etherhide]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[domain-name:value = 'kavisammelankavi.com']",
-      "valid_from": "2026-12-29T19:56:18.000Z",
-      "labels": [
-        "compromised",
-        "etherhide"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--4fcdbe16-2ed9-5b4b-a43f-5e4810f4cc3b",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-29T19:31:32.000Z",
-      "modified": "2026-12-29T19:31:32.000Z",
-      "name": "Malicious Domain trek-pearl.com",
-      "description": "ThreatFox: AMOS - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: Amos, ClickFix, Foxveil, macOS]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[domain-name:value = 'trek-pearl.com']",
-      "valid_from": "2026-12-29T19:31:32.000Z",
-      "labels": [
-        "Amos",
-        "ClickFix",
-        "Foxveil",
-        "macOS"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--ed2cbb3d-b876-5929-9b18-dfcac2b7caf7",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-29T19:29:42.000Z",
-      "modified": "2026-12-29T19:29:42.000Z",
-      "name": "Malicious Domain mparivahan-official.netlify.app",
-      "description": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: Android, GhostBatRAT, PrivaraUnmask, TAJAPPS]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[domain-name:value = 'mparivahan-official.netlify.app']",
-      "valid_from": "2026-12-29T19:29:42.000Z",
-      "labels": [
-        "Android",
-        "GhostBatRAT",
-        "PrivaraUnmask",
-        "TAJAPPS"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--3964c8ce-9676-5d5a-8100-4032e84659c4",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-29T19:23:56.000Z",
-      "modified": "2026-12-29T19:23:56.000Z",
-      "name": "Malicious Domain 223.189.116.34.bc.googleusercontent.com",
-      "description": "ThreatFox: php.shin_webshell - Indicator that identifies a malware distribution server (payload delivery), conf 50% [tags: gif, PHP, webshell, WordPress]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[domain-name:value = '223.189.116.34.bc.googleusercontent.com']",
-      "valid_from": "2026-12-29T19:23:56.000Z",
-      "labels": [
-        "gif",
-        "PHP",
-        "webshell",
-        "WordPress"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--fadfdd09-a9cb-5beb-a34b-c65cd7451fc0",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-29T19:20:19.000Z",
-      "modified": "2026-12-29T19:20:19.000Z",
-      "name": "Malicious Domain tudaster.skipxnet.hu",
-      "description": "ThreatFox: StrelaStealer - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: StrelaStealer]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[domain-name:value = 'tudaster.skipxnet.hu']",
-      "valid_from": "2026-12-29T19:20:19.000Z",
-      "labels": [
-        "StrelaStealer"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--6e5ae909-4a15-58f8-80f9-c64cd3fc2ec4",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-29T19:18:07.000Z",
-      "modified": "2026-12-29T19:18:07.000Z",
-      "name": "Malicious Domain relay-5eb25c5d.cf-xrqvbx20.workers.dev",
-      "description": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[domain-name:value = 'relay-5eb25c5d.cf-xrqvbx20.workers.dev']",
-      "valid_from": "2026-12-29T19:18:07.000Z",
-      "labels": [
-        "drainer",
-        "WalletDrainer"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--7eece889-7b04-573e-a326-30a6695cdeca",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-29T19:16:49.000Z",
-      "modified": "2026-12-29T19:16:49.000Z",
-      "name": "Malicious Domain 213.53.230.35.bc.googleusercontent.com",
-      "description": "ThreatFox: php.shin_webshell - Indicator that identifies a malware distribution server (payload delivery), conf 50% [tags: gif, PHP, webshell, WordPress]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[domain-name:value = '213.53.230.35.bc.googleusercontent.com']",
-      "valid_from": "2026-12-29T19:16:49.000Z",
-      "labels": [
-        "gif",
-        "PHP",
-        "webshell",
-        "WordPress"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--3a7f0596-4f9c-5040-8553-84fcfcc54310",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-29T19:05:35.000Z",
-      "modified": "2026-12-29T19:05:35.000Z",
-      "name": "Malicious Domain x3q.bropegas.org",
-      "description": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[domain-name:value = 'x3q.bropegas.org']",
-      "valid_from": "2026-12-29T19:05:35.000Z",
-      "labels": [
-        "Vidar"
+        "exe"
       ]
     },
     {
@@ -31399,7 +31624,7 @@
       "created": "2026-12-30T18:26:30.000Z",
       "modified": "2026-12-30T18:26:30.000Z",
       "name": "Malicious SHA256 a68a1acc0efaad29",
-      "description": "MalwareBazaar: Unclassified malware sample (elf, file: a68a1acc0efaad298ff6dfefd1a205c6dc00f8fb8a89a1c247edc4338031397f) [tags: cowrie, elf, honeypot, ssh]",
+      "description": "MalwareBazaar: Mirai malware sample (elf, file: a68a1acc0efaad298ff6dfefd1a205c6dc00f8fb8a89a1c247edc4338031397f) [tags: cowrie, elf, honeypot, Mirai]",
       "indicator_types": [
         "malicious-activity"
       ],
@@ -31410,7 +31635,7 @@
         "cowrie",
         "elf",
         "honeypot",
-        "ssh"
+        "Mirai"
       ]
     },
     {
@@ -31421,7 +31646,7 @@
       "created": "2026-12-30T18:26:30.000Z",
       "modified": "2026-12-30T18:26:30.000Z",
       "name": "Malicious SHA1 52f3165723663bb3",
-      "description": "MalwareBazaar: Unclassified malware sample (elf, file: a68a1acc0efaad298ff6dfefd1a205c6dc00f8fb8a89a1c247edc4338031397f) [tags: cowrie, elf, honeypot, ssh]",
+      "description": "MalwareBazaar: Mirai malware sample (elf, file: a68a1acc0efaad298ff6dfefd1a205c6dc00f8fb8a89a1c247edc4338031397f) [tags: cowrie, elf, honeypot, Mirai]",
       "indicator_types": [
         "malicious-activity"
       ],
@@ -31432,7 +31657,7 @@
         "cowrie",
         "elf",
         "honeypot",
-        "ssh"
+        "Mirai"
       ]
     },
     {
@@ -31443,7 +31668,7 @@
       "created": "2026-12-30T18:26:30.000Z",
       "modified": "2026-12-30T18:26:30.000Z",
       "name": "Malicious MD5 29536340ef2d5a29",
-      "description": "MalwareBazaar: Unclassified malware sample (elf, file: a68a1acc0efaad298ff6dfefd1a205c6dc00f8fb8a89a1c247edc4338031397f) [tags: cowrie, elf, honeypot, ssh]",
+      "description": "MalwareBazaar: Mirai malware sample (elf, file: a68a1acc0efaad298ff6dfefd1a205c6dc00f8fb8a89a1c247edc4338031397f) [tags: cowrie, elf, honeypot, Mirai]",
       "indicator_types": [
         "malicious-activity"
       ],
@@ -31454,7 +31679,7 @@
         "cowrie",
         "elf",
         "honeypot",
-        "ssh"
+        "Mirai"
       ]
     },
     {
@@ -40612,258 +40837,6 @@
       "valid_from": "2026-12-30T15:01:22.000Z",
       "labels": [
         "elf"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--728d88c7-b079-5283-b0f6-3fdf95442537",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-30T15:00:13.000Z",
-      "modified": "2026-12-30T15:00:13.000Z",
-      "name": "Malicious MD5 ef5bd5ac7e08a697",
-      "description": "MalwareBazaar: VisionBot malware sample (elf, file: 10) [tags: elf, VisionBot]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.MD5 = 'ef5bd5ac7e08a69750d396fcad442649']",
-      "valid_from": "2026-12-30T15:00:13.000Z",
-      "labels": [
-        "elf",
-        "VisionBot"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--31c6f3e8-54af-5ba4-bc91-5bd423feda87",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-30T15:00:13.000Z",
-      "modified": "2026-12-30T15:00:13.000Z",
-      "name": "Malicious SHA1 d36e15d90a011781",
-      "description": "MalwareBazaar: VisionBot malware sample (elf, file: 10) [tags: elf, VisionBot]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.'SHA-1' = 'd36e15d90a0117817763ce2fba9ac8e624c2a6ef']",
-      "valid_from": "2026-12-30T15:00:13.000Z",
-      "labels": [
-        "elf",
-        "VisionBot"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--4fa5e6fe-c7c9-5a30-af3b-5b8d38046e3c",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-30T15:00:13.000Z",
-      "modified": "2026-12-30T15:00:13.000Z",
-      "name": "Malicious SHA256 3924e2a5a33f04a6",
-      "description": "MalwareBazaar: VisionBot malware sample (elf, file: 10) [tags: elf, VisionBot]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.'SHA-256' = '3924e2a5a33f04a66c21ee07369c996614a3d78ffcfd1a0d26ff4ea4d26ab90c']",
-      "valid_from": "2026-12-30T15:00:13.000Z",
-      "labels": [
-        "elf",
-        "VisionBot"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--682f7bf7-1061-51e2-9041-6060e4b565a1",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-30T15:00:07.000Z",
-      "modified": "2026-12-30T15:00:07.000Z",
-      "name": "Malicious SHA1 ff4f5bef72186400",
-      "description": "MalwareBazaar: Mirai malware sample (elf, file: nklmips) [tags: elf, Mirai, Torii]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.'SHA-1' = 'ff4f5bef7218640019893748999c3e1ddc9ab011']",
-      "valid_from": "2026-12-30T15:00:07.000Z",
-      "labels": [
-        "elf",
-        "Mirai",
-        "Torii"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--896a54d0-77a2-5e1f-8f3d-0e0c9a0db9b2",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-30T15:00:07.000Z",
-      "modified": "2026-12-30T15:00:07.000Z",
-      "name": "Malicious MD5 a14b6854ece96da7",
-      "description": "MalwareBazaar: Mirai malware sample (elf, file: nklmips) [tags: elf, Mirai, Torii]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.MD5 = 'a14b6854ece96da77e5c899cba03f001']",
-      "valid_from": "2026-12-30T15:00:07.000Z",
-      "labels": [
-        "elf",
-        "Mirai",
-        "Torii"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--dd40495f-0909-59a3-9238-a06f119037f8",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-30T15:00:07.000Z",
-      "modified": "2026-12-30T15:00:07.000Z",
-      "name": "Malicious SHA256 1720f038df24160f",
-      "description": "MalwareBazaar: Mirai malware sample (elf, file: nklmips) [tags: elf, Mirai, Torii]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.'SHA-256' = '1720f038df24160f3ca9db8a4927a8e3161b0cf204c654bea7c328157f12f7ea']",
-      "valid_from": "2026-12-30T15:00:07.000Z",
-      "labels": [
-        "elf",
-        "Mirai",
-        "Torii"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--f344ed07-8641-510b-a8c8-5d8965e6e385",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-30T14:59:51.000Z",
-      "modified": "2026-12-30T14:59:51.000Z",
-      "name": "Malicious SHA1 fb8382e0c15ba283",
-      "description": "MalwareBazaar: Mirai malware sample (elf, file: Space.x86_64) [tags: elf, Mirai, upx-dec]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.'SHA-1' = 'fb8382e0c15ba2834d6839d5ecbfc604682d858d']",
-      "valid_from": "2026-12-30T14:59:51.000Z",
-      "labels": [
-        "elf",
-        "Mirai",
-        "upx-dec"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--9fe8604c-d971-5e35-a0a3-760484765380",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-30T14:59:51.000Z",
-      "modified": "2026-12-30T14:59:51.000Z",
-      "name": "Malicious MD5 912e7140941fa65a",
-      "description": "MalwareBazaar: Mirai malware sample (elf, file: Space.x86_64) [tags: elf, Mirai, upx-dec]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.MD5 = '912e7140941fa65a9a2b44515f7a351d']",
-      "valid_from": "2026-12-30T14:59:51.000Z",
-      "labels": [
-        "elf",
-        "Mirai",
-        "upx-dec"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--1b03646c-c3b1-5aba-ab6e-43f2417a8b76",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-30T14:59:51.000Z",
-      "modified": "2026-12-30T14:59:51.000Z",
-      "name": "Malicious SHA256 86b7ba2a8505ea11",
-      "description": "MalwareBazaar: Mirai malware sample (elf, file: Space.x86_64) [tags: elf, Mirai, upx-dec]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.'SHA-256' = '86b7ba2a8505ea112bed5e9adcc4d32c8ef6c88a5470deba998990ed6cb1b8d1']",
-      "valid_from": "2026-12-30T14:59:51.000Z",
-      "labels": [
-        "elf",
-        "Mirai",
-        "upx-dec"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--f4b0b39f-5693-5d6c-b08c-bab9383bcb2f",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-30T14:59:47.000Z",
-      "modified": "2026-12-30T14:59:47.000Z",
-      "name": "Malicious MD5 9e2b742b805a9b99",
-      "description": "MalwareBazaar: Mirai malware sample (elf, file: Space.ppc) [tags: elf, Gafgyt, Mirai, upx-dec]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.MD5 = '9e2b742b805a9b9904832b2a9e8828ef']",
-      "valid_from": "2026-12-30T14:59:47.000Z",
-      "labels": [
-        "elf",
-        "Gafgyt",
-        "Mirai",
-        "upx-dec"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--f168bad8-ae61-51c2-98df-eabf3ba5eed6",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-30T14:59:47.000Z",
-      "modified": "2026-12-30T14:59:47.000Z",
-      "name": "Malicious SHA256 7cd92a724a2c12a3",
-      "description": "MalwareBazaar: Mirai malware sample (elf, file: Space.ppc) [tags: elf, Gafgyt, Mirai, upx-dec]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.'SHA-256' = '7cd92a724a2c12a3c5d1a1057bc3516160b07c2f78ebb868b483b212d8be0ba4']",
-      "valid_from": "2026-12-30T14:59:47.000Z",
-      "labels": [
-        "elf",
-        "Gafgyt",
-        "Mirai",
-        "upx-dec"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--b9fcc3b0-076b-56cd-8959-3812377491a8",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-30T14:59:47.000Z",
-      "modified": "2026-12-30T14:59:47.000Z",
-      "name": "Malicious SHA1 3599bf9684eefa61",
-      "description": "MalwareBazaar: Mirai malware sample (elf, file: Space.ppc) [tags: elf, Gafgyt, Mirai, upx-dec]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.'SHA-1' = '3599bf9684eefa61d554eba435811d3dece03e54']",
-      "valid_from": "2026-12-30T14:59:47.000Z",
-      "labels": [
-        "elf",
-        "Gafgyt",
-        "Mirai",
-        "upx-dec"
       ]
     },
     {
