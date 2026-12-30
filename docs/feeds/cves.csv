@@ -1,4 +1,7 @@
 reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,cisa_kev,known_ransomware,affected_systems,title,source
+2026-12-30T00:30:53.000Z,CVE-2026-162164,40,HIGH,9.1,,,False,False,accounts,[GHSA CVSS 9.1] Meteor before 3.4.4 and 3.5 before 3.5.5 contains a NoSQL injection vulnerability in the accounts...,GHSA
+2026-12-30T00:30:49.000Z,CVE-2026-162152,30,MEDIUM,7.4,,,False,False,HasteHealth,[GHSA CVSS 7.4] HasteHealth before 0.135.1 contains an improper restriction of excessive authentication attempts...,GHSA
+2026-12-30T00:30:47.000Z,CVE-2026-162148,30,MEDIUM,7.4,,,False,False,Needle 3.1.0,[GHSA CVSS 7.4] Needle 3.1.0 before 3.5.3 and 4.0.0 before 4.0.1 contains an improper certificate validation...,GHSA
 2026-12-30T00:19:15.000Z,CVE-2026-161581,45,HIGH,10.0,,,False,False,Mercury B360G,[NVD CVSS 10.0] A vulnerability was identified in Mercury B360G 1.0.5 Build 20241220 Rel.16619,NVD
 2026-12-30T00:19:14.000Z,CVE-2026-161538,45,HIGH,10.0,,,False,False,Star Micronics TSP100,[NVD CVSS 10.0] A flaw has been found in Star Micronics TSP100 up to 20261202,NVD
 2026-12-30T00:19:13.000Z,CVE-2023-54432,45,HIGH,9.8,,,False,False,PGYER CodeFever,[NVD CVSS 9.8] PGYER CodeFever before commit 21078db contains an authentication bypass vulnerability that allows unauthenticated attackers to reset account passwords by predicti...,NVD
@@ -33,6 +36,7 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-12-29T12:31:35.000Z,CVE-2026-161556,40,HIGH,9.0,,,False,False,Multica Desktop,[GHSA CVSS 9.0] Multica Desktop through 0.19.0 contains an origin validation vulnerability in...,GHSA
 2026-12-29T12:31:34.000Z,CVE-2026-161548,30,MEDIUM,8.3,,,False,False,its,[GHSA CVSS 8.3] REDCELL before 0.23.0 contains a default credentials vulnerability in its production docker...,GHSA
 2026-12-29T12:31:34.000Z,CVE-2026-161543,30,MEDIUM,8.1,,,False,False,unpack_from,[GHSA CVSS 8.1] cbitstruct before 1.2.2 contains an out-of-bounds read and write vulnerability in the unpack_from...,GHSA
+2026-12-29T12:30:57.000Z,CVE-2026-155693,45,HIGH,9.8,,,False,False,proxygen,"[GHSA CVSS 9.8] In proxygen prior to v2026.12.28.00, a use-after-free vulnerability existed in the coroutine HTTP...",GHSA
 2026-12-29T12:19:30.000Z,CVE-2026-161571,45,HIGH,9.8,,,False,False,Manage My Damn Life,[NVD CVSS 9.8] Manage My Damn Life 0.10.5 before 0.11.1 contains a weak password recovery vulnerability in otpIsValid() that validates reset codes against stored submission atte...,NVD
 2026-12-29T09:31:58.000Z,CVE-2026-161469,45,HIGH,9.8,0.00616,0.5094,False,False,Technology,[GHSA CVSS 9.8] The MeetingHub developed by HAMASTAR Technology has a Use of Hard-coded Cryptographic Key...,GHSA
 2026-12-29T06:30:28.000Z,CVE-2026-156984,40,HIGH,9.6,0.00689,0.5441,False,False,See GHSA advisory,[GHSA CVSS 9.6] The debug server under /debug/ is limited to root-org SERVER_ADMIN users. The server displays a...,GHSA
@@ -41,6 +45,7 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-12-29T02:25:32.000Z,CVE-2026-161347,40,HIGH,9.1,0.00661,0.5317,False,False,Unmark,[NVD CVSS 9.1] Unmark before 2026.2 contains an SQL injection vulnerability in Plain_Controller::getUserInfo() that allows unauthenticated attackers to inject SQL through the us...,NVD
 2026-12-29T00:30:47.000Z,CVE-2026-160620,40,HIGH,,0.00761,0.571,False,False,See GHSA advisory,[GHSA CRITICAL] PaperCut MF/NG determines a user's access rights from a normalized form of their username rather...,GHSA
 2026-12-29T00:30:47.000Z,CVE-2026-160619,45,HIGH,,0.01247,0.7107,False,False,See GHSA advisory,"[GHSA CRITICAL] Under some circumstances, a PaperCut MF device integration will deserialize untrusted data. This...",GHSA
+2026-12-29T00:30:39.000Z,CVE-2026-160917,45,HIGH,9.8,0.00327,0.2708,False,False,SAML2 versions from 0.86,[GHSA CVSS 9.8] Net::SAML2 versions from 0.86 before 0.91 for Perl allow SAML authentication bypass via an IdP...,GHSA
 2026-12-29T00:30:39.000Z,CVE-2026-160778,30,MEDIUM,8.1,0.00872,0.6074,False,False,See GHSA advisory,"[GHSA CVSS 8.1] HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains a missing authorization...",GHSA
 2026-12-29T00:30:38.000Z,CVE-2026-155619,45,HIGH,9.8,0.00399,0.3574,False,False,Parser,[GHSA CVSS 9.8] Template::Parser versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL...,GHSA
 2026-12-29T00:30:38.000Z,CVE-2026-155617,45,HIGH,9.8,0.00365,0.3183,False,False,Dumper,[GHSA CVSS 9.8] Template::Plugin::Dumper versions before 3.107 for Perl allow templates to run Perl with...,GHSA
@@ -53,6 +58,17 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-12-29T00:30:35.000Z,CVE-2026-155601,40,HIGH,9.1,0.00383,0.3384,False,False,FOREACH,[GHSA CVSS 9.1] Template::Directive versions before 3.107 for Perl let the string Template::Iterator in FOREACH...,GHSA
 2026-12-29T00:30:35.000Z,CVE-2026-155567,45,HIGH,9.8,0.00418,0.3759,False,False,Directive,[GHSA CVSS 9.8] Template::Directive versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL...,GHSA
 2026-12-29T00:30:35.000Z,CVE-2026-155563,40,HIGH,9.1,0.00581,0.4913,False,False,Stash,[GHSA CVSS 9.1] Template::Stash versions before 3.107 for Perl leak one request's variables into later requests...,GHSA
+2026-12-29T00:30:32.000Z,CVE-2026-155561,45,HIGH,9.8,0.00351,0.3007,False,False,Constants,[GHSA CVSS 9.8] Template::Namespace::Constants versions before 3.107 for Perl allow a constant value containing a...,GHSA
+2026-12-29T00:30:32.000Z,CVE-2026-155556,45,HIGH,9.8,0.00321,0.2636,False,False,Context,[GHSA CVSS 9.8] Template::Context versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL...,GHSA
+2026-12-29T00:30:32.000Z,CVE-2026-155555,45,HIGH,9.8,0.00309,0.2491,False,False,XS,[GHSA CVSS 9.8] Template::Stash::XS versions before 3.107 for Perl read freed memory when a list held in a...,GHSA
+2026-12-29T00:30:32.000Z,CVE-2026-155550,45,HIGH,9.8,0.00351,0.3007,False,False,Directive,[GHSA CVSS 9.8] Template::Directive versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL...,GHSA
+2026-12-29T00:30:31.000Z,CVE-2026-155554,40,HIGH,9.1,0.00321,0.2636,False,False,XS,[GHSA CVSS 9.1] Template::Stash::XS versions before 3.107 for Perl build malformed UTF-8 strings when the list...,GHSA
+2026-12-29T00:30:31.000Z,CVE-2026-155553,45,HIGH,9.8,0.00351,0.3007,False,False,Filters,[GHSA CVSS 9.8] Template::Filters versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL...,GHSA
+2026-12-29T00:30:31.000Z,CVE-2026-155551,50,HIGH,9.8,0.01016,0.6517,False,False,place,[GHSA CVSS 9.8] Template::Stash::XS versions before 3.107 for Perl return an object's hash field in place of a...,GHSA
+2026-12-29T00:30:31.000Z,CVE-2026-155549,40,HIGH,9.1,0.00473,0.4213,False,False,VMethods,[GHSA CVSS 9.1] Template::VMethods versions before 3.107 for Perl expose and delete private members via a key...,GHSA
+2026-12-29T00:30:31.000Z,CVE-2026-155547,45,HIGH,9.8,0.00321,0.2636,False,False,cached,[GHSA CVSS 9.8] Template::Document versions before 3.107 for Perl allow templates to plant blocks in cached...,GHSA
+2026-12-29T00:30:31.000Z,CVE-2026-155545,40,HIGH,9.1,0.00351,0.3007,False,False,Datafile,[GHSA CVSS 9.1] Template::Plugin::Datafile versions before 3.107 for Perl allow templates to read Perl package...,GHSA
+2026-12-29T00:30:31.000Z,CVE-2026-155543,45,HIGH,9.8,0.00717,0.5548,False,False,Context,[GHSA CVSS 9.8] Template::Stash::Context versions before 3.107 for Perl allow request data to call class methods...,GHSA
 2026-12-29T00:00:00.000Z,CVE-2026-6460,75,CRITICAL,,0.00635,0.5191,True,False,postgresql - postgresql,[VulnCheck KEV] postgresql postgresql Access of Resource Using Incompatible Type (4 exploits),VulnCheck KEV
 2026-12-29T00:00:00.000Z,CVE-2026-52728,65,CRITICAL,,0.00685,0.5423,True,False,pluginsGLPI - GenericObject,[CISA KEV] pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability,CISA KEV
 2026-12-29T00:00:00.000Z,CVE-2026-161211,70,CRITICAL,,0.02955,0.8799,True,False,Validator - Nu.Validator,[CISA KEV] Validator Nu.Validator Improper Control of Generation of Code Vulnerability,CISA KEV
@@ -86,31 +102,10 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-12-28T12:30:48.000Z,CVE-2026-149663,40,HIGH,,0.00896,0.6146,False,False,Server,[GHSA CRITICAL] Wing FTP Server is vulnerable to Privilege Escalation. The web panel stores its session files in...,GHSA
 2026-12-28T12:30:47.000Z,CVE-2026-135274,40,HIGH,9.1,0.00316,0.2577,False,False,Apache,[GHSA CVSS 9.1] An authorization bypass in the Apache Karaf shell allows an authenticated console user holding...,GHSA
 2026-12-28T12:30:47.000Z,CVE-2026-128840,40,HIGH,9.1,0.00215,0.1195,False,False,Apache,[GHSA CVSS 9.1] Server-Side request forgery (SSRF) vulnerability in Apache Answer. This issue affects Apache...,GHSA
-2026-12-28T12:30:43.000Z,CVE-2026-61395,45,HIGH,9.8,0.00246,0.1623,False,False,CMM,[GHSA CVSS 9.8] A Key management weakness vulnerability discovered in CMM versions prior to CMM25.7.0.15/ CMM26.7...,GHSA
-2026-12-28T09:31:26.000Z,CVE-2026-160603,50,HIGH,10.0,0.02921,0.8785,False,False,Mercury,[GHSA CVSS 10.0] A vulnerability was detected in Mercury MAX1500G 1.0_1.0.3_Build_20240624_Rel.41062. This...,GHSA
-2026-12-28T06:30:35.000Z,CVE-2026-84255,45,HIGH,9.8,0.00867,0.606,False,False,The PrivateContent Free WordPress plugin,"[GHSA CVSS 9.8] The PrivateContent Free WordPress plugin before 1.6.0, Private Content WordPress plugin before 9...",GHSA
-2026-12-28T06:30:32.000Z,CVE-2026-160697,45,HIGH,,0.01338,0.7294,False,False,LeedRSS Leed,[GHSA CRITICAL] LeedRSS Leed before 1.16.1 allows unauthenticated remote code execution because the installPlugin...,GHSA
-2026-12-28T06:30:30.000Z,CVE-2026-160694,40,HIGH,9.1,0.00598,0.4998,False,False,ITfoxtec.Identity.Saml2,[GHSA CVSS 9.1] ITfoxtec.Identity.Saml2 before 4.23.1 verifies the signature of an HTTP-Redirect binding message...,GHSA
-2026-12-28T06:30:29.000Z,CVE-2026-157206,40,HIGH,,0.00638,0.5204,False,False,See GHSA advisory,[GHSA CRITICAL] Path traversal: '/absolute/pathname/here' and Improper neutralization of special elements used in...,GHSA
-2026-12-28T06:30:23.000Z,CVE-2026-160692,30,MEDIUM,8.3,0.00521,0.4556,False,False,server) 0.1.0,[GHSA CVSS 8.3] Geode Server (geode-sdk/server) 0.1.0 before 0.61.3 keys GitHub device-flow login attempts by...,GHSA
-2026-12-28T06:30:23.000Z,CVE-2026-160691,40,HIGH,9.0,0.00987,0.6431,False,False,server) 0.39.2,[GHSA CVSS 9.0] Geode Server (geode-sdk/server) 0.39.2 before 0.61.2 treats a GitHub app installation token...,GHSA
-2026-12-28T06:30:23.000Z,CVE-2026-160690,40,HIGH,9.6,0.00462,0.4135,False,False,server) 0.36.0,[GHSA CVSS 9.6] Geode Server (geode-sdk/server) 0.36.0 before 0.61.2 does not verify that a GitHub access token...,GHSA
-2026-12-28T03:30:45.000Z,CVE-2026-160487,45,HIGH,10.0,0.00953,0.6327,False,False,TRENDnet,[GHSA CVSS 10.0] A security vulnerability has been detected in TRENDnet TEW-632BRP 1.10B32. Impacted is the...,GHSA
-2026-12-28T03:30:40.000Z,CVE-2026-160675,45,HIGH,9.8,0.00908,0.6183,False,False,magic.auth,[GHSA CVSS 9.8] Magic before 24.5.19 contains an unverified password change vulnerability in the magic.auth...,GHSA
-2026-12-28T03:30:35.000Z,CVE-2026-160657,50,HIGH,9.8,0.0121,0.702,False,False,PUT,[GHSA CVSS 9.8] Papercut SMTP 8.0.0 before 8.1.1 contains a missing authentication vulnerability in the PUT /api...,GHSA
-2026-12-28T03:30:34.000Z,CVE-2026-160651,50,HIGH,10.0,0.0153,0.7629,False,False,kubernetes,[GHSA CVSS 10.0] sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml...,GHSA
-2026-12-28T03:30:30.000Z,CVE-2026-138599,50,HIGH,9.8,0.01068,0.6671,False,False,Pexip Infinity,"[GHSA CVSS 9.8] Pexip Infinity before 41.2, plus 42.0, is affected by improper input validation that allows a...",GHSA
-2026-12-28T03:30:29.000Z,CVE-2026-159183,45,HIGH,9.8,0.00418,0.376,False,False,Abstract versions from 1.69,[GHSA CVSS 9.8] SQL::Abstract versions from 1.69 before 2.000004 for Perl allow SQL injection via a hashref...,GHSA
-2026-12-28T00:30:28.000Z,CVE-2026-160639,45,HIGH,9.0,0.01076,0.6691,False,False,Radar 1.4.4,[GHSA CVSS 9.0] Radar 1.4.4 before 1.21.5 contains a remote code execution vulnerability that allows users who...,GHSA
-2026-12-28T00:30:19.000Z,CVE-2026-160320,30,MEDIUM,8.8,0.00141,0.0333,False,False,QiYou,[GHSA CVSS 8.8] A flaw has been found in QiYou iYouInstaller 7.2.0.187. Affected by this vulnerability is the...,GHSA
-2026-12-28T00:30:19.000Z,CVE-2026-160317,50,HIGH,10.0,0.02724,0.8693,False,False,Tektronix,[GHSA CVSS 10.0] A vulnerability was detected in Tektronix Series DPO up to 2.24.4/2.26.13/2.28.19. Affected is an...,GHSA
 2026-12-28T00:00:00.000Z,CVE-2026-6072,65,CRITICAL,,0.00493,0.4365,True,False,oliverpos - Oliver POS - A WooCommerce Point of Sale (POS),[VulnCheck KEV] oliverpos oliver_pos Authorization Bypass Through User-Controlled Key,VulnCheck KEV
 2026-12-28T00:00:00.000Z,CVE-2026-155261,70,CRITICAL,,0.01396,0.7406,True,False,Rocket Software - Rocket Terminal Emulator,[CISA KEV] Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability,CISA KEV
 2026-12-28T00:00:00.000Z,CVE-2026-152654,80,CRITICAL,,0.02665,0.8664,True,False,SonicWall - SMA1000 Appliances,[CISA KEV] SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability,CISA KEV
 2026-12-28T00:00:00.000Z,CVE-2026-139968,85,CRITICAL,,0.08812,0.9546,True,False,Six Apart - Movable Type,[CISA KEV] Six Apart Movable Type Code Injection Vulnerability,CISA KEV
-2026-12-27T21:30:31.000Z,CVE-2026-158212,40,HIGH,9.1,0.00312,0.2525,False,False,ActiveMQ,[GHSA CVSS 9.1] Connection take over by connectionId in ActiveMQ Broker in Apache ActiveMQ versions before 6.4.1...,GHSA
-2026-12-27T21:30:31.000Z,CVE-2026-154290,45,HIGH,9.8,0.00312,0.2525,False,False,Apache,[GHSA CVSS 9.8] A stronger security context may be inadvertently lost in Apache ActiveMQ server in Apache...,GHSA
-2026-12-27T21:30:29.000Z,CVE-2026-149112,40,HIGH,9.1,0.00378,0.3322,False,False,See GHSA advisory,[GHSA CVSS 9.1] Apache ActiveMQ may accept unauthenticated clients when a broker uses LDAPLoginModule or...,GHSA
 2026-12-27T14:19:39.000Z,CVE-2026-160180,50,HIGH,10.0,0.01196,0.6986,False,False,A security vulnerability has been detected in Linksys E5600,[NVD CVSS 10.0] A security vulnerability has been detected in Linksys E5600 1.1.0.26,NVD
 2026-12-26T00:00:00.000Z,CVE-2026-94182,75,CRITICAL,,0.0076,0.5708,True,False,PaperCut - PaperCut NG/MF,[VulnCheck KEV] Weak Authentication (1 exploits),VulnCheck KEV
 2026-12-26T00:00:00.000Z,CVE-2026-81735,65,CRITICAL,,0.00547,0.4714,True,False,bytedance - UI-TARS-desktop,[VulnCheck KEV] Missing Authentication for Critical Functionality,VulnCheck KEV
@@ -499,11 +494,11 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-09-25T00:00:00.000Z,CVE-2026-87902,75,CRITICAL,,0.95769,0.9987,True,False,WordPress - Core,[CISA KEV] WordPress Core Remote File Inclusion Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-85103,70,CRITICAL,,0.04287,0.9166,True,False,Check Point - Quantum Security Gateway,[VulnCheck KEV] checkpoint quantum_security_management Heap-based Buffer Overflow,VulnCheck KEV
 2026-09-25T00:00:00.000Z,CVE-2026-67279,70,CRITICAL,,0.36657,0.9858,True,False,MikroTik - RouterOS,[CISA KEV] Mikrotik RouterOS Improper Enforcement of Behavioral Workflow Vulnerability,CISA KEV
-2026-09-25T00:00:00.000Z,CVE-2026-65660,65,CRITICAL,,,,True,False,Microsoft - SharePoint,[CISA KEV] Microsoft SharePoint Code Injection Vulnerability,CISA KEV
-2026-09-25T00:00:00.000Z,CVE-2026-62062,65,CRITICAL,,,,True,False,Elementor - Website Builder,[VulnCheck KEV] Elementor Website Builder Cross-Site Request Forgery (1 exploits),VulnCheck KEV
-2026-09-24T00:00:00.000Z,CVE-2026-97246,65,CRITICAL,,,,True,False,ShortPixel - image_optimizer,[VulnCheck KEV] ShortPixel image_optimizer Deserialization of Untrusted Data,VulnCheck KEV
-2026-09-24T00:00:00.000Z,CVE-2026-71362,55,HIGH,,,,True,False,Adobe - Commerce and Magento,[CISA KEV] Adobe Commerce and Magento Incorrect Authorization Vulnerability,CISA KEV
-2026-09-24T00:00:00.000Z,CVE-2026-5430,55,HIGH,,,,True,False,WSO2 - Multiple Products,[CISA KEV] WSO2 Multiple Products Path Traversal Vulnerability,CISA KEV
+2026-09-25T00:00:00.000Z,CVE-2026-65660,75,CRITICAL,,0.09852,0.9582,True,False,Microsoft - SharePoint,[CISA KEV] Microsoft SharePoint Code Injection Vulnerability,CISA KEV
+2026-09-25T00:00:00.000Z,CVE-2026-62062,65,CRITICAL,,0.00189,0.0828,True,False,Elementor - Website Builder,[VulnCheck KEV] Elementor Website Builder Cross-Site Request Forgery (1 exploits),VulnCheck KEV
+2026-09-24T00:00:00.000Z,CVE-2026-97246,65,CRITICAL,,0.00208,0.1088,True,False,ShortPixel - image_optimizer,[VulnCheck KEV] ShortPixel image_optimizer Deserialization of Untrusted Data,VulnCheck KEV
+2026-09-24T00:00:00.000Z,CVE-2026-71362,75,CRITICAL,,0.91677,0.9982,True,False,Adobe - Commerce and Magento,[CISA KEV] Adobe Commerce and Magento Incorrect Authorization Vulnerability,CISA KEV
+2026-09-24T00:00:00.000Z,CVE-2026-5430,75,CRITICAL,,0.76934,0.9957,True,False,WSO2 - Multiple Products,[CISA KEV] WSO2 Multiple Products Path Traversal Vulnerability,CISA KEV
 2026-09-22T00:00:00.000Z,CVE-2026-94127,65,CRITICAL,,,,True,False,F5 - BIG-IP APM,[CISA KEV] F5 BIG-IP APM Heap-based Buffer Overflow Vulnerability,CISA KEV
 2026-09-22T00:00:00.000Z,CVE-2026-93952,55,HIGH,,,,True,False,Arista - VeloCloud Orchestrator,[CISA KEV] Arista VeloCloud Orchestrator Improper Input Validation Vulnerability,CISA KEV
 2026-09-22T00:00:00.000Z,CVE-2026-93616,55,HIGH,,,,True,False,Check Point - Multiple Products,[CISA KEV] Check Point Multiple Products Path Traversal Vulnerability,CISA KEV
