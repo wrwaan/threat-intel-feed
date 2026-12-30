@@ -1,7 +1,28 @@
 {
-  "updated_utc": "2026-12-30T19:30:47.000Z",
-  "count": 3598,
+  "updated_utc": "2026-12-30T20:00:44.000Z",
+  "count": 3597,
   "items": [
+    {
+      "reported_time": "2026-12-30 19:49:32 UTC",
+      "reported_time_iso": "2026-12-30T19:49:32.000Z",
+      "domain": "oracle.zzhreceive.top",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75%",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-30 19:39:40 UTC",
+      "reported_time_iso": "2026-12-30T19:39:40.000Z",
+      "domain": "hub-11167ad3.konsortendrehenfrei.workers.dev",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",
+      "tags": [
+        "drainer",
+        "WalletDrainer"
+      ],
+      "confidence_tier": "HIGH"
+    },
     {
       "reported_time": "2026-12-30 19:23:12 UTC",
       "reported_time_iso": "2026-12-30T19:23:12.000Z",
@@ -45035,42 +45056,6 @@
       "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
       "tags": [
         "Vidar"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 19:45:46 UTC",
-      "reported_time_iso": "2026-12-23T19:45:46.000Z",
-      "domain": "organisierd.ch",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: ClickFix, compromised]",
-      "tags": [
-        "ClickFix",
-        "compromised"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 19:45:19 UTC",
-      "reported_time_iso": "2026-12-23T19:45:19.000Z",
-      "domain": "f7lmtr3y.aafiomapaga.org",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake, mac-0x68dc, macOS]",
-      "tags": [
-        "ClearFake",
-        "mac-0x68dc",
-        "macOS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 19:44:42 UTC",
-      "reported_time_iso": "2026-12-23T19:44:42.000Z",
-      "domain": "aafiomapaga.org",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake]",
-      "tags": [
-        "ClearFake"
       ],
       "confidence_tier": "HIGH"
     }
