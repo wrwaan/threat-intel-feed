@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-30T07:00:54.000Z",
+  "updated_utc": "2026-12-30T07:30:31.000Z",
   "count": 2307,
   "items": [
     {
@@ -1121,6 +1121,22 @@
       "kev": false,
       "priority_score": 45,
       "priority_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 00:00:00 UTC",
+      "reported_time_iso": "2026-12-29T00:00:00.000Z",
+      "cve_id": "CVE-2026-68524",
+      "affected_systems": "Apache - OFBiz",
+      "title": "[VulnCheck KEV] Apache OFBiz Improper Control of Generation of Code (1 exploits)",
+      "source": "VulnCheck KEV",
+      "cisa_kev": true,
+      "known_ransomware": false,
+      "cvss": null,
+      "epss": 0.06664,
+      "epss_percentile": 0.9425,
+      "kev": true,
+      "priority_score": 85,
+      "priority_tier": "CRITICAL"
     },
     {
       "reported_time": "2026-12-29 00:00:00 UTC",
@@ -7996,11 +8012,11 @@
       "cisa_kev": true,
       "known_ransomware": false,
       "cvss": null,
-      "epss": 0.76934,
-      "epss_percentile": 0.9957,
+      "epss": null,
+      "epss_percentile": null,
       "kev": true,
-      "priority_score": 75,
-      "priority_tier": "CRITICAL"
+      "priority_score": 55,
+      "priority_tier": "HIGH"
     },
     {
       "reported_time": "2026-09-22 00:00:00 UTC",
@@ -10096,22 +10112,6 @@
       "epss_percentile": null,
       "kev": true,
       "priority_score": 70,
-      "priority_tier": "CRITICAL"
-    },
-    {
-      "reported_time": "2026-07-27 00:00:00 UTC",
-      "reported_time_iso": "2026-07-27T00:00:00.000Z",
-      "cve_id": "CVE-2026-58138",
-      "affected_systems": "netflix - conductor",
-      "title": "[VulnCheck KEV] netflix conductor Improper Control of Generation of Code (7 exploits)",
-      "source": "VulnCheck KEV",
-      "cisa_kev": true,
-      "known_ransomware": false,
-      "cvss": null,
-      "epss": null,
-      "epss_percentile": null,
-      "kev": true,
-      "priority_score": 65,
       "priority_tier": "CRITICAL"
     },
     {

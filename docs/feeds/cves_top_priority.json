@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-30T07:00:54.000Z",
+  "updated_utc": "2026-12-30T07:30:31.000Z",
   "count": 100,
   "items": [
     {
@@ -128,6 +128,22 @@
       "epss_percentile": 0.9902,
       "kev": true,
       "priority_score": 90,
+      "priority_tier": "CRITICAL"
+    },
+    {
+      "reported_time": "2026-12-29 00:00:00 UTC",
+      "reported_time_iso": "2026-12-29T00:00:00.000Z",
+      "cve_id": "CVE-2026-68524",
+      "affected_systems": "Apache - OFBiz",
+      "title": "[VulnCheck KEV] Apache OFBiz Improper Control of Generation of Code (1 exploits)",
+      "source": "VulnCheck KEV",
+      "cisa_kev": true,
+      "known_ransomware": false,
+      "cvss": null,
+      "epss": 0.06664,
+      "epss_percentile": 0.9425,
+      "kev": true,
+      "priority_score": 85,
       "priority_tier": "CRITICAL"
     },
     {
@@ -1576,22 +1592,6 @@
       "cve_id": "CVE-2023-35082",
       "affected_systems": "Ivanti - Endpoint Manager Mobile (EPMM) and MobileIron Core",
       "title": "[CISA KEV / Ransomware] Ivanti Endpoint Manager Mobile (EPMM) and MobileIron Core Authentication Bypass Vulnerability",
-      "source": "CISA KEV",
-      "cisa_kev": true,
-      "known_ransomware": true,
-      "cvss": null,
-      "epss": null,
-      "epss_percentile": null,
-      "kev": true,
-      "priority_score": 80,
-      "priority_tier": "CRITICAL"
-    },
-    {
-      "reported_time": "2024-01-10 00:00:00 UTC",
-      "reported_time_iso": "2024-01-10T00:00:00.000Z",
-      "cve_id": "CVE-2024-21887",
-      "affected_systems": "Ivanti - Connect Secure and Policy Secure",
-      "title": "[CISA KEV / Ransomware] Ivanti Connect Secure and Policy Secure Command Injection Vulnerability",
       "source": "CISA KEV",
       "cisa_kev": true,
       "known_ransomware": true,

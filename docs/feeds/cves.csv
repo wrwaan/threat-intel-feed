@@ -69,6 +69,7 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-12-29T00:30:31.000Z,CVE-2026-155547,45,HIGH,9.8,0.00321,0.2636,False,False,cached,[GHSA CVSS 9.8] Template::Document versions before 3.107 for Perl allow templates to plant blocks in cached...,GHSA
 2026-12-29T00:30:31.000Z,CVE-2026-155545,40,HIGH,9.1,0.00351,0.3007,False,False,Datafile,[GHSA CVSS 9.1] Template::Plugin::Datafile versions before 3.107 for Perl allow templates to read Perl package...,GHSA
 2026-12-29T00:30:31.000Z,CVE-2026-155543,45,HIGH,9.8,0.00717,0.5548,False,False,Context,[GHSA CVSS 9.8] Template::Stash::Context versions before 3.107 for Perl allow request data to call class methods...,GHSA
+2026-12-29T00:00:00.000Z,CVE-2026-68524,85,CRITICAL,,0.06664,0.9425,True,False,Apache - OFBiz,[VulnCheck KEV] Apache OFBiz Improper Control of Generation of Code (1 exploits),VulnCheck KEV
 2026-12-29T00:00:00.000Z,CVE-2026-6460,75,CRITICAL,,0.00635,0.5191,True,False,postgresql - postgresql,[VulnCheck KEV] postgresql postgresql Access of Resource Using Incompatible Type (4 exploits),VulnCheck KEV
 2026-12-29T00:00:00.000Z,CVE-2026-52728,65,CRITICAL,,0.00685,0.5423,True,False,pluginsGLPI - GenericObject,[CISA KEV] pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability,CISA KEV
 2026-12-29T00:00:00.000Z,CVE-2026-161211,70,CRITICAL,,0.02955,0.8799,True,False,Validator - Nu.Validator,[CISA KEV] Validator Nu.Validator Improper Control of Generation of Code Vulnerability,CISA KEV
@@ -498,7 +499,7 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-09-25T00:00:00.000Z,CVE-2026-62062,65,CRITICAL,,0.00189,0.0828,True,False,Elementor - Website Builder,[VulnCheck KEV] Elementor Website Builder Cross-Site Request Forgery (1 exploits),VulnCheck KEV
 2026-09-24T00:00:00.000Z,CVE-2026-97246,65,CRITICAL,,0.00208,0.1088,True,False,ShortPixel - image_optimizer,[VulnCheck KEV] ShortPixel image_optimizer Deserialization of Untrusted Data,VulnCheck KEV
 2026-09-24T00:00:00.000Z,CVE-2026-71362,75,CRITICAL,,0.91677,0.9982,True,False,Adobe - Commerce and Magento,[CISA KEV] Adobe Commerce and Magento Incorrect Authorization Vulnerability,CISA KEV
-2026-09-24T00:00:00.000Z,CVE-2026-5430,75,CRITICAL,,0.76934,0.9957,True,False,WSO2 - Multiple Products,[CISA KEV] WSO2 Multiple Products Path Traversal Vulnerability,CISA KEV
+2026-09-24T00:00:00.000Z,CVE-2026-5430,55,HIGH,,,,True,False,WSO2 - Multiple Products,[CISA KEV] WSO2 Multiple Products Path Traversal Vulnerability,CISA KEV
 2026-09-22T00:00:00.000Z,CVE-2026-94127,65,CRITICAL,,,,True,False,F5 - BIG-IP APM,[CISA KEV] F5 BIG-IP APM Heap-based Buffer Overflow Vulnerability,CISA KEV
 2026-09-22T00:00:00.000Z,CVE-2026-93952,55,HIGH,,,,True,False,Arista - VeloCloud Orchestrator,[CISA KEV] Arista VeloCloud Orchestrator Improper Input Validation Vulnerability,CISA KEV
 2026-09-22T00:00:00.000Z,CVE-2026-93616,55,HIGH,,,,True,False,Check Point - Multiple Products,[CISA KEV] Check Point Multiple Products Path Traversal Vulnerability,CISA KEV
@@ -630,7 +631,6 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-07-29T00:00:00.000Z,CVE-2026-65885,55,HIGH,,,,True,False,balbooa.com - Gridbox extension for Joomla,[VulnCheck KEV] balbooa gridbox Unrestricted Upload of File with Dangerous Type,VulnCheck KEV
 2026-07-29T00:00:00.000Z,CVE-2026-65884,55,HIGH,,,,True,False,balbooa.com - Gridbox extension for Joomla,[VulnCheck KEV] balbooa gridbox Improper Access Control,VulnCheck KEV
 2026-07-29T00:00:00.000Z,CVE-2026-20316,70,CRITICAL,,,,True,True,Cisco - Secure Firewall Management Center (FMC),[CISA KEV / Ransomware] Cisco Secure Firewall Management Center Use of Hard-coded Password Vulnerability,CISA KEV
-2026-07-27T00:00:00.000Z,CVE-2026-58138,65,CRITICAL,,,,True,False,netflix - conductor,[VulnCheck KEV] netflix conductor Improper Control of Generation of Code (7 exploits),VulnCheck KEV
 2026-07-27T00:00:00.000Z,CVE-2026-16812,65,CRITICAL,,,,True,False,Arista - VeloCloud Orchestrator,[CISA KEV] Arista VeloCloud Orchestrator On-Prem OS Command Injection Vulnerability,CISA KEV
 2026-07-27T00:00:00.000Z,CVE-2025-68686,55,HIGH,,,,True,False,Fortinet - FortiOS,[CISA KEV] Fortinet FortiOS Exposure of Sensitive Information to an Unauthorized Actor Vulnerability,CISA KEV
 2026-07-26T00:00:00.000Z,CVE-2026-59821,55,HIGH,,,,True,False,LiteLLM - LiteLLM,[VulnCheck KEV] LiteLLM LiteLLM Improper Control of Generation of Code,VulnCheck KEV
