@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-30T14:00:39.000Z",
-  "count": 2005,
+  "updated_utc": "2026-12-30T14:30:36.000Z",
+  "count": 2007,
   "items": [
     {
       "reported_time": "2026-12-30 12:19:27 UTC",
@@ -328,6 +328,38 @@
       "cve_id": "CVE-2026-161571",
       "affected_systems": "Manage My Damn Life",
       "title": "[NVD CVSS 9.8] Manage My Damn Life 0.10.5 before 0.11.1 contains a weak password recovery vulnerability in otpIsValid() that validates reset codes against stored submission atte...",
+      "source": "NVD",
+      "cisa_kev": false,
+      "known_ransomware": false,
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "kev": false,
+      "priority_score": 45,
+      "priority_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 12:19:22 UTC",
+      "reported_time_iso": "2026-12-29T12:19:22.000Z",
+      "cve_id": "CVE-2026-157840",
+      "affected_systems": "See NVD advisory",
+      "title": "[NVD CVSS 9.8] In the Linux kernel, the following vulnerability has been resolved: ipv4: ignore ICMP errors for IPv6 sockets that never send IPv4 tcp_v4_err() and udp_err() look...",
+      "source": "NVD",
+      "cisa_kev": false,
+      "known_ransomware": false,
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "kev": false,
+      "priority_score": 45,
+      "priority_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-29 12:19:10 UTC",
+      "reported_time_iso": "2026-12-29T12:19:10.000Z",
+      "cve_id": "CVE-2026-157741",
+      "affected_systems": "See NVD advisory",
+      "title": "[NVD CVSS 9.8] In the Linux kernel, the following vulnerability has been resolved: xdp: Size zero-copy skbs from the data, not the frame size xdp_build_skb_from_zc() gives the s...",
       "source": "NVD",
       "cisa_kev": false,
       "known_ransomware": false,
@@ -7980,10 +8012,10 @@
       "cisa_kev": true,
       "known_ransomware": true,
       "cvss": null,
-      "epss": 0.90023,
-      "epss_percentile": 0.998,
+      "epss": null,
+      "epss_percentile": null,
       "kev": true,
-      "priority_score": 90,
+      "priority_score": 70,
       "priority_tier": "CRITICAL"
     },
     {
@@ -7996,10 +8028,10 @@
       "cisa_kev": true,
       "known_ransomware": false,
       "cvss": null,
-      "epss": 0.95433,
-      "epss_percentile": 0.9987,
+      "epss": null,
+      "epss_percentile": null,
       "kev": true,
-      "priority_score": 85,
+      "priority_score": 65,
       "priority_tier": "CRITICAL"
     },
     {

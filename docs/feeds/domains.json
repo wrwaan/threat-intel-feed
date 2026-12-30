@@ -1,21 +1,10 @@
 {
-  "updated_utc": "2026-12-30T14:00:39.000Z",
-  "count": 3404,
+  "updated_utc": "2026-12-30T14:30:36.000Z",
+  "count": 3415,
   "items": [
     {
-      "reported_time": "2026-12-30 13:58:05 UTC",
-      "reported_time_iso": "2026-12-30T13:58:05.000Z",
-      "domain": "vertex24.info",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake]",
-      "tags": [
-        "ClearFake"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-30 13:48:26 UTC",
-      "reported_time_iso": "2026-12-30T13:48:26.000Z",
+      "reported_time": "2026-12-30 14:18:35 UTC",
+      "reported_time_iso": "2026-12-30T14:18:35.000Z",
       "domain": "recoil.wtf",
       "source": "ThreatFox",
       "reason": "ThreatFox: Unknown Stealer - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: Braden, cryptothief, RAT, rc]",
@@ -28,8 +17,8 @@
       "confidence_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-30 13:34:38 UTC",
-      "reported_time_iso": "2026-12-30T13:34:38.000Z",
+      "reported_time": "2026-12-30 14:18:34 UTC",
+      "reported_time_iso": "2026-12-30T14:18:34.000Z",
       "domain": "cdn.nodedelivr.com",
       "source": "ThreatFox",
       "reason": "ThreatFox: IClickFix - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: ClickFix, IClickFix, WordPress]",
@@ -37,6 +26,64 @@
         "ClickFix",
         "IClickFix",
         "WordPress"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-30 14:15:57 UTC",
+      "reported_time_iso": "2026-12-30T14:15:57.000Z",
+      "domain": "pastor-positioning-providing-bumper.trycloudflare.com",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: c2, CoinMiner]",
+      "tags": [
+        "c2",
+        "CoinMiner"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-30 14:15:34 UTC",
+      "reported_time_iso": "2026-12-30T14:15:34.000Z",
+      "domain": "u.rks55.org",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
+      "tags": [
+        "Vidar"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-30 14:05:34 UTC",
+      "reported_time_iso": "2026-12-30T14:05:34.000Z",
+      "domain": "e3n.bundar99.org",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
+      "tags": [
+        "Vidar"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-30 14:00:36 UTC",
+      "reported_time_iso": "2026-12-30T14:00:36.000Z",
+      "domain": "jq898qup.vertex24.info",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake, mac-0x68dc, macOS]",
+      "tags": [
+        "ClearFake",
+        "mac-0x68dc",
+        "macOS"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-30 13:58:05 UTC",
+      "reported_time_iso": "2026-12-30T13:58:05.000Z",
+      "domain": "vertex24.info",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake]",
+      "tags": [
+        "ClearFake"
       ],
       "confidence_tier": "HIGH"
     },
@@ -131,19 +178,6 @@
       "reason": "ThreatFox: Unknown Webinject - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClickFix]",
       "tags": [
         "ClickFix"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-30 12:10:58 UTC",
-      "reported_time_iso": "2026-12-30T12:10:58.000Z",
-      "domain": "pastor-positioning-providing-bumper.trycloudflare.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: XMRIG - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: cakeminer, CoinMiner, redis]",
-      "tags": [
-        "cakeminer",
-        "CoinMiner",
-        "redis"
       ],
       "confidence_tier": "HIGH"
     },
@@ -35604,19 +35638,6 @@
       "confidence_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-26 10:28:22 UTC",
-      "reported_time_iso": "2026-12-26T10:28:22.000Z",
-      "domain": "museaiapk.net",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: Android, PrivaraUnmask, TAJAPPS]",
-      "tags": [
-        "Android",
-        "PrivaraUnmask",
-        "TAJAPPS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
       "reported_time": "2026-12-26 09:37:22 UTC",
       "reported_time_iso": "2026-12-26T09:37:22.000Z",
       "domain": "forge-88.com",
@@ -42379,19 +42400,6 @@
       "confidence_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-23 15:07:01 UTC",
-      "reported_time_iso": "2026-12-23T15:07:01.000Z",
-      "domain": "instapaybd.top",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: Android, PrivaraUnmask, TAJAPPS]",
-      "tags": [
-        "Android",
-        "PrivaraUnmask",
-        "TAJAPPS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
       "reported_time": "2026-12-23 15:05:34 UTC",
       "reported_time_iso": "2026-12-23T15:05:34.000Z",
       "domain": "xo.boomingbet88.org",
@@ -42479,26 +42487,112 @@
       "confidence_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-23 14:05:35 UTC",
-      "reported_time_iso": "2026-12-23T14:05:35.000Z",
-      "domain": "z.boomingbet88.org",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
-      "tags": [
-        "Vidar"
-      ],
-      "confidence_tier": "HIGH"
+      "reported_time": "2026-11-30 14:53:05 UTC",
+      "reported_time_iso": "2026-11-30T14:53:05.000Z",
+      "domain": "y.linesdks.com",
+      "source": "AlienVault OTX",
+      "reason": "AlienVault OTX: Greedyrat Turns Android TV Boxes Into a Money-Printing Cloud Phone Farm & Proxyjacking...",
+      "tags": [],
+      "confidence_tier": "MEDIUM"
     },
     {
-      "reported_time": "2026-12-23 14:05:35 UTC",
-      "reported_time_iso": "2026-12-23T14:05:35.000Z",
-      "domain": "boomingbet88.org",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
-      "tags": [
-        "Vidar"
-      ],
-      "confidence_tier": "HIGH"
+      "reported_time": "2026-11-30 14:53:05 UTC",
+      "reported_time_iso": "2026-11-30T14:53:05.000Z",
+      "domain": "s.aibigdatausa.com",
+      "source": "AlienVault OTX",
+      "reason": "AlienVault OTX: Greedyrat Turns Android TV Boxes Into a Money-Printing Cloud Phone Farm & Proxyjacking...",
+      "tags": [],
+      "confidence_tier": "MEDIUM"
+    },
+    {
+      "reported_time": "2026-11-30 14:53:05 UTC",
+      "reported_time_iso": "2026-11-30T14:53:05.000Z",
+      "domain": "ota.aibigdatausa.com",
+      "source": "AlienVault OTX",
+      "reason": "AlienVault OTX: Greedyrat Turns Android TV Boxes Into a Money-Printing Cloud Phone Farm & Proxyjacking...",
+      "tags": [],
+      "confidence_tier": "MEDIUM"
+    },
+    {
+      "reported_time": "2026-11-30 14:53:05 UTC",
+      "reported_time_iso": "2026-11-30T14:53:05.000Z",
+      "domain": "oss.pansy.pw",
+      "source": "AlienVault OTX",
+      "reason": "AlienVault OTX: Greedyrat Turns Android TV Boxes Into a Money-Printing Cloud Phone Farm & Proxyjacking...",
+      "tags": [],
+      "confidence_tier": "MEDIUM"
+    },
+    {
+      "reported_time": "2026-11-30 14:53:05 UTC",
+      "reported_time_iso": "2026-11-30T14:53:05.000Z",
+      "domain": "oss.aibigdatausa.com",
+      "source": "AlienVault OTX",
+      "reason": "AlienVault OTX: Greedyrat Turns Android TV Boxes Into a Money-Printing Cloud Phone Farm & Proxyjacking...",
+      "tags": [],
+      "confidence_tier": "MEDIUM"
+    },
+    {
+      "reported_time": "2026-11-30 14:53:05 UTC",
+      "reported_time_iso": "2026-11-30T14:53:05.000Z",
+      "domain": "iot.pansy.pw",
+      "source": "AlienVault OTX",
+      "reason": "AlienVault OTX: Greedyrat Turns Android TV Boxes Into a Money-Printing Cloud Phone Farm & Proxyjacking...",
+      "tags": [],
+      "confidence_tier": "MEDIUM"
+    },
+    {
+      "reported_time": "2026-11-30 14:53:05 UTC",
+      "reported_time_iso": "2026-11-30T14:53:05.000Z",
+      "domain": "i.sdklabs.net",
+      "source": "AlienVault OTX",
+      "reason": "AlienVault OTX: Greedyrat Turns Android TV Boxes Into a Money-Printing Cloud Phone Farm & Proxyjacking...",
+      "tags": [],
+      "confidence_tier": "MEDIUM"
+    },
+    {
+      "reported_time": "2026-11-30 14:53:05 UTC",
+      "reported_time_iso": "2026-11-30T14:53:05.000Z",
+      "domain": "dfa.tg56789.com",
+      "source": "AlienVault OTX",
+      "reason": "AlienVault OTX: Greedyrat Turns Android TV Boxes Into a Money-Printing Cloud Phone Farm & Proxyjacking...",
+      "tags": [],
+      "confidence_tier": "MEDIUM"
+    },
+    {
+      "reported_time": "2026-11-30 14:53:05 UTC",
+      "reported_time_iso": "2026-11-30T14:53:05.000Z",
+      "domain": "daem12138.com",
+      "source": "AlienVault OTX",
+      "reason": "AlienVault OTX: Greedyrat Turns Android TV Boxes Into a Money-Printing Cloud Phone Farm & Proxyjacking...",
+      "tags": [],
+      "confidence_tier": "MEDIUM"
+    },
+    {
+      "reported_time": "2026-11-30 14:53:05 UTC",
+      "reported_time_iso": "2026-11-30T14:53:05.000Z",
+      "domain": "ab.goldsdk.com",
+      "source": "AlienVault OTX",
+      "reason": "AlienVault OTX: Greedyrat Turns Android TV Boxes Into a Money-Printing Cloud Phone Farm & Proxyjacking...",
+      "tags": [],
+      "confidence_tier": "MEDIUM"
+    },
+    {
+      "reported_time": "2026-11-30 14:53:05 UTC",
+      "reported_time_iso": "2026-11-30T14:53:05.000Z",
+      "domain": "a.linksox.com",
+      "source": "AlienVault OTX",
+      "reason": "AlienVault OTX: Greedyrat Turns Android TV Boxes Into a Money-Printing Cloud Phone Farm & Proxyjacking...",
+      "tags": [],
+      "confidence_tier": "MEDIUM"
+    },
+    {
+      "reported_time": "2026-11-30 14:53:05 UTC",
+      "reported_time_iso": "2026-11-30T14:53:05.000Z",
+      "domain": "a.linesso.com",
+      "source": "AlienVault OTX",
+      "reason": "AlienVault OTX: Greedyrat Turns Android TV Boxes Into a Money-Printing Cloud Phone Farm & Proxyjacking...",
+      "tags": [],
+      "confidence_tier": "MEDIUM"
     }
   ]
 }
