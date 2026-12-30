@@ -1,8 +1,80 @@
 # Malicious File Hash Feed (Sorted Newest First)
-# Last Updated: 2026-12-30 16:00:50 UTC
-# Total Entries: 2939
+# Last Updated: 2026-12-30 16:30:42 UTC
+# Total Entries: 2761
+# Sources: MalwareBazaar, ThreatFox, OTX, DigitalSide Threat-Intel
 # Format: REPORTED_TIME | TYPE | HASH | MALICIOUS_REASON
 
+2026-12-30 16:23:04 UTC | SHA256 | 76fd9470e927218d3d12b37a66eab2f6d081e9b289d568a969286995d02b630f | ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 100% [tags: Android, PrivaraUnmask, RatHat, TAJAPPS]
+2026-12-30 16:23:01 UTC | SHA256 | b20d46ffd83baa299228891433517791edde9552a933b9d8ead95ff0f32a182d | ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 100% [tags: Android, GhostBatRAT, PrivaraUnmask, TAJAPPS]
+2026-12-30 16:22:56 UTC | SHA1 | ea50e827a94d103adc0792897ca79ec84db5ebbd | MalwareBazaar: Unclassified malware sample (apk, file: 76fd9470e927218d3d12b37a66eab2f6d081e9b289d568a969286995d02b630f.apk) [tags: apk, RatHat, TAJAPPS]
+2026-12-30 16:22:56 UTC | MD5 | a43d68739cf51d0aa67cea4e4342c546 | MalwareBazaar: Unclassified malware sample (apk, file: 76fd9470e927218d3d12b37a66eab2f6d081e9b289d568a969286995d02b630f.apk) [tags: apk, RatHat, TAJAPPS]
+2026-12-30 16:22:35 UTC | SHA256 | 4baec214993f7a75739b698921838ac23fa7b190946a5286998d630ef66b3284 | ThreatFox: Unknown Loader - Indicator that identifies a malware sample (payload), conf 75% [tags: CVE-2021-22205, Sh]
+2026-12-30 16:22:34 UTC | SHA256 | ef940a695adb63e70a2d491afb0070dfaadf03a09fd4ba8768c99b986198ac91 | ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 75% [tags: CVE-2021-22205, elf]
+2026-12-30 16:22:31 UTC | SHA256 | 2142b178642b026f191e74bc2941d7ca97dce54abb5f59f940d241d2fa305b95 | ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 75% [tags: CVE-2021-22205, elf]
+2026-12-30 16:22:28 UTC | SHA256 | dfddeb9e51de1805a88d262c21b44256460afc1a2b4caef4ca26f9d8c5f9f957 | ThreatFox: XMRIG - Indicator that identifies a malware sample (payload), conf 75% [tags: CoinMiner, CVE-2021-22205, Sh]
+2026-12-30 16:22:22 UTC | SHA256 | 3d0efa296c799e4fc5b67aaca0d1daea89da6ab6928af0e5a76fda6a272b2efe | ThreatFox: Unknown Loader - Indicator that identifies a malware sample (payload), conf 75% [tags: CVE-2025-32432, Sh]
+2026-12-30 16:21:56 UTC | MD5 | 9151a2278eab82863908e9f24fc60843 | MalwareBazaar: Unclassified malware sample (apk, file: b20d46ffd83baa299228891433517791edde9552a933b9d8ead95ff0f32a182d.apk) [tags: apk, GhostBatRAT, TAJAPPS]
+2026-12-30 16:21:56 UTC | SHA1 | 7c20fbea5c904d5adafb9060075b7663c3362419 | MalwareBazaar: Unclassified malware sample (apk, file: b20d46ffd83baa299228891433517791edde9552a933b9d8ead95ff0f32a182d.apk) [tags: apk, GhostBatRAT, TAJAPPS]
+2026-12-30 16:21:10 UTC | SHA256 | bdc92d44c26a12098e6b2f97a73ca8c3e4e3d9c949bc290b94c28d86144dd1fc | MalwareBazaar: Mirai malware sample (elf, file: bdc92d44c26a12098e6b2f97a73ca8c3e4e3d9c949bc290b94c28d86144dd1fc) [tags: cowrie, elf, honeypot, mirai]
+2026-12-30 16:21:10 UTC | SHA1 | 771498662e413003a4200c1bc9534c4ebbd42f89 | MalwareBazaar: Mirai malware sample (elf, file: bdc92d44c26a12098e6b2f97a73ca8c3e4e3d9c949bc290b94c28d86144dd1fc) [tags: cowrie, elf, honeypot, mirai]
+2026-12-30 16:21:10 UTC | MD5 | 587737c9f82c8da1d4e19841b5a94848 | MalwareBazaar: Mirai malware sample (elf, file: bdc92d44c26a12098e6b2f97a73ca8c3e4e3d9c949bc290b94c28d86144dd1fc) [tags: cowrie, elf, honeypot, mirai]
+2026-12-30 16:17:21 UTC | SHA256 | f45ea0b9501418d942ce7f86e2bf9107032b36cf7a69c07ef56e714b5351697c | MalwareBazaar: Prometei malware sample (elf, file: f45ea0b9501418d942ce7f86e2bf9107032b36cf7a69c07ef56e714b5351697c) [tags: elf, Prometei, wraith]
+2026-12-30 16:17:21 UTC | SHA1 | a8e36fcb56a380a053fbfb5b7bcfac3004959682 | MalwareBazaar: Prometei malware sample (elf, file: f45ea0b9501418d942ce7f86e2bf9107032b36cf7a69c07ef56e714b5351697c) [tags: elf, Prometei, wraith]
+2026-12-30 16:17:21 UTC | MD5 | 340517ae6937ba364b46d373b56eb519 | MalwareBazaar: Prometei malware sample (elf, file: f45ea0b9501418d942ce7f86e2bf9107032b36cf7a69c07ef56e714b5351697c) [tags: elf, Prometei, wraith]
+2026-12-30 16:17:04 UTC | SHA256 | e0d8d51eeb331952362795b5d0d2706d4e24d6e7985633535c9e0dc47f544820 | MalwareBazaar: Prometei malware sample (elf, file: na) [tags: elf, Prometei]
+2026-12-30 16:17:04 UTC | SHA1 | 3a9d08bde908694b58b3a374302dfa70e0d07676 | MalwareBazaar: Prometei malware sample (elf, file: na) [tags: elf, Prometei]
+2026-12-30 16:17:04 UTC | MD5 | 0b5bb53258c2b1147f6c662c9d281a9f | MalwareBazaar: Prometei malware sample (elf, file: na) [tags: elf, Prometei]
+2026-12-30 16:14:38 UTC | SHA256 | b2860847e7910baf4d666846b0c107f23d2573a0553422b67f281f33f4a3618b | MalwareBazaar: Mirai malware sample (elf, file: d1b7ccfb92f2048f004920c499af55a8c13727273aaf8e68c3a054907e48017f) [tags: elf, Gafgyt, Mirai, upx-dec]
+2026-12-30 16:14:38 UTC | MD5 | b0f67dd504279940147e2b5da89672dc | MalwareBazaar: Mirai malware sample (elf, file: d1b7ccfb92f2048f004920c499af55a8c13727273aaf8e68c3a054907e48017f) [tags: elf, Gafgyt, Mirai, upx-dec]
+2026-12-30 16:14:38 UTC | SHA1 | 7565f149ffef34e05967973d14b981c6f02296ae | MalwareBazaar: Mirai malware sample (elf, file: d1b7ccfb92f2048f004920c499af55a8c13727273aaf8e68c3a054907e48017f) [tags: elf, Gafgyt, Mirai, upx-dec]
+2026-12-30 16:14:34 UTC | SHA1 | d3dae6cb6222e7d1752d816d398a2abd91dbda0d | MalwareBazaar: Mirai malware sample (elf, file: 379e16ceeb693f72b92a93192ae932e976e8ea88f616d42ee30b42bc8f524c0e) [tags: elf, Gafgyt, Mirai, upx-dec]
+2026-12-30 16:14:34 UTC | SHA256 | 46c5c0f96ff0211eeb56100759a7b2c7b9e22716a0a01fcb6cc9d7bcc879afbd | MalwareBazaar: Mirai malware sample (elf, file: 379e16ceeb693f72b92a93192ae932e976e8ea88f616d42ee30b42bc8f524c0e) [tags: elf, Gafgyt, Mirai, upx-dec]
+2026-12-30 16:14:34 UTC | MD5 | 314eac0a75725528337f3df25d67affd | MalwareBazaar: Mirai malware sample (elf, file: 379e16ceeb693f72b92a93192ae932e976e8ea88f616d42ee30b42bc8f524c0e) [tags: elf, Gafgyt, Mirai, upx-dec]
+2026-12-30 16:14:27 UTC | SHA256 | f7073b375301e15e3cb6743baf8c9200fd9fed23264e5ce6568084225fe1dc8c | MalwareBazaar: Mirai malware sample (elf, file: 178ab4fae56279a81362283dedc7880fd4bbc794fa6e51b1206c4c6e0434e349) [tags: elf, Gafgyt, Mirai, upx-dec]
+2026-12-30 16:14:27 UTC | SHA1 | aa6b5c95c9cb66a65ebfb8a2425edcdd4ebe5c3f | MalwareBazaar: Mirai malware sample (elf, file: 178ab4fae56279a81362283dedc7880fd4bbc794fa6e51b1206c4c6e0434e349) [tags: elf, Gafgyt, Mirai, upx-dec]
+2026-12-30 16:14:27 UTC | MD5 | a974d5c4c2a1268562ed8035a462961e | MalwareBazaar: Mirai malware sample (elf, file: 178ab4fae56279a81362283dedc7880fd4bbc794fa6e51b1206c4c6e0434e349) [tags: elf, Gafgyt, Mirai, upx-dec]
+2026-12-30 16:14:23 UTC | SHA1 | 892d6ae2d9c5969f6c32b441d105a843cf297640 | MalwareBazaar: Mirai malware sample (elf, file: ed3e477d55019aba12674b1919d482f5f86bb3dddab888a64cdae0d60f9edeed) [tags: elf, Mirai, upx-dec]
+2026-12-30 16:14:23 UTC | MD5 | 56a1a1029d79713178a11d5cd61a2901 | MalwareBazaar: Mirai malware sample (elf, file: ed3e477d55019aba12674b1919d482f5f86bb3dddab888a64cdae0d60f9edeed) [tags: elf, Mirai, upx-dec]
+2026-12-30 16:14:23 UTC | SHA256 | 25f3c22f04672c4136543f6c57ca2990488f4a850f2980444bea60b532fc7051 | MalwareBazaar: Mirai malware sample (elf, file: ed3e477d55019aba12674b1919d482f5f86bb3dddab888a64cdae0d60f9edeed) [tags: elf, Mirai, upx-dec]
+2026-12-30 16:13:59 UTC | SHA1 | fc3189a932bfab34860c5ed9475a66af8c8dafb7 | MalwareBazaar: Unclassified malware sample (sh, file: 0ff28eb44a9f1950a79ae7cb670bbd4e7755dde02f161e0af9c43ee6de917668) [tags: CoinMiner, sh, xmrig]
+2026-12-30 16:13:59 UTC | MD5 | 3f0918f6c43443180b0a4f4a97b52426 | MalwareBazaar: Unclassified malware sample (sh, file: 0ff28eb44a9f1950a79ae7cb670bbd4e7755dde02f161e0af9c43ee6de917668) [tags: CoinMiner, sh, xmrig]
+2026-12-30 16:13:59 UTC | SHA256 | 0ff28eb44a9f1950a79ae7cb670bbd4e7755dde02f161e0af9c43ee6de917668 | MalwareBazaar: Unclassified malware sample (sh, file: 0ff28eb44a9f1950a79ae7cb670bbd4e7755dde02f161e0af9c43ee6de917668) [tags: CoinMiner, sh, xmrig]
+2026-12-30 16:13:54 UTC | MD5 | fc4a0ef1b866690a42b62addbbd4ec1a | MalwareBazaar: Mirai malware sample (elf, file: d1b7ccfb92f2048f004920c499af55a8c13727273aaf8e68c3a054907e48017f) [tags: elf, mirai, upx]
+2026-12-30 16:13:54 UTC | SHA256 | d1b7ccfb92f2048f004920c499af55a8c13727273aaf8e68c3a054907e48017f | MalwareBazaar: Mirai malware sample (elf, file: d1b7ccfb92f2048f004920c499af55a8c13727273aaf8e68c3a054907e48017f) [tags: elf, mirai, upx]
+2026-12-30 16:13:54 UTC | SHA1 | 54f6f74b0e212100debac44023758cfb1470ce8b | MalwareBazaar: Mirai malware sample (elf, file: d1b7ccfb92f2048f004920c499af55a8c13727273aaf8e68c3a054907e48017f) [tags: elf, mirai, upx]
+2026-12-30 16:13:50 UTC | SHA1 | b3491d60f8103062989b52a10d53196fbd23c07f | MalwareBazaar: Mirai malware sample (elf, file: 379e16ceeb693f72b92a93192ae932e976e8ea88f616d42ee30b42bc8f524c0e) [tags: elf, mirai, upx]
+2026-12-30 16:13:50 UTC | MD5 | 9bcdaecf2a70b4f020c558f30cb76f1a | MalwareBazaar: Mirai malware sample (elf, file: 379e16ceeb693f72b92a93192ae932e976e8ea88f616d42ee30b42bc8f524c0e) [tags: elf, mirai, upx]
+2026-12-30 16:13:50 UTC | SHA256 | 379e16ceeb693f72b92a93192ae932e976e8ea88f616d42ee30b42bc8f524c0e | MalwareBazaar: Mirai malware sample (elf, file: 379e16ceeb693f72b92a93192ae932e976e8ea88f616d42ee30b42bc8f524c0e) [tags: elf, mirai, upx]
+2026-12-30 16:13:46 UTC | MD5 | efcc5b677bb8b7608f1f91f5a428c2ad | MalwareBazaar: Mirai malware sample (elf, file: 8f97b7ef828ee315a5eeb06332185a40d3beaa25693bd1e87471dd5e8bee25e8) [tags: elf, mirai]
+2026-12-30 16:13:46 UTC | SHA256 | 8f97b7ef828ee315a5eeb06332185a40d3beaa25693bd1e87471dd5e8bee25e8 | MalwareBazaar: Mirai malware sample (elf, file: 8f97b7ef828ee315a5eeb06332185a40d3beaa25693bd1e87471dd5e8bee25e8) [tags: elf, mirai]
+2026-12-30 16:13:46 UTC | SHA1 | 044b490056248e0f123dca09da8b3c7b52b36e2f | MalwareBazaar: Mirai malware sample (elf, file: 8f97b7ef828ee315a5eeb06332185a40d3beaa25693bd1e87471dd5e8bee25e8) [tags: elf, mirai]
+2026-12-30 16:13:42 UTC | MD5 | e3de5f14e22c295ee0dee3c803b87fa1 | MalwareBazaar: Unclassified malware sample (sh, file: 6aaaff62b906c8e87de7938cb5fa81e7045c5673a0dc6c5ec8bff692ca8aaab4) [tags: CoinMiner, sh, xmrig]
+2026-12-30 16:13:42 UTC | SHA1 | aa8b2a9fdb6632d9f56e6a901f52d4fb24d8f6db | MalwareBazaar: Unclassified malware sample (sh, file: 6aaaff62b906c8e87de7938cb5fa81e7045c5673a0dc6c5ec8bff692ca8aaab4) [tags: CoinMiner, sh, xmrig]
+2026-12-30 16:13:42 UTC | SHA256 | 6aaaff62b906c8e87de7938cb5fa81e7045c5673a0dc6c5ec8bff692ca8aaab4 | MalwareBazaar: Unclassified malware sample (sh, file: 6aaaff62b906c8e87de7938cb5fa81e7045c5673a0dc6c5ec8bff692ca8aaab4) [tags: CoinMiner, sh, xmrig]
+2026-12-30 16:13:37 UTC | MD5 | dfbf0b218661b545e7547f7d28fb7d8a | MalwareBazaar: Mirai malware sample (elf, file: 8178b3ce08b45579e09e507800f75627ba0765cd0cd9f79b8c112a42f809c212) [tags: elf, mirai]
+2026-12-30 16:13:37 UTC | SHA1 | ddd664a13237f39eb0612d980d30b860c881e2e7 | MalwareBazaar: Mirai malware sample (elf, file: 8178b3ce08b45579e09e507800f75627ba0765cd0cd9f79b8c112a42f809c212) [tags: elf, mirai]
+2026-12-30 16:13:37 UTC | SHA256 | 8178b3ce08b45579e09e507800f75627ba0765cd0cd9f79b8c112a42f809c212 | MalwareBazaar: Mirai malware sample (elf, file: 8178b3ce08b45579e09e507800f75627ba0765cd0cd9f79b8c112a42f809c212) [tags: elf, mirai]
+2026-12-30 16:13:32 UTC | MD5 | b26438c4a0d291efa926de13c6f41c32 | MalwareBazaar: Mirai malware sample (elf, file: 634bf2c8e6fa1fff7824d153b75b48570679efceb670168a1efd00cee9b57415) [tags: elf, mirai]
+2026-12-30 16:13:32 UTC | SHA1 | 95a595067dc62a74b26161924b67b617c7d514c5 | MalwareBazaar: Mirai malware sample (elf, file: 634bf2c8e6fa1fff7824d153b75b48570679efceb670168a1efd00cee9b57415) [tags: elf, mirai]
+2026-12-30 16:13:32 UTC | SHA256 | 634bf2c8e6fa1fff7824d153b75b48570679efceb670168a1efd00cee9b57415 | MalwareBazaar: Mirai malware sample (elf, file: 634bf2c8e6fa1fff7824d153b75b48570679efceb670168a1efd00cee9b57415) [tags: elf, mirai]
+2026-12-30 16:13:28 UTC | MD5 | a6bd11c6c7dfffb624ad7c4b793d1ab5 | MalwareBazaar: Mirai malware sample (elf, file: 090b3d8d58000cd76e51fe3f262c35bcfb5911d82a3605d77394f0de32b19913) [tags: elf, mirai]
+2026-12-30 16:13:28 UTC | SHA1 | 36374237c82a532e170a2004b194179b9c3cd4ed | MalwareBazaar: Mirai malware sample (elf, file: 090b3d8d58000cd76e51fe3f262c35bcfb5911d82a3605d77394f0de32b19913) [tags: elf, mirai]
+2026-12-30 16:13:28 UTC | SHA256 | 090b3d8d58000cd76e51fe3f262c35bcfb5911d82a3605d77394f0de32b19913 | MalwareBazaar: Mirai malware sample (elf, file: 090b3d8d58000cd76e51fe3f262c35bcfb5911d82a3605d77394f0de32b19913) [tags: elf, mirai]
+2026-12-30 16:13:24 UTC | MD5 | b938741ea1435b9394db8bfc77373a36 | MalwareBazaar: Mirai malware sample (elf, file: 178ab4fae56279a81362283dedc7880fd4bbc794fa6e51b1206c4c6e0434e349) [tags: elf, mirai, upx]
+2026-12-30 16:13:24 UTC | SHA1 | 692cfaa28fe80945e9ba7d158c0ef64d3794c549 | MalwareBazaar: Mirai malware sample (elf, file: 178ab4fae56279a81362283dedc7880fd4bbc794fa6e51b1206c4c6e0434e349) [tags: elf, mirai, upx]
+2026-12-30 16:13:24 UTC | SHA256 | 178ab4fae56279a81362283dedc7880fd4bbc794fa6e51b1206c4c6e0434e349 | MalwareBazaar: Mirai malware sample (elf, file: 178ab4fae56279a81362283dedc7880fd4bbc794fa6e51b1206c4c6e0434e349) [tags: elf, mirai, upx]
+2026-12-30 16:13:20 UTC | SHA1 | f31367d7bf67c19aefd5b3eaf3816081d471a897 | MalwareBazaar: Mirai malware sample (elf, file: ed3e477d55019aba12674b1919d482f5f86bb3dddab888a64cdae0d60f9edeed) [tags: elf, mirai, upx]
+2026-12-30 16:13:20 UTC | SHA256 | ed3e477d55019aba12674b1919d482f5f86bb3dddab888a64cdae0d60f9edeed | MalwareBazaar: Mirai malware sample (elf, file: ed3e477d55019aba12674b1919d482f5f86bb3dddab888a64cdae0d60f9edeed) [tags: elf, mirai, upx]
+2026-12-30 16:13:20 UTC | MD5 | a1ad451b6c42d3d2bf853f36706abcd7 | MalwareBazaar: Mirai malware sample (elf, file: ed3e477d55019aba12674b1919d482f5f86bb3dddab888a64cdae0d60f9edeed) [tags: elf, mirai, upx]
+2026-12-30 16:11:34 UTC | SHA256 | f4c0c64f5da2cf8970a9d7623f13e26d0f4d94ab3c184eddbc40a70426b929d4 | ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 100% [tags: Android, GhostBatRAT, PrivaraUnmask, TAJAPPS]
+2026-12-30 16:11:31 UTC | SHA256 | 55ac23490763086108860d13aeb9c2e2fbad4aa0ad3818b18fb3e5600f0c6047 | ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 100% [tags: Android, PrivaraUnmask, RatHat, TAJAPPS]
+2026-12-30 16:11:28 UTC | SHA256 | 04cb21fcc919ac125fb1b2704e1b16936f6058a8cefccfff0249e3626e8f897f | ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 100% [tags: Android, GhostBatRAT, PrivaraUnmask, TAJAPPS]
+2026-12-30 16:11:04 UTC | MD5 | 967507b29b9b0dc9a5df08832768853c | MalwareBazaar: Unclassified malware sample (apk, file: f4c0c64f5da2cf8970a9d7623f13e26d0f4d94ab3c184eddbc40a70426b929d4.apk) [tags: apk, GhostBatRAT, signed, TAJAPPS]
+2026-12-30 16:11:04 UTC | SHA1 | 946e24ba40f964ff2cc53c2ce0d9ba28943a5be0 | MalwareBazaar: Unclassified malware sample (apk, file: f4c0c64f5da2cf8970a9d7623f13e26d0f4d94ab3c184eddbc40a70426b929d4.apk) [tags: apk, GhostBatRAT, signed, TAJAPPS]
+2026-12-30 16:10:26 UTC | SHA1 | fa0047f179be70b44a46f9345ea06a6f92cbf85b | MalwareBazaar: Unclassified malware sample (apk, file: 55ac23490763086108860d13aeb9c2e2fbad4aa0ad3818b18fb3e5600f0c6047.apk) [tags: apk, RatHat, TAJAPPS]
+2026-12-30 16:10:26 UTC | MD5 | df6ce2e6b4173f4c023528b7087b8138 | MalwareBazaar: Unclassified malware sample (apk, file: 55ac23490763086108860d13aeb9c2e2fbad4aa0ad3818b18fb3e5600f0c6047.apk) [tags: apk, RatHat, TAJAPPS]
+2026-12-30 16:09:44 UTC | MD5 | 8e84047e5c6e538d55e77dd4344b14f9 | MalwareBazaar: Unclassified malware sample (apk, file: 04cb21fcc919ac125fb1b2704e1b16936f6058a8cefccfff0249e3626e8f897f.apk) [tags: apk, GhostBatRAT, TAJAPPS]
+2026-12-30 16:09:44 UTC | SHA1 | 77ad1b124676e6c961799111b2a930ef3a69d829 | MalwareBazaar: Unclassified malware sample (apk, file: 04cb21fcc919ac125fb1b2704e1b16936f6058a8cefccfff0249e3626e8f897f.apk) [tags: apk, GhostBatRAT, TAJAPPS]
 2026-12-30 15:58:55 UTC | SHA256 | 91db0ecd4fc67fbed0590f2727a3fc9345dd11bdb8494eba59598c1dffee3e73 | ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 100% [tags: Android, PrivaraUnmask, RatHat, TAJAPPS]
 2026-12-30 15:58:47 UTC | SHA256 | 55ab0dad371e87f0798baeb2268244d922d1d405e90cf3fb18c340aa92a95fbf | ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 100% [tags: Android, GhostBatRAT, PrivaraUnmask, TAJAPPS]
 2026-12-30 15:58:41 UTC | SHA256 | de29ec853665cc3205e25ac86187d2f278807a1806879999e7c6522decd03bf0 | ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 100% [tags: Android, GhostBatRAT, PrivaraUnmask, TAJAPPS]
@@ -31,33 +103,12 @@
 2026-12-30 15:29:49 UTC | MD5 | 212bc6890c3add68b8d36b3fb7bc1464 | MalwareBazaar: Unclassified malware sample (apk, file: 9b3bf9338b0a27fc48ee9156822c6553330d4dae3b45190a3d8828713188c126.apk) [tags: apk, RatHat, TAJAPPS]
 2026-12-30 15:28:36 UTC | MD5 | bad7aff38992fbd43f6119d419c7c55a | MalwareBazaar: Unclassified malware sample (apk, file: 01fea31e56c4e2f6fc65dafb34e9c1761fc560820882c0914b582edc65fe1f3d.apk) [tags: apk, GhostBatRAT, signed, TAJAPPS]
 2026-12-30 15:28:36 UTC | SHA1 | 76206806c8bc5a09fffb656803c391de91b34095 | MalwareBazaar: Unclassified malware sample (apk, file: 01fea31e56c4e2f6fc65dafb34e9c1761fc560820882c0914b582edc65fe1f3d.apk) [tags: apk, GhostBatRAT, signed, TAJAPPS]
-2026-12-30 15:22:48 UTC | MD5 | ce3a9a861c3ca5609e4154e300a9296c | Hybrid Analysis: Malware malicious sandbox sample (score 79/100, Python script, Unicode text...)
-2026-12-30 15:22:48 UTC | SHA1 | c5eeb10d89cda997d345474b61e8eb576410a410 | Hybrid Analysis: Malware malicious sandbox sample (score 79/100, Python script, Unicode text...)
-2026-12-30 15:22:48 UTC | SHA256 | 91bdf3b5483c4c5a52895ad7cd992fb8b7059cd0a15653c8f4981a75be62ca90 | Hybrid Analysis: Malware malicious sandbox sample (score 79/100, Python script, Unicode text...)
-2026-12-30 15:22:43 UTC | SHA256 | eedfc38f00aa7616d2303fd78368cce1a6cfe5c895fd3c26aa4b58aaa7331d8a | Hybrid Analysis: Malware_100.0 malicious sandbox sample (score 81/100, PE32+ executable for MS Win...)
-2026-12-30 15:22:43 UTC | MD5 | ed5b7af223ef27a4dcf3044957285ce4 | Hybrid Analysis: Malware_100.0 malicious sandbox sample (score 81/100, PE32+ executable for MS Win...)
-2026-12-30 15:22:43 UTC | SHA1 | bd81438ca8b043087a0135994acee66bdfda7bdf | Hybrid Analysis: Malware_100.0 malicious sandbox sample (score 81/100, PE32+ executable for MS Win...)
-2026-12-30 15:22:01 UTC | SHA1 | a3dd2fb65ad8bc1f7315279ae031e2af15c17570 | Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)
-2026-12-30 15:22:01 UTC | SHA256 | 48a13884bc264c07ae256ef958ff133f57954b2cee9087ea6a211ffdba58b0e6 | Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)
-2026-12-30 15:22:01 UTC | MD5 | 36e0f93d68fd70c5596e1ab84066e1b0 | Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)
-2026-12-30 15:21:27 UTC | MD5 | ce132ca807ae501afa473c9fa6165293 | Hybrid Analysis: TrojanSpy.Keylogger.bwdw malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)
-2026-12-30 15:21:27 UTC | SHA256 | 8f8aba96c1b1fccc5f74f72d0906ff283861f7421e708b58efb1aef5b401f1ef | Hybrid Analysis: TrojanSpy.Keylogger.bwdw malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)
-2026-12-30 15:21:27 UTC | SHA1 | 0c1ed293c42b37b9a2d96ce0818a316c5d9e4938 | Hybrid Analysis: TrojanSpy.Keylogger.bwdw malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)
 2026-12-30 15:20:08 UTC | MD5 | 855da08f6e9c00e803079899f846a551 | MalwareBazaar: Unclassified malware sample (elf, file: na) [tags: elf]
 2026-12-30 15:20:08 UTC | SHA1 | 6f9bade8b75f8eacbe5d55415082effede9f6510 | MalwareBazaar: Unclassified malware sample (elf, file: na) [tags: elf]
 2026-12-30 15:20:08 UTC | SHA256 | 3d11a846aed5f5885bea93ef084147c0800e2aa07e3274ace14d7fa2fb2a548f | MalwareBazaar: Unclassified malware sample (elf, file: na) [tags: elf]
 2026-12-30 15:20:04 UTC | SHA256 | d57e5ec1a41415ba87566aedb54d13328b46972e5eba364f36759f4a1d29f1f5 | MalwareBazaar: Prometei malware sample (elf, file: na) [tags: elf, Prometei]
 2026-12-30 15:20:04 UTC | SHA1 | c5fc04944764f75a70e91ba478648fdabe1ff3d2 | MalwareBazaar: Prometei malware sample (elf, file: na) [tags: elf, Prometei]
 2026-12-30 15:20:04 UTC | MD5 | 659010e68bb9fd296feb78cbc44743a2 | MalwareBazaar: Prometei malware sample (elf, file: na) [tags: elf, Prometei]
-2026-12-30 15:18:27 UTC | SHA1 | 8011155dad7733a7fbde3fd1b64ac56679a770f5 | Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)
-2026-12-30 15:18:27 UTC | SHA256 | 36a4b777515e119598a811d7a559c961bd360eb56d3b5c795668ec8d0e928664 | Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)
-2026-12-30 15:18:27 UTC | MD5 | 2c210f9f83ac0f8362cc9fa4018aa220 | Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)
-2026-12-30 15:18:04 UTC | SHA1 | b475fb5a82da40104d3b6e7d10fddb1427da217c | Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)
-2026-12-30 15:18:04 UTC | SHA256 | a56adbda381985fb0cde6f0a9dc32db65a03a6c2d59ef0ab7455a8b8d5186a45 | Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)
-2026-12-30 15:18:04 UTC | MD5 | 9b6427a5a402e817cc5f7ef5064750ee | Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)
-2026-12-30 15:16:44 UTC | MD5 | a81a24e87f32e2e9ee276345526f4a24 | Hybrid Analysis: Malware malicious sandbox sample (score 100/100)
-2026-12-30 15:16:44 UTC | SHA256 | 9b739dc975bb2df830fa9c9deade38013e76797038da684f9f0c54e7ae9c06e2 | Hybrid Analysis: Malware malicious sandbox sample (score 100/100)
-2026-12-30 15:16:44 UTC | SHA1 | 560c6f5b8d5cd1d6ef165ee9753ec5dd70f9122c | Hybrid Analysis: Malware malicious sandbox sample (score 100/100)
 2026-12-30 15:16:12 UTC | SHA1 | b1ca0aab38643c7e353f6bc1d1bbdb2cdaec64a6 | MalwareBazaar: Mirai malware sample (elf, file: nabspc) [tags: elf, Mirai, Torii]
 2026-12-30 15:16:12 UTC | MD5 | ad2f698915a50a2d78544e9d7e157d64 | MalwareBazaar: Mirai malware sample (elf, file: nabspc) [tags: elf, Mirai, Torii]
 2026-12-30 15:16:12 UTC | SHA256 | 3de89fe35a6aea87dc901293a23b452fa02102859ce25dd03f4b3ae35b311586 | MalwareBazaar: Mirai malware sample (elf, file: nabspc) [tags: elf, Mirai, Torii]
@@ -67,24 +118,9 @@
 2026-12-30 15:16:06 UTC | SHA256 | ecccce4cfc314eac122252f97041ffbfeda22aae5de2cee52bfec58dbc9b1196 | MalwareBazaar: Unclassified malware sample (elf, file: worker.i686) [tags: elf]
 2026-12-30 15:16:06 UTC | SHA1 | 9367789f9b1725de70fc8933dd2594510b0dc735 | MalwareBazaar: Unclassified malware sample (elf, file: worker.i686) [tags: elf]
 2026-12-30 15:16:06 UTC | MD5 | 3d1f90dd127a944a3d8ce07df2dd4f1d | MalwareBazaar: Unclassified malware sample (elf, file: worker.i686) [tags: elf]
-2026-12-30 15:15:58 UTC | MD5 | be6b669609d30351ab0581ce26bc0e46 | Hybrid Analysis: Malware malicious sandbox sample (score 79/100, Python script, Unicode text...)
-2026-12-30 15:15:58 UTC | SHA256 | 8dbc8b9c0af6937f30db08b329e304831f2f675f85102dc14c2445eff4f5693e | Hybrid Analysis: Malware malicious sandbox sample (score 79/100, Python script, Unicode text...)
-2026-12-30 15:15:58 UTC | SHA1 | 65e215fcf0f828e6eb74ec61d7e47a74a131bd80 | Hybrid Analysis: Malware malicious sandbox sample (score 79/100, Python script, Unicode text...)
-2026-12-30 15:15:30 UTC | MD5 | df90a355a2e3bfcf4f8788edc8318715 | Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)
-2026-12-30 15:15:30 UTC | SHA256 | d8178d4c7f4af2171b018ff3081c3d264e68c27e9a99a8fea95643abe0c1e244 | Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)
-2026-12-30 15:15:30 UTC | SHA1 | 6e72326e9b0b6ee8e57b5c3ef4bfd54eec9193cf | Hybrid Analysis: Generic.AsyncRAT.Marte.B malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)
-2026-12-30 15:14:29 UTC | SHA256 | de8b7a60e6fb51e64c17b439fda5d2b633f16bd78056d1942ba6f4dffeca2144 | Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)
-2026-12-30 15:14:29 UTC | SHA1 | 87c90e583c1741d4068be4fa97d0fe77681416a7 | Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)
-2026-12-30 15:14:29 UTC | MD5 | 14019ea5177dbc68d1cb3825e832e651 | Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)
 2026-12-30 15:14:07 UTC | SHA256 | d8a9c3fdeacf9888c80dee0525f55fcd355affb6d6b326dcb57b582819bd3a65 | MalwareBazaar: Mirai malware sample (elf, file: worker.x86_64) [tags: elf, Mirai]
 2026-12-30 15:14:07 UTC | SHA1 | c7ad689a565496af6b1aaa83a40b1a1f4cb828c9 | MalwareBazaar: Mirai malware sample (elf, file: worker.x86_64) [tags: elf, Mirai]
 2026-12-30 15:14:07 UTC | MD5 | 6f8be712362636beaaee7fb9dedc1ab1 | MalwareBazaar: Mirai malware sample (elf, file: worker.x86_64) [tags: elf, Mirai]
-2026-12-30 15:13:50 UTC | MD5 | f1109d54121d41933dbfb03cead0500a | Hybrid Analysis: Malware malicious sandbox sample (score 85/100)
-2026-12-30 15:13:50 UTC | SHA256 | 5fcf5bb420e934275a3d3f09b56daf9730abd33e839defc9b3ab38acb57b43fa | Hybrid Analysis: Malware malicious sandbox sample (score 85/100)
-2026-12-30 15:13:50 UTC | SHA1 | 2b4f2ee41636bb9a5fc5b5679ccd3475c9610175 | Hybrid Analysis: Malware malicious sandbox sample (score 85/100)
-2026-12-30 15:13:39 UTC | MD5 | ece8ad18e814e4e469584d4f3c4b79d7 | Hybrid Analysis: PSW.Agent malicious sandbox sample (score 87/100, ELF 64-bit LSB pie executab...)
-2026-12-30 15:13:39 UTC | SHA256 | ae72002df88d07fb008654afaa8d0f84396e6979289ff4d1e2d772e783fcd4b8 | Hybrid Analysis: PSW.Agent malicious sandbox sample (score 87/100, ELF 64-bit LSB pie executab...)
-2026-12-30 15:13:39 UTC | SHA1 | 5795033afc53de941ce6a821da1a6b57441476a0 | Hybrid Analysis: PSW.Agent malicious sandbox sample (score 87/100, ELF 64-bit LSB pie executab...)
 2026-12-30 15:13:24 UTC | SHA1 | fc8824244b94d364bccf0c4d2d869890f311825a | MalwareBazaar: Mirai malware sample (elf, file: 0df9850e38a5408eadb454414fe609f3ac76b03f6da9a01f5fe0a00cd999fc25) [tags: elf, mirai]
 2026-12-30 15:13:24 UTC | MD5 | e765c005592ffa18fce2f2794dadb18b | MalwareBazaar: Mirai malware sample (elf, file: 0df9850e38a5408eadb454414fe609f3ac76b03f6da9a01f5fe0a00cd999fc25) [tags: elf, mirai]
 2026-12-30 15:13:24 UTC | SHA256 | 0df9850e38a5408eadb454414fe609f3ac76b03f6da9a01f5fe0a00cd999fc25 | MalwareBazaar: Mirai malware sample (elf, file: 0df9850e38a5408eadb454414fe609f3ac76b03f6da9a01f5fe0a00cd999fc25) [tags: elf, mirai]
@@ -97,21 +133,12 @@
 2026-12-30 15:13:08 UTC | MD5 | bc78990c6212d3924cc7fd1bb796d6e4 | MalwareBazaar: Mirai malware sample (elf, file: splmpsl) [tags: elf, Mirai, Torii]
 2026-12-30 15:13:08 UTC | SHA1 | 3b7bcb155086f02e77e0b314266680777f777f8b | MalwareBazaar: Mirai malware sample (elf, file: splmpsl) [tags: elf, Mirai, Torii]
 2026-12-30 15:13:08 UTC | SHA256 | 23dbc185c560148b6f460e4488c881ebca203b3e7a79973671d3f6a93b7529c0 | MalwareBazaar: Mirai malware sample (elf, file: splmpsl) [tags: elf, Mirai, Torii]
-2026-12-30 15:13:05 UTC | SHA1 | c21f65fc114690b26b6c55791496e5e81b29b90f | MalwareBazaar: Unclassified malware sample (elf, file: l8) [tags: elf]
-2026-12-30 15:13:05 UTC | MD5 | b393382985cdea319a78fbcf4f437551 | MalwareBazaar: Unclassified malware sample (elf, file: l8) [tags: elf]
-2026-12-30 15:13:05 UTC | SHA256 | 45e0163022727f8b338883b7d4262ca7e34256522c6711896bdd9da1b14ee55c | MalwareBazaar: Unclassified malware sample (elf, file: l8) [tags: elf]
-2026-12-30 15:12:20 UTC | SHA1 | 3b76469867299cba4602139e52d7fd0f673d7666 | Hybrid Analysis: Malware malicious sandbox sample (score 70/100)
-2026-12-30 15:12:20 UTC | MD5 | 1b1759b8405c39f330120ec2da3dad32 | Hybrid Analysis: Malware malicious sandbox sample (score 70/100)
-2026-12-30 15:12:20 UTC | SHA256 | 17f5e2d5be6675a14f04b565578590d8d889929e0fda1423764cd6a2b192f04e | Hybrid Analysis: Malware malicious sandbox sample (score 70/100)
+2026-12-30 15:13:05 UTC | SHA1 | c21f65fc114690b26b6c55791496e5e81b29b90f | MalwareBazaar: VisionBot malware sample (elf, file: l8) [tags: elf, VisionBot]
+2026-12-30 15:13:05 UTC | MD5 | b393382985cdea319a78fbcf4f437551 | MalwareBazaar: VisionBot malware sample (elf, file: l8) [tags: elf, VisionBot]
+2026-12-30 15:13:05 UTC | SHA256 | 45e0163022727f8b338883b7d4262ca7e34256522c6711896bdd9da1b14ee55c | MalwareBazaar: VisionBot malware sample (elf, file: l8) [tags: elf, VisionBot]
 2026-12-30 15:12:01 UTC | SHA1 | 88e8935c9f1615963a9fab2e895dea0ffb2e8a35 | MalwareBazaar: Unclassified malware sample (dll, file: 187589387605f7975f2c7bd087e9af4d9599c9e8071cb121c2070b17aa9bd753) [tags: dll]
 2026-12-30 15:12:01 UTC | MD5 | 47556d3e96e149c8e0992789d8a281fd | MalwareBazaar: Unclassified malware sample (dll, file: 187589387605f7975f2c7bd087e9af4d9599c9e8071cb121c2070b17aa9bd753) [tags: dll]
 2026-12-30 15:12:01 UTC | SHA256 | 187589387605f7975f2c7bd087e9af4d9599c9e8071cb121c2070b17aa9bd753 | MalwareBazaar: Unclassified malware sample (dll, file: 187589387605f7975f2c7bd087e9af4d9599c9e8071cb121c2070b17aa9bd753) [tags: dll]
-2026-12-30 15:11:38 UTC | MD5 | c21f9dbd3843a95019d821094c5eb685 | Hybrid Analysis: Gen:Variant.Lazy malicious sandbox sample (score 74/100, PE32 executable for MS Wind...)
-2026-12-30 15:11:38 UTC | SHA1 | 9cc2e63c4313bc5ee2d0b192af835c9d54bbf3c4 | Hybrid Analysis: Gen:Variant.Lazy malicious sandbox sample (score 74/100, PE32 executable for MS Wind...)
-2026-12-30 15:11:38 UTC | SHA256 | 8fa75a8454ce21a8fa706a79e277964d596efe414f0e35932702726f9c43e3ac | Hybrid Analysis: Gen:Variant.Lazy malicious sandbox sample (score 74/100, PE32 executable for MS Wind...)
-2026-12-30 15:11:26 UTC | SHA1 | be1195eeef7db5c7f2ba7a6bb7e50aa5b0f2ff42 | Hybrid Analysis: Malware malicious sandbox sample (score 70/100, PE32 executable for MS Wind...)
-2026-12-30 15:11:26 UTC | SHA256 | 87035402a3c10dd438595f25b261223680fe6c3c626efda4a4404acad762b015 | Hybrid Analysis: Malware malicious sandbox sample (score 70/100, PE32 executable for MS Wind...)
-2026-12-30 15:11:26 UTC | MD5 | 107d2c26c91e510b68e5b0789c2c0a40 | Hybrid Analysis: Malware malicious sandbox sample (score 70/100, PE32 executable for MS Wind...)
 2026-12-30 15:11:08 UTC | MD5 | 99e994eb014a2df95c57385d2158f68b | MalwareBazaar: Unclassified malware sample (sh, file: agent) [tags: sh]
 2026-12-30 15:11:08 UTC | SHA1 | 44936edbacb3d0b4a778511311f5fd4472cd9bd3 | MalwareBazaar: Unclassified malware sample (sh, file: agent) [tags: sh]
 2026-12-30 15:11:08 UTC | SHA256 | 20238a33589a9db928bba0df567bf707f2eee3be3a6834c7fa2c7f11d36bf6aa | MalwareBazaar: Unclassified malware sample (sh, file: agent) [tags: sh]
@@ -121,35 +148,14 @@
 2026-12-30 15:10:07 UTC | MD5 | c9defb56fc5ab7ed7a5350a4885c46e2 | MalwareBazaar: Unclassified malware sample (elf, file: na) [tags: elf]
 2026-12-30 15:10:07 UTC | SHA256 | 4f760bbc30d1a2f9be4c45553aab9c9991a71264f555266a077c53438753aba3 | MalwareBazaar: Unclassified malware sample (elf, file: na) [tags: elf]
 2026-12-30 15:10:07 UTC | SHA1 | 25a981166fd76c8b5b782ec51b98b2cb5673e91c | MalwareBazaar: Unclassified malware sample (elf, file: na) [tags: elf]
-2026-12-30 15:10:03 UTC | MD5 | f72548161f40c1a1a074b3be9e63a7ab | Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)
-2026-12-30 15:10:03 UTC | SHA256 | 97cf46a115020cff04ead09895c76e75fedaf2bb7493a429b3b8f6aa01b6d512 | Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)
-2026-12-30 15:10:03 UTC | MD5 | 71253f10d6c084c25bc940b3e3177031 | Hybrid Analysis: Malware malicious sandbox sample (score 85/100, PE32 executable for MS Wind...)
-2026-12-30 15:10:03 UTC | SHA1 | 5854fbaf3c4f35edb589066800bf705794863cb5 | Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)
-2026-12-30 15:10:03 UTC | SHA256 | 1727c4cc3f5ec944181e02c614fda0ce6638f8f9301437c53bfd278b35f43934 | Hybrid Analysis: Malware malicious sandbox sample (score 85/100, PE32 executable for MS Wind...)
-2026-12-30 15:10:03 UTC | SHA1 | 0be9016ba65a4cbed077868171417e97ceb09a56 | Hybrid Analysis: Malware malicious sandbox sample (score 85/100, PE32 executable for MS Wind...)
-2026-12-30 15:09:16 UTC | SHA1 | f7ed6bc8cdc4105ae51e8bc722e4f95cfd39c0a6 | Hybrid Analysis: Malware malicious sandbox sample (score 70/100)
-2026-12-30 15:09:16 UTC | MD5 | 9fe11e4b14d6e04c6580b3d069a9530c | Hybrid Analysis: Malware malicious sandbox sample (score 70/100)
-2026-12-30 15:09:16 UTC | SHA256 | 67de20c42f4b6f98942da7d89c40448bb40a33a502ea9a084a860ec13da33151 | Hybrid Analysis: Malware malicious sandbox sample (score 70/100)
 2026-12-30 15:09:05 UTC | SHA256 | e4a110cfdb023c908df91c92a99996677cfdafd8ea335acfa80b337d2ced1e33 | MalwareBazaar: Mirai malware sample (elf, file: zermpsl) [tags: elf, Mirai, Torii]
 2026-12-30 15:09:05 UTC | SHA1 | ce830c68be728a22fdb4ac4bb4e071b173f847d6 | MalwareBazaar: Mirai malware sample (elf, file: zermpsl) [tags: elf, Mirai, Torii]
 2026-12-30 15:09:05 UTC | MD5 | cb55f5b700272edb3a1074fdf452a550 | MalwareBazaar: Mirai malware sample (elf, file: zermpsl) [tags: elf, Mirai, Torii]
-2026-12-30 15:08:50 UTC | SHA256 | e990f7d32e1aa06e13f33b34d35f7b07df4a9c40efb4af2dcee3e0f90f762d0f | Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)
-2026-12-30 15:08:50 UTC | MD5 | 9a60f55fb0a64f989d041d696e01cae4 | Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)
-2026-12-30 15:08:50 UTC | SHA1 | 4c6d22508f16c17706b0c3e304b1e261a3dc070a | Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)
-2026-12-30 15:07:43 UTC | SHA256 | cd5de2e0606491a52e887aa448f3029f11ae1f89dc17b4d0b053f895215ea972 | Hybrid Analysis: PUP.WebCompanion.oa malicious sandbox sample (score 83/100, PE32 executable for MS Wind...)
-2026-12-30 15:07:43 UTC | MD5 | 4869367ded9a089a3f2e11b0dde0db12 | Hybrid Analysis: PUP.WebCompanion.oa malicious sandbox sample (score 83/100, PE32 executable for MS Wind...)
-2026-12-30 15:07:43 UTC | SHA1 | 40405375cd9060d409971959dd8d3d5fba8db648 | Hybrid Analysis: PUP.WebCompanion.oa malicious sandbox sample (score 83/100, PE32 executable for MS Wind...)
 2026-12-30 15:06:05 UTC | SHA1 | c8a9bfccb67d8116a8193ef9be76e75188a4ef75 | MalwareBazaar: Unclassified malware sample (apk, file: 6c94d2dc2d071cfc8a645d4caa8392fd82b5ce40ec3dd2e0193f687e67da378c.apk) [tags: apk, GhostBatRAT, signed, TAJAPPS]
 2026-12-30 15:06:05 UTC | MD5 | b15f75e6f83aac57cc0d24f9ffdaa721 | MalwareBazaar: Unclassified malware sample (apk, file: 6c94d2dc2d071cfc8a645d4caa8392fd82b5ce40ec3dd2e0193f687e67da378c.apk) [tags: apk, GhostBatRAT, signed, TAJAPPS]
-2026-12-30 15:05:19 UTC | SHA256 | 6f61afe9e930a530798483b12501f07bc64af845126b8eceb262b8ffc6f3bda8 | Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)
-2026-12-30 15:05:19 UTC | SHA1 | 3b8cd45e36547f0ef0b6a7dad34a667a59cbc0c3 | Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)
-2026-12-30 15:05:19 UTC | MD5 | 26f5fcf2434236be80f8d3d074001b79 | Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)
 2026-12-30 15:05:08 UTC | MD5 | f93e297c5939ff0e318c3e5e81141b24 | MalwareBazaar: Unclassified malware sample (elf, file: na) [tags: elf]
 2026-12-30 15:05:08 UTC | SHA1 | 8e8814cbfdbe22271666d7051ec84ff26f1f4086 | MalwareBazaar: Unclassified malware sample (elf, file: na) [tags: elf]
 2026-12-30 15:05:08 UTC | SHA256 | 47609c0b95bc44c6b599b22570a7c6708098149c9c148e17fe9ec1ae6f220be6 | MalwareBazaar: Unclassified malware sample (elf, file: na) [tags: elf]
-2026-12-30 15:04:15 UTC | MD5 | eb2fbdac393eb88669b00afcb4dc4022 | Hybrid Analysis: PSW.Agent malicious sandbox sample (score 86/100, ELF 64-bit LSB pie executab...)
-2026-12-30 15:04:15 UTC | SHA1 | db4435109daf2e09c551cb8bc50df4b97354fabd | Hybrid Analysis: PSW.Agent malicious sandbox sample (score 86/100, ELF 64-bit LSB pie executab...)
-2026-12-30 15:04:15 UTC | SHA256 | d1c43251bea12735591aac7f5dd316ac8510978981303647064aff8e5b77b704 | Hybrid Analysis: PSW.Agent malicious sandbox sample (score 86/100, ELF 64-bit LSB pie executab...)
 2026-12-30 15:04:12 UTC | MD5 | ebe2d6b569d1fc41758da47a1f467a3d | MalwareBazaar: Unclassified malware sample (elf, file: na) [tags: elf]
 2026-12-30 15:04:12 UTC | SHA1 | c8a63a150da68ab367a5e007df5850159550265e | MalwareBazaar: Unclassified malware sample (elf, file: na) [tags: elf]
 2026-12-30 15:04:12 UTC | SHA256 | 4b130521a366fe372d266b3c45cd9fabf502ff096e7407536219c71e46de686a | MalwareBazaar: Unclassified malware sample (elf, file: na) [tags: elf]
@@ -159,33 +165,21 @@
 2026-12-30 15:04:05 UTC | MD5 | f158745d0fe029f43cf1558e51c3d786 | MalwareBazaar: Unclassified malware sample (elf, file: na) [tags: elf]
 2026-12-30 15:04:05 UTC | SHA1 | a3852b0ad8d2edff8d96c167a1035319d1b9c63f | MalwareBazaar: Unclassified malware sample (elf, file: na) [tags: elf]
 2026-12-30 15:04:05 UTC | SHA256 | 972a6f5cdf7e8b22d0dda01a808a07b5bc393d557fd3f2492195ec3d8f1af7f8 | MalwareBazaar: Unclassified malware sample (elf, file: na) [tags: elf]
-2026-12-30 15:03:22 UTC | SHA256 | e4f8c0c225eda1088afa9b17f6b0c8d69cda3dd2d5a572bf716899b29687ad76 | Hybrid Analysis: Malware malicious sandbox sample (score 72/100)
-2026-12-30 15:03:22 UTC | MD5 | abed8049a34cd37dbfab6c7662933c19 | Hybrid Analysis: Malware malicious sandbox sample (score 72/100)
-2026-12-30 15:03:22 UTC | SHA1 | a77e65a0ed0d8a5617ad2d2a333b6be9154d8e1f | Hybrid Analysis: Malware malicious sandbox sample (score 72/100)
-2026-12-30 15:03:20 UTC | SHA256 | dc2af277bf17fbb33fab424d634088bdfd7e6718bb3fe0ea9788b550b2ea2bed | Hybrid Analysis: Malware malicious sandbox sample (score 75/100)
-2026-12-30 15:03:20 UTC | MD5 | 91e8f8af7763b67f24bfc52430d0a1cf | Hybrid Analysis: Malware malicious sandbox sample (score 75/100)
-2026-12-30 15:03:20 UTC | SHA1 | 045ad4ea71c648ef1fa0091e35a5c83d039e877f | Hybrid Analysis: Malware malicious sandbox sample (score 75/100)
 2026-12-30 15:02:45 UTC | MD5 | f594b48ac269d0960cf83f8ae92e46a6 | MalwareBazaar: Unclassified malware sample (exe, file: d342558f8f26fcf58504907ca2340bf2f8a0bba6a91c9212b7a628f97848519d.exe) [tags: exe]
 2026-12-30 15:02:45 UTC | SHA256 | d342558f8f26fcf58504907ca2340bf2f8a0bba6a91c9212b7a628f97848519d | MalwareBazaar: Unclassified malware sample (exe, file: d342558f8f26fcf58504907ca2340bf2f8a0bba6a91c9212b7a628f97848519d.exe) [tags: exe]
 2026-12-30 15:02:45 UTC | SHA1 | c6b4fa7a2152c36dd5098ab23aeae35226ac9cf2 | MalwareBazaar: Unclassified malware sample (exe, file: d342558f8f26fcf58504907ca2340bf2f8a0bba6a91c9212b7a628f97848519d.exe) [tags: exe]
-2026-12-30 15:01:38 UTC | SHA256 | da44bdfef633089cf48865ea8c10ff986ae5af5ce683e9ea0a16a8ccfbe4abe3 | Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)
-2026-12-30 15:01:38 UTC | SHA1 | a96b376cab8996fe02f251712e1889acfb3daf2c | Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)
-2026-12-30 15:01:38 UTC | MD5 | 532de385f375bf8d195f8aae5670279e | Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)
 2026-12-30 15:01:28 UTC | SHA256 | d940cc2a2849b8847ccafe987cd02450b0bb7a7eeda26b3f7fcd6ba8f58ba41b | MalwareBazaar: Hajime malware sample (elf, file: na) [tags: elf, Hajime]
 2026-12-30 15:01:28 UTC | SHA1 | a669301601d99febd39eea6179cec99222bdeab8 | MalwareBazaar: Hajime malware sample (elf, file: na) [tags: elf, Hajime]
 2026-12-30 15:01:28 UTC | MD5 | 2376f024835caceb9f13df88c7989da4 | MalwareBazaar: Hajime malware sample (elf, file: na) [tags: elf, Hajime]
 2026-12-30 15:01:22 UTC | SHA256 | daaab4c6273ecfcd446da54d7a28ec39a3ab0dd8af4c41303ea2b9cb2d72d639 | MalwareBazaar: Unclassified malware sample (elf, file: 2) [tags: elf]
 2026-12-30 15:01:22 UTC | SHA1 | 60c0e71c53460dba34e11e78fd68ede11fcb5230 | MalwareBazaar: Unclassified malware sample (elf, file: 2) [tags: elf]
 2026-12-30 15:01:22 UTC | MD5 | 04c412f9d954236009716f92e4dd474c | MalwareBazaar: Unclassified malware sample (elf, file: 2) [tags: elf]
-2026-12-30 15:00:13 UTC | MD5 | ef5bd5ac7e08a69750d396fcad442649 | MalwareBazaar: Unclassified malware sample (elf, file: 10) [tags: elf]
-2026-12-30 15:00:13 UTC | SHA1 | d36e15d90a0117817763ce2fba9ac8e624c2a6ef | MalwareBazaar: Unclassified malware sample (elf, file: 10) [tags: elf]
-2026-12-30 15:00:13 UTC | SHA256 | 3924e2a5a33f04a66c21ee07369c996614a3d78ffcfd1a0d26ff4ea4d26ab90c | MalwareBazaar: Unclassified malware sample (elf, file: 10) [tags: elf]
+2026-12-30 15:00:13 UTC | MD5 | ef5bd5ac7e08a69750d396fcad442649 | MalwareBazaar: VisionBot malware sample (elf, file: 10) [tags: elf, VisionBot]
+2026-12-30 15:00:13 UTC | SHA1 | d36e15d90a0117817763ce2fba9ac8e624c2a6ef | MalwareBazaar: VisionBot malware sample (elf, file: 10) [tags: elf, VisionBot]
+2026-12-30 15:00:13 UTC | SHA256 | 3924e2a5a33f04a66c21ee07369c996614a3d78ffcfd1a0d26ff4ea4d26ab90c | MalwareBazaar: VisionBot malware sample (elf, file: 10) [tags: elf, VisionBot]
 2026-12-30 15:00:07 UTC | SHA1 | ff4f5bef7218640019893748999c3e1ddc9ab011 | MalwareBazaar: Mirai malware sample (elf, file: nklmips) [tags: elf, Mirai, Torii]
 2026-12-30 15:00:07 UTC | MD5 | a14b6854ece96da77e5c899cba03f001 | MalwareBazaar: Mirai malware sample (elf, file: nklmips) [tags: elf, Mirai, Torii]
 2026-12-30 15:00:07 UTC | SHA256 | 1720f038df24160f3ca9db8a4927a8e3161b0cf204c654bea7c328157f12f7ea | MalwareBazaar: Mirai malware sample (elf, file: nklmips) [tags: elf, Mirai, Torii]
-2026-12-30 15:00:06 UTC | MD5 | ef422b4cd2f6383871cf8c8f0e489c68 | Hybrid Analysis: WinGo.J.gen malicious sandbox sample (score 86/100, PE32+ executable for MS Win...)
-2026-12-30 15:00:06 UTC | SHA256 | ca70718235635abb303f2b018be56b4bf3818b00a33fdc722500d5dbe38e81c5 | Hybrid Analysis: WinGo.J.gen malicious sandbox sample (score 86/100, PE32+ executable for MS Win...)
-2026-12-30 15:00:06 UTC | SHA1 | c0d3ded2ad81bffe34c2f225fbfe83991dabdeb7 | Hybrid Analysis: WinGo.J.gen malicious sandbox sample (score 86/100, PE32+ executable for MS Win...)
 2026-12-30 14:59:51 UTC | SHA1 | fb8382e0c15ba2834d6839d5ecbfc604682d858d | MalwareBazaar: Mirai malware sample (elf, file: Space.x86_64) [tags: elf, Mirai, upx-dec]
 2026-12-30 14:59:51 UTC | MD5 | 912e7140941fa65a9a2b44515f7a351d | MalwareBazaar: Mirai malware sample (elf, file: Space.x86_64) [tags: elf, Mirai, upx-dec]
 2026-12-30 14:59:51 UTC | SHA256 | 86b7ba2a8505ea112bed5e9adcc4d32c8ef6c88a5470deba998990ed6cb1b8d1 | MalwareBazaar: Mirai malware sample (elf, file: Space.x86_64) [tags: elf, Mirai, upx-dec]
@@ -204,9 +198,6 @@
 2026-12-30 14:59:31 UTC | MD5 | a704f97619158d1e3b107c262670aeb9 | MalwareBazaar: Mirai malware sample (elf, file: Space.arm7) [tags: elf, Gafgyt, Mirai, upx-dec]
 2026-12-30 14:59:31 UTC | SHA256 | 72b93c0857fa50367dadff11ef82a6a03a9c032d4e818c9a51d865cb1bd02a3e | MalwareBazaar: Mirai malware sample (elf, file: Space.arm7) [tags: elf, Gafgyt, Mirai, upx-dec]
 2026-12-30 14:59:31 UTC | SHA1 | 07eaaf1d7e320e7fdabde3572368148ab2e26da5 | MalwareBazaar: Mirai malware sample (elf, file: Space.arm7) [tags: elf, Gafgyt, Mirai, upx-dec]
-2026-12-30 14:59:29 UTC | SHA1 | d39666e21e84bb02d14a6c8bd939cda771820093 | Hybrid Analysis: Malware malicious sandbox sample (score 98/100)
-2026-12-30 14:59:29 UTC | MD5 | 762a3af7270d77446b68eca71734d367 | Hybrid Analysis: Malware malicious sandbox sample (score 98/100)
-2026-12-30 14:59:29 UTC | SHA256 | 2f3bee2b9312c38ab1e20ab094e0e5d1dde79177e87c28e54a793c1830ce4c3b | Hybrid Analysis: Malware malicious sandbox sample (score 98/100)
 2026-12-30 14:59:27 UTC | SHA1 | cc8d954be5240b0f1bd206788aa3339d49541411 | MalwareBazaar: Mirai malware sample (elf, file: Space.aarch64) [tags: elf, Mirai, upx-dec]
 2026-12-30 14:59:27 UTC | MD5 | bdde40421c98bfccd8e82d7538fb5dde | MalwareBazaar: Mirai malware sample (elf, file: Space.aarch64) [tags: elf, Mirai, upx-dec]
 2026-12-30 14:59:27 UTC | SHA256 | 651e9809fc4872a70d85bbb1b6a9ace440396300c22834c0a517ed50842f8278 | MalwareBazaar: Mirai malware sample (elf, file: Space.aarch64) [tags: elf, Mirai, upx-dec]
@@ -273,33 +264,15 @@
 2026-12-30 14:58:37 UTC | SHA256 | b20c014072effee6b54157271039810bd6f5b552ddaab48fc31c59d9d421388a | MalwareBazaar: Mirai malware sample (elf, file: Space.arm5) [tags: censys, elf, mirai, upx]
 2026-12-30 14:58:37 UTC | SHA1 | 9dcaa4e6192d639d398650e63ffa7f81fee690c3 | MalwareBazaar: Mirai malware sample (elf, file: Space.arm5) [tags: censys, elf, mirai, upx]
 2026-12-30 14:58:37 UTC | MD5 | 055aba2c4f3c0559380dc9b487d918b1 | MalwareBazaar: Mirai malware sample (elf, file: Space.arm5) [tags: censys, elf, mirai, upx]
-2026-12-30 14:58:33 UTC | SHA1 | 9710e8e6149e7d8d0fe10fa16ecf272940867ff1 | Hybrid Analysis: Malware malicious sandbox sample (score 100/100, DOS batch file, ASCII text,...)
-2026-12-30 14:58:33 UTC | MD5 | 963598e1ef39c296355d81cb15302842 | Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32+ executable for MS Win...)
-2026-12-30 14:58:33 UTC | SHA256 | 9321d1984776ed134b59eda5dc258ef17f4323b9d010dc544e4399eb801f6f0f | Hybrid Analysis: Malware malicious sandbox sample (score 100/100, DOS batch file, ASCII text,...)
-2026-12-30 14:58:33 UTC | MD5 | 7a4f0b74a8eb44fe5725dd17eea7435b | Hybrid Analysis: Malware malicious sandbox sample (score 100/100, DOS batch file, ASCII text,...)
-2026-12-30 14:58:33 UTC | SHA1 | 2b8b6e8156b37a46c0a5418053f30c1b35eecf89 | Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32+ executable for MS Win...)
-2026-12-30 14:58:33 UTC | SHA256 | 0b491679e79d92d754aef79d1bb8b9464896f64f04f440d632bc10645c9512f4 | Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32+ executable for MS Win...)
-2026-12-30 14:58:18 UTC | SHA1 | d617ab2c028ac6b2051d95146ccb40fa980021bd | Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32+ executable for MS Win...)
-2026-12-30 14:58:18 UTC | SHA256 | 54333e659e3f7d53ce76c0e27013132a3c17ea521a69833c4bb9be34563ed1c5 | Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32+ executable for MS Win...)
-2026-12-30 14:58:18 UTC | MD5 | 03414aea4ce2b442c36b579ca6599cc0 | Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32+ executable for MS Win...)
 2026-12-30 14:57:07 UTC | MD5 | f97a54680f5a468d5be4a4a13dccef67 | MalwareBazaar: Mirai malware sample (elf, file: arm5) [tags: elf, Mirai, Torii]
 2026-12-30 14:57:07 UTC | SHA1 | 7e3094631f025525fe9e1652310131e4694a7c7a | MalwareBazaar: Mirai malware sample (elf, file: arm5) [tags: elf, Mirai, Torii]
 2026-12-30 14:57:07 UTC | SHA256 | 3250bfc2ba477d22cbff930236a7bdc48c8dbc36e7ce91d2318ef2b8e0262bb3 | MalwareBazaar: Mirai malware sample (elf, file: arm5) [tags: elf, Mirai, Torii]
 2026-12-30 14:57:04 UTC | SHA256 | b106eb14ed3e76e489e63763f2d5073a51fac101b94fe22ad18978033d8087c4 | MalwareBazaar: Mirai malware sample (elf, file: arm) [tags: elf, Mirai, Torii]
 2026-12-30 14:57:04 UTC | MD5 | 7bd55dad0c27a8f74ace4c9ab4998487 | MalwareBazaar: Mirai malware sample (elf, file: arm) [tags: elf, Mirai, Torii]
 2026-12-30 14:57:04 UTC | SHA1 | 3dd4d245bad551904928420623a2c223a87ab95c | MalwareBazaar: Mirai malware sample (elf, file: arm) [tags: elf, Mirai, Torii]
-2026-12-30 14:55:56 UTC | SHA1 | cfb90b872a1d7b3bb26445e965fdcb8216ad6d92 | Hybrid Analysis: Malware malicious sandbox sample (score 87/100)
-2026-12-30 14:55:56 UTC | MD5 | 81219e18c11c8feb1d079c97be414fe4 | Hybrid Analysis: Malware malicious sandbox sample (score 87/100)
-2026-12-30 14:55:56 UTC | SHA256 | 302d257a0c03cd8acc744fc89a521049e758cc33926a08e9da7da5a1641c720b | Hybrid Analysis: Malware malicious sandbox sample (score 87/100)
-2026-12-30 14:55:03 UTC | SHA256 | d1a1e2f9b2d807632943cb2ab83ac5da3fec2a2dc368195d182f8ef7aa99a587 | Hybrid Analysis: Trojan.Heur malicious sandbox sample (score 81/100, PE32+ executable for MS Win...)
-2026-12-30 14:55:03 UTC | MD5 | a24693b7ed1aa20776b6ba058d75edd7 | Hybrid Analysis: Trojan.Heur malicious sandbox sample (score 81/100, PE32+ executable for MS Win...)
-2026-12-30 14:55:03 UTC | SHA1 | 462dd5ea60c1cb765a8d1ef1d3269dc39f6c08c6 | Hybrid Analysis: Trojan.Heur malicious sandbox sample (score 81/100, PE32+ executable for MS Win...)
 2026-12-30 14:54:04 UTC | SHA256 | 9a7092ffc75cd1bd1e727e78f4b45ef700a589361846aa703bfc5abea0d67c61 | MalwareBazaar: Unclassified malware sample (elf, file: 1) [tags: elf]
 2026-12-30 14:54:04 UTC | MD5 | 6848fccc1c10ac613f85a99be03f690e | MalwareBazaar: Unclassified malware sample (elf, file: 1) [tags: elf]
 2026-12-30 14:54:04 UTC | SHA1 | 2695e20f96ef438e5a5a7075e6002e233132e84f | MalwareBazaar: Unclassified malware sample (elf, file: 1) [tags: elf]
-2026-12-30 14:52:51 UTC | SHA256 | 92179d18506806bb79d53c7d5edc665dd8b200fa6494055884aaec1dd176a0b7 | Hybrid Analysis: Malware malicious sandbox sample (score 87/100)
-2026-12-30 14:52:51 UTC | SHA1 | 411dd03e189c5abbceeb22cb5ddae1922089c04a | Hybrid Analysis: Malware malicious sandbox sample (score 87/100)
-2026-12-30 14:52:51 UTC | MD5 | 116a384ccd232e77dbe5dd07223e1269 | Hybrid Analysis: Malware malicious sandbox sample (score 87/100)
 2026-12-30 14:52:15 UTC | SHA256 | f8fb40ef1da5a76d212b3636a237a1a3691502d4a4a6cd0d6283c0854608daca | MalwareBazaar: Unclassified malware sample (elf, file: l14) [tags: elf]
 2026-12-30 14:52:15 UTC | MD5 | bd9016e5fc1428d3f32476f9faa3536b | MalwareBazaar: Unclassified malware sample (elf, file: l14) [tags: elf]
 2026-12-30 14:52:15 UTC | SHA1 | 7ea2432258c365acb7787692e3207c37192b0581 | MalwareBazaar: Unclassified malware sample (elf, file: l14) [tags: elf]
@@ -313,29 +286,15 @@
 2026-12-30 14:52:03 UTC | SHA1 | 4c8e07ff87522ad241e56e59eea98b585af7e173 | MalwareBazaar: Mirai malware sample (elf, file: nklarm) [tags: elf, Mirai, Torii]
 2026-12-30 14:52:03 UTC | MD5 | 34a0533b2126918d6e57bae8d674e600 | MalwareBazaar: Mirai malware sample (elf, file: nklarm) [tags: elf, Mirai, Torii]
 2026-12-30 14:51:05 UTC | SHA256 | ecae93d2c77fac37ae9cd246217aa578150923cb05d729b5edf3b70659b49a29 | ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 75% [tags: CoinMiner, miner, monero, persistence]
-2026-12-30 14:50:38 UTC | MD5 | fb14cd4c3ee3a85d8785f5bb0341b72a | Hybrid Analysis: Gen:Variant.Lazy malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)
-2026-12-30 14:50:38 UTC | SHA256 | f3a3a33cd1d16150498db283426a3725a7e7710e8260cd9ddc63912bec873339 | Hybrid Analysis: Gen:Variant.Lazy malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)
-2026-12-30 14:50:38 UTC | SHA1 | e527e54c4fb4b95e7928ea3a6639f30607d2728d | Hybrid Analysis: Gen:Variant.Lazy malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)
 2026-12-30 14:50:09 UTC | SHA1 | ce7aac8356bd6a390abb5abf8fd316931fbc6bfa | MalwareBazaar: Unclassified malware sample (elf, file: worker.ppc64le) [tags: elf]
 2026-12-30 14:50:09 UTC | MD5 | 88e1a022166d8ba2d98d7111ef03444b | MalwareBazaar: Unclassified malware sample (elf, file: worker.ppc64le) [tags: elf]
 2026-12-30 14:50:09 UTC | SHA256 | 7faea5a42333c2152ee62f50ae27ea57e08920380200345f5409fcbece3c4ba7 | MalwareBazaar: Unclassified malware sample (elf, file: worker.ppc64le) [tags: elf]
 2026-12-30 14:50:05 UTC | SHA1 | ebffac98abf4588fe9299cf4f681addf3eb41671 | MalwareBazaar: Unclassified malware sample (elf, file: 10) [tags: elf]
 2026-12-30 14:50:05 UTC | MD5 | a7d692062c310025e8ee0e39389e0dbc | MalwareBazaar: Unclassified malware sample (elf, file: 10) [tags: elf]
 2026-12-30 14:50:05 UTC | SHA256 | 1aa97f37eeeeaecd91192fb3dec9116f253ed7787fb92bac67d9162b70bdbf93 | MalwareBazaar: Unclassified malware sample (elf, file: 10) [tags: elf]
-2026-12-30 14:49:24 UTC | SHA1 | b24ef6162c40595ce6cac9b38c2a994cff059a00 | Hybrid Analysis: Malware malicious sandbox sample (score 87/100)
-2026-12-30 14:49:24 UTC | SHA256 | 07dfd164f84f49fde03317232ae5262b41b79547e803c9637a17f9419b010d29 | Hybrid Analysis: Malware malicious sandbox sample (score 87/100)
-2026-12-30 14:49:24 UTC | MD5 | 03249ce626add0968fa4368806edfd71 | Hybrid Analysis: Malware malicious sandbox sample (score 87/100)
-2026-12-30 14:49:13 UTC | SHA1 | d9374bcc80ea5b2d91f5b82d41a24978e48b2741 | Hybrid Analysis: ABmRisk.FOZO malicious sandbox sample (score 100/100, POSIX shell script, Unicode...)
-2026-12-30 14:49:13 UTC | MD5 | 6cd09c88eabfbf5c3716c2c877b6dc61 | Hybrid Analysis: ABmRisk.FOZO malicious sandbox sample (score 100/100, POSIX shell script, Unicode...)
 2026-12-30 14:49:04 UTC | SHA256 | dd8067e597e94f9e0a10ebc70f6ffec60e939b91a2df6526e014d1983a94c3a4 | MalwareBazaar: Mirai malware sample (elf, file: ppc) [tags: elf, Mirai, Torii]
 2026-12-30 14:49:04 UTC | SHA1 | 9128ffb1e45dd06f1f2ac2ca83733c147a78dbc3 | MalwareBazaar: Mirai malware sample (elf, file: ppc) [tags: elf, Mirai, Torii]
 2026-12-30 14:49:04 UTC | MD5 | 14547273d9b84b421710642295499f4d | MalwareBazaar: Mirai malware sample (elf, file: ppc) [tags: elf, Mirai, Torii]
-2026-12-30 14:47:25 UTC | MD5 | b59f0ec24a581501de024d1470b33427 | Hybrid Analysis: Malware malicious sandbox sample (score 75/100)
-2026-12-30 14:47:25 UTC | SHA1 | b3fc2ad2ad08969c017649c58e8e5c65b61d1dc2 | Hybrid Analysis: Malware malicious sandbox sample (score 75/100)
-2026-12-30 14:47:25 UTC | SHA256 | 2028179d7587b2f87161210bc6eaa8410ced9e93447c06fa4105231f38369139 | Hybrid Analysis: Malware malicious sandbox sample (score 75/100)
-2026-12-30 14:46:19 UTC | MD5 | c834bfd0bbe86a4e32f9d0d90fffb869 | Hybrid Analysis: Malware malicious sandbox sample (score 83/100)
-2026-12-30 14:46:19 UTC | SHA1 | 577b6a2be4a8324af5ce4e0a5bf2902022f6370c | Hybrid Analysis: Malware malicious sandbox sample (score 83/100)
-2026-12-30 14:46:19 UTC | SHA256 | 3b2dd73f478675b5bf93dd3b20f3d711e859d78d55ee44dfae95a3e6a7c5a035 | Hybrid Analysis: Malware malicious sandbox sample (score 83/100)
 2026-12-30 14:46:12 UTC | SHA256 | d66bf92beab27ea0787ed1163b88fdb96ed06699eb238184a404458730cbbd89 | MalwareBazaar: Mirai malware sample (elf, file: splmips) [tags: elf, Mirai, Torii]
 2026-12-30 14:46:12 UTC | MD5 | c95b3bc1069ba9f69e48ba76f4169442 | MalwareBazaar: Mirai malware sample (elf, file: splmips) [tags: elf, Mirai, Torii]
 2026-12-30 14:46:12 UTC | SHA1 | bb85e41751a64330abe3c5491950a51bad4cfa6c | MalwareBazaar: Mirai malware sample (elf, file: splmips) [tags: elf, Mirai, Torii]
@@ -345,150 +304,14 @@
 2026-12-30 14:46:04 UTC | MD5 | e7e87194c2968d6e4b13ed3866e0345f | MalwareBazaar: Mirai malware sample (elf, file: jklx86) [tags: elf, Mirai, Torii]
 2026-12-30 14:46:04 UTC | SHA1 | d9331b644d330968f15d684fa6c482a8df613ee8 | MalwareBazaar: Mirai malware sample (elf, file: jklx86) [tags: elf, Mirai, Torii]
 2026-12-30 14:46:04 UTC | SHA256 | 7d963566afb4eac342713d54c1e4b1a62898524f52e3aeffb954cffbd6ffa1b0 | MalwareBazaar: Mirai malware sample (elf, file: jklx86) [tags: elf, Mirai, Torii]
-2026-12-30 14:45:40 UTC | MD5 | f4e24d8eeaf78acfb43ce75a801cab03 | Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32 executable for MS Wind...)
-2026-12-30 14:45:40 UTC | SHA1 | 6eccf2d0157daf6b2c296728e7be54ca964bcbd2 | Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32 executable for MS Wind...)
-2026-12-30 14:45:40 UTC | SHA256 | 1b7201af54606c97e90ab3e9cf0ffaa51157d6da9d0592f2e4a14b94788fb54a | Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32 executable for MS Wind...)
 2026-12-30 14:44:30 UTC | SHA1 | f6deb9bd32357d70c99a9104678fba81056391f4 | MalwareBazaar: Unclassified malware sample (elf, file: n-min-x64) [tags: elf, upx-dec]
 2026-12-30 14:44:30 UTC | MD5 | f626a0eb810bcb0762484abecf5da250 | MalwareBazaar: Unclassified malware sample (elf, file: n-min-x64) [tags: elf, upx-dec]
 2026-12-30 14:44:30 UTC | SHA256 | 67a69329e1045e41bbee5fa1657dd7df6162ef84570ce072d062cb3f46d1b1e2 | MalwareBazaar: Unclassified malware sample (elf, file: n-min-x64) [tags: elf, upx-dec]
 2026-12-30 14:44:12 UTC | SHA1 | af3523a655744e5083d350ec411d617b672570aa | MalwareBazaar: Mirai malware sample (elf, file: nklspc) [tags: elf, Mirai, Torii]
 2026-12-30 14:44:12 UTC | MD5 | 5ef5f780bb2d83fee748f3b8519beab0 | MalwareBazaar: Mirai malware sample (elf, file: nklspc) [tags: elf, Mirai, Torii]
 2026-12-30 14:44:12 UTC | SHA256 | 272805694274c435772b3b508c83243f1d53750a299716a523f478ac17911d3c | MalwareBazaar: Mirai malware sample (elf, file: nklspc) [tags: elf, Mirai, Torii]
-2026-12-30 14:44:09 UTC | MD5 | feb8dd00d322a6339085946ef6a9d0da | MalwareBazaar: Prometei malware sample (elf, file: na) [tags: elf, Prometei]
-2026-12-30 14:44:09 UTC | SHA1 | 5c4506e1e4d946eb40100ab84f7893b26afcfb66 | MalwareBazaar: Prometei malware sample (elf, file: na) [tags: elf, Prometei]
-2026-12-30 14:44:09 UTC | SHA256 | 18be818cebd9ec22f6195a2b12bcd89072a306649f7299e8caff4e3d2889c505 | MalwareBazaar: Prometei malware sample (elf, file: na) [tags: elf, Prometei]
-2026-12-30 14:44:05 UTC | MD5 | bf2004eec8cdbaf9a90c254f342f02a6 | MalwareBazaar: Unclassified malware sample (elf, file: n-min-x64) [tags: elf, upx]
-2026-12-30 14:44:05 UTC | SHA256 | ae7e322a3ebdb00b8d1d375e1e90e9a2c3999349b9b064c0a6d10e9a6eb068e1 | MalwareBazaar: Unclassified malware sample (elf, file: n-min-x64) [tags: elf, upx]
-2026-12-30 14:44:05 UTC | SHA1 | 43c731b557230a5658887e864be7674912066582 | MalwareBazaar: Unclassified malware sample (elf, file: n-min-x64) [tags: elf, upx]
-2026-12-30 14:43:51 UTC | SHA256 | ddbe79b900040b45a518c44f096cdc8cd872aed6662b772a8955c7aa79bdb8ac | Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32 executable for MS Wind...)
-2026-12-30 14:43:51 UTC | SHA1 | 8a00ade224209fb4213068d412d0c817e2ea8cf1 | Hybrid Analysis: Trojan.Alien.aiuu malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)
-2026-12-30 14:43:51 UTC | MD5 | 82a63cc5d094e5804cf3ef96860b5636 | Hybrid Analysis: Trojan.Alien.aiuu malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)
-2026-12-30 14:43:51 UTC | SHA1 | 549cfbda09526b6dff5642fc3fb830ab7f61bae4 | Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32 executable for MS Wind...)
-2026-12-30 14:43:51 UTC | SHA256 | 385a4b85988eb0653dd448a0d0aaed85d8546aec4a84055675cc6974de540a98 | Hybrid Analysis: Trojan.Alien.aiuu malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)
-2026-12-30 14:43:51 UTC | MD5 | 1954a404f547aab404742149acd76e0c | Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32 executable for MS Wind...)
-2026-12-30 14:43:07 UTC | MD5 | 8d26445627d44a8bdbe6e71f5f7620b6 | MalwareBazaar: Unclassified malware sample (elf, file: na) [tags: elf]
-2026-12-30 14:43:07 UTC | SHA256 | 1f5b483d5270d38a919ed76499b6f5442c31c2025df2a628c202d25c1e725f59 | MalwareBazaar: Unclassified malware sample (elf, file: na) [tags: elf]
-2026-12-30 14:43:07 UTC | SHA1 | 110e31456b94992ba954eae08074df9cfc475649 | MalwareBazaar: Unclassified malware sample (elf, file: na) [tags: elf]
-2026-12-30 14:42:49 UTC | SHA256 | 56c8f4581ca55cada31ff5cdb71c11bb275d2f10aa46d418ad8f1f29519b5fb6 | Hybrid Analysis: Malware malicious sandbox sample (score 87/100)
-2026-12-30 14:42:49 UTC | SHA1 | 490304f5b363fd5b7a04095d66f9320ca8b3f57d | Hybrid Analysis: Malware malicious sandbox sample (score 87/100)
-2026-12-30 14:42:49 UTC | MD5 | 32e4a259f7a9aa96f2fb238631e25e31 | Hybrid Analysis: Malware malicious sandbox sample (score 87/100)
-2026-12-30 14:42:18 UTC | SHA256 | bec7ecf9e51dae5ba813ba846428f4cd97ffe2c15a7373f5b1d84afd733d18d6 | Hybrid Analysis: Malware malicious sandbox sample (score 80/100)
-2026-12-30 14:42:18 UTC | SHA1 | 826d4d9f384382a9b1c723b56cd17380f95cc379 | Hybrid Analysis: Malware malicious sandbox sample (score 80/100)
-2026-12-30 14:42:18 UTC | MD5 | 1ebcf732350d499d1fd9077f7f3e415e | Hybrid Analysis: Malware malicious sandbox sample (score 80/100)
-2026-12-30 14:42:15 UTC | SHA1 | d88fdc07db8bd9cfcb7f001aacbd3b71aee47dcd | Hybrid Analysis: Malware malicious sandbox sample (score 100/100)
-2026-12-30 14:42:15 UTC | SHA256 | 8f0b7b50b60689168d3f1d8556b0f7a96484934ed149ed289baad26d69df7905 | Hybrid Analysis: Malware malicious sandbox sample (score 100/100)
-2026-12-30 14:42:15 UTC | MD5 | 574b5efcb372f1d72afa76083799339e | Hybrid Analysis: Malware malicious sandbox sample (score 100/100)
-2026-12-30 14:42:11 UTC | MD5 | b3b5369108cc2af46888935d869dddae | MalwareBazaar: Unclassified malware sample (elf, file: l11) [tags: elf]
-2026-12-30 14:42:11 UTC | SHA256 | 85d68390df3b2f156c975388b7c97da43aa6dc41ede2c716c7961aa7b1138b33 | MalwareBazaar: Unclassified malware sample (elf, file: l11) [tags: elf]
-2026-12-30 14:42:11 UTC | SHA1 | 1fee6b2b381e681421716f53972d50837ab87596 | MalwareBazaar: Unclassified malware sample (elf, file: l11) [tags: elf]
-2026-12-30 14:42:07 UTC | SHA256 | ee81f2b3eddebc22210e2f861829413290e31ef63f1554e54bf22e58d94bd692 | MalwareBazaar: Mirai malware sample (elf, file: nabarm7) [tags: elf, Mirai, Torii]
-2026-12-30 14:42:07 UTC | MD5 | cd06588ed81b7a37361aadd4665252f9 | MalwareBazaar: Mirai malware sample (elf, file: nabarm7) [tags: elf, Mirai, Torii]
-2026-12-30 14:42:07 UTC | SHA1 | aadc89cd8bc5e5ca2d7161d98fd4e665af84a3a3 | MalwareBazaar: Mirai malware sample (elf, file: nabarm7) [tags: elf, Mirai, Torii]
-2026-12-30 14:42:05 UTC | SHA1 | 9b11e0fc36ad79bf616222b7828b01713a51c566 | MalwareBazaar: Unclassified malware sample (ps1, file: d.ps1)
-2026-12-30 14:42:05 UTC | SHA256 | 63d748db6daf76781b5894d9743138de71ec8dc331fa0e75a6996929ce6eaf6a | MalwareBazaar: Unclassified malware sample (ps1, file: d.ps1)
-2026-12-30 14:42:05 UTC | MD5 | 465be800948e98c00fe73f7d5acbb4b0 | MalwareBazaar: Unclassified malware sample (ps1, file: d.ps1)
 2026-12-30 14:41:58 UTC | SHA256 | ae529210aad16fc7ab36fc71f2488bdfae50f708540d061031b94d62f8ec1716 | ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 100% [tags: Android, GhostBatRAT, PrivaraUnmask, TAJAPPS]
 2026-12-30 14:41:55 UTC | SHA256 | 82aef78b7a2a98405db7bdefa32b5e272a77e394d3822c66a44b141ca616f22c | ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 100% [tags: Android, GhostBatRAT, PrivaraUnmask, TAJAPPS]
-2026-12-30 14:41:53 UTC | SHA1 | d1ab5bde6177fda40b73b716efa990ebb0de9151 | Hybrid Analysis: Gen:Variant.Yogi malicious sandbox sample (score 89/100, PE32+ executable for MS Win...)
-2026-12-30 14:41:53 UTC | SHA256 | bec14972cdcf14961c6cef9d865de6cb6b2adf6e17d28d1cbcd333795c0f6c3d | Hybrid Analysis: Gen:Variant.Yogi malicious sandbox sample (score 89/100, PE32+ executable for MS Win...)
-2026-12-30 14:41:53 UTC | MD5 | 5b5dca4efbde66b36b77412b9914aeb4 | Hybrid Analysis: Gen:Variant.Yogi malicious sandbox sample (score 89/100, PE32+ executable for MS Win...)
-2026-12-30 14:41:52 UTC | SHA1 | d8c452f70698d74d1f9b6db096642fc246b2efbc | MalwareBazaar: Unclassified malware sample (apk, file: ae529210aad16fc7ab36fc71f2488bdfae50f708540d061031b94d62f8ec1716.apk) [tags: apk, GhostBatRAT, signed, TAJAPPS]
-2026-12-30 14:41:52 UTC | MD5 | c806e279f24a8e9f5c6c40b6d7927a64 | MalwareBazaar: Unclassified malware sample (apk, file: ae529210aad16fc7ab36fc71f2488bdfae50f708540d061031b94d62f8ec1716.apk) [tags: apk, GhostBatRAT, signed, TAJAPPS]
-2026-12-30 14:41:17 UTC | SHA1 | ec6f75b49e45ba381d7ad481589012f5ca35f827 | MalwareBazaar: Unclassified malware sample (elf, file: l10) [tags: elf]
-2026-12-30 14:41:17 UTC | SHA256 | c7c76d824c3ca671017b27236d01be17e9a9ff3e75b45b906e1adaaaf26e4574 | MalwareBazaar: Unclassified malware sample (elf, file: l10) [tags: elf]
-2026-12-30 14:41:17 UTC | MD5 | 775dc6f9a708ae84927194c435e370e1 | MalwareBazaar: Unclassified malware sample (elf, file: l10) [tags: elf]
-2026-12-30 14:41:15 UTC | MD5 | a242085ea729788f20bce7a88c046a28 | MalwareBazaar: Unclassified malware sample (apk, file: 82aef78b7a2a98405db7bdefa32b5e272a77e394d3822c66a44b141ca616f22c.apk) [tags: apk, GhostBatRAT, signed, TAJAPPS]
-2026-12-30 14:41:15 UTC | SHA1 | 6a7dfdae19ebaef07ebaf386b0896e874097c2ea | MalwareBazaar: Unclassified malware sample (apk, file: 82aef78b7a2a98405db7bdefa32b5e272a77e394d3822c66a44b141ca616f22c.apk) [tags: apk, GhostBatRAT, signed, TAJAPPS]
-2026-12-30 14:41:12 UTC | SHA1 | cdb994e46ec4e34c06e2b5e8a4fd7007899272e2 | MalwareBazaar: Unclassified malware sample (elf, file: l8) [tags: elf]
-2026-12-30 14:41:12 UTC | MD5 | 5c5bd14ec478bec18ce8be311e527548 | MalwareBazaar: Unclassified malware sample (elf, file: l8) [tags: elf]
-2026-12-30 14:41:12 UTC | SHA256 | 172b780df1247fe2d87185d7cecca4c5bb7ca050f9dc82912e9caa45f6fbe59c | MalwareBazaar: Unclassified malware sample (elf, file: l8) [tags: elf]
-2026-12-30 14:41:09 UTC | SHA256 | c4846cc50e5b9f50c68df624cbe6d8d5fe106c87f9f5f20ea6f83728c2db9e5a | MalwareBazaar: Mirai malware sample (elf, file: nabarm6) [tags: elf, Mirai, Torii]
-2026-12-30 14:41:09 UTC | SHA1 | 93477424d3faa50f58c6061bb6e01dafe6960444 | MalwareBazaar: Mirai malware sample (elf, file: nabarm6) [tags: elf, Mirai, Torii]
-2026-12-30 14:41:09 UTC | MD5 | 242e61092803f6ca04bbce888134c483 | MalwareBazaar: Mirai malware sample (elf, file: nabarm6) [tags: elf, Mirai, Torii]
-2026-12-30 14:40:23 UTC | MD5 | 650ff0f49ce106e9f48babaa08b9d1b9 | MalwareBazaar: Unclassified malware sample (elf, file: 10) [tags: elf]
-2026-12-30 14:40:23 UTC | SHA256 | 393ffd4d6cf64631ec200e2b3ef80e496b8c8f46fb1a9622290b6ef499078b48 | MalwareBazaar: Unclassified malware sample (elf, file: 10) [tags: elf]
-2026-12-30 14:40:23 UTC | SHA1 | 2dfd739077d37a2beefb3b467962d2805bad5eab | MalwareBazaar: Unclassified malware sample (elf, file: 10) [tags: elf]
-2026-12-30 14:40:18 UTC | SHA1 | df9188126c94d46950c811a4af1783808ad8b848 | MalwareBazaar: Mirai malware sample (elf, file: nklx86) [tags: elf, Mirai, Torii]
-2026-12-30 14:40:18 UTC | SHA256 | bde5702c6b7193cc87d109d5c5beecbe729bcc63ffe136d51b0ec463194cbc82 | MalwareBazaar: Mirai malware sample (elf, file: nklx86) [tags: elf, Mirai, Torii]
-2026-12-30 14:40:18 UTC | MD5 | 531e0f3dded55b4f3a1535787942230b | MalwareBazaar: Mirai malware sample (elf, file: nklx86) [tags: elf, Mirai, Torii]
-2026-12-30 14:40:15 UTC | SHA256 | 58cba6017dc2166729cbe06598bd682ba88666ea7bf725962e554a629c82ef59 | MalwareBazaar: Unclassified malware sample (elf, file: bot.aarch64) [tags: elf]
-2026-12-30 14:40:15 UTC | SHA1 | 19c1687a4adc224d8d508d1283e4b23eee58375a | MalwareBazaar: Unclassified malware sample (elf, file: bot.aarch64) [tags: elf]
-2026-12-30 14:40:15 UTC | MD5 | 163545974bc255e04be07a255d318fbb | MalwareBazaar: Unclassified malware sample (elf, file: bot.aarch64) [tags: elf]
-2026-12-30 14:40:09 UTC | SHA256 | fcb087bd481b7308b4861f43e1fb48252c8378ba31714f87e633f34d33b144f5 | MalwareBazaar: Mirai malware sample (elf, file: nabx86) [tags: elf, Mirai, Torii]
-2026-12-30 14:40:09 UTC | MD5 | 86de00270fc39adc6119cc50a5287e65 | MalwareBazaar: Mirai malware sample (elf, file: nabx86) [tags: elf, Mirai, Torii]
-2026-12-30 14:40:09 UTC | SHA1 | 3b22e57072990fac50e0a7925c3141b73dad1d6f | MalwareBazaar: Mirai malware sample (elf, file: nabx86) [tags: elf, Mirai, Torii]
-2026-12-30 14:40:06 UTC | SHA256 | 9df35e87b732e42b62abdb62cc67e29984eddff94b4bb8def4cb114e7fa85254 | MalwareBazaar: Mirai malware sample (elf, file: splspc) [tags: elf, Mirai, Torii]
-2026-12-30 14:40:06 UTC | SHA1 | 896229dc6d68bbd435ec8a25eca49a8566146090 | MalwareBazaar: Mirai malware sample (elf, file: splspc) [tags: elf, Mirai, Torii]
-2026-12-30 14:40:06 UTC | MD5 | 13a83df97dab34f44d098752a0662086 | MalwareBazaar: Mirai malware sample (elf, file: splspc) [tags: elf, Mirai, Torii]
-2026-12-30 14:39:52 UTC | MD5 | b71dcbf4b99c4a62cbd6dd4a735b71d6 | Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)
-2026-12-30 14:39:52 UTC | SHA1 | 12b497505a2daab9da0717536072a0a0d052fccc | Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)
-2026-12-30 14:39:52 UTC | SHA256 | 122d08ee505ac73ede0665a7cabdeecc24dec6272c2bfa71998f69556726439b | Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32 executable for MS Wind...)
-2026-12-30 14:39:45 UTC | SHA1 | d650449ac05e8fe4ccd5159bd87adbbcc4f7c22b | Hybrid Analysis: Malware malicious sandbox sample (score 78/100)
-2026-12-30 14:39:45 UTC | MD5 | 72f7fb7ef963ec2a7c4fe129f9f627cf | Hybrid Analysis: Malware malicious sandbox sample (score 78/100)
-2026-12-30 14:39:45 UTC | SHA256 | 4abae04d06abfec8f90b8a9c4484cb59714d9ec4d00312b85679d43bc9ba0b3a | Hybrid Analysis: Malware malicious sandbox sample (score 78/100)
-2026-12-30 14:37:29 UTC | SHA1 | a6e5930567f77d08662617aa59055d98760dd357 | MalwareBazaar: Mirai malware sample (elf, file: Space.aarch64) [tags: elf, Mirai, upx-dec]
-2026-12-30 14:37:29 UTC | SHA256 | 268d444a7d7559240aeef36ff46f596b3604bdc7356360583c1b012605d398d9 | MalwareBazaar: Mirai malware sample (elf, file: Space.aarch64) [tags: elf, Mirai, upx-dec]
-2026-12-30 14:37:29 UTC | MD5 | 1e0b16097d12b1b9d7d72a2a5337e97a | MalwareBazaar: Mirai malware sample (elf, file: Space.aarch64) [tags: elf, Mirai, upx-dec]
-2026-12-30 14:37:27 UTC | SHA1 | f114a972d0819bf7388cd1cd1b3da1a78b78e477 | Hybrid Analysis: Malware malicious sandbox sample (score 83/100)
-2026-12-30 14:37:27 UTC | SHA256 | 6768becd88a3ea6157315ed931e27c68b064dba9aaf14ca48f283530032da627 | Hybrid Analysis: Malware malicious sandbox sample (score 83/100)
-2026-12-30 14:37:27 UTC | MD5 | 095b62f3a68ca2a3999febaf72a1cf08 | Hybrid Analysis: Malware malicious sandbox sample (score 83/100)
-2026-12-30 14:37:09 UTC | SHA256 | 936940cd3aff94e869caef733d7e3278c8648ba1ae7110a3b0c064498d2d252f | MalwareBazaar: Mirai malware sample (elf, file: splppc) [tags: elf, Mirai, Torii]
-2026-12-30 14:37:09 UTC | MD5 | 412f31063472d2010eedd1393580e33f | MalwareBazaar: Mirai malware sample (elf, file: splppc) [tags: elf, Mirai, Torii]
-2026-12-30 14:37:09 UTC | SHA1 | 23176fded22327a91d6031a2e731412f0d56412f | MalwareBazaar: Mirai malware sample (elf, file: splppc) [tags: elf, Mirai, Torii]
-2026-12-30 14:36:36 UTC | MD5 | 5fb5e76bbc4ded9504078627223c14f2 | MalwareBazaar: Mirai malware sample (elf, file: Space.arm6) [tags: elf, Gafgyt, Mirai, upx-dec]
-2026-12-30 14:36:36 UTC | SHA256 | 48f86782f01126aaf2eabfa9981e97eca623884246c8c8bf115f9d75e5c89fee | MalwareBazaar: Mirai malware sample (elf, file: Space.arm6) [tags: elf, Gafgyt, Mirai, upx-dec]
-2026-12-30 14:36:36 UTC | SHA1 | 173ac89fd835641d2d007552ca9eb55e901b7bf6 | MalwareBazaar: Mirai malware sample (elf, file: Space.arm6) [tags: elf, Gafgyt, Mirai, upx-dec]
-2026-12-30 14:36:33 UTC | SHA1 | 8cc524dcd27f5701c6f3873f78e7329543e20446 | MalwareBazaar: Unclassified malware sample (sh, file: l) [tags: sh]
-2026-12-30 14:36:33 UTC | SHA256 | 223e94e44664cdd549d4d6190ce942742c6519f59404dc9ab6312c108360573b | MalwareBazaar: Unclassified malware sample (sh, file: l) [tags: sh]
-2026-12-30 14:36:33 UTC | MD5 | 0e4abcc9929c76a2227bf1fbb9930cdb | MalwareBazaar: Unclassified malware sample (sh, file: l) [tags: sh]
-2026-12-30 14:36:32 UTC | SHA1 | e7a66baa041f22563f8ddd18d1bb728db986f3f9 | MalwareBazaar: Mirai malware sample (elf, file: Space.mips) [tags: elf, Gafgyt, Mirai, upx-dec]
-2026-12-30 14:36:32 UTC | SHA256 | be9cdd936696383cf7103ed79cda2114e9f1c905eca8103e27542c4022864a01 | MalwareBazaar: Mirai malware sample (elf, file: Space.mips) [tags: elf, Gafgyt, Mirai, upx-dec]
-2026-12-30 14:36:32 UTC | MD5 | 2df1fcee429daa1af6daf51e1397bb03 | MalwareBazaar: Mirai malware sample (elf, file: Space.mips) [tags: elf, Gafgyt, Mirai, upx-dec]
-2026-12-30 14:36:28 UTC | SHA256 | be8c5b70d901456d2aa03a84540aa811281856591b1a07b1fa975a32f2edf74b | MalwareBazaar: Mirai malware sample (elf, file: Space.ppc) [tags: elf, Gafgyt, Mirai, upx-dec]
-2026-12-30 14:36:28 UTC | SHA1 | aa669b4cda859dc16b081307ebe4799d20ae5891 | MalwareBazaar: Mirai malware sample (elf, file: Space.ppc) [tags: elf, Gafgyt, Mirai, upx-dec]
-2026-12-30 14:36:28 UTC | MD5 | 06e6480ac60d12f6139963b46f62b3cd | MalwareBazaar: Mirai malware sample (elf, file: Space.ppc) [tags: elf, Gafgyt, Mirai, upx-dec]
-2026-12-30 14:36:16 UTC | MD5 | d500e60ea654b9f1862f84f6bbc37925 | Hybrid Analysis: Malware malicious sandbox sample (score 89/100)
-2026-12-30 14:36:16 UTC | SHA256 | a58c05f507af029ad06f32053bb6797d6e58677ba6dbfa3e1665c6fe9e4cea71 | Hybrid Analysis: Malware malicious sandbox sample (score 89/100)
-2026-12-30 14:36:16 UTC | SHA1 | 1130a42750478e7e58ef1f5ec44ba5447a8e6738 | Hybrid Analysis: Malware malicious sandbox sample (score 89/100)
-2026-12-30 14:36:03 UTC | SHA1 | da997bc6c22661ccf35b6c16b773080cdcd2ed9c | Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32+ executable for MS Win...)
-2026-12-30 14:36:03 UTC | SHA256 | b224e7e71df8a49353fb61bb58d09c5a5b259cc2093f217a1035560f4c0b6755 | Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32+ executable for MS Win...)
-2026-12-30 14:36:03 UTC | MD5 | 0563a0eb0adc6dae75dbae8e44cff9ff | Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32+ executable for MS Win...)
-2026-12-30 14:35:43 UTC | SHA1 | 68d8b9fb0e723201c22723f699870ca0961ec1b4 | Hybrid Analysis: LINUX.Agent malicious sandbox sample (score 100/100, ELF 64-bit LSB executable,...)
-2026-12-30 14:35:43 UTC | SHA256 | 612706df45d516b7bb559d8fef8a3d8de1cf1e83777f96e2b7d303104c32300e | Hybrid Analysis: LINUX.Agent malicious sandbox sample (score 100/100, ELF 64-bit LSB executable,...)
-2026-12-30 14:35:43 UTC | MD5 | 549a72afbe9f861ee5fae7b6b87ac992 | Hybrid Analysis: LINUX.Agent malicious sandbox sample (score 100/100, ELF 64-bit LSB executable,...)
-2026-12-30 14:35:38 UTC | SHA1 | bfadf3d3a42d161e60b06b36760f15a704787d5a | Hybrid Analysis: Malware malicious sandbox sample (score 100/100)
-2026-12-30 14:35:38 UTC | SHA256 | 76013a647004d2a23d29f438e03061ec8bd98ab529fee41435852127889c7de8 | Hybrid Analysis: Malware malicious sandbox sample (score 100/100)
-2026-12-30 14:35:38 UTC | MD5 | 03d5d5b658a43b2cef6c451c0253efa5 | Hybrid Analysis: Malware malicious sandbox sample (score 100/100)
-2026-12-30 14:35:08 UTC | SHA256 | ce993376546b565b1af49c05c393b0e2d0e9f344a208311063043f61d1b8e43e | Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)
-2026-12-30 14:35:08 UTC | SHA1 | 9f023d684c1a029dafe4d6005ded12940e358cd4 | Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)
-2026-12-30 14:35:08 UTC | MD5 | 3a8464dd778b37c926b4ef075f8e8ed4 | Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)
-2026-12-30 14:35:04 UTC | SHA1 | c9c592f40843421260a9deba71fced6350ea5cc3 | Hybrid Analysis: Malware malicious sandbox sample (score 72/100, PE32 executable for MS Wind...)
-2026-12-30 14:35:04 UTC | SHA256 | 1608d31de9c28ace1e4725fd20772e8947a14b9a965cae21f74b920e36c7d108 | Hybrid Analysis: Malware malicious sandbox sample (score 72/100, PE32 executable for MS Wind...)
-2026-12-30 14:35:04 UTC | MD5 | 068a9656ed1825ec12b2cb37ddab3921 | Hybrid Analysis: Malware malicious sandbox sample (score 72/100, PE32 executable for MS Wind...)
-2026-12-30 14:34:37 UTC | SHA1 | fa786d1bbec8e31e42594d0113937bf01440c901 | Hybrid Analysis: Malware malicious sandbox sample (score 80/100)
-2026-12-30 14:34:37 UTC | MD5 | bfdb77c1c7a60dc5e42465c4bd14c691 | Hybrid Analysis: Malware malicious sandbox sample (score 80/100)
-2026-12-30 14:34:37 UTC | SHA256 | 2e81d8179f0b08c551b0bf4a749b6f42caedde7d521ce30e0e732196a7859717 | Hybrid Analysis: Malware malicious sandbox sample (score 80/100)
-2026-12-30 14:33:11 UTC | SHA1 | e21ea04b4ac9c5107aa332daba0d02fb65b344a9 | Hybrid Analysis: Malware malicious sandbox sample (score 78/100)
-2026-12-30 14:33:11 UTC | MD5 | a52c2d3494defe68d4cf819ef3c9b36f | Hybrid Analysis: Malware malicious sandbox sample (score 78/100)
-2026-12-30 14:33:11 UTC | SHA256 | 2dcd3b1702a4a4fc89476a74885bc638d6b837715bf08b12cb3d789327e9063d | Hybrid Analysis: Malware malicious sandbox sample (score 78/100)
-2026-12-30 14:32:49 UTC | SHA1 | e601d2a25eab8bc367633bfd5a74d2143b1e132d | Hybrid Analysis: KingSoft.Z potentially unwanted application malicious sandbox sample (score 86/100, PE32 executable for MS Wind...)
-2026-12-30 14:32:49 UTC | MD5 | 5d85ee7d5f8b63613ca5cd7ad21d80cf | Hybrid Analysis: KingSoft.Z potentially unwanted application malicious sandbox sample (score 86/100, PE32 executable for MS Wind...)
-2026-12-30 14:32:49 UTC | SHA256 | 52652da17f14d67c483b13186904d3637967dc85b1841281fb0a631093816624 | Hybrid Analysis: KingSoft.Z potentially unwanted application malicious sandbox sample (score 86/100, PE32 executable for MS Wind...)
-2026-12-30 14:31:45 UTC | SHA256 | e2e0eeb40fa32b7275cdf30160c6fc5ee0dd707e22c70f8383e5df729cdf2a1a | Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32+ executable for MS Win...)
-2026-12-30 14:31:45 UTC | SHA1 | 68d07fd1f4f7ad18e067c6bfeebfe4f6575ba78e | Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32+ executable for MS Win...)
-2026-12-30 14:31:45 UTC | MD5 | 4cc00badeb130f026027dc768164c0d9 | Hybrid Analysis: Malware malicious sandbox sample (score 75/100, PE32+ executable for MS Win...)
-2026-12-30 14:31:12 UTC | MD5 | 8981e4baafafcccce40ab2119e8d1513 | Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32+ executable for MS Win...)
-2026-12-30 14:31:12 UTC | SHA1 | 65dd7cff857e646ecf7fc054e0171c3055d17c1a | Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32+ executable for MS Win...)
-2026-12-30 14:31:12 UTC | SHA256 | 10cb1ce5e8d6e9981b456a98ae43d329eb3e2f46cce126e094f55ac0c198c748 | Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32+ executable for MS Win...)
-2026-12-30 14:30:32 UTC | SHA256 | 943e3e3c4ae342c6ab957118b66feeab81fcf88456536b7275d38e706ba3ae54 | Hybrid Analysis: Malware malicious sandbox sample (score 87/100)
-2026-12-30 14:30:32 UTC | SHA1 | 9386509fcab7e73b9a758490801ff422b5b65f80 | Hybrid Analysis: Malware malicious sandbox sample (score 87/100)
-2026-12-30 14:30:32 UTC | MD5 | 44a0bfb3ce59b5283b288547a8cf7112 | Hybrid Analysis: Malware malicious sandbox sample (score 87/100)
-2026-12-30 14:30:24 UTC | SHA1 | e4f0094a1e7b82f70d3f35cff4ff5d5c3b64b822 | Hybrid Analysis: Tool.Convagent malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)
-2026-12-30 14:30:24 UTC | SHA256 | c19f4357016ffc631b6f73ba3ef801f0e7aae105173c602e5c88425ad02fb395 | Hybrid Analysis: Tool.Convagent malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)
-2026-12-30 14:30:24 UTC | MD5 | 9e73e5a61a1732b47b410ab544401181 | Hybrid Analysis: Tool.Convagent malicious sandbox sample (score 100/100, PE32 executable for MS Wind...)
-2026-12-30 14:30:09 UTC | MD5 | f7bd3132a64e6ea768295da2e91280c0 | Hybrid Analysis: Malware malicious sandbox sample (score 80/100)
-2026-12-30 14:30:09 UTC | SHA256 | c5a140ef806f143e99277f281a15470a7d0b637395e5b8f527b6651cc376b423 | Hybrid Analysis: Malware malicious sandbox sample (score 80/100)
-2026-12-30 14:30:09 UTC | SHA1 | 466b0bad2122e94e7b586995d4866947d76ea2fc | Hybrid Analysis: Malware malicious sandbox sample (score 80/100)
 2026-12-30 14:19:12 UTC | SHA256 | df1f85a82c753d2696946a60f4c759867412e7062f7bfd52dd4279899098a62c | ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 75% [tags: ARM, elf]
 2026-12-30 14:19:11 UTC | SHA256 | e99324733fde4ebe118eca8abc30a922910114713dcb44732676bfb975601529 | ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 75% [tags: ARM, elf]
 2026-12-30 14:19:10 UTC | SHA256 | b730ba7d8d994d38e203d7ab668ce927355303d432571416424ae15312ed2d79 | ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 95% [tags: CoinMiner, docker, mutant-v4, ssh]

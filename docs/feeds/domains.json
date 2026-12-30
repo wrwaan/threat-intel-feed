@@ -1,7 +1,31 @@
 {
-  "updated_utc": "2026-12-30T16:00:42.000Z",
-  "count": 3502,
+  "updated_utc": "2026-12-30T16:30:39.000Z",
+  "count": 3499,
   "items": [
+    {
+      "reported_time": "2026-12-30 16:15:13 UTC",
+      "reported_time_iso": "2026-12-30T16:15:13.000Z",
+      "domain": "websterpresby.screenconnect.com",
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (online) [tags: exe, fakepdf, rmm]",
+      "tags": [
+        "exe",
+        "fakepdf",
+        "rmm"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-30 16:05:35 UTC",
+      "reported_time_iso": "2026-12-30T16:05:35.000Z",
+      "domain": "et.bundar99.org",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
+      "tags": [
+        "Vidar"
+      ],
+      "confidence_tier": "HIGH"
+    },
     {
       "reported_time": "2026-12-30 15:58:57 UTC",
       "reported_time_iso": "2026-12-30T15:58:57.000Z",
@@ -43801,69 +43825,6 @@
         "ClearFake",
         "Commandline",
         "macOS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 16:29:56 UTC",
-      "reported_time_iso": "2026-12-23T16:29:56.000Z",
-      "domain": "27ypa6k7ddg0.s3.ap-south-1.amazonaws.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 95% [tags: Android, PrivaraUnmask, TAJAPPS]",
-      "tags": [
-        "Android",
-        "PrivaraUnmask",
-        "TAJAPPS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 16:29:54 UTC",
-      "reported_time_iso": "2026-12-23T16:29:54.000Z",
-      "domain": "nic.mparivahan.infoapp.live",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 95% [tags: Android, PrivaraUnmask, TAJAPPS]",
-      "tags": [
-        "Android",
-        "PrivaraUnmask",
-        "TAJAPPS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 16:28:10 UTC",
-      "reported_time_iso": "2026-12-23T16:28:10.000Z",
-      "domain": "gp9y4a1l.cbsnewstv.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake, mac-0x68dc, macOS]",
-      "tags": [
-        "ClearFake",
-        "mac-0x68dc",
-        "macOS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 16:09:41 UTC",
-      "reported_time_iso": "2026-12-23T16:09:41.000Z",
-      "domain": "vmm1y4ffr3pp8.s3.ap-south-1.amazonaws.com",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 95% [tags: Android, PrivaraUnmask, TAJAPPS]",
-      "tags": [
-        "Android",
-        "PrivaraUnmask",
-        "TAJAPPS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-23 16:05:34 UTC",
-      "reported_time_iso": "2026-12-23T16:05:34.000Z",
-      "domain": "d6.boomingbet88.org",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
-      "tags": [
-        "Vidar"
       ],
       "confidence_tier": "HIGH"
     }
