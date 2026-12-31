@@ -1,4 +1,5 @@
 reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,cisa_kev,known_ransomware,affected_systems,title,source
+2026-12-31T06:18:18.000Z,CVE-2026-162635,45,HIGH,10.0,,,False,False,See NVD advisory,[NVD CVSS 10.0] A weakness has been identified in Libre Space Foundation upsat-ecss-services up to 616003e52e2ab282054b89c1dfac0b4bd0f96e1b,NVD
 2026-12-31T04:18:04.000Z,CVE-2026-162911,45,HIGH,9.8,,,False,False,MikoPBX,[NVD CVSS 9.8] MikoPBX 2021.1.54 before 2026.12.32 contains a dialplan injection vulnerability that allows unauthenticated attackers to inject Asterisk applications by embedding...,NVD
 2026-12-31T04:18:03.000Z,CVE-2026-162910,40,HIGH,9.0,,,False,False,MikoPBX,[NVD CVSS 9.0] MikoPBX 2026.1.223 before 2026.12.32 contains a stored cross-site scripting vulnerability that allows attackers with SIP extension credentials to inject scripts v...,NVD
 2026-12-31T03:30:54.000Z,CVE-2026-162901,30,MEDIUM,8.1,,,False,False,Dolibarr ERP CRM 18.0.0,[GHSA CVSS 8.1] Dolibarr ERP CRM 18.0.0 through 24.0.4 contains an authentication bypass vulnerability in...,GHSA
@@ -498,7 +499,7 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-10-02T00:00:00.000Z,CVE-2026-65761,70,CRITICAL,,0.01004,0.6488,True,False,joomshaper.com - Easy Store extension for Joomla,[VulnCheck KEV] Improper Neutralization of Special Elements used in an SQL Command (2 exploits),VulnCheck KEV
 2026-10-02T00:00:00.000Z,CVE-2026-102490,65,CRITICAL,,0.12304,0.9643,True,False,Zammad GmbH - Zammad,[CISA KEV] Zammad GmbH Zammad Improper Privilege Management Vulnerability,CISA KEV
 2026-10-02T00:00:00.000Z,CVE-2026-102489,75,CRITICAL,,0.55697,0.9909,True,False,Zammad GmbH - Zammad,[CISA KEV] Zammad GmbH Zammad Session Fixation Vulnerability,CISA KEV
-2026-10-01T00:00:00.000Z,CVE-2026-104286,70,CRITICAL,,0.48443,0.9893,True,False,Fortinet - FortiMail,[CISA KEV] Fortinet FortiMail Path Traversal Vulnerability,CISA KEV
+2026-10-01T00:00:00.000Z,CVE-2026-104286,55,HIGH,,,,True,False,Fortinet - FortiMail,[CISA KEV] Fortinet FortiMail Path Traversal Vulnerability,CISA KEV
 2026-09-30T00:00:00.000Z,CVE-2026-76504,55,HIGH,,,,True,False,Cisco - Catalyst SD-WAN Manager,[CISA KEV] Cisco Catalyst SD-WAN Manager Hex Encoding Vulnerability,CISA KEV
 2026-09-29T00:00:00.000Z,CVE-2026-86950,55,HIGH,,,,True,False,Apple - Multiple Products,[CISA KEV] Apple Multiple Products Out-of-Bounds Write Vulnerability,CISA KEV
 2026-09-29T00:00:00.000Z,CVE-2026-85520,65,CRITICAL,,,,True,False,MyPresta - Google Merchant Center Feed,[VulnCheck KEV] External Control of File Name or Path (1 exploits),VulnCheck KEV
