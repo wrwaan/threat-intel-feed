@@ -1,4 +1,6 @@
 reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,cisa_kev,known_ransomware,affected_systems,title,source
+2026-12-31T08:19:17.000Z,CVE-2026-162740,45,HIGH,10.0,,,False,False,ICP DAS UA-5200,[NVD CVSS 10.0] A vulnerability was determined in ICP DAS UA-5200 1.5.6.5/1.5.8.7,NVD
+2026-12-31T08:19:17.000Z,CVE-2026-162739,45,HIGH,10.0,,,False,False,ICP DAS UA-2200,[NVD CVSS 10.0] A vulnerability was found in ICP DAS UA-2200 1.5.6.5/1.5.9.2,NVD
 2026-12-31T06:30:38.000Z,CVE-2026-162920,45,HIGH,9.8,,,False,False,the,[GHSA CVSS 9.8] Kroki Server before 0.37.1 has an unauthenticated remote command execution vulnerability in the...,GHSA
 2026-12-31T06:30:37.000Z,CVE-2026-52351,40,HIGH,9.3,,,False,False,MyStaff,"[GHSA CVSS 9.3] ILIAS before 9.20, 10 before 10.8 and 11 before 11.1 allows SQL injection in the MyStaff lists....",GHSA
 2026-12-31T06:30:37.000Z,CVE-2026-162918,40,HIGH,,,,False,False,OpenSID,[GHSA CRITICAL] OpenSID before 2607.0.1 exposes the PlaywrightController test-support endpoints (/playwright...,GHSA
@@ -497,8 +499,8 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-10-02T00:00:00.000Z,CVE-2026-102490,65,CRITICAL,,0.12304,0.9643,True,False,Zammad GmbH - Zammad,[CISA KEV] Zammad GmbH Zammad Improper Privilege Management Vulnerability,CISA KEV
 2026-10-02T00:00:00.000Z,CVE-2026-102489,75,CRITICAL,,0.55697,0.9909,True,False,Zammad GmbH - Zammad,[CISA KEV] Zammad GmbH Zammad Session Fixation Vulnerability,CISA KEV
 2026-10-01T00:00:00.000Z,CVE-2026-104286,70,CRITICAL,,0.48443,0.9893,True,False,Fortinet - FortiMail,[CISA KEV] Fortinet FortiMail Path Traversal Vulnerability,CISA KEV
-2026-09-30T00:00:00.000Z,CVE-2026-76504,75,CRITICAL,,0.63987,0.9927,True,False,Cisco - Catalyst SD-WAN Manager,[CISA KEV] Cisco Catalyst SD-WAN Manager Hex Encoding Vulnerability,CISA KEV
-2026-09-29T00:00:00.000Z,CVE-2026-86950,70,CRITICAL,,0.27372,0.9817,True,False,Apple - Multiple Products,[CISA KEV] Apple Multiple Products Out-of-Bounds Write Vulnerability,CISA KEV
+2026-09-30T00:00:00.000Z,CVE-2026-76504,55,HIGH,,,,True,False,Cisco - Catalyst SD-WAN Manager,[CISA KEV] Cisco Catalyst SD-WAN Manager Hex Encoding Vulnerability,CISA KEV
+2026-09-29T00:00:00.000Z,CVE-2026-86950,55,HIGH,,,,True,False,Apple - Multiple Products,[CISA KEV] Apple Multiple Products Out-of-Bounds Write Vulnerability,CISA KEV
 2026-09-29T00:00:00.000Z,CVE-2026-85520,65,CRITICAL,,,,True,False,MyPresta - Google Merchant Center Feed,[VulnCheck KEV] External Control of File Name or Path (1 exploits),VulnCheck KEV
 2026-09-27T00:00:00.000Z,CVE-2026-88772,55,HIGH,,,,True,False,Citrix - NetScaler,[CISA KEV] Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability,CISA KEV
 2026-09-27T00:00:00.000Z,CVE-2026-88771,55,HIGH,,,,True,False,Citrix - NetScaler,[CISA KEV] Citrix NetScaler Improper Input Validation Vulnerability,CISA KEV
