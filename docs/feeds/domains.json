@@ -1,7 +1,41 @@
 {
-  "updated_utc": "2026-12-31T00:30:46.000Z",
-  "count": 6126,
+  "updated_utc": "2026-12-31T01:00:45.000Z",
+  "count": 6129,
   "items": [
+    {
+      "reported_time": "2026-12-31 00:55:20 UTC",
+      "reported_time_iso": "2026-12-31T00:55:20.000Z",
+      "domain": "cdn.146-190-27-51.sslip.io",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 50%",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-31 00:53:27 UTC",
+      "reported_time_iso": "2026-12-31T00:53:27.000Z",
+      "domain": "sawyercreekphotography.com",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: compromised, etherhide]",
+      "tags": [
+        "compromised",
+        "etherhide"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-31 00:52:31 UTC",
+      "reported_time_iso": "2026-12-31T00:52:31.000Z",
+      "domain": "sharp-tech-d57.cf-yhlyyna4.workers.dev",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, InfernoDrainer, WalletDrainer]",
+      "tags": [
+        "drainer",
+        "InfernoDrainer",
+        "WalletDrainer"
+      ],
+      "confidence_tier": "HIGH"
+    },
     {
       "reported_time": "2026-12-31 00:13:15 UTC",
       "reported_time_iso": "2026-12-31T00:13:15.000Z",
