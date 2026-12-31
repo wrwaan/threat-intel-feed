@@ -1,7 +1,70 @@
 {
-  "updated_utc": "2026-12-31T03:30:46.000Z",
-  "count": 6134,
+  "updated_utc": "2026-12-31T04:00:58.000Z",
+  "count": 6135,
   "items": [
+    {
+      "reported_time": "2026-12-31 04:00:01 UTC",
+      "reported_time_iso": "2026-12-31T04:00:01.000Z",
+      "domain": "app2.holyburgje4.xyz",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: ClickFix, compromised]",
+      "tags": [
+        "ClickFix",
+        "compromised"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-31 03:50:57 UTC",
+      "reported_time_iso": "2026-12-31T03:50:57.000Z",
+      "domain": "9sk29tyn.pasangtogelmacau.com",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake, mac-0xa07e, macOS]",
+      "tags": [
+        "ClearFake",
+        "mac-0xa07e",
+        "macOS"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-31 03:49:53 UTC",
+      "reported_time_iso": "2026-12-31T03:49:53.000Z",
+      "domain": "speakupinacademia.ch",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: compromised, etherhide]",
+      "tags": [
+        "compromised",
+        "etherhide"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-31 03:40:19 UTC",
+      "reported_time_iso": "2026-12-31T03:40:19.000Z",
+      "domain": "web-11a671f8.cf-blhmlgcm.workers.dev",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",
+      "tags": [
+        "drainer",
+        "WalletDrainer"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-31 03:34:43 UTC",
+      "reported_time_iso": "2026-12-31T03:34:43.000Z",
+      "domain": "pasangtogelmacau.com",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: 31December2026, ClearFake, Commandline, macOS]",
+      "tags": [
+        "31December2026",
+        "ClearFake",
+        "Commandline",
+        "macOS"
+      ],
+      "confidence_tier": "HIGH"
+    },
     {
       "reported_time": "2026-12-31 03:29:31 UTC",
       "reported_time_iso": "2026-12-31T03:29:31.000Z",
@@ -37,14 +100,12 @@
       "confidence_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-31 03:20:07 UTC",
-      "reported_time_iso": "2026-12-31T03:20:07.000Z",
+      "reported_time": "2026-12-31 03:19:30 UTC",
+      "reported_time_iso": "2026-12-31T03:19:30.000Z",
       "domain": "tmpfiles.org",
-      "source": "URLhaus",
-      "reason": "URLhaus: malware_download (online) [tags: mirai]",
-      "tags": [
-        "mirai"
-      ],
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Mirai - Indicator that identifies a malware distribution server (payload delivery), conf 75%",
+      "tags": [],
       "confidence_tier": "HIGH"
     },
     {
@@ -710,20 +771,6 @@
       "confidence_tier": "HIGH"
     },
     {
-      "reported_time": "2026-12-31 01:34:13 UTC",
-      "reported_time_iso": "2026-12-31T01:34:13.000Z",
-      "domain": "cdn.146-190-27-51.sslip.io",
-      "source": "URLhaus",
-      "reason": "URLhaus: malware_download (online) [tags: crypto, docker, Loader, papercut]",
-      "tags": [
-        "crypto",
-        "docker",
-        "Loader",
-        "papercut"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
       "reported_time": "2026-12-31 01:22:34 UTC",
       "reported_time_iso": "2026-12-31T01:22:34.000Z",
       "domain": "run-e962a57d.cf-yiq8y0kg.workers.dev",
@@ -755,6 +802,15 @@
       "tags": [
         "Vidar"
       ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-31 00:55:20 UTC",
+      "reported_time_iso": "2026-12-31T00:55:20.000Z",
+      "domain": "cdn.146-190-27-51.sslip.io",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 50%",
+      "tags": [],
       "confidence_tier": "HIGH"
     },
     {
@@ -22918,19 +22974,6 @@
       "reported_time": "2026-12-30 18:31:21 UTC",
       "reported_time_iso": "2026-12-30T18:31:21.000Z",
       "domain": "kryo.io.vn",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: captcha, ClickFix, msi]",
-      "tags": [
-        "captcha",
-        "ClickFix",
-        "msi"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-30 18:31:21 UTC",
-      "reported_time_iso": "2026-12-30T18:31:21.000Z",
-      "domain": "app2.holyburgje4.xyz",
       "source": "ThreatFox",
       "reason": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: captcha, ClickFix, msi]",
       "tags": [
@@ -67208,39 +67251,6 @@
       "reported_time": "2026-12-24 04:05:34 UTC",
       "reported_time_iso": "2026-12-24T04:05:34.000Z",
       "domain": "a.boro178.org",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
-      "tags": [
-        "Vidar"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-24 03:32:36 UTC",
-      "reported_time_iso": "2026-12-24T03:32:36.000Z",
-      "domain": "hurtyr.cc",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: WARDENStealer - Indicator that identifies a botnet command&control server (C&C), conf 90% [tags: WARDENStealer]",
-      "tags": [
-        "WARDENStealer"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-24 03:30:34 UTC",
-      "reported_time_iso": "2026-12-24T03:30:34.000Z",
-      "domain": "prg07.net",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
-      "tags": [
-        "Vidar"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-24 03:30:34 UTC",
-      "reported_time_iso": "2026-12-24T03:30:34.000Z",
-      "domain": "b.prg07.net",
       "source": "ThreatFox",
       "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
       "tags": [

@@ -1,4 +1,8 @@
 reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,cisa_kev,known_ransomware,affected_systems,title,source
+2026-12-31T03:30:54.000Z,CVE-2026-162901,30,MEDIUM,8.1,,,False,False,Dolibarr ERP CRM 18.0.0,[GHSA CVSS 8.1] Dolibarr ERP CRM 18.0.0 through 24.0.4 contains an authentication bypass vulnerability in...,GHSA
+2026-12-31T03:30:53.000Z,CVE-2026-162900,30,MEDIUM,8.1,,,False,False,GitHub,[GHSA CVSS 8.1] Gately 0.3.0 before 0.8.3 contains an authentication bypass vulnerability in GitHub sign-in that...,GHSA
+2026-12-31T03:30:50.000Z,CVE-2026-162892,30,MEDIUM,7.4,,,False,False,Itsaplan,[GHSA CVSS 7.4] Itsaplan through 2.2.0 contains an improper restriction of excessive authentication attempts...,GHSA
+2026-12-31T03:30:50.000Z,CVE-2026-162888,30,MEDIUM,7.4,,,False,False,Semaphore UI,[GHSA CVSS 7.4] Semaphore UI before 2.20.23 contains an improper certificate validation vulnerability in...,GHSA
 2026-12-31T03:30:28.000Z,CVE-2026-162809,30,MEDIUM,7.4,,,False,False,BaaRai ARTEX,[GHSA CVSS 7.4] BaaRai ARTEX before 0.7.3 contains an improper certificate validation vulnerability that allows...,GHSA
 2026-12-31T03:30:28.000Z,CVE-2026-162808,30,MEDIUM,8.1,,,False,False,BaaRai ARTEX from 0.5.1,[GHSA CVSS 8.1] BaaRai ARTEX from 0.5.1 before 0.7.3 contains a rate limit bypass vulnerability that allows...,GHSA
 2026-12-31T03:18:12.000Z,CVE-2026-162896,40,HIGH,9.1,,,False,False,OAuth2 Proxy,[NVD CVSS 9.1] OAuth2 Proxy 7.5.1 before 7.15.5 contains an authentication bypass vulnerability that allows unauthenticated attackers to reach protected resources by exploiting...,NVD
@@ -104,16 +108,7 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-12-29T21:32:26.000Z,CVE-2026-162081,30,MEDIUM,7.4,0.00282,0.2139,False,False,newClient(),[GHSA CVSS 7.4] CoAI through 4.0.0 contains an improper certificate validation vulnerability in newClient() in...,GHSA
 2026-12-29T21:32:25.000Z,CVE-2026-162078,50,HIGH,9.8,0.01306,0.7229,False,False,TicketService,[GHSA CVSS 9.8] UVdesk core-framework through 1.1.7 contains a path traversal vulnerability in TicketService:...,GHSA
 2026-12-29T21:32:25.000Z,CVE-2026-162076,30,MEDIUM,8.1,0.00946,0.6308,False,False,Rasa,[GHSA CVSS 8.1] Rasa through 3.6.21 contains a path traversal vulnerability in _pull_model_and_fingerprint() in...,GHSA
-2026-12-29T21:32:20.000Z,CVE-2026-162058,30,MEDIUM,7.4,0.00708,0.5516,False,False,backend,[GHSA CVSS 7.4] Nebulynk before 0.8.6 contains an authentication bypass vulnerability in backend/src...,GHSA
-2026-12-29T21:32:20.000Z,CVE-2026-162051,45,HIGH,9.8,0.00628,0.5157,False,False,plugin-ai 2.1.0,[GHSA CVSS 9.8] NocoBase @nocobase/plugin-ai 2.1.0 before 2.2.66 contains a missing authorization vulnerability...,GHSA
-2026-12-29T21:32:19.000Z,CVE-2026-162050,30,MEDIUM,7.4,0.00708,0.5516,False,False,dj-rest-auth 7.2.0,[GHSA CVSS 7.4] dj-rest-auth 7.2.0 before 7.3.2 contains an authentication bypass by capture-replay vulnerability...,GHSA
 2026-12-29T19:25:53.000Z,CVE-2026-162065,50,HIGH,9.8,0.01064,0.6661,False,False,jiuwenswarm,"[NVD CVSS 9.8] jiuwenswarm through 0.2.11 contains a missing authentication vulnerability in the JiuwenBox sandbox server, which listens on all interfaces and skips token checks...",NVD
-2026-12-29T18:32:45.000Z,CVE-2026-162003,40,HIGH,9.1,0.00644,0.5242,False,False,Web,[GHSA CVSS 9.1] HentaiPark 0.14.5 before 0.17.3 contains an authentication bypass vulnerability in the Web build...,GHSA
-2026-12-29T18:32:44.000Z,CVE-2026-162000,50,HIGH,9.8,0.01181,0.6957,False,False,backend,[GHSA CVSS 9.8] upload-server-1 through 3.0.0 contains a missing authentication vulnerability in backend...,GHSA
-2026-12-29T18:32:41.000Z,CVE-2026-155580,40,HIGH,,0.00568,0.4834,False,False,list,[GHSA CRITICAL] Joomla Extension - fabrikar.com - Unauthenticated SQL injection in list filters in Fabrik 1.0.0-4...,GHSA
-2026-12-29T18:32:40.000Z,CVE-2026-155583,40,HIGH,,0.00568,0.4834,False,False,list,[GHSA CRITICAL] Joomla Extension - fabrikar.com - Unauthenticated SQL injection in list filter conditions in and...,GHSA
-2026-12-29T18:32:22.000Z,CVE-2026-161950,35,MEDIUM,7.4,0.01031,0.6562,False,False,AuthService,[GHSA CVSS 7.4] Twenty before 2.36.0 contains an improper authentication vulnerability in AuthService...,GHSA
-2026-12-29T15:31:06.000Z,CVE-2026-160370,40,HIGH,,0.00604,0.5032,False,False,uploads,[GHSA CRITICAL] Joomla Extension - joomboost.com - Unrestricted file upload in uploads and imports in JoomVideos...,GHSA
 2026-12-29T12:19:22.000Z,CVE-2026-157840,45,HIGH,9.8,0.00883,0.6112,False,False,See NVD advisory,"[NVD CVSS 9.8] In the Linux kernel, the following vulnerability has been resolved: ipv4: ignore ICMP errors for IPv6 sockets that never send IPv4 tcp_v4_err() and udp_err() look...",NVD
 2026-12-29T12:19:10.000Z,CVE-2026-157741,45,HIGH,9.8,0.00174,0.0655,False,False,See NVD advisory,"[NVD CVSS 9.8] In the Linux kernel, the following vulnerability has been resolved: xdp: Size zero-copy skbs from the data, not the frame size xdp_build_skb_from_zc() gives the s...",NVD
 2026-12-29T00:00:00.000Z,CVE-2026-68524,85,CRITICAL,,0.06664,0.9426,True,False,Apache - OFBiz,[VulnCheck KEV] Apache OFBiz Improper Control of Generation of Code (1 exploits),VulnCheck KEV
@@ -499,11 +494,11 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-10-02T00:00:00.000Z,CVE-2026-65761,70,CRITICAL,,0.01004,0.6488,True,False,joomshaper.com - Easy Store extension for Joomla,[VulnCheck KEV] Improper Neutralization of Special Elements used in an SQL Command (2 exploits),VulnCheck KEV
 2026-10-02T00:00:00.000Z,CVE-2026-102490,65,CRITICAL,,0.12304,0.9643,True,False,Zammad GmbH - Zammad,[CISA KEV] Zammad GmbH Zammad Improper Privilege Management Vulnerability,CISA KEV
 2026-10-02T00:00:00.000Z,CVE-2026-102489,75,CRITICAL,,0.55697,0.9909,True,False,Zammad GmbH - Zammad,[CISA KEV] Zammad GmbH Zammad Session Fixation Vulnerability,CISA KEV
-2026-10-01T00:00:00.000Z,CVE-2026-104286,55,HIGH,,,,True,False,Fortinet - FortiMail,[CISA KEV] Fortinet FortiMail Path Traversal Vulnerability,CISA KEV
-2026-09-30T00:00:00.000Z,CVE-2026-76504,55,HIGH,,,,True,False,Cisco - Catalyst SD-WAN Manager,[CISA KEV] Cisco Catalyst SD-WAN Manager Hex Encoding Vulnerability,CISA KEV
-2026-09-29T00:00:00.000Z,CVE-2026-86950,55,HIGH,,,,True,False,Apple - Multiple Products,[CISA KEV] Apple Multiple Products Out-of-Bounds Write Vulnerability,CISA KEV
-2026-09-29T00:00:00.000Z,CVE-2026-85520,65,CRITICAL,,,,True,False,MyPresta - Google Merchant Center Feed,[VulnCheck KEV] External Control of File Name or Path (1 exploits),VulnCheck KEV
-2026-09-27T00:00:00.000Z,CVE-2026-88772,55,HIGH,,,,True,False,Citrix - NetScaler,[CISA KEV] Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability,CISA KEV
+2026-10-01T00:00:00.000Z,CVE-2026-104286,70,CRITICAL,,0.48443,0.9893,True,False,Fortinet - FortiMail,[CISA KEV] Fortinet FortiMail Path Traversal Vulnerability,CISA KEV
+2026-09-30T00:00:00.000Z,CVE-2026-76504,75,CRITICAL,,0.63987,0.9927,True,False,Cisco - Catalyst SD-WAN Manager,[CISA KEV] Cisco Catalyst SD-WAN Manager Hex Encoding Vulnerability,CISA KEV
+2026-09-29T00:00:00.000Z,CVE-2026-86950,70,CRITICAL,,0.27372,0.9817,True,False,Apple - Multiple Products,[CISA KEV] Apple Multiple Products Out-of-Bounds Write Vulnerability,CISA KEV
+2026-09-29T00:00:00.000Z,CVE-2026-85520,65,CRITICAL,,0.00991,0.6447,True,False,MyPresta - Google Merchant Center Feed,[VulnCheck KEV] External Control of File Name or Path (1 exploits),VulnCheck KEV
+2026-09-27T00:00:00.000Z,CVE-2026-88772,75,CRITICAL,,0.80799,0.9964,True,False,Citrix - NetScaler,[CISA KEV] Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability,CISA KEV
 2026-09-27T00:00:00.000Z,CVE-2026-88771,55,HIGH,,,,True,False,Citrix - NetScaler,[CISA KEV] Citrix NetScaler Improper Input Validation Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-93622,55,HIGH,,,,True,False,NicolasKulka - WPS Limit Login,[VulnCheck KEV] nicolaskulka wps_limit_login Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
 2026-09-25T00:00:00.000Z,CVE-2026-93399,65,CRITICAL,,,,True,False,ladela - Online Scheduling and Appointment Booking System - Bookly,[VulnCheck KEV] booking-wp-plugin bookly Authorization Bypass Through User-Controlled Key (2 exploits),VulnCheck KEV
