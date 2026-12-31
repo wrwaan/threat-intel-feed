@@ -1,4 +1,6 @@
 reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,cisa_kev,known_ransomware,affected_systems,title,source
+2026-12-31T01:18:22.000Z,CVE-2026-162826,40,HIGH,9.3,,,False,False,BaaRai ARTEX,[NVD CVSS 9.3] BaaRai ARTEX 0.7.2 contains a remote code execution vulnerability because sandboxCheckBrowserInput inspects only URL arguments and ignores the filename argument o...,NVD
+2026-12-31T01:18:21.000Z,CVE-2026-162819,40,HIGH,9.3,,,False,False,BaaRai ARTEX,[NVD CVSS 9.3] BaaRai ARTEX 0.7.2 contains a sandbox escape vulnerability that allows remote attackers to execute server-side JavaScript in the panel process by abusing unfilter...,NVD
 2026-12-30T21:44:40.000Z,CVE-2026-15978,40,HIGH,9.1,0.0053,0.4611,False,False,pip: sglang,[GHSA CVSS 9.1] SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978),GHSA
 2026-12-30T21:32:27.000Z,CVE-2026-68774,30,MEDIUM,7.4,,,False,False,RUGGEDCOM,"[GHSA CVSS 7.4] A vulnerability has been identified in RUGGEDCOM RMC8388 V5.X (All versions < V5.10.0), RUGGEDCOM...",GHSA
 2026-12-30T21:32:18.000Z,CVE-2026-162663,40,HIGH,9.1,,,False,False,ForwardAuth,[GHSA CVSS 9.1] Aralez before 0.96.2 contains an incorrect authorization vulnerability in ForwardAuth::validate()...,GHSA
@@ -497,8 +499,8 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-09-30T00:00:00.000Z,CVE-2026-76504,75,CRITICAL,,0.63987,0.9927,True,False,Cisco - Catalyst SD-WAN Manager,[CISA KEV] Cisco Catalyst SD-WAN Manager Hex Encoding Vulnerability,CISA KEV
 2026-09-29T00:00:00.000Z,CVE-2026-86950,70,CRITICAL,,0.27372,0.9817,True,False,Apple - Multiple Products,[CISA KEV] Apple Multiple Products Out-of-Bounds Write Vulnerability,CISA KEV
 2026-09-29T00:00:00.000Z,CVE-2026-85520,65,CRITICAL,,0.00991,0.6447,True,False,MyPresta - Google Merchant Center Feed,[VulnCheck KEV] External Control of File Name or Path (1 exploits),VulnCheck KEV
-2026-09-27T00:00:00.000Z,CVE-2026-88772,75,CRITICAL,,0.80799,0.9964,True,False,Citrix - NetScaler,[CISA KEV] Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability,CISA KEV
-2026-09-27T00:00:00.000Z,CVE-2026-88771,75,CRITICAL,,0.83116,0.9969,True,False,Citrix - NetScaler,[CISA KEV] Citrix NetScaler Improper Input Validation Vulnerability,CISA KEV
+2026-09-27T00:00:00.000Z,CVE-2026-88772,55,HIGH,,,,True,False,Citrix - NetScaler,[CISA KEV] Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability,CISA KEV
+2026-09-27T00:00:00.000Z,CVE-2026-88771,55,HIGH,,,,True,False,Citrix - NetScaler,[CISA KEV] Citrix NetScaler Improper Input Validation Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-93622,55,HIGH,,,,True,False,NicolasKulka - WPS Limit Login,[VulnCheck KEV] nicolaskulka wps_limit_login Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
 2026-09-25T00:00:00.000Z,CVE-2026-93399,65,CRITICAL,,,,True,False,ladela - Online Scheduling and Appointment Booking System - Bookly,[VulnCheck KEV] booking-wp-plugin bookly Authorization Bypass Through User-Controlled Key (2 exploits),VulnCheck KEV
 2026-09-25T00:00:00.000Z,CVE-2026-88996,65,CRITICAL,,,,True,False,"smub - WPForms - AI Form Builder for WordPress - Contact Forms,...",[VulnCheck KEV] wpforms wpforms Improper Neutralization of Input During Web Page Generation (1 exploits),VulnCheck KEV

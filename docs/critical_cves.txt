@@ -1,9 +1,11 @@
 # Critical & Actively Exploited CVE Feed (Sorted Newest First)
-# Last Updated: 2026-12-31 01:00:41 UTC
-# Total Entries: 2316
+# Last Updated: 2026-12-31 01:30:35 UTC
+# Total Entries: 2318
 # Sources: CISA KEV, VulnCheck KEV, NVD Critical, GitHub Security Advisories (GHSA)
 # Format: REPORTED_TIME | CVE_ID | AFFECTED_SYSTEMS | CVE_TITLE
 
+2026-12-31 01:18:22 UTC | CVE-2026-162826 | BaaRai ARTEX | [NVD CVSS 9.3] BaaRai ARTEX 0.7.2 contains a remote code execution vulnerability because sandboxCheckBrowserInput inspects only URL arguments and ignores the filename argument o...
+2026-12-31 01:18:21 UTC | CVE-2026-162819 | BaaRai ARTEX | [NVD CVSS 9.3] BaaRai ARTEX 0.7.2 contains a sandbox escape vulnerability that allows remote attackers to execute server-side JavaScript in the panel process by abusing unfilter...
 2026-12-30 21:44:40 UTC | CVE-2026-15978 | pip: sglang | [GHSA CVSS 9.1] SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978)
 2026-12-30 21:32:27 UTC | CVE-2026-68774 | RUGGEDCOM | [GHSA CVSS 7.4] A vulnerability has been identified in RUGGEDCOM RMC8388 V5.X (All versions < V5.10.0), RUGGEDCOM...
 2026-12-30 21:32:18 UTC | CVE-2026-162663 | ForwardAuth | [GHSA CVSS 9.1] Aralez before 0.96.2 contains an incorrect authorization vulnerability in ForwardAuth::validate()...

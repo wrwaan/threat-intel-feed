@@ -1,13 +1,47 @@
 {
-  "updated_utc": "2026-12-31T01:00:45.000Z",
-  "count": 6129,
+  "updated_utc": "2026-12-31T01:30:39.000Z",
+  "count": 6131,
   "items": [
     {
-      "reported_time": "2026-12-31 00:55:20 UTC",
-      "reported_time_iso": "2026-12-31T00:55:20.000Z",
-      "domain": "cdn.146-190-27-51.sslip.io",
+      "reported_time": "2026-12-31 01:22:34 UTC",
+      "reported_time_iso": "2026-12-31T01:22:34.000Z",
+      "domain": "run-e962a57d.cf-yiq8y0kg.workers.dev",
       "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 50%",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",
+      "tags": [
+        "drainer",
+        "WalletDrainer"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-31 01:05:34 UTC",
+      "reported_time_iso": "2026-12-31T01:05:34.000Z",
+      "domain": "j9.buntut99.net",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
+      "tags": [
+        "Vidar"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-31 01:05:34 UTC",
+      "reported_time_iso": "2026-12-31T01:05:34.000Z",
+      "domain": "buntut99.net",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
+      "tags": [
+        "Vidar"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-31 01:00:49 UTC",
+      "reported_time_iso": "2026-12-31T01:00:49.000Z",
+      "domain": "cdn.146-190-27-51.sslip.io",
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (online)",
       "tags": [],
       "confidence_tier": "HIGH"
     },
@@ -67042,17 +67076,6 @@
       "reported_time": "2026-12-24 02:03:08 UTC",
       "reported_time_iso": "2026-12-24T02:03:08.000Z",
       "domain": "boro178.org",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
-      "tags": [
-        "Vidar"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-24 01:05:34 UTC",
-      "reported_time_iso": "2026-12-24T01:05:34.000Z",
-      "domain": "fv.bor500.org",
       "source": "ThreatFox",
       "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
       "tags": [

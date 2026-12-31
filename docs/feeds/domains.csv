@@ -1,5 +1,8 @@
 reported_time_iso,domain,confidence_tier,source,reason,tags
-2026-12-31T00:55:20.000Z,cdn.146-190-27-51.sslip.io,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 50%",
+2026-12-31T01:22:34.000Z,run-e962a57d.cf-yiq8y0kg.workers.dev,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",drainer;WalletDrainer
+2026-12-31T01:05:34.000Z,j9.buntut99.net,HIGH,ThreatFox,"ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",Vidar
+2026-12-31T01:05:34.000Z,buntut99.net,HIGH,ThreatFox,"ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",Vidar
+2026-12-31T01:00:49.000Z,cdn.146-190-27-51.sslip.io,HIGH,URLhaus,URLhaus: malware_download (online),
 2026-12-31T00:53:27.000Z,sawyercreekphotography.com,HIGH,ThreatFox,"ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 90% [tags: compromised, etherhide]",compromised;etherhide
 2026-12-31T00:52:31.000Z,sharp-tech-d57.cf-yhlyyna4.workers.dev,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, InfernoDrainer, WalletDrainer]",drainer;InfernoDrainer;WalletDrainer
 2026-12-31T00:13:15.000Z,white-code-9eb.cf-cuaxgnke.workers.dev,HIGH,ThreatFox,"ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, InfernoDrainer, WalletDrainer]",drainer;InfernoDrainer;WalletDrainer
@@ -6027,7 +6030,6 @@ reported_time_iso,domain,confidence_tier,source,reason,tags
 2026-12-24T02:25:26.000Z,aafipacitan.org,HIGH,ThreatFox,"ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake]",ClearFake
 2026-12-24T02:03:08.000Z,zm4.boro178.org,HIGH,ThreatFox,"ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",Vidar
 2026-12-24T02:03:08.000Z,boro178.org,HIGH,ThreatFox,"ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",Vidar
-2026-12-24T01:05:34.000Z,fv.bor500.org,HIGH,ThreatFox,"ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",Vidar
 2022-04-24T00:28:34.000Z,39d55ab4eb80bdd08aa4072dc3327502.co.cc,HIGH,Maltiverse,"Maltiverse: bamital [tags: c&c, c2, dga]",c&c;c2;dga
 2022-04-23T01:04:54.000Z,pa6a5ca2feba311e7c8c8ad4d002dc0f3f.ws,HIGH,Maltiverse,"Maltiverse: dyre [tags: c&c, c2, dga]",c&c;c2;dga
 2021-11-11T05:42:30.000Z,h52cd82829b5e34844521ff72b8dfb3347.ws,HIGH,Maltiverse,"Maltiverse: dyre [tags: c&c, c2, dga]",c&c;c2;dga
