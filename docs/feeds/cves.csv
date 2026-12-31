@@ -1,4 +1,10 @@
 reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,cisa_kev,known_ransomware,affected_systems,title,source
+2026-12-31T03:30:28.000Z,CVE-2026-162809,30,MEDIUM,7.4,,,False,False,BaaRai ARTEX,[GHSA CVSS 7.4] BaaRai ARTEX before 0.7.3 contains an improper certificate validation vulnerability that allows...,GHSA
+2026-12-31T03:30:28.000Z,CVE-2026-162808,30,MEDIUM,8.1,,,False,False,BaaRai ARTEX from 0.5.1,[GHSA CVSS 8.1] BaaRai ARTEX from 0.5.1 before 0.7.3 contains a rate limit bypass vulnerability that allows...,GHSA
+2026-12-31T03:18:12.000Z,CVE-2026-162896,40,HIGH,9.1,,,False,False,OAuth2 Proxy,[NVD CVSS 9.1] OAuth2 Proxy 7.5.1 before 7.15.5 contains an authentication bypass vulnerability that allows unauthenticated attackers to reach protected resources by exploiting...,NVD
+2026-12-31T03:18:11.000Z,CVE-2026-162891,40,HIGH,9.1,,,False,False,LibreChat,[NVD CVSS 9.1] LibreChat before 0.9.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to sign in as other users by supplying unverified pro...,NVD
+2026-12-31T03:18:09.000Z,CVE-2026-162879,45,HIGH,9.8,,,False,False,Magic,[NVD CVSS 9.8] Magic before 23.5.19 contains a path traversal vulnerability in the unauthenticated download-pdf and download-txt endpoints that allows attackers to read any file...,NVD
+2026-12-31T03:18:06.000Z,CVE-2022-51038,45,HIGH,9.8,,,False,False,Virto Commerce Platform,[NVD CVSS 9.8] Virto Commerce Platform 3.0.0 before 3.216.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to forge JWT access tokens usin...,NVD
 2026-12-31T01:18:22.000Z,CVE-2026-162826,40,HIGH,9.3,,,False,False,BaaRai ARTEX,[NVD CVSS 9.3] BaaRai ARTEX 0.7.2 contains a remote code execution vulnerability because sandboxCheckBrowserInput inspects only URL arguments and ignores the filename argument o...,NVD
 2026-12-31T01:18:21.000Z,CVE-2026-162819,40,HIGH,9.3,,,False,False,BaaRai ARTEX,[NVD CVSS 9.3] BaaRai ARTEX 0.7.2 contains a sandbox escape vulnerability that allows remote attackers to execute server-side JavaScript in the panel process by abusing unfilter...,NVD
 2026-12-30T21:44:40.000Z,CVE-2026-15978,40,HIGH,9.1,0.0053,0.4611,False,False,pip: sglang,[GHSA CVSS 9.1] SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978),GHSA
@@ -107,9 +113,7 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-12-29T18:32:41.000Z,CVE-2026-155580,40,HIGH,,0.00568,0.4834,False,False,list,[GHSA CRITICAL] Joomla Extension - fabrikar.com - Unauthenticated SQL injection in list filters in Fabrik 1.0.0-4...,GHSA
 2026-12-29T18:32:40.000Z,CVE-2026-155583,40,HIGH,,0.00568,0.4834,False,False,list,[GHSA CRITICAL] Joomla Extension - fabrikar.com - Unauthenticated SQL injection in list filter conditions in and...,GHSA
 2026-12-29T18:32:22.000Z,CVE-2026-161950,35,MEDIUM,7.4,0.01031,0.6562,False,False,AuthService,[GHSA CVSS 7.4] Twenty before 2.36.0 contains an improper authentication vulnerability in AuthService...,GHSA
-2026-12-29T15:31:06.000Z,CVE-2026-82515,50,HIGH,9.8,0.01743,0.7918,False,False,See GHSA advisory,[GHSA CVSS 9.8] Pulumi MCP Server (@pulumi/mcp-server) from 0.1.6 and prior to 0.3.0 contains a missing...,GHSA
 2026-12-29T15:31:06.000Z,CVE-2026-160370,40,HIGH,,0.00604,0.5032,False,False,uploads,[GHSA CRITICAL] Joomla Extension - joomboost.com - Unrestricted file upload in uploads and imports in JoomVideos...,GHSA
-2026-12-29T15:31:06.000Z,CVE-2026-160368,40,HIGH,,0.00827,0.5938,False,False,list,[GHSA CRITICAL] Joomla Extension - joomboost.com - SQL injection in list sorting in JoomVideos extension 1.0.0-6...,GHSA
 2026-12-29T12:19:22.000Z,CVE-2026-157840,45,HIGH,9.8,0.00883,0.6112,False,False,See NVD advisory,"[NVD CVSS 9.8] In the Linux kernel, the following vulnerability has been resolved: ipv4: ignore ICMP errors for IPv6 sockets that never send IPv4 tcp_v4_err() and udp_err() look...",NVD
 2026-12-29T12:19:10.000Z,CVE-2026-157741,45,HIGH,9.8,0.00174,0.0655,False,False,See NVD advisory,"[NVD CVSS 9.8] In the Linux kernel, the following vulnerability has been resolved: xdp: Size zero-copy skbs from the data, not the frame size xdp_build_skb_from_zc() gives the s...",NVD
 2026-12-29T00:00:00.000Z,CVE-2026-68524,85,CRITICAL,,0.06664,0.9426,True,False,Apache - OFBiz,[VulnCheck KEV] Apache OFBiz Improper Control of Generation of Code (1 exploits),VulnCheck KEV
@@ -495,10 +499,10 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-10-02T00:00:00.000Z,CVE-2026-65761,70,CRITICAL,,0.01004,0.6488,True,False,joomshaper.com - Easy Store extension for Joomla,[VulnCheck KEV] Improper Neutralization of Special Elements used in an SQL Command (2 exploits),VulnCheck KEV
 2026-10-02T00:00:00.000Z,CVE-2026-102490,65,CRITICAL,,0.12304,0.9643,True,False,Zammad GmbH - Zammad,[CISA KEV] Zammad GmbH Zammad Improper Privilege Management Vulnerability,CISA KEV
 2026-10-02T00:00:00.000Z,CVE-2026-102489,75,CRITICAL,,0.55697,0.9909,True,False,Zammad GmbH - Zammad,[CISA KEV] Zammad GmbH Zammad Session Fixation Vulnerability,CISA KEV
-2026-10-01T00:00:00.000Z,CVE-2026-104286,70,CRITICAL,,0.48443,0.9893,True,False,Fortinet - FortiMail,[CISA KEV] Fortinet FortiMail Path Traversal Vulnerability,CISA KEV
-2026-09-30T00:00:00.000Z,CVE-2026-76504,75,CRITICAL,,0.63987,0.9927,True,False,Cisco - Catalyst SD-WAN Manager,[CISA KEV] Cisco Catalyst SD-WAN Manager Hex Encoding Vulnerability,CISA KEV
-2026-09-29T00:00:00.000Z,CVE-2026-86950,70,CRITICAL,,0.27372,0.9817,True,False,Apple - Multiple Products,[CISA KEV] Apple Multiple Products Out-of-Bounds Write Vulnerability,CISA KEV
-2026-09-29T00:00:00.000Z,CVE-2026-85520,65,CRITICAL,,0.00991,0.6447,True,False,MyPresta - Google Merchant Center Feed,[VulnCheck KEV] External Control of File Name or Path (1 exploits),VulnCheck KEV
+2026-10-01T00:00:00.000Z,CVE-2026-104286,55,HIGH,,,,True,False,Fortinet - FortiMail,[CISA KEV] Fortinet FortiMail Path Traversal Vulnerability,CISA KEV
+2026-09-30T00:00:00.000Z,CVE-2026-76504,55,HIGH,,,,True,False,Cisco - Catalyst SD-WAN Manager,[CISA KEV] Cisco Catalyst SD-WAN Manager Hex Encoding Vulnerability,CISA KEV
+2026-09-29T00:00:00.000Z,CVE-2026-86950,55,HIGH,,,,True,False,Apple - Multiple Products,[CISA KEV] Apple Multiple Products Out-of-Bounds Write Vulnerability,CISA KEV
+2026-09-29T00:00:00.000Z,CVE-2026-85520,65,CRITICAL,,,,True,False,MyPresta - Google Merchant Center Feed,[VulnCheck KEV] External Control of File Name or Path (1 exploits),VulnCheck KEV
 2026-09-27T00:00:00.000Z,CVE-2026-88772,55,HIGH,,,,True,False,Citrix - NetScaler,[CISA KEV] Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability,CISA KEV
 2026-09-27T00:00:00.000Z,CVE-2026-88771,55,HIGH,,,,True,False,Citrix - NetScaler,[CISA KEV] Citrix NetScaler Improper Input Validation Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-93622,55,HIGH,,,,True,False,NicolasKulka - WPS Limit Login,[VulnCheck KEV] nicolaskulka wps_limit_login Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
