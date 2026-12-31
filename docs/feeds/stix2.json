@@ -1,13 +1,13 @@
 {
   "type": "bundle",
-  "id": "bundle--baa90965-7c4d-55cf-939e-18709b83035f",
+  "id": "bundle--e1dc4773-5dd1-51f5-8169-5ef8c3ed1e21",
   "objects": [
     {
       "type": "identity",
       "spec_version": "2.1",
       "id": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
       "created": "2026-01-01T00:00:00.000Z",
-      "modified": "2026-12-31T05:30:47.000Z",
+      "modified": "2026-12-31T06:00:58.000Z",
       "name": "Sandy Automated Threat Intelligence Feed",
       "identity_class": "system"
     },
@@ -10514,6 +10514,638 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--6635aad2-4c44-586d-be93-f9381ca706f3",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T06:00:50.000Z",
+      "modified": "2026-12-31T06:00:50.000Z",
+      "name": "Malicious IP 172.236.228.115",
+      "description": "Blocklist.de: Active SSH/mail/web attack IP (48h)",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '172.236.228.115']",
+      "valid_from": "2026-12-31T06:00:50.000Z",
+      "labels": [
+        "Blocklist.de"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8c83baba-f7db-5a01-8239-bf611d5bb329",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T06:00:50.000Z",
+      "modified": "2026-12-31T06:00:50.000Z",
+      "name": "Malicious IP 169.150.196.5",
+      "description": "Blocklist.de: Active SSH/mail/web attack IP (48h)",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '169.150.196.5']",
+      "valid_from": "2026-12-31T06:00:50.000Z",
+      "labels": [
+        "Blocklist.de"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--090988c3-2596-5f77-a5c5-fe0dd6ce0360",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T06:00:50.000Z",
+      "modified": "2026-12-31T06:00:50.000Z",
+      "name": "Malicious IP 165.245.220.254",
+      "description": "Blocklist.de: Active SSH/mail/web attack IP (48h)",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '165.245.220.254']",
+      "valid_from": "2026-12-31T06:00:50.000Z",
+      "labels": [
+        "Blocklist.de"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c8909eaf-0095-5237-9e03-82636d97ced2",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T06:00:50.000Z",
+      "modified": "2026-12-31T06:00:50.000Z",
+      "name": "Malicious IP 152.52.80.188",
+      "description": "Blocklist.de: Active SSH/mail/web attack IP (48h)",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '152.52.80.188']",
+      "valid_from": "2026-12-31T06:00:50.000Z",
+      "labels": [
+        "Blocklist.de"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d5f347ea-b2fc-5e54-b8b6-fd68753ab251",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T06:00:50.000Z",
+      "modified": "2026-12-31T06:00:50.000Z",
+      "name": "Malicious IP 150.158.140.150",
+      "description": "Blocklist.de: Active SSH/mail/web attack IP (48h)",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '150.158.140.150']",
+      "valid_from": "2026-12-31T06:00:50.000Z",
+      "labels": [
+        "Blocklist.de"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cba92758-b96b-5cfe-a1ad-bcb85133f279",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T06:00:50.000Z",
+      "modified": "2026-12-31T06:00:50.000Z",
+      "name": "Malicious IP 139.19.117.129",
+      "description": "Blocklist.de: Active SSH/mail/web attack IP (48h)",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '139.19.117.129']",
+      "valid_from": "2026-12-31T06:00:50.000Z",
+      "labels": [
+        "Blocklist.de"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--11c34a26-37be-5426-b553-33394fafc1cf",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T06:00:50.000Z",
+      "modified": "2026-12-31T06:00:50.000Z",
+      "name": "Malicious IP 124.217.246.248",
+      "description": "Blocklist.de: Active SSH/mail/web attack IP (48h)",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '124.217.246.248']",
+      "valid_from": "2026-12-31T06:00:50.000Z",
+      "labels": [
+        "Blocklist.de"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--da53300c-0c3b-5878-ae25-61f1b5cf934e",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T06:00:50.000Z",
+      "modified": "2026-12-31T06:00:50.000Z",
+      "name": "Malicious IP 124.109.2.211",
+      "description": "Blocklist.de: Active SSH/mail/web attack IP (48h)",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '124.109.2.211']",
+      "valid_from": "2026-12-31T06:00:50.000Z",
+      "labels": [
+        "Blocklist.de"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6a6b1162-f4df-5b9d-b8d3-98ebc2000583",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T06:00:50.000Z",
+      "modified": "2026-12-31T06:00:50.000Z",
+      "name": "Malicious IP 122.176.157.33",
+      "description": "Blocklist.de: Active SSH/mail/web attack IP (48h)",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '122.176.157.33']",
+      "valid_from": "2026-12-31T06:00:50.000Z",
+      "labels": [
+        "Blocklist.de"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8a7e472e-d6dc-5026-b245-a7a796299b3f",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T06:00:50.000Z",
+      "modified": "2026-12-31T06:00:50.000Z",
+      "name": "Malicious IP 118.45.146.213",
+      "description": "Blocklist.de: Active SSH/mail/web attack IP (48h)",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '118.45.146.213']",
+      "valid_from": "2026-12-31T06:00:50.000Z",
+      "labels": [
+        "Blocklist.de"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0fa8bc9e-0b19-5512-bd7b-e39bd5a2dc39",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T06:00:50.000Z",
+      "modified": "2026-12-31T06:00:50.000Z",
+      "name": "Malicious IP 117.85.117.76",
+      "description": "Blocklist.de: Active SSH/mail/web attack IP (48h)",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '117.85.117.76']",
+      "valid_from": "2026-12-31T06:00:50.000Z",
+      "labels": [
+        "Blocklist.de"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--410fc621-c0d9-5249-a7b8-8227f6e99bdc",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T06:00:50.000Z",
+      "modified": "2026-12-31T06:00:50.000Z",
+      "name": "Malicious IP 117.193.188.2",
+      "description": "Blocklist.de: Active SSH/mail/web attack IP (48h)",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '117.193.188.2']",
+      "valid_from": "2026-12-31T06:00:50.000Z",
+      "labels": [
+        "Blocklist.de"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2db17588-6bb4-58b5-ba9f-644535e1cce5",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T06:00:50.000Z",
+      "modified": "2026-12-31T06:00:50.000Z",
+      "name": "Malicious IP 114.216.25.86",
+      "description": "Blocklist.de: Active SSH/mail/web attack IP (48h)",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '114.216.25.86']",
+      "valid_from": "2026-12-31T06:00:50.000Z",
+      "labels": [
+        "Blocklist.de"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--73c6978b-c072-5a77-9355-acc1dc2a1889",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T06:00:50.000Z",
+      "modified": "2026-12-31T06:00:50.000Z",
+      "name": "Malicious IP 112.122.239.1",
+      "description": "Blocklist.de: Active SSH/mail/web attack IP (48h)",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '112.122.239.1']",
+      "valid_from": "2026-12-31T06:00:50.000Z",
+      "labels": [
+        "Blocklist.de"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--09596d7c-cd3c-50bb-aca2-776826dcf396",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T06:00:50.000Z",
+      "modified": "2026-12-31T06:00:50.000Z",
+      "name": "Malicious IP 109.111.197.138",
+      "description": "Blocklist.de: Active SSH/mail/web attack IP (48h)",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '109.111.197.138']",
+      "valid_from": "2026-12-31T06:00:50.000Z",
+      "labels": [
+        "Blocklist.de"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c1c8f65e-c817-5fcc-82ea-18d6c480004f",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T06:00:50.000Z",
+      "modified": "2026-12-31T06:00:50.000Z",
+      "name": "Malicious IP 103.236.143.6",
+      "description": "Blocklist.de: Active SSH/mail/web attack IP (48h)",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '103.236.143.6']",
+      "valid_from": "2026-12-31T06:00:50.000Z",
+      "labels": [
+        "Blocklist.de"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7ac5eafc-4a02-5348-9950-f889f92ad2f7",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T06:00:50.000Z",
+      "modified": "2026-12-31T06:00:50.000Z",
+      "name": "Malicious IP 102.209.220.223",
+      "description": "Blocklist.de: Active SSH/mail/web attack IP (48h)",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '102.209.220.223']",
+      "valid_from": "2026-12-31T06:00:50.000Z",
+      "labels": [
+        "Blocklist.de"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--85a46487-87ec-55a4-a9f8-954fbdb1aadc",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T06:00:50.000Z",
+      "modified": "2026-12-31T06:00:50.000Z",
+      "name": "Malicious IP 101.132.83.153",
+      "description": "Blocklist.de: Active SSH/mail/web attack IP (48h)",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '101.132.83.153']",
+      "valid_from": "2026-12-31T06:00:50.000Z",
+      "labels": [
+        "Blocklist.de"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--414c4da4-208a-5264-b2bb-db19dc95fd80",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T06:00:50.000Z",
+      "modified": "2026-12-31T06:00:50.000Z",
+      "name": "Malicious IP 100.14.23.207",
+      "description": "Blocklist.de: Active SSH/mail/web attack IP (48h)",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '100.14.23.207']",
+      "valid_from": "2026-12-31T06:00:50.000Z",
+      "labels": [
+        "Blocklist.de"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4cee1daa-57dc-535a-a85b-e002dbd52390",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T05:59:43.000Z",
+      "modified": "2026-12-31T05:59:43.000Z",
+      "name": "Malicious IP 115.57.249.196",
+      "description": "URLhaus: malware_download (online) [tags: Mozi]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '115.57.249.196']",
+      "valid_from": "2026-12-31T05:59:43.000Z",
+      "labels": [
+        "Mozi"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--48fe6533-d0fc-5cca-b0da-8b35f7b6b26c",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T05:41:25.000Z",
+      "modified": "2026-12-31T05:41:25.000Z",
+      "name": "Malicious IP 192.253.227.178",
+      "description": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: AOF, PentAGI]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '192.253.227.178']",
+      "valid_from": "2026-12-31T05:41:25.000Z",
+      "labels": [
+        "AOF",
+        "PentAGI"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--52851bb8-4a01-5740-8e08-e06872ea3f93",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T05:36:08.000Z",
+      "modified": "2026-12-31T05:36:08.000Z",
+      "name": "Malicious IP 82.27.100.199",
+      "description": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 95% [tags: honeypot, Unknown]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '82.27.100.199']",
+      "valid_from": "2026-12-31T05:36:08.000Z",
+      "labels": [
+        "honeypot",
+        "Unknown"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bcc18a0d-4003-5981-8382-6e9ab147785e",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T05:36:07.000Z",
+      "modified": "2026-12-31T05:36:07.000Z",
+      "name": "Malicious IP 38.134.148.245",
+      "description": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 95% [tags: honeypot, Unknown]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '38.134.148.245']",
+      "valid_from": "2026-12-31T05:36:07.000Z",
+      "labels": [
+        "honeypot",
+        "Unknown"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--71794676-d0ed-50b9-8da7-786fe203cbff",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T05:35:01.000Z",
+      "modified": "2026-12-31T05:35:01.000Z",
+      "name": "Malicious IP 46.250.228.213",
+      "description": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 80% [tags: ARTEX, artex-console-gzip-teamserver]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '46.250.228.213']",
+      "valid_from": "2026-12-31T05:35:01.000Z",
+      "labels": [
+        "ARTEX",
+        "artex-console-gzip-teamserver"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--87638e01-5e7f-50d3-ba20-9accb9b84d95",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T05:32:56.000Z",
+      "modified": "2026-12-31T05:32:56.000Z",
+      "name": "Malicious IP 13.143.243.147",
+      "description": "ThreatFox: NjRAT - Indicator that identifies a botnet command&control server (C&C), conf 50% [tags: mwdb, njrat]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '13.143.243.147']",
+      "valid_from": "2026-12-31T05:32:56.000Z",
+      "labels": [
+        "mwdb",
+        "njrat"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5fc00151-4439-55d8-8dbb-60a4c5b0e62f",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T05:32:07.000Z",
+      "modified": "2026-12-31T05:32:07.000Z",
+      "name": "Malicious IP 114.227.56.193",
+      "description": "URLhaus: malware_download (online) [tags: Mozi]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '114.227.56.193']",
+      "valid_from": "2026-12-31T05:32:07.000Z",
+      "labels": [
+        "Mozi"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--21524a64-22af-5a91-b85d-26e1e22c936d",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T05:32:03.000Z",
+      "modified": "2026-12-31T05:32:03.000Z",
+      "name": "Malicious IP 173.61.188.172",
+      "description": "Blocklist.de: Active SSH/mail/web attack IP (48h)",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '173.61.188.172']",
+      "valid_from": "2026-12-31T05:32:03.000Z",
+      "labels": [
+        "Blocklist.de"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--383988e2-b4c7-5d1d-b0be-e30baea23e74",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T05:32:03.000Z",
+      "modified": "2026-12-31T05:32:03.000Z",
+      "name": "Malicious IP 137.184.167.94",
+      "description": "Blocklist.de: Active SSH/mail/web attack IP (48h)",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '137.184.167.94']",
+      "valid_from": "2026-12-31T05:32:03.000Z",
+      "labels": [
+        "Blocklist.de"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--adc5e71f-c9ab-5092-83c9-db8ab8b7457e",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T05:32:03.000Z",
+      "modified": "2026-12-31T05:32:03.000Z",
+      "name": "Malicious IP 123.30.184.84",
+      "description": "Blocklist.de: Active SSH/mail/web attack IP (48h)",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '123.30.184.84']",
+      "valid_from": "2026-12-31T05:32:03.000Z",
+      "labels": [
+        "Blocklist.de"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a57caa2f-65b9-5606-9ae4-4c8661e6f11d",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T05:32:03.000Z",
+      "modified": "2026-12-31T05:32:03.000Z",
+      "name": "Malicious IP 113.160.132.108",
+      "description": "Blocklist.de: Active SSH/mail/web attack IP (48h)",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '113.160.132.108']",
+      "valid_from": "2026-12-31T05:32:03.000Z",
+      "labels": [
+        "Blocklist.de"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0575cbd1-d73f-5439-8697-9abfdcff5e5a",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T05:32:03.000Z",
+      "modified": "2026-12-31T05:32:03.000Z",
+      "name": "Malicious IP 112.135.30.113",
+      "description": "Blocklist.de: Active SSH/mail/web attack IP (48h)",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '112.135.30.113']",
+      "valid_from": "2026-12-31T05:32:03.000Z",
+      "labels": [
+        "Blocklist.de"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cef39c90-4106-5939-9ac5-12840e7248b6",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T05:32:03.000Z",
+      "modified": "2026-12-31T05:32:03.000Z",
+      "name": "Malicious IP 106.12.178.108",
+      "description": "Blocklist.de: Active SSH/mail/web attack IP (48h)",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '106.12.178.108']",
+      "valid_from": "2026-12-31T05:32:03.000Z",
+      "labels": [
+        "Blocklist.de"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--738e0341-8ffd-59a8-97eb-26f1f7e44f63",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T05:32:03.000Z",
+      "modified": "2026-12-31T05:32:03.000Z",
+      "name": "Malicious IP 102.36.226.3",
+      "description": "Blocklist.de: Active SSH/mail/web attack IP (48h)",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '102.36.226.3']",
+      "valid_from": "2026-12-31T05:32:03.000Z",
+      "labels": [
+        "Blocklist.de"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--8b556bcb-38cc-55b4-9ab8-266589d3e407",
       "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
       "created": "2026-12-31T05:30:33.000Z",
@@ -19420,628 +20052,83 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--1d59faf4-8372-5b8a-b9a5-2ee5b791a247",
+      "id": "indicator--b0ffdac7-a894-5119-912a-12b60e2a4305",
       "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T05:16:25.000Z",
-      "modified": "2026-12-31T05:16:25.000Z",
-      "name": "Malicious IP 187.6.56.226",
-      "description": "AbuseIPDB: High-confidence abusive IP (conf 100%, country BR)",
+      "created": "2026-12-31T05:40:04.000Z",
+      "modified": "2026-12-31T05:40:04.000Z",
+      "name": "Malicious Domain likingdropout.site",
+      "description": "ThreatFox: Unknown Loader - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: backdoor, etherhiding, Mordant, WordPress]",
       "indicator_types": [
         "malicious-activity"
       ],
       "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '187.6.56.226']",
-      "valid_from": "2026-12-31T05:16:25.000Z",
+      "pattern": "[domain-name:value = 'likingdropout.site']",
+      "valid_from": "2026-12-31T05:40:04.000Z",
       "labels": [
-        "AbuseIPDB"
+        "backdoor",
+        "etherhiding",
+        "Mordant",
+        "WordPress"
       ]
     },
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--9359b1cd-88ad-556b-8dba-ea9cefca88ae",
+      "id": "indicator--11af160f-2819-59cf-ab94-29ef3b8427e0",
       "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T05:16:24.000Z",
-      "modified": "2026-12-31T05:16:24.000Z",
-      "name": "Malicious IP 45.92.186.9",
-      "description": "AbuseIPDB: High-confidence abusive IP (conf 100%, country ES)",
+      "created": "2026-12-31T05:32:57.000Z",
+      "modified": "2026-12-31T05:32:57.000Z",
+      "name": "Malicious Domain wrxh43edtg.localto.net",
+      "description": "ThreatFox: XWorm - Indicator that identifies a botnet command&control server (C&C), conf 50% [tags: mwdb, XWorm]",
       "indicator_types": [
         "malicious-activity"
       ],
       "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '45.92.186.9']",
-      "valid_from": "2026-12-31T05:16:24.000Z",
+      "pattern": "[domain-name:value = 'wrxh43edtg.localto.net']",
+      "valid_from": "2026-12-31T05:32:57.000Z",
       "labels": [
-        "AbuseIPDB"
+        "mwdb",
+        "XWorm"
       ]
     },
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--12f1287d-293b-58ce-9fbc-c90e6e48db84",
+      "id": "indicator--d4453507-acf3-5ff6-aba0-962ded373ef7",
       "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T05:16:24.000Z",
-      "modified": "2026-12-31T05:16:24.000Z",
-      "name": "Malicious IP 189.56.0.19",
-      "description": "AbuseIPDB: High-confidence abusive IP (conf 100%, country BR)",
+      "created": "2026-12-31T05:32:56.000Z",
+      "modified": "2026-12-31T05:32:56.000Z",
+      "name": "Malicious Domain fhcodqgs.free.tryportwarp.cc",
+      "description": "ThreatFox: XWorm - Indicator that identifies a botnet command&control server (C&C), conf 50% [tags: mwdb, XWorm]",
       "indicator_types": [
         "malicious-activity"
       ],
       "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '189.56.0.19']",
-      "valid_from": "2026-12-31T05:16:24.000Z",
+      "pattern": "[domain-name:value = 'fhcodqgs.free.tryportwarp.cc']",
+      "valid_from": "2026-12-31T05:32:56.000Z",
       "labels": [
-        "AbuseIPDB"
+        "mwdb",
+        "XWorm"
       ]
     },
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--300d39f7-fd55-5ec8-bc26-0a2a953911b5",
+      "id": "indicator--584af244-7fde-514a-b180-9947fa90770d",
       "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T05:16:23.000Z",
-      "modified": "2026-12-31T05:16:23.000Z",
-      "name": "Malicious IP 218.255.103.194",
-      "description": "AbuseIPDB: High-confidence abusive IP (conf 100%, country HK)",
+      "created": "2026-12-31T05:32:55.000Z",
+      "modified": "2026-12-31T05:32:55.000Z",
+      "name": "Malicious Domain vagk346v.free.tryportwarp.cc",
+      "description": "ThreatFox: XWorm - Indicator that identifies a botnet command&control server (C&C), conf 50% [tags: mwdb, XWorm]",
       "indicator_types": [
         "malicious-activity"
       ],
       "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '218.255.103.194']",
-      "valid_from": "2026-12-31T05:16:23.000Z",
+      "pattern": "[domain-name:value = 'vagk346v.free.tryportwarp.cc']",
+      "valid_from": "2026-12-31T05:32:55.000Z",
       "labels": [
-        "AbuseIPDB"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--27bc6519-7994-5b68-868c-ae1010345988",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T05:16:23.000Z",
-      "modified": "2026-12-31T05:16:23.000Z",
-      "name": "Malicious IP 211.107.192.178",
-      "description": "AbuseIPDB: High-confidence abusive IP (conf 100%, country KR)",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '211.107.192.178']",
-      "valid_from": "2026-12-31T05:16:23.000Z",
-      "labels": [
-        "AbuseIPDB"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--ebd27551-4691-53c0-b258-b48f1a0a1440",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T05:16:23.000Z",
-      "modified": "2026-12-31T05:16:23.000Z",
-      "name": "Malicious IP 192.34.61.210",
-      "description": "AbuseIPDB: High-confidence abusive IP (conf 100%, country US)",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '192.34.61.210']",
-      "valid_from": "2026-12-31T05:16:23.000Z",
-      "labels": [
-        "AbuseIPDB"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--672c6743-850e-5de5-9b8b-d17e9bce083c",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T05:16:23.000Z",
-      "modified": "2026-12-31T05:16:23.000Z",
-      "name": "Malicious IP 171.244.201.80",
-      "description": "AbuseIPDB: High-confidence abusive IP (conf 100%, country VN)",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '171.244.201.80']",
-      "valid_from": "2026-12-31T05:16:23.000Z",
-      "labels": [
-        "AbuseIPDB"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--716ecfb0-74db-5a56-81c4-219638d2b285",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T05:16:23.000Z",
-      "modified": "2026-12-31T05:16:23.000Z",
-      "name": "Malicious IP 144.126.201.180",
-      "description": "AbuseIPDB: High-confidence abusive IP (conf 100%, country GB)",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '144.126.201.180']",
-      "valid_from": "2026-12-31T05:16:23.000Z",
-      "labels": [
-        "AbuseIPDB"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--70a73e91-171b-5153-873a-2ac497193b1f",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T05:16:22.000Z",
-      "modified": "2026-12-31T05:16:22.000Z",
-      "name": "Malicious IP 94.25.40.30",
-      "description": "AbuseIPDB: High-confidence abusive IP (conf 100%, country RU)",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '94.25.40.30']",
-      "valid_from": "2026-12-31T05:16:22.000Z",
-      "labels": [
-        "AbuseIPDB"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--717af6fb-55e0-5012-8ebd-375c418e2d8f",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T05:16:22.000Z",
-      "modified": "2026-12-31T05:16:22.000Z",
-      "name": "Malicious IP 85.217.140.46",
-      "description": "AbuseIPDB: High-confidence abusive IP (conf 100%, country FR)",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '85.217.140.46']",
-      "valid_from": "2026-12-31T05:16:22.000Z",
-      "labels": [
-        "AbuseIPDB"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--6c142378-4410-5935-bc12-c0a446f7f8cb",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T05:16:22.000Z",
-      "modified": "2026-12-31T05:16:22.000Z",
-      "name": "Malicious IP 35.210.252.214",
-      "description": "AbuseIPDB: High-confidence abusive IP (conf 100%, country BE)",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '35.210.252.214']",
-      "valid_from": "2026-12-31T05:16:22.000Z",
-      "labels": [
-        "AbuseIPDB"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--7a394bf4-4bac-5e7e-bc37-63ed4988aa4e",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T05:16:22.000Z",
-      "modified": "2026-12-31T05:16:22.000Z",
-      "name": "Malicious IP 196.170.36.241",
-      "description": "AbuseIPDB: High-confidence abusive IP (conf 100%, country TG)",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '196.170.36.241']",
-      "valid_from": "2026-12-31T05:16:22.000Z",
-      "labels": [
-        "AbuseIPDB"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--1b9d991c-5c17-565a-8513-360a7d56e223",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T05:16:21.000Z",
-      "modified": "2026-12-31T05:16:21.000Z",
-      "name": "Malicious IP 85.217.149.50",
-      "description": "AbuseIPDB: High-confidence abusive IP (conf 100%, country CA)",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '85.217.149.50']",
-      "valid_from": "2026-12-31T05:16:21.000Z",
-      "labels": [
-        "AbuseIPDB"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--c7aa4038-261d-5132-8994-2146b0be7362",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T05:16:21.000Z",
-      "modified": "2026-12-31T05:16:21.000Z",
-      "name": "Malicious IP 35.206.167.114",
-      "description": "AbuseIPDB: High-confidence abusive IP (conf 100%, country BE)",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '35.206.167.114']",
-      "valid_from": "2026-12-31T05:16:21.000Z",
-      "labels": [
-        "AbuseIPDB"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--c46068b0-1aab-5b2c-bf44-16ba88e1a88b",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T05:16:21.000Z",
-      "modified": "2026-12-31T05:16:21.000Z",
-      "name": "Malicious IP 35.130.207.234",
-      "description": "AbuseIPDB: High-confidence abusive IP (conf 100%, country US)",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '35.130.207.234']",
-      "valid_from": "2026-12-31T05:16:21.000Z",
-      "labels": [
-        "AbuseIPDB"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--752653e6-b9cc-5a37-932a-868c023f2470",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T05:16:21.000Z",
-      "modified": "2026-12-31T05:16:21.000Z",
-      "name": "Malicious IP 194.113.74.181",
-      "description": "AbuseIPDB: High-confidence abusive IP (conf 100%, country US)",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '194.113.74.181']",
-      "valid_from": "2026-12-31T05:16:21.000Z",
-      "labels": [
-        "AbuseIPDB"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--5d79ce57-234a-52e0-a180-a7de2dc11568",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T05:16:21.000Z",
-      "modified": "2026-12-31T05:16:21.000Z",
-      "name": "Malicious IP 192.253.209.63",
-      "description": "AbuseIPDB: High-confidence abusive IP (conf 100%, country US)",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '192.253.209.63']",
-      "valid_from": "2026-12-31T05:16:21.000Z",
-      "labels": [
-        "AbuseIPDB"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--c0127ce8-4e7b-536d-9724-4511ff7cc726",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T05:16:21.000Z",
-      "modified": "2026-12-31T05:16:21.000Z",
-      "name": "Malicious IP 101.36.124.220",
-      "description": "AbuseIPDB: High-confidence abusive IP (conf 100%, country HK)",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '101.36.124.220']",
-      "valid_from": "2026-12-31T05:16:21.000Z",
-      "labels": [
-        "AbuseIPDB"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--fa315dc8-9933-5b27-9fd4-1d409e6bedbc",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T05:16:20.000Z",
-      "modified": "2026-12-31T05:16:20.000Z",
-      "name": "Malicious IP 92.27.157.252",
-      "description": "AbuseIPDB: High-confidence abusive IP (conf 100%, country GB)",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '92.27.157.252']",
-      "valid_from": "2026-12-31T05:16:20.000Z",
-      "labels": [
-        "AbuseIPDB"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--64923fce-13fd-5748-a8f0-e6c551ed2ade",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T05:16:20.000Z",
-      "modified": "2026-12-31T05:16:20.000Z",
-      "name": "Malicious IP 35.210.78.230",
-      "description": "AbuseIPDB: High-confidence abusive IP (conf 100%, country BE)",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '35.210.78.230']",
-      "valid_from": "2026-12-31T05:16:20.000Z",
-      "labels": [
-        "AbuseIPDB"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--96e0dc44-ccc4-5b78-b7cb-8d4effae5264",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T05:16:20.000Z",
-      "modified": "2026-12-31T05:16:20.000Z",
-      "name": "Malicious IP 158.23.59.41",
-      "description": "AbuseIPDB: High-confidence abusive IP (conf 100%, country MX)",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '158.23.59.41']",
-      "valid_from": "2026-12-31T05:16:20.000Z",
-      "labels": [
-        "AbuseIPDB"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--ebc6c9f6-289e-594b-9dba-5e8fb6d1459a",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T05:16:20.000Z",
-      "modified": "2026-12-31T05:16:20.000Z",
-      "name": "Malicious IP 153.67.3.177",
-      "description": "AbuseIPDB: High-confidence abusive IP (conf 100%, country CA)",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '153.67.3.177']",
-      "valid_from": "2026-12-31T05:16:20.000Z",
-      "labels": [
-        "AbuseIPDB"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--05a34aa5-62fe-538a-83fb-e989f8bfa16b",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T05:16:19.000Z",
-      "modified": "2026-12-31T05:16:19.000Z",
-      "name": "Malicious IP 94.103.90.150",
-      "description": "AbuseIPDB: High-confidence abusive IP (conf 100%, country RU)",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '94.103.90.150']",
-      "valid_from": "2026-12-31T05:16:19.000Z",
-      "labels": [
-        "AbuseIPDB"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--8572dec3-2288-56fe-9958-a3073a9d3c4f",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T05:16:19.000Z",
-      "modified": "2026-12-31T05:16:19.000Z",
-      "name": "Malicious IP 49.124.150.253",
-      "description": "AbuseIPDB: High-confidence abusive IP (conf 100%, country MY)",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '49.124.150.253']",
-      "valid_from": "2026-12-31T05:16:19.000Z",
-      "labels": [
-        "AbuseIPDB"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--ae6d7c43-4fc9-5c7a-ad33-525f415fed25",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T05:16:19.000Z",
-      "modified": "2026-12-31T05:16:19.000Z",
-      "name": "Malicious IP 222.112.102.48",
-      "description": "AbuseIPDB: High-confidence abusive IP (conf 100%, country KR)",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '222.112.102.48']",
-      "valid_from": "2026-12-31T05:16:19.000Z",
-      "labels": [
-        "AbuseIPDB"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--1f414772-167c-5cc8-a4a0-ed921c424da6",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T05:16:19.000Z",
-      "modified": "2026-12-31T05:16:19.000Z",
-      "name": "Malicious IP 207.154.248.217",
-      "description": "AbuseIPDB: High-confidence abusive IP (conf 100%, country DE)",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '207.154.248.217']",
-      "valid_from": "2026-12-31T05:16:19.000Z",
-      "labels": [
-        "AbuseIPDB"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--b68955dd-379a-558a-8494-c7bea41a667c",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T05:16:19.000Z",
-      "modified": "2026-12-31T05:16:19.000Z",
-      "name": "Malicious IP 20.163.38.21",
-      "description": "AbuseIPDB: High-confidence abusive IP (conf 100%, country US)",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '20.163.38.21']",
-      "valid_from": "2026-12-31T05:16:19.000Z",
-      "labels": [
-        "AbuseIPDB"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--ee6183f5-1353-5b6d-87a0-1f07c57e8c6f",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T05:16:19.000Z",
-      "modified": "2026-12-31T05:16:19.000Z",
-      "name": "Malicious IP 185.197.182.154",
-      "description": "AbuseIPDB: High-confidence abusive IP (conf 100%, country NL)",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '185.197.182.154']",
-      "valid_from": "2026-12-31T05:16:19.000Z",
-      "labels": [
-        "AbuseIPDB"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--a79d5caf-e390-55ba-933f-3ad8fbd0b2d4",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T05:16:19.000Z",
-      "modified": "2026-12-31T05:16:19.000Z",
-      "name": "Malicious IP 152.32.204.201",
-      "description": "AbuseIPDB: High-confidence abusive IP (conf 100%, country JP)",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '152.32.204.201']",
-      "valid_from": "2026-12-31T05:16:19.000Z",
-      "labels": [
-        "AbuseIPDB"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--9375c473-0eb1-5680-9581-50143be2e002",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T05:16:18.000Z",
-      "modified": "2026-12-31T05:16:18.000Z",
-      "name": "Malicious IP 85.155.14.246",
-      "description": "AbuseIPDB: High-confidence abusive IP (conf 100%, country NL)",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '85.155.14.246']",
-      "valid_from": "2026-12-31T05:16:18.000Z",
-      "labels": [
-        "AbuseIPDB"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--54baee18-94fa-5156-aec4-7aa3e70ca7f2",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T05:16:18.000Z",
-      "modified": "2026-12-31T05:16:18.000Z",
-      "name": "Malicious IP 8.219.249.208",
-      "description": "AbuseIPDB: High-confidence abusive IP (conf 100%, country SG)",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '8.219.249.208']",
-      "valid_from": "2026-12-31T05:16:18.000Z",
-      "labels": [
-        "AbuseIPDB"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--f2cc433a-07de-5378-9da9-6f2b2ad082ca",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T05:16:18.000Z",
-      "modified": "2026-12-31T05:16:18.000Z",
-      "name": "Malicious IP 72.215.46.231",
-      "description": "AbuseIPDB: High-confidence abusive IP (conf 100%, country US)",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '72.215.46.231']",
-      "valid_from": "2026-12-31T05:16:18.000Z",
-      "labels": [
-        "AbuseIPDB"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--00b7a8b2-cd6b-5d0a-b438-068bea42e4a9",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T05:16:18.000Z",
-      "modified": "2026-12-31T05:16:18.000Z",
-      "name": "Malicious IP 45.194.70.250",
-      "description": "AbuseIPDB: High-confidence abusive IP (conf 100%, country TH)",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '45.194.70.250']",
-      "valid_from": "2026-12-31T05:16:18.000Z",
-      "labels": [
-        "AbuseIPDB"
+        "mwdb",
+        "XWorm"
       ]
     },
     {
@@ -29542,77 +29629,479 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--4d08d7fd-4215-53fb-9e5b-0eefadbbfcb4",
+      "id": "indicator--1de0f7f6-78c2-5305-b91d-bf60ca3ff35d",
       "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-30T23:33:05.000Z",
-      "modified": "2026-12-30T23:33:05.000Z",
-      "name": "Malicious Domain avastcsw.com",
-      "description": "DigitalSide Threat-Intel: OSINT malware distribution domain",
+      "created": "2026-12-31T05:53:12.000Z",
+      "modified": "2026-12-31T05:53:12.000Z",
+      "name": "Malicious SHA1 ca7154f0edc4445c",
+      "description": "MalwareBazaar: Unclassified malware sample (elf, file: 9e65e9f4dbcf44c0383d48805f177f34f1c87d2af57ee23f358f753cc8ad4c0f) [tags: arm, elf]",
       "indicator_types": [
         "malicious-activity"
       ],
       "pattern_type": "stix",
-      "pattern": "[domain-name:value = 'avastcsw.com']",
-      "valid_from": "2026-12-30T23:33:05.000Z",
+      "pattern": "[file:hashes.'SHA-1' = 'ca7154f0edc4445cd5b1bdc25ed423537b371c29']",
+      "valid_from": "2026-12-31T05:53:12.000Z",
       "labels": [
-        "DigitalSide Threat-Intel"
+        "arm",
+        "elf"
       ]
     },
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--916ca76d-0ff9-5a7b-a5d8-db4905fa781f",
+      "id": "indicator--2c257ab4-8d14-5424-9785-4b77928ed2cf",
       "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-30T23:33:05.000Z",
-      "modified": "2026-12-30T23:33:05.000Z",
-      "name": "Malicious Domain aureanet.com",
-      "description": "DigitalSide Threat-Intel: OSINT malware distribution domain",
+      "created": "2026-12-31T05:53:12.000Z",
+      "modified": "2026-12-31T05:53:12.000Z",
+      "name": "Malicious SHA256 9e65e9f4dbcf44c0",
+      "description": "MalwareBazaar: Unclassified malware sample (elf, file: 9e65e9f4dbcf44c0383d48805f177f34f1c87d2af57ee23f358f753cc8ad4c0f) [tags: arm, elf]",
       "indicator_types": [
         "malicious-activity"
       ],
       "pattern_type": "stix",
-      "pattern": "[domain-name:value = 'aureanet.com']",
-      "valid_from": "2026-12-30T23:33:05.000Z",
+      "pattern": "[file:hashes.'SHA-256' = '9e65e9f4dbcf44c0383d48805f177f34f1c87d2af57ee23f358f753cc8ad4c0f']",
+      "valid_from": "2026-12-31T05:53:12.000Z",
       "labels": [
-        "DigitalSide Threat-Intel"
+        "arm",
+        "elf"
       ]
     },
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--1178d981-0daf-5b4d-ba6e-802c2898ef03",
+      "id": "indicator--86f115ad-f9e6-57a6-b988-5d534974e783",
       "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-30T23:33:05.000Z",
-      "modified": "2026-12-30T23:33:05.000Z",
-      "name": "Malicious Domain asurastrike.de",
-      "description": "DigitalSide Threat-Intel: OSINT malware distribution domain",
+      "created": "2026-12-31T05:53:12.000Z",
+      "modified": "2026-12-31T05:53:12.000Z",
+      "name": "Malicious MD5 693e26c12e6c2e8a",
+      "description": "MalwareBazaar: Unclassified malware sample (elf, file: 9e65e9f4dbcf44c0383d48805f177f34f1c87d2af57ee23f358f753cc8ad4c0f) [tags: arm, elf]",
       "indicator_types": [
         "malicious-activity"
       ],
       "pattern_type": "stix",
-      "pattern": "[domain-name:value = 'asurastrike.de']",
-      "valid_from": "2026-12-30T23:33:05.000Z",
+      "pattern": "[file:hashes.MD5 = '693e26c12e6c2e8ac9d6196a9ee28e38']",
+      "valid_from": "2026-12-31T05:53:12.000Z",
       "labels": [
-        "DigitalSide Threat-Intel"
+        "arm",
+        "elf"
       ]
     },
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--5207fc4a-e86f-5413-a8ac-670168acbe41",
+      "id": "indicator--478ae4cb-07f8-5ab1-8d0b-1708d5eb0e21",
       "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-30T23:33:05.000Z",
-      "modified": "2026-12-30T23:33:05.000Z",
-      "name": "Malicious Domain assets.gziraq.com",
-      "description": "DigitalSide Threat-Intel: OSINT malware distribution domain",
+      "created": "2026-12-31T05:45:10.000Z",
+      "modified": "2026-12-31T05:45:10.000Z",
+      "name": "Malicious SHA256 e8d11d6f7ae4ace3",
+      "description": "MalwareBazaar: Mirai malware sample (elf, file: e8d11d6f7ae4ace3f8b4db87114bbcfeea751ec518a8df2f265794d5e474c028) [tags: cowrie, elf, honeypot, Mirai]",
       "indicator_types": [
         "malicious-activity"
       ],
       "pattern_type": "stix",
-      "pattern": "[domain-name:value = 'assets.gziraq.com']",
-      "valid_from": "2026-12-30T23:33:05.000Z",
+      "pattern": "[file:hashes.'SHA-256' = 'e8d11d6f7ae4ace3f8b4db87114bbcfeea751ec518a8df2f265794d5e474c028']",
+      "valid_from": "2026-12-31T05:45:10.000Z",
       "labels": [
-        "DigitalSide Threat-Intel"
+        "cowrie",
+        "elf",
+        "honeypot",
+        "Mirai"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4821cf76-8fde-567e-a0e4-239846c5abd0",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T05:45:10.000Z",
+      "modified": "2026-12-31T05:45:10.000Z",
+      "name": "Malicious SHA1 635f5088cfbc5591",
+      "description": "MalwareBazaar: Mirai malware sample (elf, file: e8d11d6f7ae4ace3f8b4db87114bbcfeea751ec518a8df2f265794d5e474c028) [tags: cowrie, elf, honeypot, Mirai]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[file:hashes.'SHA-1' = '635f5088cfbc5591973b5d081f9c8ef2d5ee267e']",
+      "valid_from": "2026-12-31T05:45:10.000Z",
+      "labels": [
+        "cowrie",
+        "elf",
+        "honeypot",
+        "Mirai"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7afb4eb1-857c-5f56-89e0-86ada6deef05",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T05:45:10.000Z",
+      "modified": "2026-12-31T05:45:10.000Z",
+      "name": "Malicious MD5 102a2468dd549bfe",
+      "description": "MalwareBazaar: Mirai malware sample (elf, file: e8d11d6f7ae4ace3f8b4db87114bbcfeea751ec518a8df2f265794d5e474c028) [tags: cowrie, elf, honeypot, Mirai]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[file:hashes.MD5 = '102a2468dd549bfefd159e2b16d252af']",
+      "valid_from": "2026-12-31T05:45:10.000Z",
+      "labels": [
+        "cowrie",
+        "elf",
+        "honeypot",
+        "Mirai"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dafd4f3a-9f86-579b-b60f-19ff7bb94c40",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T05:44:47.000Z",
+      "modified": "2026-12-31T05:44:47.000Z",
+      "name": "Malicious SHA1 d2f7ec3734716e08",
+      "description": "MalwareBazaar: Mirai malware sample (elf, file: be34a6c01a54f5f1da6c6658b261dfef97d5e42178acaaf2bec439021f7907a6) [tags: cowrie, elf, honeypot, Mirai]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[file:hashes.'SHA-1' = 'd2f7ec3734716e087588e006b785032b8a70770d']",
+      "valid_from": "2026-12-31T05:44:47.000Z",
+      "labels": [
+        "cowrie",
+        "elf",
+        "honeypot",
+        "Mirai"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1eb8565d-1355-59f6-bfbe-25f21ad6bdf3",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T05:44:47.000Z",
+      "modified": "2026-12-31T05:44:47.000Z",
+      "name": "Malicious SHA256 be34a6c01a54f5f1",
+      "description": "MalwareBazaar: Mirai malware sample (elf, file: be34a6c01a54f5f1da6c6658b261dfef97d5e42178acaaf2bec439021f7907a6) [tags: cowrie, elf, honeypot, Mirai]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[file:hashes.'SHA-256' = 'be34a6c01a54f5f1da6c6658b261dfef97d5e42178acaaf2bec439021f7907a6']",
+      "valid_from": "2026-12-31T05:44:47.000Z",
+      "labels": [
+        "cowrie",
+        "elf",
+        "honeypot",
+        "Mirai"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a3a7d1e5-0a54-52a3-9fa9-1ffa6b6dadf7",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T05:44:47.000Z",
+      "modified": "2026-12-31T05:44:47.000Z",
+      "name": "Malicious MD5 723435e5e8653eef",
+      "description": "MalwareBazaar: Mirai malware sample (elf, file: be34a6c01a54f5f1da6c6658b261dfef97d5e42178acaaf2bec439021f7907a6) [tags: cowrie, elf, honeypot, Mirai]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[file:hashes.MD5 = '723435e5e8653eef850120073d7bda09']",
+      "valid_from": "2026-12-31T05:44:47.000Z",
+      "labels": [
+        "cowrie",
+        "elf",
+        "honeypot",
+        "Mirai"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4431b63d-f0e1-501a-a90a-0bcae1cfa116",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T05:44:26.000Z",
+      "modified": "2026-12-31T05:44:26.000Z",
+      "name": "Malicious SHA256 af34eae068ffc6ef",
+      "description": "MalwareBazaar: Mirai malware sample (elf, file: af34eae068ffc6efb81e0520e396108b421bb0070264fe83c6d1d50296413b8a) [tags: cowrie, elf, honeypot, Mirai]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[file:hashes.'SHA-256' = 'af34eae068ffc6efb81e0520e396108b421bb0070264fe83c6d1d50296413b8a']",
+      "valid_from": "2026-12-31T05:44:26.000Z",
+      "labels": [
+        "cowrie",
+        "elf",
+        "honeypot",
+        "Mirai"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--df0bf9d6-e4da-582b-a17b-edc8057ddcfb",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T05:44:26.000Z",
+      "modified": "2026-12-31T05:44:26.000Z",
+      "name": "Malicious SHA1 28e94b50f846df83",
+      "description": "MalwareBazaar: Mirai malware sample (elf, file: af34eae068ffc6efb81e0520e396108b421bb0070264fe83c6d1d50296413b8a) [tags: cowrie, elf, honeypot, Mirai]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[file:hashes.'SHA-1' = '28e94b50f846df83d489c9179d35352f4e1ff22e']",
+      "valid_from": "2026-12-31T05:44:26.000Z",
+      "labels": [
+        "cowrie",
+        "elf",
+        "honeypot",
+        "Mirai"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--68b8a144-82e1-5add-a272-fc55a7f5cd6d",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T05:44:26.000Z",
+      "modified": "2026-12-31T05:44:26.000Z",
+      "name": "Malicious MD5 1d32e5eea1141bbb",
+      "description": "MalwareBazaar: Mirai malware sample (elf, file: af34eae068ffc6efb81e0520e396108b421bb0070264fe83c6d1d50296413b8a) [tags: cowrie, elf, honeypot, Mirai]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[file:hashes.MD5 = '1d32e5eea1141bbb69a6dbae03466c29']",
+      "valid_from": "2026-12-31T05:44:26.000Z",
+      "labels": [
+        "cowrie",
+        "elf",
+        "honeypot",
+        "Mirai"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dda5ab29-7582-5a74-a6a4-261d2fb56017",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T05:44:04.000Z",
+      "modified": "2026-12-31T05:44:04.000Z",
+      "name": "Malicious SHA256 a943f8ec8d0bda4d",
+      "description": "MalwareBazaar: Mirai malware sample (elf, file: a943f8ec8d0bda4dcd3b736a6b2132f620baa31047179716aced0e43dbe86a9c) [tags: cowrie, elf, honeypot, Mirai]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[file:hashes.'SHA-256' = 'a943f8ec8d0bda4dcd3b736a6b2132f620baa31047179716aced0e43dbe86a9c']",
+      "valid_from": "2026-12-31T05:44:04.000Z",
+      "labels": [
+        "cowrie",
+        "elf",
+        "honeypot",
+        "Mirai"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7409207a-5100-5927-8f0a-ed95c7573f53",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T05:44:04.000Z",
+      "modified": "2026-12-31T05:44:04.000Z",
+      "name": "Malicious MD5 40127009985a78a5",
+      "description": "MalwareBazaar: Mirai malware sample (elf, file: a943f8ec8d0bda4dcd3b736a6b2132f620baa31047179716aced0e43dbe86a9c) [tags: cowrie, elf, honeypot, Mirai]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[file:hashes.MD5 = '40127009985a78a5ee32747307bc5513']",
+      "valid_from": "2026-12-31T05:44:04.000Z",
+      "labels": [
+        "cowrie",
+        "elf",
+        "honeypot",
+        "Mirai"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6d35f2ab-2f2c-5dbb-a812-9e206be58032",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T05:44:04.000Z",
+      "modified": "2026-12-31T05:44:04.000Z",
+      "name": "Malicious SHA1 2f1a2c3dacfebb78",
+      "description": "MalwareBazaar: Mirai malware sample (elf, file: a943f8ec8d0bda4dcd3b736a6b2132f620baa31047179716aced0e43dbe86a9c) [tags: cowrie, elf, honeypot, Mirai]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[file:hashes.'SHA-1' = '2f1a2c3dacfebb7817e7fe34bbe1e8b4b5714d7f']",
+      "valid_from": "2026-12-31T05:44:04.000Z",
+      "labels": [
+        "cowrie",
+        "elf",
+        "honeypot",
+        "Mirai"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5486eb15-1d37-5ed4-b340-7e01e44b00db",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T05:42:37.000Z",
+      "modified": "2026-12-31T05:42:37.000Z",
+      "name": "Malicious SHA256 f445e6e1c328f682",
+      "description": "ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 100% [tags: Android, PrivaraUnmask, RatHat, TAJAPPS]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[file:hashes.'SHA-256' = 'f445e6e1c328f6825ce0341c15a184d71cc2f1f627fe23b6bf99ae777fc1d55c']",
+      "valid_from": "2026-12-31T05:42:37.000Z",
+      "labels": [
+        "Android",
+        "PrivaraUnmask",
+        "RatHat",
+        "TAJAPPS"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f49b78d3-e17b-53f5-b028-2a0f00b9344c",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T05:42:35.000Z",
+      "modified": "2026-12-31T05:42:35.000Z",
+      "name": "Malicious SHA256 cfa51a4c504173e4",
+      "description": "ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 100% [tags: Android, PrivaraUnmask, RatHat, TAJAPPS]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[file:hashes.'SHA-256' = 'cfa51a4c504173e4e2e38c7d207ea2c688b8d6c76e0c63dc18705c8d472e9db5']",
+      "valid_from": "2026-12-31T05:42:35.000Z",
+      "labels": [
+        "Android",
+        "PrivaraUnmask",
+        "RatHat",
+        "TAJAPPS"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--46a084f2-5799-5de0-8922-cb42ed707027",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T05:42:32.000Z",
+      "modified": "2026-12-31T05:42:32.000Z",
+      "name": "Malicious SHA256 ca4a8a2069b99800",
+      "description": "ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 100% [tags: Android, GhostBatRAT, PrivaraUnmask, TAJAPPS]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[file:hashes.'SHA-256' = 'ca4a8a2069b998000dfbff97639cb5560a2da29235ea047e0e835473a6364e64']",
+      "valid_from": "2026-12-31T05:42:32.000Z",
+      "labels": [
+        "Android",
+        "GhostBatRAT",
+        "PrivaraUnmask",
+        "TAJAPPS"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1f86405b-ff2a-518e-b2a4-94518a2a95ed",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T05:42:30.000Z",
+      "modified": "2026-12-31T05:42:30.000Z",
+      "name": "Malicious SHA256 54c54eb0b586d5a3",
+      "description": "ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 100% [tags: Android, PrivaraUnmask, RatHat, TAJAPPS]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[file:hashes.'SHA-256' = '54c54eb0b586d5a302736c25af7af33f19f67f389bd2a8c0255107f5d306e1e5']",
+      "valid_from": "2026-12-31T05:42:30.000Z",
+      "labels": [
+        "Android",
+        "PrivaraUnmask",
+        "RatHat",
+        "TAJAPPS"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ac53a231-7b2b-5ef4-88bf-b2866c34594e",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T05:34:48.000Z",
+      "modified": "2026-12-31T05:34:48.000Z",
+      "name": "Malicious SHA1 996075797b2378bd",
+      "description": "MalwareBazaar: Hajime malware sample (elf, file: 79caf70c65d89f202837ba1bf39f9eee34e907fafbe317aa229b22486bfe88fa) [tags: arm, elf, Hajime, honeypot]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[file:hashes.'SHA-1' = '996075797b2378bd2153031065ec6a26c502f330']",
+      "valid_from": "2026-12-31T05:34:48.000Z",
+      "labels": [
+        "arm",
+        "elf",
+        "Hajime",
+        "honeypot"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8924f75f-b7cf-52f9-be65-f9077a3fd485",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T05:34:48.000Z",
+      "modified": "2026-12-31T05:34:48.000Z",
+      "name": "Malicious SHA256 79caf70c65d89f20",
+      "description": "MalwareBazaar: Hajime malware sample (elf, file: 79caf70c65d89f202837ba1bf39f9eee34e907fafbe317aa229b22486bfe88fa) [tags: arm, elf, Hajime, honeypot]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[file:hashes.'SHA-256' = '79caf70c65d89f202837ba1bf39f9eee34e907fafbe317aa229b22486bfe88fa']",
+      "valid_from": "2026-12-31T05:34:48.000Z",
+      "labels": [
+        "arm",
+        "elf",
+        "Hajime",
+        "honeypot"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--856f3414-dbfc-5d32-b89d-f457f2bdd381",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T05:34:48.000Z",
+      "modified": "2026-12-31T05:34:48.000Z",
+      "name": "Malicious MD5 7200e9ad2d1b3817",
+      "description": "MalwareBazaar: Hajime malware sample (elf, file: 79caf70c65d89f202837ba1bf39f9eee34e907fafbe317aa229b22486bfe88fa) [tags: arm, elf, Hajime, honeypot]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[file:hashes.MD5 = '7200e9ad2d1b3817d760e71cfefde510']",
+      "valid_from": "2026-12-31T05:34:48.000Z",
+      "labels": [
+        "arm",
+        "elf",
+        "Hajime",
+        "honeypot"
       ]
     },
     {
@@ -39306,463 +39795,6 @@
         "GhostBatRAT",
         "PrivaraUnmask",
         "TAJAPPS"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--af9889cb-bf26-54ad-880e-689544b1ca99",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T03:31:18.000Z",
-      "modified": "2026-12-31T03:31:18.000Z",
-      "name": "Malicious SHA256 30a319a7abadccec",
-      "description": "ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 100% [tags: Android, GhostBatRAT, PrivaraUnmask, TAJAPPS]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.'SHA-256' = '30a319a7abadccec2c144914c82180a15ebaaa3b08bd55de29ed39c422259ad7']",
-      "valid_from": "2026-12-31T03:31:18.000Z",
-      "labels": [
-        "Android",
-        "GhostBatRAT",
-        "PrivaraUnmask",
-        "TAJAPPS"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--fcb31103-56ad-53d8-bb29-4b562099e986",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T03:31:15.000Z",
-      "modified": "2026-12-31T03:31:15.000Z",
-      "name": "Malicious SHA256 36685c0902c1e2cd",
-      "description": "ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 100% [tags: Android, GhostBatRAT, PrivaraUnmask, TAJAPPS]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.'SHA-256' = '36685c0902c1e2cd9b2f1ee8ae0fbb6aca60764d404a748de42669e2657e6dd1']",
-      "valid_from": "2026-12-31T03:31:15.000Z",
-      "labels": [
-        "Android",
-        "GhostBatRAT",
-        "PrivaraUnmask",
-        "TAJAPPS"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--09dd47cc-3eae-539e-99aa-138e8c3c2acc",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T03:31:12.000Z",
-      "modified": "2026-12-31T03:31:12.000Z",
-      "name": "Malicious SHA256 221cd697b560ffce",
-      "description": "ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 100% [tags: Android, GhostBatRAT, PrivaraUnmask, TAJAPPS]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.'SHA-256' = '221cd697b560ffce74da977773da7fb11fef2774c85bd0193daa23be3724a603']",
-      "valid_from": "2026-12-31T03:31:12.000Z",
-      "labels": [
-        "Android",
-        "GhostBatRAT",
-        "PrivaraUnmask",
-        "TAJAPPS"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--68681ede-34b5-5712-ad6d-aeaddf50d990",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T03:31:09.000Z",
-      "modified": "2026-12-31T03:31:09.000Z",
-      "name": "Malicious SHA256 229f0a567558c22e",
-      "description": "ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 100% [tags: Android, GhostBatRAT, PrivaraUnmask, TAJAPPS]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.'SHA-256' = '229f0a567558c22eed6b8b24220f93ef2b0a192972a2d2e2b0281a3d083b7ed0']",
-      "valid_from": "2026-12-31T03:31:09.000Z",
-      "labels": [
-        "Android",
-        "GhostBatRAT",
-        "PrivaraUnmask",
-        "TAJAPPS"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--a6f0f1e3-4857-5e92-826c-9fecb9ae7639",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T03:31:06.000Z",
-      "modified": "2026-12-31T03:31:06.000Z",
-      "name": "Malicious SHA256 c3dd87f3b878ac32",
-      "description": "ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 100% [tags: Android, GhostBatRAT, PrivaraUnmask, TAJAPPS]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.'SHA-256' = 'c3dd87f3b878ac32f123ffacae2fb1c7986176d898add7aef25b865fb6fc1e55']",
-      "valid_from": "2026-12-31T03:31:06.000Z",
-      "labels": [
-        "Android",
-        "GhostBatRAT",
-        "PrivaraUnmask",
-        "TAJAPPS"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--4afc725f-8031-51fd-a63a-359ed7d11efe",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T03:31:04.000Z",
-      "modified": "2026-12-31T03:31:04.000Z",
-      "name": "Malicious SHA256 d040da321789d90f",
-      "description": "ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 100% [tags: Android, GhostBatRAT, PrivaraUnmask, TAJAPPS]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.'SHA-256' = 'd040da321789d90ff916af97244d79ac7e30c0aae0c81de8311c0ab24babc20f']",
-      "valid_from": "2026-12-31T03:31:04.000Z",
-      "labels": [
-        "Android",
-        "GhostBatRAT",
-        "PrivaraUnmask",
-        "TAJAPPS"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--8be95d3b-1947-5f00-9b98-d29b7582ab73",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T03:31:01.000Z",
-      "modified": "2026-12-31T03:31:01.000Z",
-      "name": "Malicious SHA256 8c9f61916d0fdd44",
-      "description": "ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 100% [tags: Android, GhostBatRAT, PrivaraUnmask, TAJAPPS]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.'SHA-256' = '8c9f61916d0fdd441a94bab2db7067ffe33df8e351eabb8c6930c137e23b7d3d']",
-      "valid_from": "2026-12-31T03:31:01.000Z",
-      "labels": [
-        "Android",
-        "GhostBatRAT",
-        "PrivaraUnmask",
-        "TAJAPPS"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--2db6b06d-7549-51c6-a77f-beaaf22af856",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T03:30:58.000Z",
-      "modified": "2026-12-31T03:30:58.000Z",
-      "name": "Malicious SHA256 25cb1417cffe0f93",
-      "description": "ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 100% [tags: Android, GhostBatRAT, PrivaraUnmask, TAJAPPS]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.'SHA-256' = '25cb1417cffe0f932d56d1c7fefe6bd4154f5c7311ddde24586061622fc2a559']",
-      "valid_from": "2026-12-31T03:30:58.000Z",
-      "labels": [
-        "Android",
-        "GhostBatRAT",
-        "PrivaraUnmask",
-        "TAJAPPS"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--11efd338-2feb-5ffd-8f12-d1db5ee622b6",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T03:30:55.000Z",
-      "modified": "2026-12-31T03:30:55.000Z",
-      "name": "Malicious SHA256 78930e1e5001ae2e",
-      "description": "ThreatFox: Unknown malware - Indicator that identifies a malware sample (payload), conf 100% [tags: Android, GhostBatRAT, PrivaraUnmask, TAJAPPS]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.'SHA-256' = '78930e1e5001ae2efed1054de987001b28c46d0a919b2e9b33b280d4f77a3693']",
-      "valid_from": "2026-12-31T03:30:55.000Z",
-      "labels": [
-        "Android",
-        "GhostBatRAT",
-        "PrivaraUnmask",
-        "TAJAPPS"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--6d51e046-36c8-5776-b2e9-d19f0bc82ec4",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T03:30:06.000Z",
-      "modified": "2026-12-31T03:30:06.000Z",
-      "name": "Malicious SHA256 6dbc4a5e8a211669",
-      "description": "MalwareBazaar: Mirai malware sample (elf, file: splarm5) [tags: elf, Mirai, Torii]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.'SHA-256' = '6dbc4a5e8a211669ddcf575e02d60da07089beb0d958cbe56790463d98cd4b33']",
-      "valid_from": "2026-12-31T03:30:06.000Z",
-      "labels": [
-        "elf",
-        "Mirai",
-        "Torii"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--a2e6d0ac-bc07-5a8c-9486-54d727ac3d66",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T03:30:06.000Z",
-      "modified": "2026-12-31T03:30:06.000Z",
-      "name": "Malicious SHA1 3a6e4229ff054924",
-      "description": "MalwareBazaar: Mirai malware sample (elf, file: splarm5) [tags: elf, Mirai, Torii]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.'SHA-1' = '3a6e4229ff054924113d1813c997811ea63c633e']",
-      "valid_from": "2026-12-31T03:30:06.000Z",
-      "labels": [
-        "elf",
-        "Mirai",
-        "Torii"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--82cf7377-9006-58bb-989d-0919d2122ee1",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T03:30:06.000Z",
-      "modified": "2026-12-31T03:30:06.000Z",
-      "name": "Malicious MD5 1d48f9d34108e677",
-      "description": "MalwareBazaar: Mirai malware sample (elf, file: splarm5) [tags: elf, Mirai, Torii]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.MD5 = '1d48f9d34108e677fc0407f756419e83']",
-      "valid_from": "2026-12-31T03:30:06.000Z",
-      "labels": [
-        "elf",
-        "Mirai",
-        "Torii"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--42ef3946-142b-51d5-8d93-2d1c0fe9b4d4",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T03:29:06.000Z",
-      "modified": "2026-12-31T03:29:06.000Z",
-      "name": "Malicious SHA1 e40b908e0fa80c7f",
-      "description": "MalwareBazaar: Unclassified malware sample (elf, file: l8) [tags: elf]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.'SHA-1' = 'e40b908e0fa80c7f3a8ff24286469b1ec9ddba34']",
-      "valid_from": "2026-12-31T03:29:06.000Z",
-      "labels": [
-        "elf"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--0284cc2c-7c84-53a7-9b56-df3c64a91dd3",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T03:29:06.000Z",
-      "modified": "2026-12-31T03:29:06.000Z",
-      "name": "Malicious MD5 a3aec11ab054e907",
-      "description": "MalwareBazaar: Unclassified malware sample (elf, file: l8) [tags: elf]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.MD5 = 'a3aec11ab054e9074a1955e8bd0ab25f']",
-      "valid_from": "2026-12-31T03:29:06.000Z",
-      "labels": [
-        "elf"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--96d25539-966c-5d61-bbe2-9df85a06b683",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T03:29:06.000Z",
-      "modified": "2026-12-31T03:29:06.000Z",
-      "name": "Malicious SHA256 8d00f3aa5849b8ce",
-      "description": "MalwareBazaar: Unclassified malware sample (elf, file: l8) [tags: elf]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.'SHA-256' = '8d00f3aa5849b8ceb37910a2bce42492eff6a63891eca0c452ad2be8babdfd5a']",
-      "valid_from": "2026-12-31T03:29:06.000Z",
-      "labels": [
-        "elf"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--d79175d3-7945-5143-9e54-cc19977ebcc1",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T03:28:06.000Z",
-      "modified": "2026-12-31T03:28:06.000Z",
-      "name": "Malicious MD5 f3bf4f9115fe78e0",
-      "description": "MalwareBazaar: Unclassified malware sample (elf, file: l14) [tags: elf]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.MD5 = 'f3bf4f9115fe78e072804077aabb1b6d']",
-      "valid_from": "2026-12-31T03:28:06.000Z",
-      "labels": [
-        "elf"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--f36e8cb0-d329-5453-9c53-103952ee1e08",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T03:28:06.000Z",
-      "modified": "2026-12-31T03:28:06.000Z",
-      "name": "Malicious SHA1 35231b3d70caab27",
-      "description": "MalwareBazaar: Unclassified malware sample (elf, file: l14) [tags: elf]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.'SHA-1' = '35231b3d70caab27a322a214018442bbc5ca4a8f']",
-      "valid_from": "2026-12-31T03:28:06.000Z",
-      "labels": [
-        "elf"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--3a1bbb1a-4776-5d38-a891-2ca3a79dda2c",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T03:28:06.000Z",
-      "modified": "2026-12-31T03:28:06.000Z",
-      "name": "Malicious SHA256 2266f6882fd6504f",
-      "description": "MalwareBazaar: Unclassified malware sample (elf, file: l14) [tags: elf]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.'SHA-256' = '2266f6882fd6504fcfaa1ec5027388711f6dffbbe4dc59e2056fa51a25a91695']",
-      "valid_from": "2026-12-31T03:28:06.000Z",
-      "labels": [
-        "elf"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--1cf49b95-c617-5354-b9f4-a07f2240bc4b",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T03:28:04.000Z",
-      "modified": "2026-12-31T03:28:04.000Z",
-      "name": "Malicious MD5 40af8de2e817640b",
-      "description": "MalwareBazaar: Mirai malware sample (elf, file: nklarm7) [tags: elf, Mirai, Torii]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.MD5 = '40af8de2e817640be4364f2fa153fa52']",
-      "valid_from": "2026-12-31T03:28:04.000Z",
-      "labels": [
-        "elf",
-        "Mirai",
-        "Torii"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--f5c202e6-298d-56d0-8452-7ecf31d5ff62",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T03:28:04.000Z",
-      "modified": "2026-12-31T03:28:04.000Z",
-      "name": "Malicious SHA256 3c866bd2d06d9cfc",
-      "description": "MalwareBazaar: Mirai malware sample (elf, file: nklarm7) [tags: elf, Mirai, Torii]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.'SHA-256' = '3c866bd2d06d9cfcc96cb971cfce53528bb83b5545ba95f26da19515aabc19c6']",
-      "valid_from": "2026-12-31T03:28:04.000Z",
-      "labels": [
-        "elf",
-        "Mirai",
-        "Torii"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--6e42eeea-3744-5989-8f15-edeff23c5f6e",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T03:28:04.000Z",
-      "modified": "2026-12-31T03:28:04.000Z",
-      "name": "Malicious SHA1 34843d28950cc49e",
-      "description": "MalwareBazaar: Mirai malware sample (elf, file: nklarm7) [tags: elf, Mirai, Torii]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.'SHA-1' = '34843d28950cc49e429faf7e81972cf40051f23b']",
-      "valid_from": "2026-12-31T03:28:04.000Z",
-      "labels": [
-        "elf",
-        "Mirai",
-        "Torii"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--b9d81033-aca1-54f8-b83c-dc4c6091a5c8",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T03:24:28.000Z",
-      "modified": "2026-12-31T03:24:28.000Z",
-      "name": "Malicious SHA256 3f47a537b10c28ae",
-      "description": "Hybrid Analysis: Malware malicious sandbox sample (score 80/100, PE32 executable for MS Wind...)",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.'SHA-256' = '3f47a537b10c28ae9f312093881387572e7c3cfba8f78e544da763de928b0a6f']",
-      "valid_from": "2026-12-31T03:24:28.000Z",
-      "labels": [
-        "Hybrid Analysis"
       ]
     }
   ]
