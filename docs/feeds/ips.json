@@ -1,7 +1,18 @@
 {
-  "updated_utc": "2026-12-31T08:17:23.000Z",
-  "count": 21740,
+  "updated_utc": "2026-12-31T08:18:34.000Z",
+  "count": 21741,
   "items": [
+    {
+      "reported_time": "2026-12-31 08:17:51 UTC",
+      "reported_time_iso": "2026-12-31T08:17:51.000Z",
+      "ip": "27.37.230.101",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Mozi - Indicator that identifies a malware distribution server (payload delivery), conf 50% [tags: telnet]",
+      "tags": [
+        "telnet"
+      ],
+      "confidence_tier": "HIGH"
+    },
     {
       "reported_time": "2026-12-31 08:15:21 UTC",
       "reported_time_iso": "2026-12-31T08:15:21.000Z",
@@ -3677,10 +3688,11 @@
       "reported_time_iso": "2026-12-31T07:21:42.000Z",
       "ip": "161.132.56.21",
       "source": "ThreatFox",
-      "reason": "ThreatFox: XMRIG - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: CoinMiner, CVE-2021-22205]",
+      "reason": "ThreatFox: XMRIG - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: CoinMiner, CVE-2021-22205, Sh]",
       "tags": [
         "CoinMiner",
-        "CVE-2021-22205"
+        "CVE-2021-22205",
+        "Sh"
       ],
       "confidence_tier": "HIGH"
     },
@@ -166917,12 +166929,12 @@
       "reported_time_iso": "2026-12-29T15:08:20.000Z",
       "ip": "117.55.225.125",
       "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown Loader - Indicator that identifies a malware distribution server (payload delivery), conf 92% [tags: BlackfishSecurity, exfil, Shell, shrike]",
+      "reason": "ThreatFox: XMRIG - Indicator that identifies a malware distribution server (payload delivery), conf 92% [tags: BlackfishSecurity, cryptominer, monero, shell-dropper]",
       "tags": [
         "BlackfishSecurity",
-        "exfil",
-        "Shell",
-        "shrike"
+        "cryptominer",
+        "monero",
+        "shell-dropper"
       ],
       "confidence_tier": "HIGH"
     },
@@ -193787,7 +193799,7 @@
       "reported_time_iso": "2026-12-26T12:10:13.000Z",
       "ip": "172.105.64.116",
       "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown Loader - Indicator that identifies a malware distribution server (payload delivery), conf 95% [tags: BlackfishSecurity, iis10_aspnet48, shrike]",
+      "reason": "ThreatFox: Unknown Loader - Indicator that identifies a malware distribution server (payload delivery), conf 94% [tags: BlackfishSecurity, iis10_aspnet48, shrike]",
       "tags": [
         "BlackfishSecurity",
         "iis10_aspnet48",
@@ -194451,7 +194463,7 @@
       "reported_time_iso": "2026-12-26T08:21:45.000Z",
       "ip": "138.124.79.202",
       "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown Loader - Indicator that identifies a malware distribution server (payload delivery), conf 94% [tags: BlackfishSecurity, CVE-2026-146888, mitel-micollab, stage...",
+      "reason": "ThreatFox: Unknown Loader - Indicator that identifies a malware distribution server (payload delivery), conf 94% [tags: BlackfishSecurity, CVE-2018-7600, drupalgeddon2, stage2-s...",
       "tags": [],
       "confidence_tier": "HIGH"
     },
@@ -202929,9 +202941,12 @@
       "reported_time_iso": "2026-12-25T15:12:23.000Z",
       "ip": "193.25.217.88",
       "source": "ThreatFox",
-      "reason": "ThreatFox: Mirai - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Mirai]",
+      "reason": "ThreatFox: Unknown Loader - Indicator that identifies a malware distribution server (payload delivery), conf 95% [tags: BlackfishSecurity, iot_scanner, propagator, router_exploit]",
       "tags": [
-        "Mirai"
+        "BlackfishSecurity",
+        "iot_scanner",
+        "propagator",
+        "router_exploit"
       ],
       "confidence_tier": "HIGH"
     },

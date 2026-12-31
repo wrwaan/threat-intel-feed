@@ -1,13 +1,13 @@
 {
   "type": "bundle",
-  "id": "bundle--4ecff483-b1c4-570e-8c6c-bd0d49a40c3c",
+  "id": "bundle--3889ed19-b32c-5490-82df-ff061e42dd48",
   "objects": [
     {
       "type": "identity",
       "spec_version": "2.1",
       "id": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
       "created": "2026-01-01T00:00:00.000Z",
-      "modified": "2026-12-31T08:17:23.000Z",
+      "modified": "2026-12-31T08:18:34.000Z",
       "name": "Sandy Automated Threat Intelligence Feed",
       "identity_class": "system"
     },
@@ -10514,6 +10514,25 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--1bea03cb-16b4-5405-b5aa-727478c6c6b6",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T08:17:51.000Z",
+      "modified": "2026-12-31T08:17:51.000Z",
+      "name": "Malicious IP 27.37.230.101",
+      "description": "ThreatFox: Mozi - Indicator that identifies a malware distribution server (payload delivery), conf 50% [tags: telnet]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '27.37.230.101']",
+      "valid_from": "2026-12-31T08:17:51.000Z",
+      "labels": [
+        "telnet"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--671d21fa-a384-50b5-a3d2-d7f2070c8fc7",
       "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
       "created": "2026-12-31T08:15:21.000Z",
@@ -17941,7 +17960,7 @@
       "created": "2026-12-31T07:21:42.000Z",
       "modified": "2026-12-31T07:21:42.000Z",
       "name": "Malicious IP 161.132.56.21",
-      "description": "ThreatFox: XMRIG - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: CoinMiner, CVE-2021-22205]",
+      "description": "ThreatFox: XMRIG - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: CoinMiner, CVE-2021-22205, Sh]",
       "indicator_types": [
         "malicious-activity"
       ],
@@ -17950,7 +17969,8 @@
       "valid_from": "2026-12-31T07:21:42.000Z",
       "labels": [
         "CoinMiner",
-        "CVE-2021-22205"
+        "CVE-2021-22205",
+        "Sh"
       ]
     },
     {
@@ -20239,27 +20259,6 @@
       ],
       "pattern_type": "stix",
       "pattern": "[ipv4-addr:value = '149.245.192.170']",
-      "valid_from": "2026-12-31T07:19:59.000Z",
-      "labels": [
-        "AOF",
-        "ARTEX",
-        "validin"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--1ad68a0c-52be-5deb-8ed8-49601a76198f",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T07:19:59.000Z",
-      "modified": "2026-12-31T07:19:59.000Z",
-      "name": "Malicious IP 140.99.151.69",
-      "description": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: AOF, ARTEX, validin]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[ipv4-addr:value = '140.99.151.69']",
       "valid_from": "2026-12-31T07:19:59.000Z",
       "labels": [
         "AOF",
@@ -29953,6 +29952,63 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--cdc7b7d6-a9cd-5f57-a990-1b0c41a08e7e",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T08:18:04.000Z",
+      "modified": "2026-12-31T08:18:04.000Z",
+      "name": "Malicious MD5 d7d2441a52387de2",
+      "description": "MalwareBazaar: Unclassified malware sample (elf, file: na) [tags: elf]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[file:hashes.MD5 = 'd7d2441a52387de2b0646b34a09d7924']",
+      "valid_from": "2026-12-31T08:18:04.000Z",
+      "labels": [
+        "elf"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dcf8f916-e2b6-5729-9fe2-f28a638ccbaf",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T08:18:04.000Z",
+      "modified": "2026-12-31T08:18:04.000Z",
+      "name": "Malicious SHA1 9ad66dd24605370c",
+      "description": "MalwareBazaar: Unclassified malware sample (elf, file: na) [tags: elf]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[file:hashes.'SHA-1' = '9ad66dd24605370c1c06c81e4228ce4f87c6581c']",
+      "valid_from": "2026-12-31T08:18:04.000Z",
+      "labels": [
+        "elf"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d9f0050d-ae67-5d98-94d1-a00c4e836bbb",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T08:18:04.000Z",
+      "modified": "2026-12-31T08:18:04.000Z",
+      "name": "Malicious SHA256 21ac918a0159227b",
+      "description": "MalwareBazaar: Unclassified malware sample (elf, file: na) [tags: elf]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[file:hashes.'SHA-256' = '21ac918a0159227b319561f3005ac1165163c3046e402180ba29462d58b5461d']",
+      "valid_from": "2026-12-31T08:18:04.000Z",
+      "labels": [
+        "elf"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--940a954e-926a-5098-bc9b-4e8ad140232f",
       "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
       "created": "2026-12-31T08:17:03.000Z",
@@ -29964,6 +30020,25 @@
       ],
       "pattern_type": "stix",
       "pattern": "[file:hashes.MD5 = '8a58aed00e1b386c7e5be70ee94eadd0']",
+      "valid_from": "2026-12-31T08:17:03.000Z",
+      "labels": [
+        "elf"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4506f686-aa92-5d5c-9700-041e7a080a9d",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2026-12-31T08:17:03.000Z",
+      "modified": "2026-12-31T08:17:03.000Z",
+      "name": "Malicious SHA1 30d6f233457ff6d2",
+      "description": "MalwareBazaar: Unclassified malware sample (elf, file: m-48129ef299) [tags: elf]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[file:hashes.'SHA-1' = '30d6f233457ff6d2583f7f248cde4cf67fe17b14']",
       "valid_from": "2026-12-31T08:17:03.000Z",
       "labels": [
         "elf"
@@ -36533,63 +36608,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--9f90e740-d1d3-5e46-b359-b83dd4cecc42",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T07:29:47.000Z",
-      "modified": "2026-12-31T07:29:47.000Z",
-      "name": "Malicious SHA256 f9f5dbc5f6b801a6",
-      "description": "MalwareBazaar: Unclassified malware sample (elf, file: bot-arm64) [tags: elf]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.'SHA-256' = 'f9f5dbc5f6b801a64a1297fb2cea5f4f8f05f08cd88c1aa1b97321bd7e956c4d']",
-      "valid_from": "2026-12-31T07:29:47.000Z",
-      "labels": [
-        "elf"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--125a7c66-2a08-5492-8e02-fd2fc46ef429",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T07:29:47.000Z",
-      "modified": "2026-12-31T07:29:47.000Z",
-      "name": "Malicious SHA1 dec23c9bd770c9f3",
-      "description": "MalwareBazaar: Unclassified malware sample (elf, file: bot-arm64) [tags: elf]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.'SHA-1' = 'dec23c9bd770c9f3aa8d83b47d2547052c7c509a']",
-      "valid_from": "2026-12-31T07:29:47.000Z",
-      "labels": [
-        "elf"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--5193c603-6673-523d-87ec-fe5fa6a5725b",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T07:29:47.000Z",
-      "modified": "2026-12-31T07:29:47.000Z",
-      "name": "Malicious MD5 4f46a2419719b52b",
-      "description": "MalwareBazaar: Unclassified malware sample (elf, file: bot-arm64) [tags: elf]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.MD5 = '4f46a2419719b52b59c2b4db9b97edd8']",
-      "valid_from": "2026-12-31T07:29:47.000Z",
-      "labels": [
-        "elf"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--63760b02-5ebf-528c-a9e1-fd2387ff7221",
       "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
       "created": "2026-12-31T07:29:34.000Z",
@@ -39634,25 +39652,6 @@
       "pattern_type": "stix",
       "pattern": "[file:hashes.MD5 = '4656869889de207fcecb3c6c7788e22f']",
       "valid_from": "2026-12-31T06:22:45.000Z",
-      "labels": [
-        "Hybrid Analysis"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--2f976f89-0214-5113-b777-a91938458f40",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2026-12-31T06:22:05.000Z",
-      "modified": "2026-12-31T06:22:05.000Z",
-      "name": "Malicious MD5 c37dec0253f47fad",
-      "description": "Hybrid Analysis: Malware malicious sandbox sample (score 100/100, PE32+ executable for MS Win...)",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.MD5 = 'c37dec0253f47fad28e445c5d051bb10']",
-      "valid_from": "2026-12-31T06:22:05.000Z",
       "labels": [
         "Hybrid Analysis"
       ]
