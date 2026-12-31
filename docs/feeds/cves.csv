@@ -1,4 +1,7 @@
 reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,cisa_kev,known_ransomware,affected_systems,title,source
+2026-12-31T06:30:38.000Z,CVE-2026-162920,45,HIGH,9.8,,,False,False,the,[GHSA CVSS 9.8] Kroki Server before 0.37.1 has an unauthenticated remote command execution vulnerability in the...,GHSA
+2026-12-31T06:30:37.000Z,CVE-2026-52351,40,HIGH,9.3,,,False,False,MyStaff,"[GHSA CVSS 9.3] ILIAS before 9.20, 10 before 10.8 and 11 before 11.1 allows SQL injection in the MyStaff lists....",GHSA
+2026-12-31T06:30:37.000Z,CVE-2026-162918,40,HIGH,,,,False,False,OpenSID,[GHSA CRITICAL] OpenSID before 2607.0.1 exposes the PlaywrightController test-support endpoints (/playwright...,GHSA
 2026-12-31T06:18:18.000Z,CVE-2026-162635,45,HIGH,10.0,,,False,False,See NVD advisory,[NVD CVSS 10.0] A weakness has been identified in Libre Space Foundation upsat-ecss-services up to 616003e52e2ab282054b89c1dfac0b4bd0f96e1b,NVD
 2026-12-31T04:18:04.000Z,CVE-2026-162911,45,HIGH,9.8,,,False,False,MikoPBX,[NVD CVSS 9.8] MikoPBX 2021.1.54 before 2026.12.32 contains a dialplan injection vulnerability that allows unauthenticated attackers to inject Asterisk applications by embedding...,NVD
 2026-12-31T04:18:03.000Z,CVE-2026-162910,40,HIGH,9.0,,,False,False,MikoPBX,[NVD CVSS 9.0] MikoPBX 2026.1.223 before 2026.12.32 contains a stored cross-site scripting vulnerability that allows attackers with SIP extension credentials to inject scripts v...,NVD
@@ -104,13 +107,7 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-12-29T23:18:09.000Z,CVE-2026-161531,45,HIGH,10.0,0.00893,0.614,False,False,TRENDnet TEW-673GRU 1,[NVD CVSS 10.0] A vulnerability was determined in TRENDnet TEW-673GRU 1.00B40,NVD
 2026-12-29T21:32:45.000Z,CVE-2026-89014,50,HIGH,9.8,0.03084,0.885,False,False,and 962C running DrayOS5 firmware,"[GHSA CVSS 9.8] DrayTek VigorAP 805, 905, and 962C running DrayOS5 firmware before 5.1.2 contain an...",GHSA
 2026-12-29T21:32:44.000Z,CVE-2026-89015,50,HIGH,9.8,0.0114,0.6851,False,False,and 962C running DrayOS5 firmware,"[GHSA CVSS 9.8] DrayTek VigorAP 805, 905, and 962C running DrayOS5 firmware before 5.1.2 contain an...",GHSA
-2026-12-29T21:32:42.000Z,CVE-2026-65691,45,HIGH,9.8,0.00983,0.6424,False,False,the,[GHSA CVSS 9.8] Microweber CMS before 2.0.21 contains an unsafe reflection vulnerability in the /api/{all} route...,GHSA
 2026-12-29T21:32:42.000Z,CVE-2026-61522,45,HIGH,9.8,0.00739,0.5633,False,False,its,[GHSA CVSS 9.8] cohere-terrarium through 1.0.1 contains a sandbox escape vulnerability in its Pyodide-based...,GHSA
-2026-12-29T21:32:32.000Z,CVE-2026-161295,30,MEDIUM,8.1,0.00466,0.4163,False,False,See GHSA advisory,[GHSA CVSS 8.1] Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) store a...,GHSA
-2026-12-29T21:32:31.000Z,CVE-2026-126502,45,HIGH,,0.01284,0.7187,False,False,its,[GHSA CRITICAL] The Omada Controller contains an arbitrary code execution vulnerability in its internal cluster...,GHSA
-2026-12-29T21:32:26.000Z,CVE-2026-162081,30,MEDIUM,7.4,0.00282,0.2139,False,False,newClient(),[GHSA CVSS 7.4] CoAI through 4.0.0 contains an improper certificate validation vulnerability in newClient() in...,GHSA
-2026-12-29T21:32:25.000Z,CVE-2026-162078,50,HIGH,9.8,0.01306,0.7229,False,False,TicketService,[GHSA CVSS 9.8] UVdesk core-framework through 1.1.7 contains a path traversal vulnerability in TicketService:...,GHSA
-2026-12-29T21:32:25.000Z,CVE-2026-162076,30,MEDIUM,8.1,0.00946,0.6308,False,False,Rasa,[GHSA CVSS 8.1] Rasa through 3.6.21 contains a path traversal vulnerability in _pull_model_and_fingerprint() in...,GHSA
 2026-12-29T19:25:53.000Z,CVE-2026-162065,50,HIGH,9.8,0.01064,0.6661,False,False,jiuwenswarm,"[NVD CVSS 9.8] jiuwenswarm through 0.2.11 contains a missing authentication vulnerability in the JiuwenBox sandbox server, which listens on all interfaces and skips token checks...",NVD
 2026-12-29T12:19:22.000Z,CVE-2026-157840,45,HIGH,9.8,0.00883,0.6112,False,False,See NVD advisory,"[NVD CVSS 9.8] In the Linux kernel, the following vulnerability has been resolved: ipv4: ignore ICMP errors for IPv6 sockets that never send IPv4 tcp_v4_err() and udp_err() look...",NVD
 2026-12-29T12:19:10.000Z,CVE-2026-157741,45,HIGH,9.8,0.00174,0.0655,False,False,See NVD advisory,"[NVD CVSS 9.8] In the Linux kernel, the following vulnerability has been resolved: xdp: Size zero-copy skbs from the data, not the frame size xdp_build_skb_from_zc() gives the s...",NVD
@@ -499,9 +496,9 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-10-02T00:00:00.000Z,CVE-2026-65761,70,CRITICAL,,0.01004,0.6488,True,False,joomshaper.com - Easy Store extension for Joomla,[VulnCheck KEV] Improper Neutralization of Special Elements used in an SQL Command (2 exploits),VulnCheck KEV
 2026-10-02T00:00:00.000Z,CVE-2026-102490,65,CRITICAL,,0.12304,0.9643,True,False,Zammad GmbH - Zammad,[CISA KEV] Zammad GmbH Zammad Improper Privilege Management Vulnerability,CISA KEV
 2026-10-02T00:00:00.000Z,CVE-2026-102489,75,CRITICAL,,0.55697,0.9909,True,False,Zammad GmbH - Zammad,[CISA KEV] Zammad GmbH Zammad Session Fixation Vulnerability,CISA KEV
-2026-10-01T00:00:00.000Z,CVE-2026-104286,55,HIGH,,,,True,False,Fortinet - FortiMail,[CISA KEV] Fortinet FortiMail Path Traversal Vulnerability,CISA KEV
-2026-09-30T00:00:00.000Z,CVE-2026-76504,55,HIGH,,,,True,False,Cisco - Catalyst SD-WAN Manager,[CISA KEV] Cisco Catalyst SD-WAN Manager Hex Encoding Vulnerability,CISA KEV
-2026-09-29T00:00:00.000Z,CVE-2026-86950,55,HIGH,,,,True,False,Apple - Multiple Products,[CISA KEV] Apple Multiple Products Out-of-Bounds Write Vulnerability,CISA KEV
+2026-10-01T00:00:00.000Z,CVE-2026-104286,70,CRITICAL,,0.48443,0.9893,True,False,Fortinet - FortiMail,[CISA KEV] Fortinet FortiMail Path Traversal Vulnerability,CISA KEV
+2026-09-30T00:00:00.000Z,CVE-2026-76504,75,CRITICAL,,0.63987,0.9927,True,False,Cisco - Catalyst SD-WAN Manager,[CISA KEV] Cisco Catalyst SD-WAN Manager Hex Encoding Vulnerability,CISA KEV
+2026-09-29T00:00:00.000Z,CVE-2026-86950,70,CRITICAL,,0.27372,0.9817,True,False,Apple - Multiple Products,[CISA KEV] Apple Multiple Products Out-of-Bounds Write Vulnerability,CISA KEV
 2026-09-29T00:00:00.000Z,CVE-2026-85520,65,CRITICAL,,,,True,False,MyPresta - Google Merchant Center Feed,[VulnCheck KEV] External Control of File Name or Path (1 exploits),VulnCheck KEV
 2026-09-27T00:00:00.000Z,CVE-2026-88772,55,HIGH,,,,True,False,Citrix - NetScaler,[CISA KEV] Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability,CISA KEV
 2026-09-27T00:00:00.000Z,CVE-2026-88771,55,HIGH,,,,True,False,Citrix - NetScaler,[CISA KEV] Citrix NetScaler Improper Input Validation Vulnerability,CISA KEV
