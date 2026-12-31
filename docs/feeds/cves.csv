@@ -1,4 +1,6 @@
 reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,cisa_kev,known_ransomware,affected_systems,title,source
+2026-12-31T04:18:04.000Z,CVE-2026-162911,45,HIGH,9.8,,,False,False,MikoPBX,[NVD CVSS 9.8] MikoPBX 2021.1.54 before 2026.12.32 contains a dialplan injection vulnerability that allows unauthenticated attackers to inject Asterisk applications by embedding...,NVD
+2026-12-31T04:18:03.000Z,CVE-2026-162910,40,HIGH,9.0,,,False,False,MikoPBX,[NVD CVSS 9.0] MikoPBX 2026.1.223 before 2026.12.32 contains a stored cross-site scripting vulnerability that allows attackers with SIP extension credentials to inject scripts v...,NVD
 2026-12-31T03:30:54.000Z,CVE-2026-162901,30,MEDIUM,8.1,,,False,False,Dolibarr ERP CRM 18.0.0,[GHSA CVSS 8.1] Dolibarr ERP CRM 18.0.0 through 24.0.4 contains an authentication bypass vulnerability in...,GHSA
 2026-12-31T03:30:53.000Z,CVE-2026-162900,30,MEDIUM,8.1,,,False,False,GitHub,[GHSA CVSS 8.1] Gately 0.3.0 before 0.8.3 contains an authentication bypass vulnerability in GitHub sign-in that...,GHSA
 2026-12-31T03:30:50.000Z,CVE-2026-162892,30,MEDIUM,7.4,,,False,False,Itsaplan,[GHSA CVSS 7.4] Itsaplan through 2.2.0 contains an improper restriction of excessive authentication attempts...,GHSA
@@ -117,6 +119,8 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-12-29T00:00:00.000Z,CVE-2026-161211,75,CRITICAL,,0.06258,0.9396,True,False,Validator - Nu.Validator,[CISA KEV] Validator Nu.Validator Improper Control of Generation of Code Vulnerability,CISA KEV
 2026-12-29T00:00:00.000Z,CVE-2026-149358,65,CRITICAL,,,,True,False,CAREL - boss Supervisors,[CISA KEV] CAREL boss Supervisors Use of Weak Credentials Vulnerability,CISA KEV
 2026-12-29T00:00:00.000Z,CVE-2020-15175,85,CRITICAL,,0.69753,0.994,True,False,GLPI Project / Teclib - GLPI,[CISA KEV] Teclib GLPI Files or Directories Accessible to External Parties Vulnerability,CISA KEV
+2026-12-28T23:18:34.000Z,CVE-2026-161290,30,MEDIUM,7.4,0.00378,0.3323,False,False,digitalbazaar forge,"[NVD CVSS 7.4] Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript",NVD
+2026-12-28T23:18:34.000Z,CVE-2026-161288,30,MEDIUM,7.4,0.00482,0.4284,False,False,digitalbazaar forge,"[NVD CVSS 7.4] Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript",NVD
 2026-12-28T22:19:27.000Z,CVE-2026-160777,50,HIGH,9.8,0.01446,0.7493,False,False,HaloPSA,"[NVD CVSS 9.8] HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slac...",NVD
 2026-12-28T00:00:00.000Z,CVE-2026-6072,65,CRITICAL,,0.00493,0.4365,True,False,oliverpos - Oliver POS - A WooCommerce Point of Sale (POS),[VulnCheck KEV] oliverpos oliver_pos Authorization Bypass Through User-Controlled Key,VulnCheck KEV
 2026-12-28T00:00:00.000Z,CVE-2026-155261,70,CRITICAL,,0.01601,0.7734,True,False,Rocket Software - Rocket Terminal Emulator,[CISA KEV] Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability,CISA KEV
@@ -495,10 +499,10 @@ reported_time_iso,cve_id,priority_score,priority_tier,cvss,epss,epss_percentile,
 2026-10-02T00:00:00.000Z,CVE-2026-102490,65,CRITICAL,,0.12304,0.9643,True,False,Zammad GmbH - Zammad,[CISA KEV] Zammad GmbH Zammad Improper Privilege Management Vulnerability,CISA KEV
 2026-10-02T00:00:00.000Z,CVE-2026-102489,75,CRITICAL,,0.55697,0.9909,True,False,Zammad GmbH - Zammad,[CISA KEV] Zammad GmbH Zammad Session Fixation Vulnerability,CISA KEV
 2026-10-01T00:00:00.000Z,CVE-2026-104286,70,CRITICAL,,0.48443,0.9893,True,False,Fortinet - FortiMail,[CISA KEV] Fortinet FortiMail Path Traversal Vulnerability,CISA KEV
-2026-09-30T00:00:00.000Z,CVE-2026-76504,75,CRITICAL,,0.63987,0.9927,True,False,Cisco - Catalyst SD-WAN Manager,[CISA KEV] Cisco Catalyst SD-WAN Manager Hex Encoding Vulnerability,CISA KEV
-2026-09-29T00:00:00.000Z,CVE-2026-86950,70,CRITICAL,,0.27372,0.9817,True,False,Apple - Multiple Products,[CISA KEV] Apple Multiple Products Out-of-Bounds Write Vulnerability,CISA KEV
-2026-09-29T00:00:00.000Z,CVE-2026-85520,65,CRITICAL,,0.00991,0.6447,True,False,MyPresta - Google Merchant Center Feed,[VulnCheck KEV] External Control of File Name or Path (1 exploits),VulnCheck KEV
-2026-09-27T00:00:00.000Z,CVE-2026-88772,75,CRITICAL,,0.80799,0.9964,True,False,Citrix - NetScaler,[CISA KEV] Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability,CISA KEV
+2026-09-30T00:00:00.000Z,CVE-2026-76504,55,HIGH,,,,True,False,Cisco - Catalyst SD-WAN Manager,[CISA KEV] Cisco Catalyst SD-WAN Manager Hex Encoding Vulnerability,CISA KEV
+2026-09-29T00:00:00.000Z,CVE-2026-86950,55,HIGH,,,,True,False,Apple - Multiple Products,[CISA KEV] Apple Multiple Products Out-of-Bounds Write Vulnerability,CISA KEV
+2026-09-29T00:00:00.000Z,CVE-2026-85520,65,CRITICAL,,,,True,False,MyPresta - Google Merchant Center Feed,[VulnCheck KEV] External Control of File Name or Path (1 exploits),VulnCheck KEV
+2026-09-27T00:00:00.000Z,CVE-2026-88772,55,HIGH,,,,True,False,Citrix - NetScaler,[CISA KEV] Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability,CISA KEV
 2026-09-27T00:00:00.000Z,CVE-2026-88771,55,HIGH,,,,True,False,Citrix - NetScaler,[CISA KEV] Citrix NetScaler Improper Input Validation Vulnerability,CISA KEV
 2026-09-25T00:00:00.000Z,CVE-2026-93622,55,HIGH,,,,True,False,NicolasKulka - WPS Limit Login,[VulnCheck KEV] nicolaskulka wps_limit_login Improper Neutralization of Input During Web Page Generation,VulnCheck KEV
 2026-09-25T00:00:00.000Z,CVE-2026-93399,65,CRITICAL,,,,True,False,ladela - Online Scheduling and Appointment Booking System - Bookly,[VulnCheck KEV] booking-wp-plugin bookly Authorization Bypass Through User-Controlled Key (2 exploits),VulnCheck KEV
