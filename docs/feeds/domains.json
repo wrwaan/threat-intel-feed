@@ -1,7 +1,58 @@
 {
-  "updated_utc": "2026-12-31T02:30:45.000Z",
-  "count": 6129,
+  "updated_utc": "2026-12-31T03:00:53.000Z",
+  "count": 6133,
   "items": [
+    {
+      "reported_time": "2026-12-31 02:57:12 UTC",
+      "reported_time_iso": "2026-12-31T02:57:12.000Z",
+      "domain": "gate-01b23572.cf-8u2l2e5r.workers.dev",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: drainer, WalletDrainer]",
+      "tags": [
+        "drainer",
+        "WalletDrainer"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-31 02:46:50 UTC",
+      "reported_time_iso": "2026-12-31T02:46:50.000Z",
+      "domain": "blog.harufeed.org",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Cobalt Strike - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: CobaltStrike, drb-ra, modat]",
+      "tags": [
+        "CobaltStrike",
+        "drb-ra",
+        "modat"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-31 02:38:55 UTC",
+      "reported_time_iso": "2026-12-31T02:38:55.000Z",
+      "domain": "a19stcs5.nonajewelries.com",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake, mac-0x68dc, macOS]",
+      "tags": [
+        "ClearFake",
+        "mac-0x68dc",
+        "macOS"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-31 02:30:53 UTC",
+      "reported_time_iso": "2026-12-31T02:30:53.000Z",
+      "domain": "fp89ats9.pierschristian.co.uk",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: ClearFake, mac-0x236d, macOS]",
+      "tags": [
+        "ClearFake",
+        "mac-0x236d",
+        "macOS"
+      ],
+      "confidence_tier": "HIGH"
+    },
     {
       "reported_time": "2026-12-31 02:29:22 UTC",
       "reported_time_iso": "2026-12-31T02:29:22.000Z",
