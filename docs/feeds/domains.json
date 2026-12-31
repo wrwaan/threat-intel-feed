@@ -1,7 +1,55 @@
 {
-  "updated_utc": "2026-12-31T08:01:01.000Z",
-  "count": 5972,
+  "updated_utc": "2026-12-31T08:17:23.000Z",
+  "count": 5980,
   "items": [
+    {
+      "reported_time": "2026-12-31 08:16:01 UTC",
+      "reported_time_iso": "2026-12-31T08:16:01.000Z",
+      "domain": "stellarscriptinsight.top",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: 31December2026, ClearFake, Commandline, macOS]",
+      "tags": [
+        "31December2026",
+        "ClearFake",
+        "Commandline",
+        "macOS"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-31 08:15:49 UTC",
+      "reported_time_iso": "2026-12-31T08:15:49.000Z",
+      "domain": "travelinfobase.top",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: ClearFake - Indicator that identifies a malware distribution server (payload delivery), conf 100% [tags: 31December2026, ClearFake, Commandline, macOS]",
+      "tags": [
+        "31December2026",
+        "ClearFake",
+        "Commandline",
+        "macOS"
+      ],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-31 08:15:18 UTC",
+      "reported_time_iso": "2026-12-31T08:15:18.000Z",
+      "domain": "pub-6c2d5071c82b4a42b5b192184ea2d562.r2.dev",
+      "source": "URLhaus",
+      "reason": "URLhaus: malware_download (online)",
+      "tags": [],
+      "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-31 08:05:34 UTC",
+      "reported_time_iso": "2026-12-31T08:05:34.000Z",
+      "domain": "ou.burneo189.org",
+      "source": "ThreatFox",
+      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
+      "tags": [
+        "Vidar"
+      ],
+      "confidence_tier": "HIGH"
+    },
     {
       "reported_time": "2026-12-31 08:00:44 UTC",
       "reported_time_iso": "2026-12-31T08:00:44.000Z",
@@ -241,12 +289,12 @@
       "reported_time_iso": "2026-12-31T07:32:17.000Z",
       "domain": "advlkfrelght.com",
       "source": "URLhaus",
-      "reason": "URLhaus: malware_download (online) [tags: Arechclient2, exe]",
+      "reason": "URLhaus: malware_download (offline) [tags: Arechclient2, exe]",
       "tags": [
         "Arechclient2",
         "exe"
       ],
-      "confidence_tier": "HIGH"
+      "confidence_tier": "MEDIUM"
     },
     {
       "reported_time": "2026-12-31 07:32:16 UTC",
@@ -1250,6 +1298,69 @@
         "Vidar"
       ],
       "confidence_tier": "HIGH"
+    },
+    {
+      "reported_time": "2026-12-31 07:04:28 UTC",
+      "reported_time_iso": "2026-12-31T07:04:28.000Z",
+      "domain": "tee.twinty27.christmas",
+      "source": "AlienVault OTX",
+      "reason": "AlienVault OTX: ClearFake Ninety Minutes of Silence, Then a Hidden Browser",
+      "tags": [],
+      "confidence_tier": "MEDIUM"
+    },
+    {
+      "reported_time": "2026-12-31 07:04:28 UTC",
+      "reported_time_iso": "2026-12-31T07:04:28.000Z",
+      "domain": "swiftnodehm.top",
+      "source": "AlienVault OTX",
+      "reason": "AlienVault OTX: ClearFake Ninety Minutes of Silence, Then a Hidden Browser",
+      "tags": [],
+      "confidence_tier": "MEDIUM"
+    },
+    {
+      "reported_time": "2026-12-31 07:04:28 UTC",
+      "reported_time_iso": "2026-12-31T07:04:28.000Z",
+      "domain": "lance.danfcrowed.skin",
+      "source": "AlienVault OTX",
+      "reason": "AlienVault OTX: ClearFake Ninety Minutes of Silence, Then a Hidden Browser",
+      "tags": [],
+      "confidence_tier": "MEDIUM"
+    },
+    {
+      "reported_time": "2026-12-31 07:04:28 UTC",
+      "reported_time_iso": "2026-12-31T07:04:28.000Z",
+      "domain": "johnb.semsdraw.lat",
+      "source": "AlienVault OTX",
+      "reason": "AlienVault OTX: ClearFake Ninety Minutes of Silence, Then a Hidden Browser",
+      "tags": [],
+      "confidence_tier": "MEDIUM"
+    },
+    {
+      "reported_time": "2026-12-31 07:04:28 UTC",
+      "reported_time_iso": "2026-12-31T07:04:28.000Z",
+      "domain": "ipv4.cgroupset.cfd",
+      "source": "AlienVault OTX",
+      "reason": "AlienVault OTX: ClearFake Ninety Minutes of Silence, Then a Hidden Browser",
+      "tags": [],
+      "confidence_tier": "MEDIUM"
+    },
+    {
+      "reported_time": "2026-12-31 07:04:28 UTC",
+      "reported_time_iso": "2026-12-31T07:04:28.000Z",
+      "domain": "bbs.hostrack.in.net",
+      "source": "AlienVault OTX",
+      "reason": "AlienVault OTX: ClearFake Ninety Minutes of Silence, Then a Hidden Browser",
+      "tags": [],
+      "confidence_tier": "MEDIUM"
+    },
+    {
+      "reported_time": "2026-12-31 07:04:28 UTC",
+      "reported_time_iso": "2026-12-31T07:04:28.000Z",
+      "domain": "2d55c3b100434bef9895c75f56c01582.satalink.click",
+      "source": "AlienVault OTX",
+      "reason": "AlienVault OTX: ClearFake Ninety Minutes of Silence, Then a Hidden Browser",
+      "tags": [],
+      "confidence_tier": "MEDIUM"
     },
     {
       "reported_time": "2026-12-31 07:01:25 UTC",
@@ -29742,7 +29853,7 @@
       "reported_time_iso": "2026-12-29T08:26:26.000Z",
       "domain": "push.shortad.net",
       "source": "ThreatFox",
-      "reason": "ThreatFox: Unknown malware - Indicator that identifies a malware distribution server (payload delivery), conf 75% [tags: Downloader, Node.js, persistence]",
+      "reason": "ThreatFox: Unknown malware - Indicator that identifies a botnet command&control server (C&C), conf 75% [tags: Downloader, Node.js, persistence]",
       "tags": [
         "Downloader",
         "Node.js",
@@ -64979,39 +65090,6 @@
         "ClearFake",
         "Commandline",
         "macOS"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-24 08:05:35 UTC",
-      "reported_time_iso": "2026-12-24T08:05:35.000Z",
-      "domain": "lf.borong4dlink.org",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
-      "tags": [
-        "Vidar"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-24 08:05:35 UTC",
-      "reported_time_iso": "2026-12-24T08:05:35.000Z",
-      "domain": "borong4dlink.org",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
-      "tags": [
-        "Vidar"
-      ],
-      "confidence_tier": "HIGH"
-    },
-    {
-      "reported_time": "2026-12-24 08:05:34 UTC",
-      "reported_time_iso": "2026-12-24T08:05:34.000Z",
-      "domain": "t.prg07.net",
-      "source": "ThreatFox",
-      "reason": "ThreatFox: Vidar - Indicator that identifies a botnet command&control server (C&C), conf 100% [tags: Vidar]",
-      "tags": [
-        "Vidar"
       ],
       "confidence_tier": "HIGH"
     },
