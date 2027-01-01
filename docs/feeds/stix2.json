@@ -1,13 +1,13 @@
 {
   "type": "bundle",
-  "id": "bundle--74bb7ada-ca83-5d33-a45f-bf3781916e19",
+  "id": "bundle--2ff7e18f-35ec-5497-8a4b-de2b6199d646",
   "objects": [
     {
       "type": "identity",
       "spec_version": "2.1",
       "id": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
       "created": "2026-01-01T00:00:00.000Z",
-      "modified": "2027-01-01T23:15:52.000Z",
+      "modified": "2027-01-01T23:17:03.000Z",
       "name": "Sandy Automated Threat Intelligence Feed",
       "identity_class": "system"
     },
@@ -29514,12 +29514,118 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--b65bb900-f49e-5a38-86f7-74088315dac4",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2027-01-01T23:16:50.000Z",
+      "modified": "2027-01-01T23:16:50.000Z",
+      "name": "Malicious SHA256 864b4ba3b7da157e",
+      "description": "MalwareBazaar: Unclassified malware sample (apk, file: 864b4ba3b7da157e1b7d8baeb39f51db4af5a60141ad7e7971074510acd762ab.apk) [tags: apk, GhostBatRAT]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[file:hashes.'SHA-256' = '864b4ba3b7da157e1b7d8baeb39f51db4af5a60141ad7e7971074510acd762ab']",
+      "valid_from": "2027-01-01T23:16:50.000Z",
+      "labels": [
+        "apk",
+        "GhostBatRAT"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c5ed1551-1d8c-5547-a73c-45d5d03e6a4c",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2027-01-01T23:16:50.000Z",
+      "modified": "2027-01-01T23:16:50.000Z",
+      "name": "Malicious MD5 3081c128645ab846",
+      "description": "MalwareBazaar: Unclassified malware sample (apk, file: 864b4ba3b7da157e1b7d8baeb39f51db4af5a60141ad7e7971074510acd762ab.apk) [tags: apk, GhostBatRAT]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[file:hashes.MD5 = '3081c128645ab84612bc07d0fceb5445']",
+      "valid_from": "2027-01-01T23:16:50.000Z",
+      "labels": [
+        "apk",
+        "GhostBatRAT"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--acb5d2ef-4861-5570-be41-5741a170c050",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2027-01-01T23:16:22.000Z",
+      "modified": "2027-01-01T23:16:22.000Z",
+      "name": "Malicious SHA1 ab0b7294e2e932ac",
+      "description": "MalwareBazaar: Unclassified malware sample (elf, file: 499c646c30d17520ea51a5cd39258dfd645bae4b32fda0089bd334c7fe06fc43) [tags: arm, elf, honeypot, telnet]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[file:hashes.'SHA-1' = 'ab0b7294e2e932acdd16a4ac20e23bc457fb0713']",
+      "valid_from": "2027-01-01T23:16:22.000Z",
+      "labels": [
+        "arm",
+        "elf",
+        "honeypot",
+        "telnet"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6222dbd1-7ea9-5326-ac2b-d9d358e80a37",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2027-01-01T23:16:22.000Z",
+      "modified": "2027-01-01T23:16:22.000Z",
+      "name": "Malicious MD5 4e466abb411eb378",
+      "description": "MalwareBazaar: Unclassified malware sample (elf, file: 499c646c30d17520ea51a5cd39258dfd645bae4b32fda0089bd334c7fe06fc43) [tags: arm, elf, honeypot, telnet]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[file:hashes.MD5 = '4e466abb411eb378cbb438821cd5a84f']",
+      "valid_from": "2027-01-01T23:16:22.000Z",
+      "labels": [
+        "arm",
+        "elf",
+        "honeypot",
+        "telnet"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e406ff51-975b-57be-97a3-f2f503e2667d",
+      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
+      "created": "2027-01-01T23:16:22.000Z",
+      "modified": "2027-01-01T23:16:22.000Z",
+      "name": "Malicious SHA256 499c646c30d17520",
+      "description": "MalwareBazaar: Unclassified malware sample (elf, file: 499c646c30d17520ea51a5cd39258dfd645bae4b32fda0089bd334c7fe06fc43) [tags: arm, elf, honeypot, telnet]",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern_type": "stix",
+      "pattern": "[file:hashes.'SHA-256' = '499c646c30d17520ea51a5cd39258dfd645bae4b32fda0089bd334c7fe06fc43']",
+      "valid_from": "2027-01-01T23:16:22.000Z",
+      "labels": [
+        "arm",
+        "elf",
+        "honeypot",
+        "telnet"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--9ac07a4f-d457-5d6e-a1db-0f7d84522353",
       "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
       "created": "2027-01-01T23:14:53.000Z",
       "modified": "2027-01-01T23:14:53.000Z",
       "name": "Malicious SHA1 e7e3db12c1870487",
-      "description": "MalwareBazaar: Unclassified malware sample (elf, file: MOTH.x86_64) [tags: cowrie, elf, honeypot]",
+      "description": "MalwareBazaar: Mirai malware sample (elf, file: MOTH.x86_64) [tags: cowrie, elf, honeypot, Mirai]",
       "indicator_types": [
         "malicious-activity"
       ],
@@ -29529,7 +29635,8 @@
       "labels": [
         "cowrie",
         "elf",
-        "honeypot"
+        "honeypot",
+        "Mirai"
       ]
     },
     {
@@ -29540,7 +29647,7 @@
       "created": "2027-01-01T23:14:53.000Z",
       "modified": "2027-01-01T23:14:53.000Z",
       "name": "Malicious SHA256 a67ca14e7486047a",
-      "description": "MalwareBazaar: Unclassified malware sample (elf, file: MOTH.x86_64) [tags: cowrie, elf, honeypot]",
+      "description": "MalwareBazaar: Mirai malware sample (elf, file: MOTH.x86_64) [tags: cowrie, elf, honeypot, Mirai]",
       "indicator_types": [
         "malicious-activity"
       ],
@@ -29550,7 +29657,8 @@
       "labels": [
         "cowrie",
         "elf",
-        "honeypot"
+        "honeypot",
+        "Mirai"
       ]
     },
     {
@@ -29561,7 +29669,7 @@
       "created": "2027-01-01T23:14:53.000Z",
       "modified": "2027-01-01T23:14:53.000Z",
       "name": "Malicious MD5 4689d41e5445c28e",
-      "description": "MalwareBazaar: Unclassified malware sample (elf, file: MOTH.x86_64) [tags: cowrie, elf, honeypot]",
+      "description": "MalwareBazaar: Mirai malware sample (elf, file: MOTH.x86_64) [tags: cowrie, elf, honeypot, Mirai]",
       "indicator_types": [
         "malicious-activity"
       ],
@@ -29571,7 +29679,8 @@
       "labels": [
         "cowrie",
         "elf",
-        "honeypot"
+        "honeypot",
+        "Mirai"
       ]
     },
     {
@@ -39522,111 +39631,6 @@
       "pattern_type": "stix",
       "pattern": "[file:hashes.'SHA-256' = 'e9417d16c0a8ec6038ade032257ee50761487db854806a3117299024fefbdc32']",
       "valid_from": "2027-01-01T21:06:07.000Z",
-      "labels": [
-        "elf",
-        "Mirai",
-        "Torii"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--5f150d5b-035b-5d4c-9865-d1b33e7da3fb",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2027-01-01T21:06:07.000Z",
-      "modified": "2027-01-01T21:06:07.000Z",
-      "name": "Malicious MD5 b7da785633ae6f45",
-      "description": "MalwareBazaar: Mirai malware sample (elf, file: arm7) [tags: elf, Mirai, Torii]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.MD5 = 'b7da785633ae6f459f24f9e35ca514be']",
-      "valid_from": "2027-01-01T21:06:07.000Z",
-      "labels": [
-        "elf",
-        "Mirai",
-        "Torii"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--bc1e369b-464c-5cf8-985c-5aaf20800d40",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2027-01-01T21:05:21.000Z",
-      "modified": "2027-01-01T21:05:21.000Z",
-      "name": "Malicious SHA256 7c47707b638d492e",
-      "description": "MalwareBazaar: Mirai malware sample (elf, file: nklmips) [tags: elf, Mirai, Torii]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.'SHA-256' = '7c47707b638d492e379a942407ec9097b6e58da5a5d414eeb88484608fed900c']",
-      "valid_from": "2027-01-01T21:05:21.000Z",
-      "labels": [
-        "elf",
-        "Mirai",
-        "Torii"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--77447e57-9d1b-59b9-96e7-1e126250c79b",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2027-01-01T21:05:21.000Z",
-      "modified": "2027-01-01T21:05:21.000Z",
-      "name": "Malicious SHA1 2327d068d4983d05",
-      "description": "MalwareBazaar: Mirai malware sample (elf, file: nklmips) [tags: elf, Mirai, Torii]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.'SHA-1' = '2327d068d4983d0550d773806e671e840103213e']",
-      "valid_from": "2027-01-01T21:05:21.000Z",
-      "labels": [
-        "elf",
-        "Mirai",
-        "Torii"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--c6b26869-0e79-5305-bac3-1273682c0ffe",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2027-01-01T21:05:21.000Z",
-      "modified": "2027-01-01T21:05:21.000Z",
-      "name": "Malicious MD5 02bcd1f0a1b4c433",
-      "description": "MalwareBazaar: Mirai malware sample (elf, file: nklmips) [tags: elf, Mirai, Torii]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.MD5 = '02bcd1f0a1b4c43331e058c60acc6881']",
-      "valid_from": "2027-01-01T21:05:21.000Z",
-      "labels": [
-        "elf",
-        "Mirai",
-        "Torii"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--a44d3dfa-1f04-56e2-b5f1-0ce2acd386ec",
-      "created_by_ref": "identity--8e04f784-68ce-5804-b4c3-f086e07786c8",
-      "created": "2027-01-01T21:05:18.000Z",
-      "modified": "2027-01-01T21:05:18.000Z",
-      "name": "Malicious SHA1 e4b62019b5190e77",
-      "description": "MalwareBazaar: Mirai malware sample (elf, file: nabx86) [tags: elf, Mirai, Torii]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern_type": "stix",
-      "pattern": "[file:hashes.'SHA-1' = 'e4b62019b5190e77688f2f81408e89685416ce8a']",
-      "valid_from": "2027-01-01T21:05:18.000Z",
       "labels": [
         "elf",
         "Mirai",
