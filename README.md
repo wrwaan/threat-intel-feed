@@ -249,3 +249,25 @@ security and research only. See `LICENSE`.
 
 Sandy — threat-intel automation & infrastructure. Issues and feed-format
 suggestions welcome.
+
+---
+
+## End-to-End First-Party Detection Architecture
+
+In addition to aggregating public and authenticated CTI feeds, this pipeline ingests first-party attacker telemetry from a hardened, network-isolated **Cowrie SSH/Telnet honeypot** (`scripts/ioc_cowrie_source.py`, 7-day TTL, CDN safelist, and own-IP allowlist).
+
+```mermaid
+flowchart LR
+  A["Cowrie SSH/Telnet Honeypot"] -->|cowrie.json| B["ioc_cowrie_source.py (7d TTL)"]
+  C["20+ Public & Auth CTI Feeds"] --> D["Enricher & Prioritizer"]
+  B --> D
+  D --> E["STIX 2.1 / JSON / CSV / EDL"]
+  E --> F["GitHub Pages Dashboard"]
+  E --> G["DNS Sinkhole Blocklist"]
+  A -->|wazuh-agent| H["Wazuh SIEM Rules (100500-100506)"]
+  G -->|DNS telemetry| H
+  H -->|L8+ alerts, 24h dedup| I["SOC Telegram Alerting"]
+```
+
+- **First-party telemetry endpoint:** [`/feeds/cowrie_summary.json`](./docs/feeds/cowrie_summary.json) (aggregated counts, top usernames/commands, zero internal IPs).
+- **Extractor:** `scripts/ioc_cowrie_source.py` (includes `--self-test` unit verification).

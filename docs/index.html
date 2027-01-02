@@ -85,12 +85,13 @@ footer{margin-top:20px;color:var(--muted);font-size:12px;text-align:center}
     <button class="tab" data-tab="ips">Malicious IPs</button>
     <button class="tab" data-tab="hashes">File Hashes</button>
     <button class="tab" data-tab="domains">Malicious Domains</button>
+    <button class="tab" data-tab="honeypot">Honeypot</button>
     <button class="tab" data-tab="feeds">Feeds &amp; Integration</button>
   </nav>
 
   <div id="controls" class="bar"></div>
   <div id="view"></div>
-  <footer>Automated CTI Aggregator &mdash; Sources: CISA KEV, VulnCheck KEV, NVD, GHSA, FIRST EPSS, ThreatFox, URLhaus, MalwareBazaar, Feodo Tracker, AbuseIPDB, CrowdSec CTI, Maltiverse, Hybrid Analysis, OTX, OpenPhish, Phishing Army, Emerging Threats, CINS Army, Blocklist.de, DigitalSide Threat-Intel</footer>
+  <footer>Automated CTI Aggregator &mdash; Sources: CISA KEV, VulnCheck KEV, NVD, GHSA, FIRST EPSS, ThreatFox, URLhaus, MalwareBazaar, Feodo Tracker, AbuseIPDB, CrowdSec CTI, Maltiverse, Hybrid Analysis, OTX, OpenPhish, Phishing Army, Emerging Threats, CINS Army, Blocklist.de, DigitalSide Threat-Intel, Cowrie First-Party Honeypot</footer>
 </div>
 <script>
 const S = {tab:'cves', q:'', filter:'ALL', sort:'newest', page:1, per:50, summary:null, data:{}};
@@ -105,6 +106,10 @@ const badgeTier = t => {
 async function loadSummary() {
   const r = await fetch('./feeds/summary.json', {cache:'no-store'});
   S.summary = await r.json();
+  try {
+    const cr = await fetch('./feeds/cowrie_summary.json', {cache:'no-store'});
+    S.cowrie = cr.ok ? await cr.json() : null;
+  } catch (_) { S.cowrie = null; }
   const c = S.summary.counts || {}, p = S.summary.priority_summary || {};
   document.getElementById('updated').textContent = 'Updated: ' + (S.summary.updated_utc || 'n/a');
   document.getElementById('kpis').innerHTML = [
@@ -112,12 +117,13 @@ async function loadSummary() {
     ['Malicious IPs', fmt(c.ips), `${fmt(p.ips_high)} High-Confidence &middot; 30d TTL`],
     ['File Hashes', fmt(c.hashes), `${fmt(c.hashes_sha256)} SHA-256 &middot; ${fmt(c.hashes_md5)} MD5`],
     ['Malicious Domains', fmt(c.domains_total), `${fmt(p.domains_high)} High-Confidence &middot; 30d TTL`],
-    ['STIX 2.1 Objects', fmt(c.stix2_objects), `${fmt(c.cves_epss_enriched)} CVEs EPSS-enriched`]
+    ['STIX 2.1 Objects', fmt(c.stix2_objects), `${fmt(c.cves_epss_enriched)} CVEs EPSS-enriched`],
+    ['Honeypot (7d)', S.cowrie ? fmt(S.cowrie.qualified_ips) : '0', S.cowrie ? `${fmt(S.cowrie.total_events)} events &middot; ${fmt(S.cowrie.hashes)} payloads` : 'Sensor active']
   ].map(([l,v,m]) => `<div class="kpi"><div class="lbl">${l}</div><div class="val">${v}</div><div class="meta">${m}</div></div>`).join('');
 }
 
 async function ensureData(tab) {
-  if (tab === 'feeds' || S.data[tab]) return;
+  if (tab === 'feeds' || tab === 'honeypot' || S.data[tab]) return;
   document.getElementById('view').innerHTML = '<div class="panel">Loading ' + esc(tab) + '...</div>';
   const r = await fetch(`./feeds/${tab}.json`, {cache:'no-store'});
   const j = await r.json();
@@ -126,7 +132,7 @@ async function ensureData(tab) {
 
 function renderControls() {
   const ctrl = document.getElementById('controls');
-  if (S.tab === 'feeds') { ctrl.style.display = 'none'; return; }
+  if (S.tab === 'feeds' || S.tab === 'honeypot') { ctrl.style.display = 'none'; return; }
   ctrl.style.display = 'flex';
   const filters = {
     cves: [['ALL','All'],['CRITICAL','CRITICAL'],['KEV','KEV'],['RANSOM','Ransomware']],
@@ -163,8 +169,39 @@ curl -sL ${esc(base)}/feeds/cves_top_priority.json | jq '.items[:3]'</pre>
   </div>`;
 }
 
+
+function renderHoneypotTab() {
+  const c = S.cowrie || {total_events:0, unique_public_ips:0, qualified_ips:0, domains:0, hashes:0, ttl_days:7, min_failed_logins:3, top_usernames:[], top_commands:[], last_updated:'n/a'};
+  const users = (c.top_usernames || []).length
+    ? c.top_usernames.map(([u,n]) => `<div class="feed-row"><span class="mono">${esc(u)}</span><span class="badge b-low">${fmt(n)}</span></div>`).join('')
+    : '<div class="meta">No login attempts captured yet (sensor active).</div>';
+  const cmds = (c.top_commands || []).length
+    ? c.top_commands.map(([cmd,n]) => `<div class="feed-row"><span class="mono">${esc(cmd)}</span><span class="badge b-med">${fmt(n)}</span></div>`).join('')
+    : '<div class="meta">No post-auth commands captured yet.</div>';
+  document.getElementById('view').innerHTML = `<div class="grid2">
+    <div class="panel">
+      <h3>Cowrie First-Party Honeypot Sensor</h3>
+      <div class="meta" style="margin-bottom:10px">SSH/Telnet sensor feeding automated IOC enrichment (${fmt(c.ttl_days || 7)}-day TTL, threshold &ge;${fmt(c.min_failed_logins || 3)} failed logins or any command/payload).</div>
+      <div class="feed-row"><span>Last Updated</span><span class="mono">${esc(c.last_updated || 'n/a')}</span></div>
+      <div class="feed-row"><span>Total Events (7d)</span><span class="mono">${fmt(c.total_events)}</span></div>
+      <div class="feed-row"><span>Unique Public IPs</span><span class="mono">${fmt(c.unique_public_ips)}</span></div>
+      <div class="feed-row"><span>Qualified Malicious IPs</span><span class="mono">${fmt(c.qualified_ips)}</span></div>
+      <div class="feed-row"><span>Payload Delivery Domains</span><span class="mono">${fmt(c.domains)}</span></div>
+      <div class="feed-row"><span>Captured SHA-256 Payloads</span><span class="mono">${fmt(c.hashes)}</span></div>
+      <div style="margin-top:10px"><a class="btn" href="./feeds/cowrie_summary.json" target="_blank">cowrie_summary.json</a></div>
+    </div>
+    <div class="panel">
+      <h3>Top Attempted Usernames</h3>
+      ${users}
+      <h3 style="margin-top:14px">Top Executed Commands</h3>
+      ${cmds}
+    </div>
+  </div>`;
+}
+
 function renderView() {
   if (S.tab === 'feeds') return renderFeedsTab();
+  if (S.tab === 'honeypot') return renderHoneypotTab();
   const legend = (S.tab === 'cves')
     ? '<div style="font-size:12px;color:var(--muted);margin:0 0 8px 2px">RBVM Risk Score (0-100): KEV +40 &middot; Ransomware +15 &middot; Public Exploits +10 &middot; CVSS/Impact +10-35 &middot; EPSS +5-20 &middot; Recency +5-10 &mdash; CRITICAL &ge; 65 &middot; HIGH 40-64 &middot; MEDIUM &lt; 40</div>'
     : '';
